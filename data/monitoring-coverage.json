@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T22:46:22.312625+00:00",
+  "generatedAt": "2026-12-03T03:52:51.376970+00:00",
   "employers": 179,
-  "verifiedFeeds": 38,
+  "verifiedFeeds": 13,
   "notConfigured": 134,
   "rows": [
     {
@@ -19,7 +19,7 @@
       "careersUrl": "https://www.alliancebernstein.com/corporate/en/careers.html",
       "provider": "workday",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 0,
       "error": "",
       "otherUnmonitoredBoards": []
@@ -98,10 +98,10 @@
       "company": "Capital Group",
       "careersUrl": "https://www.capitalgroup.com/about-us/careers.html",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests",
       "otherUnmonitoredBoards": []
     },
     {
@@ -138,10 +138,10 @@
       "company": "Fidelity International",
       "careersUrl": "https://careers.fidelityinternational.com/",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": [
         {
           "name": "Early Careers Programmes (Tal.net)",
@@ -173,10 +173,10 @@
       "company": "GAM Investments",
       "careersUrl": "https://www.gam.com/en/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, United Arab Emirates: HTTP Error 429: Too Many Requests, UAE: HTT",
       "otherUnmonitoredBoards": []
     },
     {
@@ -213,20 +213,20 @@
       "company": "M&G Investments",
       "careersUrl": "https://www.mandg.com/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirates: HTTP Error 429: Too Many Requests, UAE:",
       "otherUnmonitoredBoards": []
     },
     {
       "company": "MFS Investment Management",
       "careersUrl": "https://www.mfs.com/en-us/individual-investor/about-mfs/careers.html",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -253,10 +253,10 @@
       "company": "Nuveen",
       "careersUrl": "https://www.nuveen.com/global/about-us/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -303,50 +303,50 @@
       "company": "State Street",
       "careersUrl": "https://careers.statestreet.com/",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
       "company": "T. Rowe Price",
       "careersUrl": "https://www.troweprice.com/corporate/us/en/careers.html",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Abu Dhabi: HTTP Error 429: Too Many Requests",
       "otherUnmonitoredBoards": []
     },
     {
       "company": "Vontobel Asset Management",
       "careersUrl": "https://www.vontobel.com/en-int/about-vontobel/careers/",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
       "company": "Wellington Management",
       "careersUrl": "https://www.wellington.com/en/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
       "company": "Accenture Strategy",
       "careersUrl": "https://www.accenture.com/ae-en/careers/jobsearch",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "Geography keyword search may miss UAE jobs; do not infer absence.",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -413,10 +413,10 @@
       "company": "Booz Allen Hamilton",
       "careersUrl": "https://careers.boozallen.com/",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "Geography keyword search may miss UAE jobs; do not infer absence.",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -463,10 +463,10 @@
       "company": "FTI Consulting",
       "careersUrl": "https://www.fticonsulting.com/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 1,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -573,10 +573,10 @@
       "company": "Protiviti",
       "careersUrl": "https://www.protiviti.com/us-en/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -604,7 +604,7 @@
       "careersUrl": "https://www.rolandberger.com/en/Locations/Middle-East/Career/",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 2,
       "error": "",
       "otherUnmonitoredBoards": []
@@ -634,7 +634,7 @@
       "careersUrl": "https://www.teneo.com/careers/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 3,
       "error": "",
       "otherUnmonitoredBoards": []
@@ -753,10 +753,10 @@
       "company": "DBS Bank",
       "careersUrl": "https://www.dbs.com/careers",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "Geography keyword search may miss UAE jobs; do not infer absence.",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -803,10 +803,10 @@
       "company": "MUFG",
       "careersUrl": "https://careers.mufgamericas.com/",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 1,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -833,10 +833,10 @@
       "company": "Northern Trust",
       "careersUrl": "https://www.northerntrust.com/united-states/about-us/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1054,7 +1054,7 @@
       "careersUrl": "https://careers.point72.com/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 1,
       "error": "",
       "otherUnmonitoredBoards": []
@@ -1074,7 +1074,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/schonfeld",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 0,
       "error": "",
       "otherUnmonitoredBoards": []
@@ -1133,30 +1133,30 @@
       "company": "Bank of America",
       "careersUrl": "https://careers.bankofamerica.com/en-us/job-search",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "Geography keyword search may miss UAE jobs; do not infer absence.",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
       "company": "Barclays",
       "careersUrl": "https://search.jobs.barclays/",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 2,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
       "company": "Citi",
       "careersUrl": "https://jobs.citi.com/",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 3,
-      "error": "Geography keyword search may miss UAE jobs; do not infer absence.",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1193,10 +1193,10 @@
       "company": "Houlihan Lokey",
       "careersUrl": "https://hl.com/careers/",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1233,10 +1233,10 @@
       "company": "Moelis & Company",
       "careersUrl": "https://www.moelis.com/careers/",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, UAE: HTTP Error 429",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1273,10 +1273,10 @@
       "company": "PJT Partners",
       "careersUrl": "https://www.pjtpartners.com/careers/",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1304,7 +1304,7 @@
       "careersUrl": "https://www.bankofsingapore.com/careers.html",
       "provider": "workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 0,
       "error": "Geography keyword search may miss UAE jobs; do not infer absence.",
       "otherUnmonitoredBoards": []
@@ -1353,10 +1353,10 @@
       "company": "Julius Baer",
       "careersUrl": "https://www.juliusbaer.com/global/en/careers/",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1394,7 +1394,7 @@
       "careersUrl": "https://www.swissquote.com/en/careers",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 0,
       "error": "",
       "otherUnmonitoredBoards": []
@@ -1413,10 +1413,10 @@
       "company": "Apollo Global Management",
       "careersUrl": "https://www.apollo.com/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1453,10 +1453,10 @@
       "company": "Bain Capital",
       "careersUrl": "https://www.baincapital.com/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1473,10 +1473,10 @@
       "company": "Blue Owl Capital",
       "careersUrl": "https://www.blueowl.com/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1524,7 +1524,7 @@
       "careersUrl": "https://www.fortress.com/careers",
       "provider": "workday",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 0,
       "error": "",
       "otherUnmonitoredBoards": []
@@ -1534,7 +1534,7 @@
       "careersUrl": "https://www.generalatlantic.com/careers/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 0,
       "error": "",
       "otherUnmonitoredBoards": []
@@ -1564,7 +1564,7 @@
       "careersUrl": "https://www.icgam.com/careers",
       "provider": "workday",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 0,
       "error": "",
       "otherUnmonitoredBoards": []
@@ -1603,10 +1603,10 @@
       "company": "Oaktree Capital Management",
       "careersUrl": "https://www.oaktreecapital.com/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1633,10 +1633,10 @@
       "company": "Sixth Street",
       "careersUrl": "https://sixthstreet.com/careers/",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1654,7 +1654,7 @@
       "careersUrl": "https://www.tpg.com/careers",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 0,
       "error": "",
       "otherUnmonitoredBoards": []
@@ -1674,7 +1674,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/addepar1",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 1,
       "error": "",
       "otherUnmonitoredBoards": []
@@ -1723,10 +1723,10 @@
       "company": "LSEG",
       "careersUrl": "https://www.lseg.com/en/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1763,10 +1763,10 @@
       "company": "S&P Global Ratings",
       "careersUrl": "https://careers.spglobal.com/",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
-      "matchingJobs": 0,
-      "error": "",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
+      "matchingJobs": null,
+      "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate",
       "otherUnmonitoredBoards": []
     },
     {
@@ -1784,7 +1784,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/guidepoint",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 0,
       "error": "",
       "otherUnmonitoredBoards": []
@@ -1794,7 +1794,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/thirdbridge",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-01T22:40:34Z",
+      "lastCheckedAt": "2026-12-03T03:51:03Z",
       "matchingJobs": 0,
       "error": "",
       "otherUnmonitoredBoards": []

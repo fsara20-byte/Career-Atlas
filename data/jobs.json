@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-01T22:40:34Z",
-    "lastAttemptAt": "2026-12-01T22:40:34Z",
-    "lastSuccessfulAt": "2026-12-01T22:40:34Z",
-    "newRolesLastRun": 1,
+    "generatedAt": "2026-12-03T03:51:03Z",
+    "lastAttemptAt": "2026-12-03T03:51:03Z",
+    "lastSuccessfulAt": "2026-12-03T03:51:03Z",
+    "newRolesLastRun": 0,
     "deadlineChangesLastRun": 0,
     "deadlineChangedIds": [],
     "sources": [
@@ -11,307 +11,259 @@
         "company": "Schonfeld Strategic Advisors",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "greenhouse"
       },
       {
         "company": "Addepar",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "greenhouse"
       },
       {
         "company": "Teneo",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "greenhouse"
       },
       {
         "company": "Guidepoint",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "greenhouse"
       },
       {
         "company": "Third Bridge",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "greenhouse"
       },
       {
         "company": "FTI Consulting",
-        "status": "ok",
-        "count": 1,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 223,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "AllianceBernstein",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 95,
+        "totalBoardPostingsScanned": 94,
         "scanMode": "complete",
         "warning": ""
       },
       {
         "company": "Capital Group",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 161,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests"
       },
       {
         "company": "Fidelity International",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 63,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "GAM Investments",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 1,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, United Arab Emirates: HTTP Error 429: Too Many Requests, UAE: HTT"
       },
       {
         "company": "M&G Investments",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 108,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirates: HTTP Error 429: Too Many Requests, UAE:"
       },
       {
         "company": "MFS Investment Management",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 47,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Nuveen",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 178,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "State Street",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 927,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "T. Rowe Price",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 138,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Abu Dhabi: HTTP Error 429: Too Many Requests"
       },
       {
         "company": "Vontobel Asset Management",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 36,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Wellington Management",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 130,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Accenture Strategy",
-        "status": "partial",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 27,
-        "scanMode": "partial",
-        "warning": "Geography keyword search may miss UAE jobs; do not infer absence."
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Booz Allen Hamilton",
-        "status": "partial",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 0,
-        "scanMode": "partial",
-        "warning": "Geography keyword search may miss UAE jobs; do not infer absence."
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Protiviti",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 163,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Roland Berger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "smartrecruiters",
-        "totalBoardPostings": 208
+        "totalBoardPostings": 210
       },
       {
         "company": "DBS Bank",
-        "status": "partial",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 1,
-        "scanMode": "partial",
-        "warning": "Geography keyword search may miss UAE jobs; do not infer absence."
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "MUFG",
-        "status": "ok",
-        "count": 1,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 689,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Northern Trust",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 626,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "greenhouse"
       },
       {
         "company": "Bank of America",
-        "status": "partial",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 0,
-        "scanMode": "partial",
-        "warning": "Geography keyword search may miss UAE jobs; do not infer absence."
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Barclays",
-        "status": "ok",
-        "count": 2,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 536,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Citi",
-        "status": "partial",
-        "count": 3,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 31,
-        "scanMode": "partial",
-        "warning": "Geography keyword search may miss UAE jobs; do not infer absence."
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Julius Baer",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 202,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Houlihan Lokey",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 51,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Moelis & Company",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 26,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, UAE: HTTP Error 429"
       },
       {
         "company": "PJT Partners",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 41,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Bank of Singapore",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 2,
         "scanMode": "partial",
@@ -321,45 +273,39 @@
         "company": "Swissquote",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "smartrecruiters",
-        "totalBoardPostings": 36
+        "totalBoardPostings": 38
       },
       {
         "company": "Apollo Global Management",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 52,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Bain Capital",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 34,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Blue Owl Capital",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 54,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Fortress Investment Group",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 11,
         "scanMode": "complete",
@@ -369,69 +315,61 @@
         "company": "General Atlantic",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "greenhouse"
       },
       {
         "company": "ICG",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 19,
+        "totalBoardPostingsScanned": 17,
         "scanMode": "complete",
         "warning": ""
       },
       {
         "company": "Oaktree Capital Management",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 51,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "Sixth Street",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 19,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "TPG",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "greenhouse"
       },
       {
         "company": "LSEG",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 676,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       },
       {
         "company": "S&P Global Ratings",
-        "status": "ok",
-        "count": 0,
-        "checkedAt": "2026-12-01T22:40:34Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-03T03:51:03Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 358,
-        "scanMode": "complete",
-        "warning": ""
+        "error": "Global Workday scan failed; UAE fallback incomplete: Dubai: HTTP Error 429: Too Many Requests, Abu Dhabi: HTTP Error 429: Too Many Requests, United Arab Emirate"
       }
     ],
     "note": "Only successfully completed full-board scans are comprehensive for a configured feed. Workday geographic fallback scans are partial and may miss UAE jobs. Other employer portals need separate monitoring; missing deadlines remain blank.",
-    "sourceCoverage": "Verified complete: Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, FTI Consulting, AllianceBernstein, Capital Group, Fidelity International, GAM Investments, M&G Investments, MFS Investment Management, Nuveen, State Street, T. Rowe Price, Vontobel Asset Management, Wellington Management, Protiviti, Roland Berger, MUFG, Northern Trust, Point72, Barclays, Julius Baer, Houlihan Lokey, Moelis & Company, PJT Partners, Swissquote, Apollo Global Management, Bain Capital, Blue Owl Capital, Fortress Investment Group, General Atlantic, ICG, Oaktree Capital Management, Sixth Street, TPG, LSEG, S&P Global Ratings. Geographic partial: Accenture Strategy, Booz Allen Hamilton, DBS Bank, Bank of America, Citi, Bank of Singapore. Other employers: official career portals."
+    "sourceCoverage": "Verified complete: Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, AllianceBernstein, Roland Berger, Point72, Swissquote, Fortress Investment Group, General Atlantic, ICG, TPG. Geographic partial: Bank of Singapore. Other employers: official career portals."
   },
   "jobs": [
     {
@@ -463,8 +401,8 @@
       "note": "Employer-published Greenhouse posting; API updated_at is not necessarily the original posting date. Check requirements and deadline on the employer page.",
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
-      "lastSeen": "2026-12-01",
-      "lastSeenAt": "2026-12-01T22:40:34Z",
+      "lastSeen": "2026-12-03",
+      "lastSeenAt": "2026-12-03T03:51:03Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1443,8 +1381,8 @@
       "note": "Employer-published Greenhouse posting; API updated_at is not necessarily the original posting date. Check requirements and deadline on the employer page.",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
-      "lastSeen": "2026-12-01",
-      "lastSeenAt": "2026-12-01T22:40:34Z",
+      "lastSeen": "2026-12-03",
+      "lastSeenAt": "2026-12-03T03:51:03Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1477,8 +1415,8 @@
       "description": " Roland Berger, founded in 1967, is the only leading consultancy with German heritage and European origin. By joining Roland Berger, you choose an employer who has supported diversity of cultures, mentalities, and perspectives since its founding. We believe that great ideas and new perspectives are inspired by diverse teams from a variety of backgrounds. That's why we want you to be authentic, be yourself. Be the Original You.   Are you a motivated and analytical student looking to gain hands-on experience in strategy consulting? Join our team in  Abu Dhabi&#xa0; as a Consulting Intern and build a strong foundation in problem-solving, business analysis, and client engagement.    UAE Nationals ONLY   Collaborate with project teams on assignments for top companies in various industries  Conduct research and gather data to support project objectives  Assist in analyzing complex business problems and developing innovative solutions  Prepare presentations and reports to communicate findings and recommendations  Participate in client meetings and interviews to gather information and present results  Support the development of project deliverables, including strategic plans and organizational redesigns  Contribute to internal knowledge-building initiatives and team discussions  Assist in market analysis, production strategies, and sourcing optimization projects.     Bachelors Degree in Business Administration, STEM, Data Analytics  Excellent academic record   Applicant preferably based in Abu Dhabi   Demonstrated analytical and problem-solving skills  Excellent English and Arabic&#xa0;communication skills  Proficiency in Microsoft Excel and PowerPoint  Ability to work collaboratively in a fast-paced, team-oriented environment  Proactive, hard-working, and enthusiastic attitude with a willingness to learn  Confident and personable demeanor with a sense of humor  Adaptability and openness to feedback and continuous improvement  Strong time management and organizational skills  Ability to think critically and make data-driven decisions  Previous internship or relevant experience.     Start Date:  Immediate start   ",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
-      "lastSeen": "2026-12-01",
-      "lastSeenAt": "2026-12-01T22:40:34Z",
+      "lastSeen": "2026-12-03",
+      "lastSeenAt": "2026-12-03T03:51:03Z",
       "deadlineSource": ""
     },
     {
@@ -1507,8 +1445,8 @@
       "description": " Roland Berger, founded in 1967, is the only leading consultancy with German heritage and European origin. By joining Roland Berger, you choose an employer who has supported diversity of cultures, mentalities, and perspectives since its founding. We believe that great ideas and new perspectives are inspired by diverse teams from a variety of backgrounds. That's why we want you to be authentic, be yourself. Be the Original You.   Are you a motivated and analytical student looking to gain hands-on experience in strategy consulting? Join our team in  Dubai&#xa0; as a Consulting Intern and build a strong foundation in problem-solving, business analysis, and client engagement.   Collaborate with project teams on assignments for top companies in various industries  Conduct research and gather data to support project objectives  Assist in analyzing complex business problems and developing innovative solutions  Prepare presentations and reports to communicate findings and recommendations  Participate in client meetings and interviews to gather information and present results  Support the development of project deliverables, including strategic plans and organizational redesigns  Contribute to internal knowledge-building initiatives and team discussions  Assist in market analysis, production strategies, and sourcing optimization projects.     Bachelors Degree in Business Administration, STEM, Data Analytics  Excellent academic record   Applicant preferably based in Dubai   Demonstrated analytical and problem-solving skills  Excellent English and Arabic&#xa0;communication skills  Proficiency in Microsoft Excel and PowerPoint  Ability to work collaboratively in a fast-paced, team-oriented environment  Proactive, hard-working, and enthusiastic attitude with a willingness to learn  Confident and personable demeanor with a sense of humor  Adaptability and openness to feedback and continuous improvement  Strong time management and organizational skills  Ability to think critically and make data-driven decisions  Previous internship or relevant experience.     Start Date: Immediately  ",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
-      "lastSeen": "2026-12-01",
-      "lastSeenAt": "2026-12-01T22:40:34Z",
+      "lastSeen": "2026-12-03",
+      "lastSeenAt": "2026-12-03T03:51:03Z",
       "deadlineSource": ""
     },
     {
@@ -1542,8 +1480,8 @@
       "note": "Employer-published Greenhouse posting; API updated_at is not necessarily the original posting date. Check requirements and deadline on the employer page.",
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
-      "lastSeen": "2026-12-01",
-      "lastSeenAt": "2026-12-01T22:40:34Z",
+      "lastSeen": "2026-12-03",
+      "lastSeenAt": "2026-12-03T03:51:03Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1579,8 +1517,8 @@
       "note": "Employer-published Greenhouse posting; API updated_at is not necessarily the original posting date. Check requirements and deadline on the employer page.",
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
-      "lastSeen": "2026-12-01",
-      "lastSeenAt": "2026-12-01T22:40:34Z",
+      "lastSeen": "2026-12-03",
+      "lastSeenAt": "2026-12-03T03:51:03Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1618,8 +1556,8 @@
       "note": "Employer-published Greenhouse posting; API updated_at is not necessarily the original posting date. Check requirements and deadline on the employer page.",
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
-      "lastSeen": "2026-12-01",
-      "lastSeenAt": "2026-12-01T22:40:34Z",
+      "lastSeen": "2026-12-03",
+      "lastSeenAt": "2026-12-03T03:51:03Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",

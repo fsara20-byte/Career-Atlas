@@ -159,3 +159,23 @@ class MultiBoardWorkdayTests(unittest.TestCase):
         with self.assertRaises(HTTPError):
             update_jobs.fetch_workday(WorkdayFallbackTests.SOURCE,page_fetcher=fetch)
         self.assertEqual(calls,[''])
+
+    def test_seeded_workday_id_survives_repeated_scans(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as d:
+            root=pathlib.Path(d);a=root/'j.json';b=root/'c.json'
+            source={'company':'MUFG','provider':'workday','host':'example.myworkdayjobs.com',
+                    'tenant':'example','site':'EarlyCareers','board':'EarlyCareers'}
+            seed={'id':'manual-mufg','source':'curated','company':'MUFG','title':'Analyst',
+                  'url':'https://example.myworkdayjobs.com/en-US/EarlyCareers/job/Analyst_123-WD','deadline':'2027-02-28',
+                  'sourceKey':update_jobs.source_key(source)}
+            a.write_text(json.dumps({'meta':{},'jobs':[seed]}))
+            b.write_text(json.dumps({'feeds':[source],'location_keywords':['dubai'],'include_title_regex':r'(?i)analyst'}))
+            response=([{'title':'Analyst','locationsText':'Dubai','externalPath':'/job/Analyst_123-WD'}],
+                      'https://example.myworkdayjobs.com/wday/cxs/example/EarlyCareers','complete')
+            with patch.object(update_jobs,'fetch_workday',return_value=response),patch.object(update_jobs,'workday_details',return_value={}):
+                for _ in range(3):
+                    result=update_jobs.update(a,b)
+                    self.assertEqual(len(result['jobs']),1)
+                    self.assertEqual(result['jobs'][0]['id'],'manual-mufg')
+                    self.assertEqual(result['jobs'][0]['deadline'],'2027-02-28')

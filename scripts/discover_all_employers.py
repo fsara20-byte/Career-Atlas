@@ -45,7 +45,7 @@ def check(c):
     name=c['name'];url=c.get('url','')
     result={'company':name,'careersUrl':url,'checkedAt':NOW,'status':'unverified','jobs':[],'detectedPlatforms':[]}
     if name in FEED_NAMES:
-        result['status']='handled_by_verified_feed';return result
+        result['status']='handled_by_configured_feed';return result
     try:
         page,final=fetch(url)
         parser=Links();parser.feed(page)

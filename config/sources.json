@@ -167,6 +167,14 @@
       "board": "MUFG-Careers"
     },
     {
+      "company": "MUFG",
+      "provider": "workday",
+      "host": "mufgub.wd3.myworkdayjobs.com",
+      "tenant": "mufgub",
+      "site": "MUFG-EarlyCareers",
+      "board": "MUFG-EarlyCareers"
+    },
+    {
       "company": "Northern Trust",
       "provider": "workday",
       "host": "ntrs.wd1.myworkdayjobs.com",

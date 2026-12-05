@@ -120,3 +120,42 @@ class WorkdayFallbackTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'fallback incomplete'):
             update_jobs.fetch_workday(self.SOURCE,page_fetcher=fetch)
 
+
+class MultiBoardWorkdayTests(unittest.TestCase):
+    def test_two_boards_do_not_archive_each_others_jobs(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as d:
+            root=pathlib.Path(d);a=root/'j.json';b=root/'c.json'
+            a.write_text(json.dumps({'meta':{},'jobs':[]}))
+            feeds=[{'company':'MUFG','provider':'workday','host':'example.myworkdayjobs.com',
+                    'tenant':'example','site':board,'board':board} for board in ('Experienced','EarlyCareers')]
+            b.write_text(json.dumps({'feeds':feeds,'location_keywords':['dubai'],'include_title_regex':r'(?i)analyst'}))
+            def workday(source):
+                board=source['board']
+                return [{'title':board+' Analyst','locationsText':'Dubai','externalPath':'/job/Analyst_123-WD'}], 'https://example.myworkdayjobs.com/wday/cxs/example/'+board,'complete'
+            with patch.object(update_jobs,'fetch_workday',side_effect=workday), patch.object(update_jobs,'workday_details',return_value={}):
+                result=update_jobs.update(a,b)
+                ids={j['id'] for j in result['jobs']}
+                result=update_jobs.update(a,b)
+            self.assertEqual(len(ids),2)
+            self.assertEqual({j['id'] for j in result['jobs']},ids)
+            self.assertTrue(all(j['status']=='active' for j in result['jobs']))
+            self.assertEqual(len({x['sourceKey'] for x in result['meta']['sources']}),2)
+            def partial_failure(source):
+                if source['board']=='EarlyCareers': raise OSError('rate limited')
+                return [],'https://example.myworkdayjobs.com/wday/cxs/example/Experienced','complete'
+            with patch.object(update_jobs,'fetch_workday',side_effect=partial_failure):
+                result=update_jobs.update(a,b)
+            status={j['title']:j['status'] for j in result['jobs']}
+            self.assertEqual(status['EarlyCareers Analyst'],'active')
+            self.assertEqual(status['Experienced Analyst'],'not_in_latest_feed')
+
+    def test_rate_limit_does_not_launch_geographic_fallback(self):
+        from urllib.error import HTTPError
+        calls=[]
+        def fetch(term,offset):
+            calls.append(term)
+            raise HTTPError('https://example.com',429,'Too Many Requests',{},None)
+        with self.assertRaises(HTTPError):
+            update_jobs.fetch_workday(WorkdayFallbackTests.SOURCE,page_fetcher=fetch)
+        self.assertEqual(calls,[''])

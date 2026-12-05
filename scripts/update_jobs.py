@@ -315,11 +315,20 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json):
                     item=workday_normalize(raw,company,base)
                     if not item:continue
                     count+=1
-                    # Join curated links with the same employer/title to preserve one job card
-                    # and the browser's stable job ID when a Workday feed discovers it later.
-                    normalized_title=lambda name:re.sub(r'[^a-z0-9]+',' ',str(name or '').lower()).strip()
+                    # Preserve existing job IDs, including previously curated postings.
+                    # Match within this board by requisition or canonical URL, not title.
                     item['sourceKey']=key_for_board
-                    req=re.search(r'_(\d[\w-]*)
+                    req=re.search(r'_(\d[\w-]*)$',str(raw.get('externalPath','')).rstrip('/'))
+                    canonical=urlparse(item['url']).path.rstrip('/')
+                    same_seed=next((j for j in existing.values()
+                                    if j.get('company')==company
+                                    and (j.get('sourceKey')==key_for_board or
+                                         (j.get('source')=='curated' and not j.get('sourceKey')))
+                                    and (urlparse(j.get('url','')).path.rstrip('/')==canonical
+                                         or (req and urlparse(j.get('url','')).path.rstrip('/').endswith('_'+req.group(1))))),None)
+                    if same_seed:item['id']=same_seed['id']
+                    elif item['id'] in existing and existing[item['id']].get('sourceKey')!=key_for_board:
+                        item['id']='workday-'+hashlib.sha256((key_for_board+str(raw.get('externalPath'))).encode()).hexdigest()[:18]
                     old=existing.get(item['id'],{})
                     item['firstSeen']=old.get('firstSeen',TODAY)
                     item['firstSeenAt']=old.get('firstSeenAt',NOW)

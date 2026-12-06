@@ -225,6 +225,10 @@ body[data-panel] .fieldlabel{font-size:12px;color:#4c5f77}
  .firmmodal .modalbar{padding:11px}
 }
 
+ 
+/* Light editorial career intelligence */
+:root{--bg:#f5f7fa;--panel:#fff;--ink:#192b3d;--accent:#244b70;--line:#dce4ec}
+body{color-scheme:light}.top{background:#fff;border-top:4px solid #244b70}.hero{padding-top:28px!important;padding-bottom:24px!important}.hero h1{font-size:clamp(30px,4vw,48px)!important;letter-spacing:-1.5px!important}.panel{border-radius:6px;box-shadow:none}.firmtile{border-radius:6px!important;border-top:3px solid #dce4ec!important}.firmtile:has(.tier1){border-top-color:#28765e!important}.firmtile:has(.tier2){border-top-color:#5079a3!important}.pill.tier1{background:#e5f2eb;color:#175b43}.pill.tier2{background:#e8eff8;color:#284e7a}.pill.tier3{background:#f7efdf;color:#795519}.pill.tier4{background:#edf0f3;color:#566171}.targetstrip{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;border-left:4px solid #28765e;background:#edf5f1;padding:14px 16px;margin:12px 0;color:#234c3d}.targetstrip strong{font-size:16px}.targetstrip span{font-size:12px}.targetstrip a{margin-left:auto;font-weight:650}#targetQueue{margin-bottom:20px} 
 </style></head><body data-panel="openings">
 <div class="top"><div class="topinner"><div class="brand"><span class="brandmark">CA</span> Career Atlas <span>/ International careers</span></div><nav class="nav" aria-label="Main navigation"><button class="navprimary" id="navSearch">⌕ Search a firm</button><a href="#openings" data-panel="openings">Job openings</a><a href="#dashboard" data-panel="dashboard">Dashboard</a><a href="#companies" data-panel="companies">Browse firms</a><a href="events.html">Events & programs</a><a href="#notes" data-panel="notes">My notes</a></nav></div></div>
 <div class="hero"><div class="herocontent"><div class="eyebrow">YOUR FINANCE & CONSULTING APPLICATION HUB <span class="hseparator"></span> DUBAI • UAE</div><h1>Find your next<br><em>career move.</em></h1><p>One international-firm directory for investment banking, hedge funds, asset management, private credit, consulting and CFA career paths. Search any firm and open its application guide.</p>
@@ -233,7 +237,7 @@ body[data-panel] .fieldlabel{font-size:12px;color:#4c5f77}
 <div class="heroaside"><div class="sidekicker">TRACKER STATUS</div><div class="statusline"><span class="dot warn" id="liveDot"></span><span id="liveText">Preview: setup required</span></div><div class="small" id="lastChecked" style="margin-top:12px">No published feed run yet</div><div class="herostat"><span>INTERNATIONAL ONLY</span><strong id="heroFirmCount">—</strong><small>international employers / groups</small></div><div class="heromicro">UAE-oriented shortlist. Every individual role's location and eligibility must still be checked.</div></div></div>
 <main><div>
 <section class="panel dashboard" id="dashboard"><div class="sectionline"><div><span class="eyebrow">YOUR APPLICATION WORKSPACE</span><h2 style="margin-top:7px">What needs attention</h2><p>New openings, upcoming deadlines, applications in progress and saved target firms — all in one place.</p></div><button class="btn" id="refreshJobs" title="Fetch the latest published job data">Refresh listings ↻</button></div>
-<div class="dashgrid">
+<div class="targetstrip"><strong>Apply next · March–April 2027</strong><span>Ranked by career fit and start-date signals. Confirm eligibility and dates on the official posting.</span></div><div id="targetQueue" class="dashitems"></div><div class="dashgrid">
 <div class="dashcard"><div class="dashheading"><span class="dashicon">01</span><h3>Added in the last 7 days</h3><a href="#openings">View all</a></div><div id="newJobs" class="dashitems"></div></div>
 <div class="dashcard"><div class="dashheading"><span class="dashicon">02</span><h3>Closing soon</h3><a href="#openings">View deadlines</a></div><div id="closingJobs" class="dashitems"></div></div>
 <div class="dashcard"><div class="dashheading"><span class="dashicon">03</span><h3>My applications</h3><a href="#openings">Track</a></div><div id="myApplications" class="dashitems"></div></div>
@@ -248,13 +252,13 @@ body[data-panel] .fieldlabel{font-size:12px;color:#4c5f77}
 <div class="toolbar"><button class="btn primary" id="privateCvSave" type="button">Save locally &amp; rate jobs</button><button class="btn" id="privateCvClear" type="button">Delete local CV</button><span id="privateCvStatus" aria-live="polite"></span></div>
 <p class="small">Scores are rule-based indicators of skills evidenced in the CV versus skills mentioned in stored job descriptions, not hiring probabilities. Roles without a full JD receive no numeric score. Employer eligibility, current availability and requirements still need verification. Anyone with access to this browser profile may be able to view locally saved CV text.</p>
 </details></section>
-<section class="panel" id="openings"><div class="sectionline"><div><h2>Job openings</h2><p>Official employer links and carefully curated vacancies. New additions appear under <b>Added this week</b>. Past-deadline or withdrawn listings are archived automatically, not deleted. Employer feeds are incomplete; firm cards show monitoring coverage.</p></div><span class="pill" id="feedCount">Official feeds</span></div>
+<section class="panel" id="openings"><div class="sectionline"><div><h2>Opportunity intelligence</h2><div class="targetstrip"><strong>March–April 2027</strong><span>Investment banking &amp; strategy consulting · parallel priorities</span><a href="#dashboard">Application dashboard →</a></div><p>Official employer links and carefully curated vacancies. New additions appear under <b>Added this week</b>. Past-deadline or withdrawn listings are archived automatically, not deleted. Employer feeds are incomplete; firm cards show monitoring coverage.</p></div><span class="pill" id="feedCount">Official feeds</span></div>
 <div class="toolbar"><input type="search" id="searchInput" placeholder="Search Bank of America, Dubai, analyst, FTI…" aria-label="Search vacancies"><button class="btn primary" id="searchButton">Search</button><button class="btn" id="clearButton">Clear</button></div>
-<div class="toolbar"><select id="roleCategory"><option value="">All programmes</option><option value="intern">Spring / Summer internships</option><option value="full">Full-time</option></select><select id="roleStatus"><option value="">Current job links (default)</option><option value="archive">Archived / deadlines passed</option><option value="feed">Feed listed</option><option value="manual">Manually linked</option><option value="applied">Applied</option><option value="week">Added this week (7 days)</option><option value="soon">Deadline within 7 days</option><option value="unknown">Deadline unknown</option><option value="watch">Deadline changed</option></select><select id="roleSort"><option value="recent">Newest listed first</option><option value="company">Company A–Z</option><option value="deadline">Deadline soonest</option><option value="priority">Most relevant to me</option></select></div>
+<div class="toolbar"><select id="roleCategory"><option value="">All programmes</option><option value="intern">Spring / Summer internships</option><option value="full">Full-time</option></select><select id="roleStatus"><option value="">Current job links (default)</option><option value="archive">Archived / deadlines passed</option><option value="feed">Feed listed</option><option value="manual">Manually linked</option><option value="applied">Applied</option><option value="week">Added this week (7 days)</option><option value="soon">Deadline within 7 days</option><option value="unknown">Deadline unknown</option><option value="watch">Deadline changed</option></select><select id="roleSort"><option value="recent">Newest listed first</option><option value="company">Company A–Z</option><option value="deadline">Deadline soonest</option><option value="priority" selected>March–April priority</option></select><select id="intakeFilter" aria-label="Start date"><option value="">All start dates</option><option value="target">March–April 2027</option><option value="unknown">Start unconfirmed</option><option value="early">Earlier start</option><option value="later">Later intake</option></select></div>
 <details class="advancedFilters"><summary>More filters</summary><div class="toolbar"><select id="experienceFilter"><option value="">All experience levels</option><option value="early">Analyst / early career signals</option><option value="senior">Senior role signals</option><option value="intern">Internships / graduate</option></select><select id="eligibilityFilter"><option value="">All eligibility signals</option><option value="nominal">No obvious special restriction in title</option><option value="mba">MBA-specific signal</option><option value="national">Nationality requirement signal</option><option value="quant">Quant / technical signal</option></select><select id="locationFilter"><option value="">All posting locations</option><option value="uae">Explicit UAE location</option><option value="uncertain">Location not confirmed</option></select></div></details>
 <div class="small" id="openingsSummary"></div><div id="jobList"></div></section>
 <section class="panel" id="companies"><div class="sectionline"><div><h2>Explore international firms</h2><p>Search by firm, sector or target role. Open a firm profile for its job links and application notes.</p></div></div>
-<div class="toolbar"><input type="search" id="companySearch" placeholder="Search Lazard, banking, investment, consulting…" aria-label="Search companies" style="flex:1;min-width:180px"><button class="btn" id="companySearchButton">Search companies</button><select id="companySector"><option value="">All sectors</option></select><select id="companyFilter"><option value="">All companies</option><option value="withjobs">With job links</option><option value="due">Review due</option><option value="high">High priority</option><option value="saved">My saved firms</option><option value="verified">Verified UAE example</option></select></div><div class="sectorchips" id="sectorChips" aria-label="Filter firms by sector"></div><div class="small" id="companySummary"></div><div id="companyList" class="firmgrid"></div></section>
+<div class="toolbar"><input type="search" id="companySearch" placeholder="Search Lazard, banking, investment, consulting…" aria-label="Search companies" style="flex:1;min-width:180px"><button class="btn" id="companySearchButton">Search companies</button><select id="companySector"><option value="">All sectors</option></select><select id="companyFilter"><option value="">All companies</option><option value="withjobs">With job links</option><option value="due">Review due</option><option value="tier1">Tier 1 · Core targets</option><option value="tier2">Tier 2 · Strong alternatives</option><option value="tier3">Tier 3 · Selective</option><option value="tier4">Tier 4 · Backup</option><option value="saved">My saved firms</option><option value="verified">Verified UAE example</option></select></div><div class="sectorchips" id="sectorChips" aria-label="Filter firms by sector"></div><div class="small" id="companySummary"></div><div id="companyList" class="firmgrid"></div></section>
 <section class="panel" id="notes"><div class="sectionline"><h2>Notes & application help</h2><button class="btn" id="copyChecklist">Copy interview checklist</button></div><p>This is your private application workspace. It saves in your browser, not in the public GitHub repository. For each company, click its card and open the firm-specific notes.</p>
 <div class="notesguide"><div><h3>Your notes</h3><textarea id="notesInput" placeholder="Recruiter details, interview questions, deadlines, networking follow-ups, CV versions…" aria-label="Personal notes"></textarea><div class="tiny" id="notesSaved">Autosaved locally</div><div class="toolbar"><button class="btn" id="exportBackup">Download backup</button><button class="btn" id="importBackup">Import backup</button><input id="importFile" type="file" accept=".json,application/json" hidden><button class="btn" id="exportCsv">Export applications CSV</button></div></div><div><h3>What to do with each job</h3><div class="guideitem"><div class="guidecount">1</div><div><b>Check eligibility</b><div class="small">Dubai location, degree or MBA requirements, prior experience and work authorisation.</div></div></div><div class="guideitem"><div class="guidecount">2</div><div><b>Tailor your CV</b><div class="small">Match credit, deal execution, financial analysis or client exposure to the vacancy.</div></div></div><div class="guideitem"><div class="guidecount">3</div><div><b>Apply via the direct link</b><div class="small">Tick Applied and enter the application date and exact deadline if shown.</div></div></div><div class="guideitem"><div class="guidecount">4</div><div><b>Track the process</b><div class="small">Save application ID, recruiter, assessments, interviews and follow-up date in the role's notes.</div></div></div></div></div></section>
 <section class="panel" id="setup"><div class="sectionline"><div><h2>Enable automatic job updates</h2><p>One-time GitHub setup. Afterwards, a scheduled workflow updates the job data file and your GitHub Pages site displays it when refreshed.</p></div><span class="pill line" id="setupProgressText">0 / 6 complete</span></div>
@@ -452,7 +456,7 @@ function careerPriority(job){
  let score=35,reasons=[],gaps=[];
  const add=(n,why)=>{score+=n;reasons.push(why)};
  if(/capital advisor|investment bank|financial restructur|corporate finance|m&a|mergers|transaction advisor|valuation/.test(text))add(27,'Direct exposure to transactions, valuation or corporate finance aligns with your deal-side goal.');
- else if(/strateg|management consult|associate consultant/.test(title))add(22,'Strategy consulting aligns with your alternative career track and client-facing experience.');
+ else if(/strateg|management consult|associate consultant/.test(title))add(27,'Strategy consulting is a primary career track alongside investment banking.');
  else if(/relationship analyst|corporate bank|coverage|credit analyst|client service/.test(title))add(21,'Your corporate financing, relationship management and credit experience is transferable.');
  else if(/investment analyst|research analyst|portfolio analyst/.test(title))add(17,'Investment analysis is relevant, though your direct investment experience is limited.');
  if(/fti consulting/.test(company)&&/capital advisor/.test(title))add(12,'FTI Capital Advisors is a particularly strong route toward investment banking.');
@@ -493,7 +497,7 @@ function jobCard(job,compact=false){
  const oldTag=old?'<span class="pill warn">Archived · verify reopening</span>':'';
  return '<article class="listitem cvJobCard"><div class="jobrow"><div class="jobInfo"><div class="jobtitle">'+clean(job.title)+'</div>'+
  '<div class="jobmeta">'+clean(job.company)+' · '+clean(job.location||'Location not specified')+'</div>'+
- '<div class="pills"><span class="pill">'+clean(job.programme||'Role')+'</span><span class="pill '+(available&&!old?'good':'line')+'">'+clean(status)+'</span>'+oldTag+added+scoreTag+deadline+stage+'</div></div>'+
+ '<div class="pills"><span class="pill">'+clean(job.programme||'Role')+'</span><span class="pill '+(available&&!old?'good':'line')+'">'+clean(status)+'</span>'+'<span class="pill tier'+roleTier(job)+'">Role tier '+roleTier(job)+'</span><span class="pill">'+clean(intake(job)[1])+'</span>'+oldTag+added+scoreTag+deadline+stage+'</div></div>'+
  '<div class="jobactions"><a class="btn primary" href="'+href(job.url)+'" target="_blank" rel="noopener">Official posting ↗</a>'+
  '<label class="checklabel"><input type="checkbox" data-key="'+clean(kjob(job))+'" data-field="applied" '+(x.applied?'checked':'')+'> Applied</label></div></div>'+
  '<details class="roleDetails"><summary>CV match, requirements & application notes</summary>'+
@@ -503,13 +507,58 @@ function jobCard(job,compact=false){
  (job.guidance?'<p class="small"><b>Application guidance:</b> '+clean((job.guidance.showcase||[]).join(' · '))+'</p>':'')+
  jobTrack(job)+'</details></article>';
 }
-function sortJobs(list){let sort=$('roleSort').value,fit=j=>window.CareerCV&&window.CareerCV.ready()?(window.CareerCV.score(j).score??-1):careerPriority(j).score;return list.sort((a,b)=>sort==='priority'?fit(b)-fit(a)||a.company.localeCompare(b.company):sort==='company'?a.company.localeCompare(b.company)||a.title.localeCompare(b.title):sort==='deadline'?(verifiedDeadline(a)||'9999').localeCompare(verifiedDeadline(b)||'9999'):(b.firstSeen||b.publishedAt||'').localeCompare(a.firstSeen||a.publishedAt||'')||a.company.localeCompare(b.company))}
+
+function firmClass(c){
+ const n=c.name.toLowerCase(),g=c.category;
+ if(/^(bank of america|barclays|citi|deutsche bank|goldman sachs|jpmorgan chase|morgan stanley|ubs)$/.test(n))return ['BB · Bulge bracket',1];
+ if(/^(evercore|houlihan lokey|lazard|moelis & company|perella weinberg|pjt partners|rothschild & co)$/.test(n))return ['EB · Elite advisory',1];
+ if(/^(mckinsey & company|boston consulting group|bain & company)$/.test(n))return ['MBB · Strategy',1];
+ if(/^(roland berger|oliver wyman|strategy&|kearney|ey-parthenon|arthur d. little|l.e.k. consulting|simon-kucher|accenture strategy)$/.test(n))return ['Strategy consulting',1];
+ if(/^(fti consulting|fti capital advisors)$/.test(n))return ['Capital advisory / consulting',1];
+ if(/^(deloitte deals|kpmg deal advisory|pwc deals)$/.test(n))return ['Big Four Deals',2];
+ if(/^(alvarez & marsal|alixpartners|kroll|bdo|grant thornton|teneo)$/.test(n))return ['Financial advisory',2];
+ if(n==='jefferies')return ['Independent investment bank',1];
+ if(g==='Investment banking')return ['Investment bank',2];
+ if(g==='Global & corporate banking')return ['CIB / Corporate banking',2];
+ if(g==='Private equity & credit')return ['PE / Private credit',2];
+ if(g==='Consulting & deals')return [n==='protiviti'?'Risk / Transaction advisory':'Management / Specialist consulting',/mercer|ibm|capgemini|publicis|gartner/.test(n)?4:3];
+ if(g==='Asset management')return ['AM · Asset management',3];
+ if(g==='Hedge funds')return ['HF · Hedge fund',3];
+ if(g==='Private banking & wealth')return ['PB / Wealth management',3];
+ return ['Research / Data / Ratings',3];
+}
+function intake(j){
+ const raw=String(j.startDate||j.start_date||'');
+ if(/^2027-0[34]/.test(raw))return ['target','March–April 2027'];
+ if(/^2027-0[12]/.test(raw))return ['early','Earlier start · check availability'];
+ if(/^2027-0[56]/.test(raw))return ['later','May–June 2027'];
+ if(/^2027-(0[789]|1[012])/.test(raw))return ['later','Later 2027 intake'];
+ const t=(j.title+' '+(j.programme||'')).toLowerCase();
+ if(/march|april/.test(t)&&/2027/.test(t))return ['target','March–April signal · verify'];
+ if(/summer|autumn|fall/.test(t)&&/2027/.test(t))return ['later','Later intake signal · verify'];
+ return ['unknown','Start date unconfirmed'];
+}
+function targetScore(j){
+ const p=careerPriority(j),r=roleSignals(j),t=intake(j)[0],x=entry(kjob(j));
+ if(r.onlyNational||r.priorIntake||isArchived(j))return -100;
+ let v=p.score+(t==='target'?25:t==='later'?-25:t==='early'?-8:0);
+ if(r.senior||r.mba)v-=35;
+ if(x.applied)v-=40;
+ if(!r.uae)v-=12;
+ if(/\b(compliance|internal audit|cybersecurity|public relations|strategic communications|marketing|software engineer|recruiter)\b/i.test(j.title))v-=45;
+ const d=daysUntil(verifiedDeadline(j));if(d>=0&&d<=7)v+=8;
+ return v;
+}
+function roleTier(j){const p=careerPriority(j).score;return p>=72?1:p>=55?2:p>=35?3:4}
+
+function sortJobs(list){let sort=$('roleSort').value,fit=j=>window.CareerCV&&window.CareerCV.ready()?(window.CareerCV.score(j).score??-1):careerPriority(j).score;return list.sort((a,b)=>sort==='priority'?targetScore(b)-targetScore(a)||fit(b)-fit(a)||a.company.localeCompare(b.company):sort==='company'?a.company.localeCompare(b.company)||a.title.localeCompare(b.title):sort==='deadline'?(verifiedDeadline(a)||'9999').localeCompare(verifiedDeadline(b)||'9999'):(b.firstSeen||b.publishedAt||'').localeCompare(a.firstSeen||a.publishedAt||'')||a.company.localeCompare(b.company))}
 function renderJobs(){let q=$('searchInput').value.trim().toLowerCase(),t=$('roleCategory').value,f=$('roleStatus').value,exp=$('experienceFilter').value,elig=$('eligibilityFilter').value,loc=$('locationFilter').value;
 let found=sortJobs(jobs.filter(j=>{const r=roleSignals(j),deadline=verifiedDeadline(j),days=daysUntil(deadline),apply=entry(kjob(j)).applied;
 if(isArchived(j)&&f!=='archive'&&f!=='applied')return false;
 if(f==='archive'&&!isArchived(j))return false;
 if((r.onlyNational||r.priorIntake)&&elig!=='national'&&!apply)return false;
 return (!q||[j.company,j.title,j.location,j.programme,j.division].join(' ').toLowerCase().includes(q))
+&&(!$('intakeFilter').value||intake(j)[0]===$('intakeFilter').value)
 &&(!t||roleType(j)===t)
 &&(!f||(f==='feed'&&['ashby','greenhouse','workday','smartrecruiters'].includes(j.source)&&j.status==='active')||(f==='manual'&&j.source==='curated')||(f==='applied'&&apply)||(f==='week'&&addedThisWeek(j))||(f==='soon'&&days>=0&&days<=7)||(f==='archive'&&isArchived(j))||(f==='expired'&&days<0)||(f==='unknown'&&!deadline)||(f==='watch'&&!!j.deadlineChangedAt))
 &&(!exp||(exp==='intern'&&r.intern)||(exp==='senior'&&r.senior)||(exp==='early'&&!r.senior&&!r.intern))
@@ -521,12 +570,12 @@ $('openingsSummary').textContent=found.length+' job links shown · '+jobs.filter
 $('jobList').innerHTML=found.length?found.map(j=>jobCard(j)).join(''):'<div class="empty">No matching job links. Try fewer filters or visit the firm directory.</div>'; }
 function avatar(name){let bits=name.replace(/[^\p{L}\p{N} ]/gu,'').split(/\s+/).filter(Boolean);return clean((bits.length>1?bits.slice(0,2).map(b=>b[0]).join(''):name.slice(0,2)).toUpperCase())}
 function filterCompanies(){let q=$('companySearch').value.trim().toLowerCase(),sector=$('companySector').value,filter=$('companyFilter').value;
-return companies.map((c,i)=>({...c,_i:i})).filter(c=>{let list=jobs.filter(j=>j.company===c.name&&!isArchived(j));let x=entry(kcompany(c._i));return (!q||[c.name,c.category,c.geo,c.fit,...(c.aliases||[]),...(c.divisions||[]),...(c.tags||[]),...list.map(j=>j.title)].join(' ').toLowerCase().includes(q))&&(!sector||sector===c.category)&&(!filter||(filter==='withjobs'&&list.length)||(filter==='due'&&isDue(c,c._i))||(filter==='high'&&c.priority==='High')||(filter==='saved'&&x.saved)||(filter==='verified'&&c.presenceStatus==='Verified UAE vacancy example'))}).sort((a,b)=>(!!entry(kcompany(b._i)).saved)-(!!entry(kcompany(a._i)).saved)||(b.priority==='High')-(a.priority==='High')||a.name.localeCompare(b.name));}
+return companies.map((c,i)=>({...c,_i:i})).filter(c=>{let list=jobs.filter(j=>j.company===c.name&&!isArchived(j));let x=entry(kcompany(c._i));return (!q||[c.name,c.category,c.geo,c.fit,firmClass(c)[0],'Tier '+firmClass(c)[1],...(c.aliases||[]),...(c.divisions||[]),...(c.tags||[]),...list.map(j=>j.title)].join(' ').toLowerCase().includes(q))&&(!sector||sector===c.category)&&(!filter||(filter==='withjobs'&&list.length)||(filter==='due'&&isDue(c,c._i))||(filter==='tier'+firmClass(c)[1])||(filter==='saved'&&x.saved)||(filter==='verified'&&c.presenceStatus==='Verified UAE vacancy example'))}).sort((a,b)=>(!!entry(kcompany(b._i)).saved)-(!!entry(kcompany(a._i)).saved)||firmClass(a)[1]-firmClass(b)[1]||a.name.localeCompare(b.name));}
 function renderChips(){let sec=$('companySector').value;let count={};companies.forEach(c=>count[c.category]=(count[c.category]||0)+1);$('sectorChips').innerHTML=`<button class="${sec?'':'selected'}" data-sector="">All sectors · ${companies.length}</button>`+Object.keys(count).sort().map(x=>`<button data-sector="${clean(x)}" class="${sec===x?'selected':''}">${clean(x)} · ${count[x]}</button>`).join('')}
 function renderCompanies(){let found=filterCompanies(),q=$('companySearch').value.trim().toLowerCase(),sector=$('companySector').value,filter=$('companyFilter').value;
  const n=showAll||q||sector||filter?found.length:Math.min(found.length,40);
  $('companySummary').textContent=found.length+' matching international employers · select a firm to open its application guide';
- $('companyList').innerHTML=found.length?found.slice(0,n).map(c=>{let list=jobs.filter(j=>j.company===c.name&&!isArchived(j)),x=entry(kcompany(c._i));return `<article class="firmtile"><div class="tileupper"><span class="firmaavatar">${avatar(c.name)}</span><div style="min-width:0"><h3>${clean(c.name)}</h3><div class="pills"><span class="pill">${clean(c.category)}</span>${list.length?`<span class="pill good">${list.length} job links</span>`:''}${monitoringBadge(c.name)}</div></div></div><p>${clean(c.fit||'Finance / investment roles')}</p><div class="tilecontrols"><button class="savedbtn ${x.saved?'on':''}" data-save-firm="${clean(c.id)}" title="Save as target employer">${x.saved?'★ Saved':'☆ Save'}</button><button class="btn" data-open-firm="${clean(c.id)}" aria-label="Open career guide for ${clean(c.name)}">View firm →</button></div></article>`}).join('')+(found.length>n?`<div style="padding:14px 0"><button id="showMore" class="btn">Show all ${found.length} firms ↓</button></div>`:''):'<div class="empty">No firms match these filters. Clear the search or choose a different sector.</div>';
+ $('companyList').innerHTML=found.length?found.slice(0,n).map(c=>{let list=jobs.filter(j=>j.company===c.name&&!isArchived(j)),x=entry(kcompany(c._i));return `<article class="firmtile"><div class="tileupper"><span class="firmaavatar">${avatar(c.name)}</span><div style="min-width:0"><h3>${clean(c.name)}</h3><div class="pills"><span class="pill tier${firmClass(c)[1]}">Tier ${firmClass(c)[1]}</span><span class="pill">${clean(firmClass(c)[0])}</span><span class="pill">${clean(c.category)}</span>${list.length?`<span class="pill good">${list.length} job links</span>`:''}${monitoringBadge(c.name)}</div></div></div><p>${clean(c.fit||'Finance / investment roles')}</p><div class="tilecontrols"><button class="savedbtn ${x.saved?'on':''}" data-save-firm="${clean(c.id)}" title="Save as target employer">${x.saved?'★ Saved':'☆ Save'}</button><button class="btn" data-open-firm="${clean(c.id)}" aria-label="Open career guide for ${clean(c.name)}">View firm →</button></div></article>`}).join('')+(found.length>n?`<div style="padding:14px 0"><button id="showMore" class="btn">Show all ${found.length} firms ↓</button></div>`:''):'<div class="empty">No firms match these filters. Clear the search or choose a different sector.</div>';
  renderChips()
 }
 const GUIDES={
@@ -561,6 +610,8 @@ function renderDashboard(){
  const applied=jobs.filter(j=>entry(kjob(j)).applied).sort((a,b)=>(entry(kjob(b)).date||'').localeCompare(entry(kjob(a)).date||''));
  const savedFirms=companies.filter((c,i)=>entry(kcompany(i)).saved);
  const renderRole=(j,details)=>`<div class="dashitem"><div><strong>${clean(j.title)}</strong><small>${clean(j.company)}${details?' · '+clean(details):''}</small></div><a href="${href(j.url)}" target="_blank" rel="noopener">Open ↗</a></div>`;
+ const queue=active.filter(j=>!entry(kjob(j)).applied&&targetScore(j)>=55&&intake(j)[0]!=='later').sort((a,b)=>targetScore(b)-targetScore(a)).slice(0,6);
+ $('targetQueue').innerHTML=queue.length?queue.map(j=>renderRole(j,intake(j)[1])).join(''):'<div class="dashmute">No high-fit unsubmitted links in the current feed. Check the firm directory.</div>';
  $('newJobs').innerHTML=newJobs.length?newJobs.slice(0,5).map(j=>renderRole(j,when(j.publishedAt||j.firstSeen))).join(''):'<div class="dashmute">No roles added in the last seven days among sources represented in this tracker. Employer coverage is incomplete.</div>';
  $('closingJobs').innerHTML=soon.length?soon.slice(0,4).map(j=>renderRole(j,when(verifiedDeadline(j)))).join(''):'<div class="dashmute">No verified deadlines within 7 days. Most employer feeds do not supply closing dates.</div>';
  $('myApplications').innerHTML=applied.length?applied.slice(0,4).map(j=>renderRole(j,entry(kjob(j)).stage||'Applied')).join(''):'<div class="dashmute">Nothing marked Applied yet. Open a role and tick Applied when you submit.</div>';
@@ -611,10 +662,10 @@ window.addEventListener('hashchange',()=>{
  const name=location.hash.slice(1);
  if(['openings','dashboard','companies','notes'].includes(name))setPanel(name,false);
 });
-setPanel(['openings','dashboard','companies','notes'].includes(location.hash.slice(1))?location.hash.slice(1):'openings',false);
+setPanel(['openings','dashboard','companies','notes'].includes(location.hash.slice(1))?location.hash.slice(1):'dashboard',false);
 $('navSearch').addEventListener('click',()=>{setPanel('companies');$('companySearch').focus()});
-$('searchButton').addEventListener('click',()=>renderJobs());$('clearButton').addEventListener('click',()=>{['searchInput','roleCategory','roleStatus','experienceFilter','eligibilityFilter','locationFilter'].forEach(id=>$(id).value='');renderJobs()});
-['searchInput','roleCategory','roleStatus','roleSort','experienceFilter','eligibilityFilter','locationFilter'].forEach(x=>$(x).addEventListener('input',renderJobs));
+$('searchButton').addEventListener('click',()=>renderJobs());$('clearButton').addEventListener('click',()=>{['searchInput','roleCategory','roleStatus','experienceFilter','eligibilityFilter','locationFilter','intakeFilter'].forEach(id=>$(id).value='');renderJobs()});
+['searchInput','roleCategory','roleStatus','roleSort','experienceFilter','eligibilityFilter','locationFilter','intakeFilter'].forEach(x=>$(x).addEventListener('input',renderJobs));
 $('companySearchButton').addEventListener('click',renderCompanies);['companySearch','companySector','companyFilter'].forEach(x=>$(x).addEventListener('input',renderCompanies));
 $('companyList').addEventListener('click',e=>{let saveBtn=e.target.closest('[data-save-firm]');if(saveBtn){let i=companies.findIndex(c=>c.id===saveBtn.dataset.saveFirm);if(i>=0){let x=entry(kcompany(i));x.saved=!x.saved;persist();renderCompanies();updateStats()}return;}if(e.target.id==='showMore'){showAll=true;renderCompanies()}let el=e.target.closest('[data-open-firm]');if(el)openFirm(el.dataset.openFirm)});
 $('sectorChips').addEventListener('click',e=>{let el=e.target.closest('[data-sector]');if(el){$('companySector').value=el.dataset.sector;renderCompanies()}});

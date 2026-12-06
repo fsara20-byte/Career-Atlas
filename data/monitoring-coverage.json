@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T13:27:42.966367+00:00",
+  "generatedAt": "2026-12-06T13:36:32.164082+00:00",
   "employers": 179,
-  "verifiedFeeds": 12,
+  "verifiedFeeds": 15,
   "notConfigured": 134,
   "rows": [
     {
@@ -19,19 +19,19 @@
       "company": "AllianceBernstein",
       "careersUrl": "https://www.alliancebernstein.com/corporate/en/careers.html",
       "provider": "workday",
-      "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
-      "matchingJobs": null,
-      "error": "alliancebernsteincareers: HTTP Error 429: Too Many Requests",
+      "monitoringStatus": "verified_feed",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
+      "matchingJobs": 0,
+      "error": "",
       "boards": [
         {
           "board": "alliancebernsteincareers",
           "sourceKey": "AllianceBernstein|workday|abglobal.wd1.myworkdayjobs.com|alliancebernsteincareers",
           "provider": "workday",
-          "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
-          "count": null,
-          "error": "HTTP Error 429: Too Many Requests"
+          "status": "ok",
+          "checkedAt": "2026-12-06T13:31:42Z",
+          "count": 0,
+          "error": ""
         }
       ],
       "otherUnmonitoredBoards": []
@@ -118,7 +118,7 @@
       "careersUrl": "https://www.capitalgroup.com/about-us/careers.html",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "capitalgroupcareers: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -127,7 +127,7 @@
           "sourceKey": "Capital Group|workday|capgroup.wd1.myworkdayjobs.com|capitalgroupcareers",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -172,7 +172,7 @@
       "careersUrl": "https://careers.fidelityinternational.com/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "001: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -181,7 +181,7 @@
           "sourceKey": "Fidelity International|workday|fil.wd3.myworkdayjobs.com|001",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -220,7 +220,7 @@
       "careersUrl": "https://www.gam.com/en/careers",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "GAM: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -229,7 +229,7 @@
           "sourceKey": "GAM Investments|workday|gam.wd3.myworkdayjobs.com|GAM",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -274,7 +274,7 @@
       "careersUrl": "https://www.mandg.com/careers",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "mandgprudential: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -283,7 +283,7 @@
           "sourceKey": "M&G Investments|workday|mgpru.wd3.myworkdayjobs.com|mandgprudential",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -295,7 +295,7 @@
       "careersUrl": "https://www.mfs.com/en-us/individual-investor/about-mfs/careers.html",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "MFS-Careers: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -304,7 +304,7 @@
           "sourceKey": "MFS Investment Management|workday|mfs.wd1.myworkdayjobs.com|MFS-Careers",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -338,7 +338,7 @@
       "careersUrl": "https://www.nuveen.com/global/about-us/careers",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "Search: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -347,7 +347,7 @@
           "sourceKey": "Nuveen|workday|tiaa.wd1.myworkdayjobs.com|Search",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -403,7 +403,7 @@
       "careersUrl": "https://careers.statestreet.com/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "Global: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -412,7 +412,7 @@
           "sourceKey": "State Street|workday|statestreet.wd1.myworkdayjobs.com|Global",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -424,7 +424,7 @@
       "careersUrl": "https://www.troweprice.com/corporate/us/en/careers.html",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "TRowePrice: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -433,7 +433,7 @@
           "sourceKey": "T. Rowe Price|workday|troweprice.wd5.myworkdayjobs.com|TRowePrice",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -445,7 +445,7 @@
       "careersUrl": "https://www.vontobel.com/en-int/about-vontobel/careers/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "Vontobel_External_Career: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -454,7 +454,7 @@
           "sourceKey": "Vontobel Asset Management|workday|vontobel.wd3.myworkdayjobs.com|Vontobel_External_Career",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -466,7 +466,7 @@
       "careersUrl": "https://www.wellington.com/en/careers",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "External: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -475,7 +475,7 @@
           "sourceKey": "Wellington Management|workday|wellington.wd5.myworkdayjobs.com|External",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -487,7 +487,7 @@
       "careersUrl": "https://www.accenture.com/ae-en/careers/jobsearch",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "AccentureCareers: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -496,7 +496,7 @@
           "sourceKey": "Accenture Strategy|workday|accenture.wd103.myworkdayjobs.com|AccentureCareers",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -573,19 +573,19 @@
       "company": "Booz Allen Hamilton",
       "careersUrl": "https://careers.boozallen.com/",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
-      "matchingJobs": 0,
-      "error": "BAH_Jobs: Geography keyword search may miss UAE jobs; do not infer absence.",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
+      "matchingJobs": null,
+      "error": "BAH_Jobs: HTTP Error 429: Too Many Requests",
       "boards": [
         {
           "board": "BAH_Jobs",
           "sourceKey": "Booz Allen Hamilton|workday|bah.wd1.myworkdayjobs.com|BAH_Jobs",
           "provider": "workday",
-          "status": "partial",
-          "checkedAt": "2026-12-05T13:22:20Z",
-          "count": 0,
-          "error": "Geography keyword search may miss UAE jobs; do not infer absence."
+          "status": "failed",
+          "checkedAt": "2026-12-06T13:31:42Z",
+          "count": null,
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -639,7 +639,7 @@
       "careersUrl": "https://www.fticonsulting.com/careers",
       "provider": "workday",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 2,
       "error": "",
       "boards": [
@@ -648,7 +648,7 @@
           "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
           "provider": "workday",
           "status": "ok",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 2,
           "error": ""
         }
@@ -770,7 +770,7 @@
       "careersUrl": "https://www.protiviti.com/us-en/careers",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "ProtivitiNA: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -779,7 +779,7 @@
           "sourceKey": "Protiviti|workday|roberthalf.wd1.myworkdayjobs.com|ProtivitiNA",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -813,7 +813,7 @@
       "careersUrl": "https://www.rolandberger.com/en/Locations/Middle-East/Career/",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 2,
       "error": "",
       "boards": [
@@ -822,7 +822,7 @@
           "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
           "provider": "smartrecruiters",
           "status": "ok",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 2,
           "error": ""
         }
@@ -856,7 +856,7 @@
       "careersUrl": "https://www.teneo.com/careers/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 3,
       "error": "",
       "boards": [
@@ -865,7 +865,7 @@
           "sourceKey": "Teneo|greenhouse||teneolinkedin",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 3,
           "error": ""
         }
@@ -998,7 +998,7 @@
       "careersUrl": "https://www.dbs.com/careers",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "DBS_Careers: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -1007,7 +1007,7 @@
           "sourceKey": "DBS Bank|workday|dbs.wd3.myworkdayjobs.com|DBS_Careers",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -1063,7 +1063,7 @@
       "careersUrl": "https://careers.mufgamericas.com/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "MUFG-Careers: HTTP Error 429: Too Many Requests; MUFG-EarlyCareers: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -1072,7 +1072,7 @@
           "sourceKey": "MUFG|workday|mufgub.wd3.myworkdayjobs.com|MUFG-Careers",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         },
@@ -1081,7 +1081,7 @@
           "sourceKey": "MUFG|workday|mufgub.wd3.myworkdayjobs.com|MUFG-EarlyCareers",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -1115,7 +1115,7 @@
       "careersUrl": "https://www.northerntrust.com/united-states/about-us/careers",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "northerntrust: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -1124,7 +1124,7 @@
           "sourceKey": "Northern Trust|workday|ntrs.wd1.myworkdayjobs.com|northerntrust",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -1367,7 +1367,7 @@
       "careersUrl": "https://careers.point72.com/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -1376,7 +1376,7 @@
           "sourceKey": "Point72|greenhouse||point72",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 1,
           "error": ""
         }
@@ -1399,7 +1399,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/schonfeld",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -1408,7 +1408,7 @@
           "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 0,
           "error": ""
         }
@@ -1475,7 +1475,7 @@
       "careersUrl": "https://careers.bankofamerica.com/en-us/job-search",
       "provider": "workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 0,
       "error": "lateral-us: Geography keyword search may miss UAE jobs; do not infer absence.",
       "boards": [
@@ -1484,7 +1484,7 @@
           "sourceKey": "Bank of America|workday|ghr.wd1.myworkdayjobs.com|lateral-us",
           "provider": "workday",
           "status": "partial",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 0,
           "error": "Geography keyword search may miss UAE jobs; do not infer absence."
         }
@@ -1496,7 +1496,7 @@
       "careersUrl": "https://search.jobs.barclays/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "External_Career_Site_Barclays: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -1505,7 +1505,7 @@
           "sourceKey": "Barclays|workday|barclays.wd3.myworkdayjobs.com|External_Career_Site_Barclays",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -1517,7 +1517,7 @@
       "careersUrl": "https://jobs.citi.com/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "2: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -1526,7 +1526,7 @@
           "sourceKey": "Citi|workday|citi.wd5.myworkdayjobs.com|2",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -1571,7 +1571,7 @@
       "careersUrl": "https://hl.com/careers/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "Campus: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -1580,7 +1580,7 @@
           "sourceKey": "Houlihan Lokey|workday|hl.wd1.myworkdayjobs.com|Campus",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -1625,7 +1625,7 @@
       "careersUrl": "https://www.moelis.com/careers/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "Experienced-Hires: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -1634,7 +1634,7 @@
           "sourceKey": "Moelis & Company|workday|moelis.wd1.myworkdayjobs.com|Experienced-Hires",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -1679,7 +1679,7 @@
       "careersUrl": "https://www.pjtpartners.com/careers/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "Careers: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -1688,7 +1688,7 @@
           "sourceKey": "PJT Partners|workday|pjtpartners.wd1.myworkdayjobs.com|Careers",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -1722,7 +1722,7 @@
       "careersUrl": "https://www.bankofsingapore.com/careers.html",
       "provider": "workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 0,
       "error": "External: Geography keyword search may miss UAE jobs; do not infer absence.",
       "boards": [
@@ -1731,7 +1731,7 @@
           "sourceKey": "Bank of Singapore|workday|ocbc.wd102.myworkdayjobs.com|External",
           "provider": "workday",
           "status": "partial",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 0,
           "error": "Geography keyword search may miss UAE jobs; do not infer absence."
         }
@@ -1787,7 +1787,7 @@
       "careersUrl": "https://www.juliusbaer.com/global/en/careers/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "External: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -1796,7 +1796,7 @@
           "sourceKey": "Julius Baer|workday|juliusbaer.wd3.myworkdayjobs.com|External",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -1841,7 +1841,7 @@
       "careersUrl": "https://www.swissquote.com/en/careers",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -1850,7 +1850,7 @@
           "sourceKey": "Swissquote|smartrecruiters||Swissquote",
           "provider": "smartrecruiters",
           "status": "ok",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 0,
           "error": ""
         }
@@ -1872,19 +1872,19 @@
       "company": "Apollo Global Management",
       "careersUrl": "https://www.apollo.com/careers",
       "provider": "workday",
-      "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
-      "matchingJobs": null,
-      "error": "Apollo_Careers: HTTP Error 429: Too Many Requests",
+      "monitoringStatus": "verified_feed",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
+      "matchingJobs": 0,
+      "error": "",
       "boards": [
         {
           "board": "Apollo_Careers",
           "sourceKey": "Apollo Global Management|workday|athene.wd5.myworkdayjobs.com|Apollo_Careers",
           "provider": "workday",
-          "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
-          "count": null,
-          "error": "HTTP Error 429: Too Many Requests"
+          "status": "ok",
+          "checkedAt": "2026-12-06T13:31:42Z",
+          "count": 0,
+          "error": ""
         }
       ],
       "otherUnmonitoredBoards": []
@@ -1927,7 +1927,7 @@
       "careersUrl": "https://www.baincapital.com/careers",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "External_Public: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -1936,7 +1936,7 @@
           "sourceKey": "Bain Capital|workday|baincapital.wd1.myworkdayjobs.com|External_Public",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -1959,7 +1959,7 @@
       "careersUrl": "https://www.blueowl.com/careers",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "blueowl: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -1968,7 +1968,7 @@
           "sourceKey": "Blue Owl Capital|workday|blueowl.wd1.myworkdayjobs.com|blueowl",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -2024,7 +2024,7 @@
       "careersUrl": "https://www.fortress.com/careers",
       "provider": "workday",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -2033,7 +2033,7 @@
           "sourceKey": "Fortress Investment Group|workday|fortress.wd503.myworkdayjobs.com|Careers",
           "provider": "workday",
           "status": "ok",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 0,
           "error": ""
         }
@@ -2045,7 +2045,7 @@
       "careersUrl": "https://www.generalatlantic.com/careers/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -2054,7 +2054,7 @@
           "sourceKey": "General Atlantic|greenhouse||generalatlantic",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 0,
           "error": ""
         }
@@ -2087,19 +2087,19 @@
       "company": "ICG",
       "careersUrl": "https://www.icgam.com/careers",
       "provider": "workday",
-      "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
-      "matchingJobs": null,
-      "error": "external_careers: HTTP Error 429: Too Many Requests",
+      "monitoringStatus": "verified_feed",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
+      "matchingJobs": 0,
+      "error": "",
       "boards": [
         {
           "board": "external_careers",
           "sourceKey": "ICG|workday|icg.wd3.myworkdayjobs.com|external_careers",
           "provider": "workday",
-          "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
-          "count": null,
-          "error": "HTTP Error 429: Too Many Requests"
+          "status": "ok",
+          "checkedAt": "2026-12-06T13:31:42Z",
+          "count": 0,
+          "error": ""
         }
       ],
       "otherUnmonitoredBoards": []
@@ -2142,7 +2142,7 @@
       "careersUrl": "https://www.oaktreecapital.com/careers",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "Oaktree: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -2151,7 +2151,7 @@
           "sourceKey": "Oaktree Capital Management|workday|oaktree.wd1.myworkdayjobs.com|Oaktree",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -2185,7 +2185,7 @@
       "careersUrl": "https://sixthstreet.com/careers/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "sixthstreetcareers: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -2194,7 +2194,7 @@
           "sourceKey": "Sixth Street|workday|sixthstreet.wd1.myworkdayjobs.com|sixthstreetcareers",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -2217,7 +2217,7 @@
       "careersUrl": "https://www.tpg.com/careers",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -2226,7 +2226,7 @@
           "sourceKey": "TPG|greenhouse||tpgcareers",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 0,
           "error": ""
         }
@@ -2249,7 +2249,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/addepar1",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -2258,7 +2258,7 @@
           "sourceKey": "Addepar|greenhouse||addepar1",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 1,
           "error": ""
         }
@@ -2314,7 +2314,7 @@
       "careersUrl": "https://www.lseg.com/en/careers",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "Careers: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -2323,7 +2323,7 @@
           "sourceKey": "LSEG|workday|lseg.wd3.myworkdayjobs.com|Careers",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -2368,7 +2368,7 @@
       "careersUrl": "https://careers.spglobal.com/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": null,
       "error": "SPGI_Careers: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -2377,7 +2377,7 @@
           "sourceKey": "S&P Global Ratings|workday|spgi.wd5.myworkdayjobs.com|SPGI_Careers",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": null,
           "error": "HTTP Error 429: Too Many Requests"
         }
@@ -2400,7 +2400,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/guidepoint",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -2409,7 +2409,7 @@
           "sourceKey": "Guidepoint|greenhouse||guidepoint",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 0,
           "error": ""
         }
@@ -2421,7 +2421,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/thirdbridge",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-05T13:22:20Z",
+      "lastCheckedAt": "2026-12-06T13:31:42Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -2430,7 +2430,7 @@
           "sourceKey": "Third Bridge|greenhouse||thirdbridge",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-05T13:22:20Z",
+          "checkedAt": "2026-12-06T13:31:42Z",
           "count": 0,
           "error": ""
         }

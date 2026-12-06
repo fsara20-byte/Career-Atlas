@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T13:22:20Z",
-    "lastAttemptAt": "2026-12-05T13:22:20Z",
-    "lastSuccessfulAt": "2026-12-05T13:22:20Z",
+    "generatedAt": "2026-12-06T13:31:42Z",
+    "lastAttemptAt": "2026-12-06T13:31:42Z",
+    "lastSuccessfulAt": "2026-12-06T13:31:42Z",
     "newRolesLastRun": 0,
     "deadlineChangesLastRun": 0,
     "deadlineChangedIds": [],
@@ -13,7 +13,7 @@
         "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "greenhouse"
       },
       {
@@ -22,7 +22,7 @@
         "sourceKey": "Addepar|greenhouse||addepar1",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "greenhouse"
       },
       {
@@ -31,7 +31,7 @@
         "sourceKey": "Teneo|greenhouse||teneolinkedin",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "greenhouse"
       },
       {
@@ -40,7 +40,7 @@
         "sourceKey": "Guidepoint|greenhouse||guidepoint",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "greenhouse"
       },
       {
@@ -49,7 +49,7 @@
         "sourceKey": "Third Bridge|greenhouse||thirdbridge",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "greenhouse"
       },
       {
@@ -58,9 +58,9 @@
         "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 217,
+        "totalBoardPostingsScanned": 216,
         "scanMode": "complete",
         "warning": ""
       },
@@ -68,11 +68,13 @@
         "company": "AllianceBernstein",
         "board": "alliancebernsteincareers",
         "sourceKey": "AllianceBernstein|workday|abglobal.wd1.myworkdayjobs.com|alliancebernsteincareers",
-        "status": "failed",
-        "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "status": "ok",
+        "count": 0,
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
-        "error": "HTTP Error 429: Too Many Requests"
+        "totalBoardPostingsScanned": 93,
+        "scanMode": "complete",
+        "warning": ""
       },
       {
         "company": "Capital Group",
@@ -80,7 +82,7 @@
         "sourceKey": "Capital Group|workday|capgroup.wd1.myworkdayjobs.com|capitalgroupcareers",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -90,7 +92,7 @@
         "sourceKey": "Fidelity International|workday|fil.wd3.myworkdayjobs.com|001",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -100,7 +102,7 @@
         "sourceKey": "GAM Investments|workday|gam.wd3.myworkdayjobs.com|GAM",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -110,7 +112,7 @@
         "sourceKey": "M&G Investments|workday|mgpru.wd3.myworkdayjobs.com|mandgprudential",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -120,7 +122,7 @@
         "sourceKey": "MFS Investment Management|workday|mfs.wd1.myworkdayjobs.com|MFS-Careers",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -130,7 +132,7 @@
         "sourceKey": "Nuveen|workday|tiaa.wd1.myworkdayjobs.com|Search",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -140,7 +142,7 @@
         "sourceKey": "State Street|workday|statestreet.wd1.myworkdayjobs.com|Global",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -150,7 +152,7 @@
         "sourceKey": "T. Rowe Price|workday|troweprice.wd5.myworkdayjobs.com|TRowePrice",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -160,7 +162,7 @@
         "sourceKey": "Vontobel Asset Management|workday|vontobel.wd3.myworkdayjobs.com|Vontobel_External_Career",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -170,7 +172,7 @@
         "sourceKey": "Wellington Management|workday|wellington.wd5.myworkdayjobs.com|External",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -180,7 +182,7 @@
         "sourceKey": "Accenture Strategy|workday|accenture.wd103.myworkdayjobs.com|AccentureCareers",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -188,13 +190,11 @@
         "company": "Booz Allen Hamilton",
         "board": "BAH_Jobs",
         "sourceKey": "Booz Allen Hamilton|workday|bah.wd1.myworkdayjobs.com|BAH_Jobs",
-        "status": "partial",
-        "count": 0,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
-        "totalBoardPostingsScanned": 0,
-        "scanMode": "partial",
-        "warning": "Geography keyword search may miss UAE jobs; do not infer absence."
+        "error": "HTTP Error 429: Too Many Requests"
       },
       {
         "company": "Protiviti",
@@ -202,7 +202,7 @@
         "sourceKey": "Protiviti|workday|roberthalf.wd1.myworkdayjobs.com|ProtivitiNA",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -212,7 +212,7 @@
         "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 208
       },
@@ -222,7 +222,7 @@
         "sourceKey": "DBS Bank|workday|dbs.wd3.myworkdayjobs.com|DBS_Careers",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -232,7 +232,7 @@
         "sourceKey": "MUFG|workday|mufgub.wd3.myworkdayjobs.com|MUFG-Careers",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -242,7 +242,7 @@
         "sourceKey": "MUFG|workday|mufgub.wd3.myworkdayjobs.com|MUFG-EarlyCareers",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -252,7 +252,7 @@
         "sourceKey": "Northern Trust|workday|ntrs.wd1.myworkdayjobs.com|northerntrust",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -262,7 +262,7 @@
         "sourceKey": "Point72|greenhouse||point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "greenhouse"
       },
       {
@@ -271,7 +271,7 @@
         "sourceKey": "Bank of America|workday|ghr.wd1.myworkdayjobs.com|lateral-us",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 0,
         "scanMode": "partial",
@@ -283,7 +283,7 @@
         "sourceKey": "Barclays|workday|barclays.wd3.myworkdayjobs.com|External_Career_Site_Barclays",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -293,7 +293,7 @@
         "sourceKey": "Citi|workday|citi.wd5.myworkdayjobs.com|2",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -303,7 +303,7 @@
         "sourceKey": "Julius Baer|workday|juliusbaer.wd3.myworkdayjobs.com|External",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -313,7 +313,7 @@
         "sourceKey": "Houlihan Lokey|workday|hl.wd1.myworkdayjobs.com|Campus",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -323,7 +323,7 @@
         "sourceKey": "Moelis & Company|workday|moelis.wd1.myworkdayjobs.com|Experienced-Hires",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -333,7 +333,7 @@
         "sourceKey": "PJT Partners|workday|pjtpartners.wd1.myworkdayjobs.com|Careers",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -343,7 +343,7 @@
         "sourceKey": "Bank of Singapore|workday|ocbc.wd102.myworkdayjobs.com|External",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 2,
         "scanMode": "partial",
@@ -355,7 +355,7 @@
         "sourceKey": "Swissquote|smartrecruiters||Swissquote",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 36
       },
@@ -363,11 +363,13 @@
         "company": "Apollo Global Management",
         "board": "Apollo_Careers",
         "sourceKey": "Apollo Global Management|workday|athene.wd5.myworkdayjobs.com|Apollo_Careers",
-        "status": "failed",
-        "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "status": "ok",
+        "count": 0,
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
-        "error": "HTTP Error 429: Too Many Requests"
+        "totalBoardPostingsScanned": 51,
+        "scanMode": "complete",
+        "warning": ""
       },
       {
         "company": "Bain Capital",
@@ -375,7 +377,7 @@
         "sourceKey": "Bain Capital|workday|baincapital.wd1.myworkdayjobs.com|External_Public",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -385,7 +387,7 @@
         "sourceKey": "Blue Owl Capital|workday|blueowl.wd1.myworkdayjobs.com|blueowl",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -395,7 +397,7 @@
         "sourceKey": "Fortress Investment Group|workday|fortress.wd503.myworkdayjobs.com|Careers",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 10,
         "scanMode": "complete",
@@ -407,18 +409,20 @@
         "sourceKey": "General Atlantic|greenhouse||generalatlantic",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "greenhouse"
       },
       {
         "company": "ICG",
         "board": "external_careers",
         "sourceKey": "ICG|workday|icg.wd3.myworkdayjobs.com|external_careers",
-        "status": "failed",
-        "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "status": "ok",
+        "count": 0,
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
-        "error": "HTTP Error 429: Too Many Requests"
+        "totalBoardPostingsScanned": 17,
+        "scanMode": "complete",
+        "warning": ""
       },
       {
         "company": "Oaktree Capital Management",
@@ -426,7 +430,7 @@
         "sourceKey": "Oaktree Capital Management|workday|oaktree.wd1.myworkdayjobs.com|Oaktree",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -436,7 +440,7 @@
         "sourceKey": "Sixth Street|workday|sixthstreet.wd1.myworkdayjobs.com|sixthstreetcareers",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -446,7 +450,7 @@
         "sourceKey": "TPG|greenhouse||tpgcareers",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "greenhouse"
       },
       {
@@ -455,7 +459,7 @@
         "sourceKey": "LSEG|workday|lseg.wd3.myworkdayjobs.com|Careers",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       },
@@ -465,13 +469,13 @@
         "sourceKey": "S&P Global Ratings|workday|spgi.wd5.myworkdayjobs.com|SPGI_Careers",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-05T13:22:20Z",
+        "checkedAt": "2026-12-06T13:31:42Z",
         "provider": "workday",
         "error": "HTTP Error 429: Too Many Requests"
       }
     ],
     "note": "Only successfully completed full-board scans are comprehensive for a configured feed. Workday geographic fallback scans are partial and may miss UAE jobs. Other employer portals need separate monitoring; missing deadlines remain blank.",
-    "sourceCoverage": "Verified complete: Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, FTI Consulting, Roland Berger, Point72, Swissquote, Fortress Investment Group, General Atlantic, TPG. Geographic partial: Booz Allen Hamilton, Bank of America, Bank of Singapore. Other employers: official career portals."
+    "sourceCoverage": "Verified complete: Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, FTI Consulting, AllianceBernstein, Roland Berger, Point72, Swissquote, Apollo Global Management, Fortress Investment Group, General Atlantic, ICG, TPG. Geographic partial: Bank of America, Bank of Singapore. Other employers: official career portals."
   },
   "jobs": [
     {
@@ -504,8 +508,8 @@
       "sourceKey": "Addepar|greenhouse||addepar1",
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
-      "lastSeen": "2026-12-05",
-      "lastSeenAt": "2026-12-05T13:22:20Z",
+      "lastSeen": "2026-12-06",
+      "lastSeenAt": "2026-12-06T13:31:42Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1446,8 +1450,8 @@
       "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T08:16:38Z",
-      "lastSeen": "2026-12-05",
-      "lastSeenAt": "2026-12-05T13:22:20Z",
+      "lastSeen": "2026-12-06",
+      "lastSeenAt": "2026-12-06T13:31:42Z",
       "description": "  Who We Are    FTI Consulting is the leading global expert firm for organizations facing crisis and transformation. We work with many of the world’s top multinational corporations, law firms, banks and private equity firms on their most important issues to deliver impact that makes a difference. From resolving disputes, navigating crises, managing risk and optimizing performance, our teams respond rapidly to dynamic and complex situations.  At FTI Consulting, you’ll work side-by side with leaders who have shaped history, helping solve the biggest challenges making headlines today. From day one, you’ll be an integral part of a focused team where you can make a real impact. You’ll be surrounded by an open, collaborative culture that embraces diversity, recognition, professional development and, most importantly, you.  Are you ready to make your impact?     About The Role    The    Strategic Communications segment    within FTI Consulting designs, develops and executes communications strategies for clients managing financial, regulatory, and reputational challenges.  For more than 35 years, we have worked with management teams and Boards of Directors to help them navigate change, manage reputational and stakeholder challenges, strengthen their positioning and communicate around important business moments. Our work spans corporate reputation, financial communications, public affairs, crisis and issues management, employee engagement and digital communications.   We help clients understand the audiences that matter to them, develop clear and credible messages, and engage effectively with stakeholders including investors, policymakers, employees, media and consumers.  Our UAE-based paid summer internship will give you exposure to a range of sectors, clients and communications disciplines over an eight-week programme. You will work alongside experienced consultants on live client assignments in a fast-paced environment, with your development supported through hands-on learning, regular feedback and guidance from colleagues across the team.   During your time with us, you will:    Gain insight into the complex business, reputational and stakeholder challenges organisations and their leaders face  Learn how strategic communications can help clients manage issues, strengthen their positioning and achieve their objectives  Understand how communications strategies are developed to reach the right audiences with clear, relevant and credible messages         What You’ll Do    Your typical day might include the following:   Supporting client teams on day-to-day strategic communications programmes and advisory work  Conducting research and analysis to understand industries, stakeholders, media landscapes and emerging issues relevant to our clients  Supporting the development of communications strategies, key messages and stakeholder engagement approaches  Drafting a range of communications materials, including press releases, briefing notes, talking points, Q&amp;As and other client content  Monitoring and analysing traditional and digital media coverage, identifying relevant trends and assessing communications impact  Supporting the preparation of client meetings, executive engagements, speaking opportunities and events  Contributing to new business proposals, research and pitch development  Working alongside colleagues across different sectors and specialisms on a range of client assignments         How You’ll Grow    We are committed to investing and supporting you in your professional development and we have developed a range of programs focused on fostering leadership, growth and development opportunities. We aim to promote continuous learning and individual skills development through on-the-job learning, self-guided professional development courses and certifications. You’ll be assigned a dedicated coach to mentor, guide and support you through regular coaching sessions and serve as an advocate for your professional growth.     As you progress through your career at FTI Consulting, we offer tailored programs for critical professional milestones to ensure you are prepared and empowered to take on your next role.         What You Will Need to Succeed         Basic Qualifications    Wanting to a build a career in communications and PR  Be in your penultimate year of study (graduating in 2028) and be expected to obtain a 2:1 degree (or equivalent) at any university or degree discipline  Must be available to conduct a 10-week internship from June 14 till to August 20, 2027      Preferred Qualifications    A strong work ethic, positive attitude and proactive approach.  A genuine interest in business, current affairs, communications and the issues shaping organisations and their stakeholders.  An understanding of traditional, digital and social media.  Excellent writing, analytical and communication skills, with the ability to communicate clearly and concisely.  Strong interpersonal skills and the ability to build effective relationships with colleagues and stakeholders.  Excellent organisation, time management and attention to detail, with the ability to work independently and collaboratively.  Curiosity, creativity and adaptability, with a willingness to take initiative and approach challenges from different perspectives.  The ability to work effectively under pressure, think on their feet and quickly understand and succinctly summarise complex issues.     Please note: this is  NOT  a management consulting, strategy consulting or marketing role.    Our Application Process    The deadline for applications is:  11 December 2026      STEP 1 : Complete our online application form and submit your CV (no cover letter required).   STEP 2 : Complete a pre-recorded video interview to explore motivations for this role.   STEP 3 : Attend two virtual interviews to explore your skills and motivations for the role in more detail.   STEP 4 : Job offers are made to successful candidates at the end of February 2027.      #EMEAJT   #LI-DW1  #LI-Hybrid            FTI Consulting is an equal opportunity employer and does not discriminate on the basis of race, color, national origin, ancestry, citizenship status, protected veteran status, religion, physical or mental disability, marital status, sex, sexual orientation, gender identity or expression, age, or any other basis protected by law, ordinance, or regulation.     ",
       "deadlineSource": ""
     },
@@ -1477,8 +1481,8 @@
       "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T08:16:38Z",
-      "lastSeen": "2026-12-05",
-      "lastSeenAt": "2026-12-05T13:22:20Z",
+      "lastSeen": "2026-12-06",
+      "lastSeenAt": "2026-12-06T13:31:42Z",
       "description": "  Who We Are    FTI Consulting is the leading global expert firm for organizations facing crisis and transformation. We work with many of the world’s top multinational corporations, law firms, banks and private equity firms on their most important issues to deliver impact that makes a difference. From resolving disputes, navigating crises, managing risk and optimizing performance, our teams respond rapidly to dynamic and complex situations.  At FTI Consulting, you’ll work side-by side with leaders who have shaped history, helping solve the biggest challenges making headlines today. From day one, you’ll be an integral part of a focused team where you can make a real impact. You’ll be surrounded by an open, collaborative culture that embraces diversity, recognition, professional development and, most importantly, you.  Are you ready to make your impact?    About The Role    Are you ready to dive into complex business environments and contribute to high-impact recommendations that drive client success?  As an Engagement Manager at FTI, you will play a key role in formulating strategic recommendations and implementing changes to clients by managing individual project modules, deploying commercial acumen in structuring and performing key analysis/ deliverables with little support and develop areas of focus as well as identify leads from existing projects. You will also have the opportunity to formally coach junior staff.     What You’ll Do    As a Manager, you will manage modules of a project or designated scope in client billable project work. You will play a key role in problem solving through data gathering, problem structuring, independently form insights and actions from analysis with holistic view of the engagement, coach team members to build complex financial, operational, or market models applying your Excel and financial proficiency. You will be expected to lay out problem solving approaches and structures by translating project scope, then independently identify the required analysis and critical path of work under the framework. You will be responsible for delivering high-quality output, and be able to balance delegation of duties vs  “doing the work” under challenging engagement conditions. Key to this will be your ability to connect findings to strategic and operational recommendations.  You will leverage your communication and presentation skills to communicate assignments and direction to internal project teams; communicate upward with the project leadership, and with clients. You will provide formal coaching to junior staff.  You will structure and present analyses / deliverables with limited support from the engagement lead. If required you will be capable of covering senior team roles / client interactions when senior team is not available.  In addition, you will manage project small module teams and demonstrate the ability to identify time scales, understand priorities and resource requirements and dynamically make decisions on delegation and priorities to meet deadlines.  Beyond this, you will also play an important role in career development of junior staff through coaching and providing constructive feedback to set them up for success. Beyond project-based work, you will support Senior Managing Directors from a commercial standpoint by developing intellectual capital, (eg. white papers) and developing client pitches and proposals, and start identifying areas of focus and leads from existing projects.  This role demands a logical and lateral thinker who is curious, structured and organized, has exceptional communication and interpersonal skills. You will build strong professional and personal relationships with client teams. As a team player who can work in a truly diverse setting you have the ability to deliver under pressure keeping a mature demeanor and most importantly be a leader who will act as a role model and mentor to junior consultants.     How You’ll Grow     At FTI Consulting, we are committed to the professional development and growth of all our team members. Our career paths are clearly defined, supported by a comprehensive training curriculum that provides guidelines for advancement and fosters exceptional performance. From your first day, you will be equipped with the necessary tools and opportunities to develop your skills and excel in your role as a Director.  Some of these include:   Mentorship: You will be assigned a mentor who will provide learning and development guidance and support throughout your journey in the company.  Training programs: You can benefit from a variety of training formats including in-person workshops and virtual courses. Our training program is designed to enhance your consulting skills, foster leadership and develop deep industry expertise, keeping you updated on the latest industry trends. Training will provide you with practical tools and methods you can apply directly to your work.   Networking opportunities: You will have the opportunity to engage with senior team members and industry leaders and expand your professional network through various events and activities.  On-the-job: You will learn through daily interaction with your teams and clients.    What You Will Need to Succeed      Basic Qualifications     Bachelor’s degree in Business Administration, Management, Finance, Engineering, Computer Science, Data Analytics, Mathematics, Statistics, or a related field   Demonstrable experience in a professional services firm  Prior experience in professional services, consulting or prior experience in a Telecom, Media &amp; Technology company.     Preferred Qualifications     Masters in Business Administration degree, or equivalent     #LI-BA1      FTI Consulting is an equal opportunity employer and does not discriminate on the basis of race, color, national origin, ancestry, citizenship status, protected veteran status, religion, physical or mental disability, marital status, sex, sexual orientation, gender identity or expression, age, or any other basis protected by law, ordinance, or regulation.     ",
       "deadlineSource": ""
     },
@@ -1547,8 +1551,8 @@
       "sourceKey": "Point72|greenhouse||point72",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
-      "lastSeen": "2026-12-05",
-      "lastSeenAt": "2026-12-05T13:22:20Z",
+      "lastSeen": "2026-12-06",
+      "lastSeenAt": "2026-12-06T13:31:42Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1582,8 +1586,8 @@
       "description": " Roland Berger, founded in 1967, is the only leading consultancy with German heritage and European origin. By joining Roland Berger, you choose an employer who has supported diversity of cultures, mentalities, and perspectives since its founding. We believe that great ideas and new perspectives are inspired by diverse teams from a variety of backgrounds. That's why we want you to be authentic, be yourself. Be the Original You.   Are you a motivated and analytical student looking to gain hands-on experience in strategy consulting? Join our team in  Abu Dhabi&#xa0; as a Consulting Intern and build a strong foundation in problem-solving, business analysis, and client engagement.    UAE Nationals ONLY   Collaborate with project teams on assignments for top companies in various industries  Conduct research and gather data to support project objectives  Assist in analyzing complex business problems and developing innovative solutions  Prepare presentations and reports to communicate findings and recommendations  Participate in client meetings and interviews to gather information and present results  Support the development of project deliverables, including strategic plans and organizational redesigns  Contribute to internal knowledge-building initiatives and team discussions  Assist in market analysis, production strategies, and sourcing optimization projects.     Bachelors Degree in Business Administration, STEM, Data Analytics  Excellent academic record   Applicant preferably based in Abu Dhabi   Demonstrated analytical and problem-solving skills  Excellent English and Arabic&#xa0;communication skills  Proficiency in Microsoft Excel and PowerPoint  Ability to work collaboratively in a fast-paced, team-oriented environment  Proactive, hard-working, and enthusiastic attitude with a willingness to learn  Confident and personable demeanor with a sense of humor  Adaptability and openness to feedback and continuous improvement  Strong time management and organizational skills  Ability to think critically and make data-driven decisions  Previous internship or relevant experience.     Start Date:  Immediate start   ",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
-      "lastSeen": "2026-12-05",
-      "lastSeenAt": "2026-12-05T13:22:20Z",
+      "lastSeen": "2026-12-06",
+      "lastSeenAt": "2026-12-06T13:31:42Z",
       "deadlineSource": ""
     },
     {
@@ -1613,8 +1617,8 @@
       "description": " Roland Berger, founded in 1967, is the only leading consultancy with German heritage and European origin. By joining Roland Berger, you choose an employer who has supported diversity of cultures, mentalities, and perspectives since its founding. We believe that great ideas and new perspectives are inspired by diverse teams from a variety of backgrounds. That's why we want you to be authentic, be yourself. Be the Original You.   Are you a motivated and analytical student looking to gain hands-on experience in strategy consulting? Join our team in  Dubai&#xa0; as a Consulting Intern and build a strong foundation in problem-solving, business analysis, and client engagement.   Collaborate with project teams on assignments for top companies in various industries  Conduct research and gather data to support project objectives  Assist in analyzing complex business problems and developing innovative solutions  Prepare presentations and reports to communicate findings and recommendations  Participate in client meetings and interviews to gather information and present results  Support the development of project deliverables, including strategic plans and organizational redesigns  Contribute to internal knowledge-building initiatives and team discussions  Assist in market analysis, production strategies, and sourcing optimization projects.     Bachelors Degree in Business Administration, STEM, Data Analytics  Excellent academic record   Applicant preferably based in Dubai   Demonstrated analytical and problem-solving skills  Excellent English and Arabic&#xa0;communication skills  Proficiency in Microsoft Excel and PowerPoint  Ability to work collaboratively in a fast-paced, team-oriented environment  Proactive, hard-working, and enthusiastic attitude with a willingness to learn  Confident and personable demeanor with a sense of humor  Adaptability and openness to feedback and continuous improvement  Strong time management and organizational skills  Ability to think critically and make data-driven decisions  Previous internship or relevant experience.     Start Date: Immediately  ",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
-      "lastSeen": "2026-12-05",
-      "lastSeenAt": "2026-12-05T13:22:20Z",
+      "lastSeen": "2026-12-06",
+      "lastSeenAt": "2026-12-06T13:31:42Z",
       "deadlineSource": ""
     },
     {
@@ -1649,8 +1653,8 @@
       "sourceKey": "Teneo|greenhouse||teneolinkedin",
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
-      "lastSeen": "2026-12-05",
-      "lastSeenAt": "2026-12-05T13:22:20Z",
+      "lastSeen": "2026-12-06",
+      "lastSeenAt": "2026-12-06T13:31:42Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1687,8 +1691,8 @@
       "sourceKey": "Teneo|greenhouse||teneolinkedin",
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
-      "lastSeen": "2026-12-05",
-      "lastSeenAt": "2026-12-05T13:22:20Z",
+      "lastSeen": "2026-12-06",
+      "lastSeenAt": "2026-12-06T13:31:42Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1727,8 +1731,8 @@
       "sourceKey": "Teneo|greenhouse||teneolinkedin",
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
-      "lastSeen": "2026-12-05",
-      "lastSeenAt": "2026-12-05T13:22:20Z",
+      "lastSeen": "2026-12-06",
+      "lastSeenAt": "2026-12-06T13:31:42Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",

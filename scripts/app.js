@@ -70,7 +70,7 @@ function careerPriority(job){
  let score=35,reasons=[],gaps=[];
  const add=(n,why)=>{score+=n;reasons.push(why)};
  if(/capital advisor|investment bank|financial restructur|corporate finance|m&a|mergers|transaction advisor|valuation/.test(text))add(27,'Direct exposure to transactions, valuation or corporate finance aligns with your deal-side goal.');
- else if(/strateg|management consult|associate consultant/.test(title))add(22,'Strategy consulting aligns with your alternative career track and client-facing experience.');
+ else if(/strateg|management consult|associate consultant/.test(title))add(27,'Strategy consulting is a primary career track alongside investment banking.');
  else if(/relationship analyst|corporate bank|coverage|credit analyst|client service/.test(title))add(21,'Your corporate financing, relationship management and credit experience is transferable.');
  else if(/investment analyst|research analyst|portfolio analyst/.test(title))add(17,'Investment analysis is relevant, though your direct investment experience is limited.');
  if(/fti consulting/.test(company)&&/capital advisor/.test(title))add(12,'FTI Capital Advisors is a particularly strong route toward investment banking.');
@@ -111,7 +111,7 @@ function jobCard(job,compact=false){
  const oldTag=old?'<span class="pill warn">Archived · verify reopening</span>':'';
  return '<article class="listitem cvJobCard"><div class="jobrow"><div class="jobInfo"><div class="jobtitle">'+clean(job.title)+'</div>'+
  '<div class="jobmeta">'+clean(job.company)+' · '+clean(job.location||'Location not specified')+'</div>'+
- '<div class="pills"><span class="pill">'+clean(job.programme||'Role')+'</span><span class="pill '+(available&&!old?'good':'line')+'">'+clean(status)+'</span>'+oldTag+added+scoreTag+deadline+stage+'</div></div>'+
+ '<div class="pills"><span class="pill">'+clean(job.programme||'Role')+'</span><span class="pill '+(available&&!old?'good':'line')+'">'+clean(status)+'</span>'+'<span class="pill tier'+roleTier(job)+'">Role tier '+roleTier(job)+'</span><span class="pill">'+clean(intake(job)[1])+'</span>'+oldTag+added+scoreTag+deadline+stage+'</div></div>'+
  '<div class="jobactions"><a class="btn primary" href="'+href(job.url)+'" target="_blank" rel="noopener">Official posting ↗</a>'+
  '<label class="checklabel"><input type="checkbox" data-key="'+clean(kjob(job))+'" data-field="applied" '+(x.applied?'checked':'')+'> Applied</label></div></div>'+
  '<details class="roleDetails"><summary>CV match, requirements & application notes</summary>'+
@@ -121,13 +121,71 @@ function jobCard(job,compact=false){
  (job.guidance?'<p class="small"><b>Application guidance:</b> '+clean((job.guidance.showcase||[]).join(' · '))+'</p>':'')+
  jobTrack(job)+'</details></article>';
 }
-function sortJobs(list){let sort=$('roleSort').value,fit=j=>window.CareerCV&&window.CareerCV.ready()?(window.CareerCV.score(j).score??-1):careerPriority(j).score;return list.sort((a,b)=>sort==='priority'?fit(b)-fit(a)||a.company.localeCompare(b.company):sort==='company'?a.company.localeCompare(b.company)||a.title.localeCompare(b.title):sort==='deadline'?(verifiedDeadline(a)||'9999').localeCompare(verifiedDeadline(b)||'9999'):(b.firstSeen||b.publishedAt||'').localeCompare(a.firstSeen||a.publishedAt||'')||a.company.localeCompare(b.company))}
+
+function firmClass(c){
+ const n=c.name.toLowerCase(),g=c.category;
+ if(/^(bank of america|barclays|citi|deutsche bank|goldman sachs|jpmorgan chase|morgan stanley|ubs)$/.test(n))return ['BB · Bulge bracket',1];
+ if(/^(evercore|houlihan lokey|lazard|moelis & company|perella weinberg|pjt partners|rothschild & co)$/.test(n))return ['EB · Elite advisory',1];
+ if(/^(mckinsey & company|boston consulting group|bain & company)$/.test(n))return ['MBB · Strategy',1];
+ if(/^(roland berger|oliver wyman|strategy&|kearney|ey-parthenon|arthur d. little|l.e.k. consulting|simon-kucher|accenture strategy)$/.test(n))return ['Strategy consulting',1];
+ if(/^(fti consulting|fti capital advisors)$/.test(n))return ['Capital advisory / consulting',1];
+ if(/^(deloitte deals|kpmg deal advisory|pwc deals)$/.test(n))return ['Big Four Deals',2];
+ if(/^(alvarez & marsal|alixpartners|kroll|bdo|grant thornton|teneo)$/.test(n))return ['Financial advisory',2];
+ if(n==='jefferies')return ['Independent investment bank',1];
+ if(g==='Investment banking')return ['Investment bank',2];
+ if(g==='Global & corporate banking')return ['CIB / Corporate banking',2];
+ if(g==='Private equity & credit')return ['PE / Private credit',2];
+ if(g==='Consulting & deals')return [n==='protiviti'?'Risk / Transaction advisory':'Management / Specialist consulting',/mercer|ibm|capgemini|publicis|gartner/.test(n)?4:3];
+ if(g==='Asset management')return ['AM · Asset management',3];
+ if(g==='Hedge funds')return ['HF · Hedge fund',3];
+ if(g==='Private banking & wealth')return ['PB / Wealth management',3];
+ return ['Research / Data / Ratings',3];
+}
+function intake(j){
+ const raw=String(j.startDate||j.start_date||'');
+ if(/^2027-0[34]/.test(raw))return ['target','March–April 2027'];
+ if(/^2027-0[12]/.test(raw))return ['early','Earlier start · check availability'];
+ if(/^2027-0[56]/.test(raw))return ['summer','May–June 2027 · high priority'];
+ if(/^2027-0[78]/.test(raw))return ['summer','July–August 2027 · high priority'];
+ if(/^2027-(09|1[012])/.test(raw))return ['later','Later 2027 intake'];
+ const t=(j.title+' '+(j.programme||'')).toLowerCase();
+ if(/march|april/.test(t)&&/2027/.test(t))return ['target','March–April signal · verify'];
+ if(/summer/.test(t)&&/2027/.test(t))return ['summer','Summer 2027 · verify start'];
+ if(/autumn|fall/.test(t)&&/2027/.test(t))return ['later','Later intake signal · verify'];
+ return ['unknown','Start date unconfirmed'];
+}
+function careerTrackFor(j){
+ const t=(j.title||'').toLowerCase(),c=companies.find(x=>x.name===j.company);
+ if(/strategic communications|public relations|marketing|communications consultant/.test(t))return 'other';
+ if(/investment bank|capital advisor|mergers|m&a|equity capital markets|debt capital markets|leveraged finance/.test(t))return 'ib';
+ if(/corporate bank|structured finance|credit analyst|transaction advisory|transaction services|due diligence|valuation|restructur|corporate finance|project finance|financial advisory/.test(t))return 'finance';
+ if(/strategy|management consult|associate consultant|business analyst|consultant|associate|analyst/.test(t)&&c&&/MBB|Strategy consulting/.test(firmClass(c)[0]))return 'strategy';
+ if(/strategy consult|strategic transformation|strategy & transformation|corporate strategy/.test(t))return 'strategy';
+ if(c&&c.category==='Investment banking'&&/analyst|intern|associate/.test(t)&&!/sales|trading|wealth|risk|compliance|operations|technology|engineer|audit|human resources/.test(t))return 'ib';
+ return 'other';
+}
+function targetScore(j){
+ const p=careerPriority(j),r=roleSignals(j),t=intake(j)[0],x=entry(kjob(j));
+ if(r.onlyNational||r.priorIntake||isArchived(j))return -100;
+ let v=p.score+(['ib','strategy'].includes(careerTrackFor(j))?12:0)+(t==='target'||t==='summer'?25:t==='later'?-15:t==='early'?-8:0);
+ if(r.senior||r.mba)v-=35;
+ if(x.applied)v-=40;
+ if(!r.uae)v-=12;
+ if(/\b(compliance|internal audit|cybersecurity|public relations|strategic communications|marketing|software engineer|recruiter)\b/i.test(j.title))v-=45;
+ const d=daysUntil(verifiedDeadline(j));if(d>=0&&d<=7)v+=8;
+ return v;
+}
+function roleTier(j){const p=careerPriority(j).score;return p>=72?1:p>=55?2:p>=35?3:4}
+
+function sortJobs(list){let sort=$('roleSort').value,fit=j=>window.CareerCV&&window.CareerCV.ready()?(window.CareerCV.score(j).score??-1):careerPriority(j).score;return list.sort((a,b)=>sort==='priority'?targetScore(b)-targetScore(a)||fit(b)-fit(a)||a.company.localeCompare(b.company):sort==='company'?a.company.localeCompare(b.company)||a.title.localeCompare(b.title):sort==='deadline'?(verifiedDeadline(a)||'9999').localeCompare(verifiedDeadline(b)||'9999'):(b.firstSeen||b.publishedAt||'').localeCompare(a.firstSeen||a.publishedAt||'')||a.company.localeCompare(b.company))}
 function renderJobs(){let q=$('searchInput').value.trim().toLowerCase(),t=$('roleCategory').value,f=$('roleStatus').value,exp=$('experienceFilter').value,elig=$('eligibilityFilter').value,loc=$('locationFilter').value;
 let found=sortJobs(jobs.filter(j=>{const r=roleSignals(j),deadline=verifiedDeadline(j),days=daysUntil(deadline),apply=entry(kjob(j)).applied;
 if(isArchived(j)&&f!=='archive'&&f!=='applied')return false;
 if(f==='archive'&&!isArchived(j))return false;
 if((r.onlyNational||r.priorIntake)&&elig!=='national'&&!apply)return false;
 return (!q||[j.company,j.title,j.location,j.programme,j.division].join(' ').toLowerCase().includes(q))
+&&(!$('careerTrack').value||careerTrackFor(j)===$('careerTrack').value)
+&&(!$('intakeFilter').value||intake(j)[0]===$('intakeFilter').value)
 &&(!t||roleType(j)===t)
 &&(!f||(f==='feed'&&['ashby','greenhouse','workday','smartrecruiters'].includes(j.source)&&j.status==='active')||(f==='manual'&&j.source==='curated')||(f==='applied'&&apply)||(f==='week'&&addedThisWeek(j))||(f==='soon'&&days>=0&&days<=7)||(f==='archive'&&isArchived(j))||(f==='expired'&&days<0)||(f==='unknown'&&!deadline)||(f==='watch'&&!!j.deadlineChangedAt))
 &&(!exp||(exp==='intern'&&r.intern)||(exp==='senior'&&r.senior)||(exp==='early'&&!r.senior&&!r.intern))
@@ -139,12 +197,12 @@ $('openingsSummary').textContent=found.length+' job links shown · '+jobs.filter
 $('jobList').innerHTML=found.length?found.map(j=>jobCard(j)).join(''):'<div class="empty">No matching job links. Try fewer filters or visit the firm directory.</div>'; }
 function avatar(name){let bits=name.replace(/[^\p{L}\p{N} ]/gu,'').split(/\s+/).filter(Boolean);return clean((bits.length>1?bits.slice(0,2).map(b=>b[0]).join(''):name.slice(0,2)).toUpperCase())}
 function filterCompanies(){let q=$('companySearch').value.trim().toLowerCase(),sector=$('companySector').value,filter=$('companyFilter').value;
-return companies.map((c,i)=>({...c,_i:i})).filter(c=>{let list=jobs.filter(j=>j.company===c.name&&!isArchived(j));let x=entry(kcompany(c._i));return (!q||[c.name,c.category,c.geo,c.fit,...(c.aliases||[]),...(c.divisions||[]),...(c.tags||[]),...list.map(j=>j.title)].join(' ').toLowerCase().includes(q))&&(!sector||sector===c.category)&&(!filter||(filter==='withjobs'&&list.length)||(filter==='due'&&isDue(c,c._i))||(filter==='high'&&c.priority==='High')||(filter==='saved'&&x.saved)||(filter==='verified'&&c.presenceStatus==='Verified UAE vacancy example'))}).sort((a,b)=>(!!entry(kcompany(b._i)).saved)-(!!entry(kcompany(a._i)).saved)||(b.priority==='High')-(a.priority==='High')||a.name.localeCompare(b.name));}
+return companies.map((c,i)=>({...c,_i:i})).filter(c=>{let list=jobs.filter(j=>j.company===c.name&&!isArchived(j));let x=entry(kcompany(c._i));return (!q||[c.name,c.category,c.geo,c.fit,firmClass(c)[0],'Tier '+firmClass(c)[1],...(c.aliases||[]),...(c.divisions||[]),...(c.tags||[]),...list.map(j=>j.title)].join(' ').toLowerCase().includes(q))&&(!sector||sector===c.category)&&(!filter||(filter==='withjobs'&&list.length)||(filter==='due'&&isDue(c,c._i))||(filter==='tier'+firmClass(c)[1])||(filter==='saved'&&x.saved)||(filter==='verified'&&c.presenceStatus==='Verified UAE vacancy example'))}).sort((a,b)=>(!!entry(kcompany(b._i)).saved)-(!!entry(kcompany(a._i)).saved)||firmClass(a)[1]-firmClass(b)[1]||a.name.localeCompare(b.name));}
 function renderChips(){let sec=$('companySector').value;let count={};companies.forEach(c=>count[c.category]=(count[c.category]||0)+1);$('sectorChips').innerHTML=`<button class="${sec?'':'selected'}" data-sector="">All sectors · ${companies.length}</button>`+Object.keys(count).sort().map(x=>`<button data-sector="${clean(x)}" class="${sec===x?'selected':''}">${clean(x)} · ${count[x]}</button>`).join('')}
 function renderCompanies(){let found=filterCompanies(),q=$('companySearch').value.trim().toLowerCase(),sector=$('companySector').value,filter=$('companyFilter').value;
  const n=showAll||q||sector||filter?found.length:Math.min(found.length,40);
  $('companySummary').textContent=found.length+' matching international employers · select a firm to open its application guide';
- $('companyList').innerHTML=found.length?found.slice(0,n).map(c=>{let list=jobs.filter(j=>j.company===c.name&&!isArchived(j)),x=entry(kcompany(c._i));return `<article class="firmtile"><div class="tileupper"><span class="firmaavatar">${avatar(c.name)}</span><div style="min-width:0"><h3>${clean(c.name)}</h3><div class="pills"><span class="pill">${clean(c.category)}</span>${list.length?`<span class="pill good">${list.length} job links</span>`:''}${monitoringBadge(c.name)}</div></div></div><p>${clean(c.fit||'Finance / investment roles')}</p><div class="tilecontrols"><button class="savedbtn ${x.saved?'on':''}" data-save-firm="${clean(c.id)}" title="Save as target employer">${x.saved?'★ Saved':'☆ Save'}</button><button class="btn" data-open-firm="${clean(c.id)}" aria-label="Open career guide for ${clean(c.name)}">View firm →</button></div></article>`}).join('')+(found.length>n?`<div style="padding:14px 0"><button id="showMore" class="btn">Show all ${found.length} firms ↓</button></div>`:''):'<div class="empty">No firms match these filters. Clear the search or choose a different sector.</div>';
+ $('companyList').innerHTML=found.length?found.slice(0,n).map(c=>{let list=jobs.filter(j=>j.company===c.name&&!isArchived(j)),x=entry(kcompany(c._i));return `<article class="firmtile"><div class="tileupper"><span class="firmaavatar">${avatar(c.name)}</span><div style="min-width:0"><h3>${clean(c.name)}</h3><div class="pills"><span class="pill tier${firmClass(c)[1]}">Tier ${firmClass(c)[1]}</span><span class="pill">${clean(firmClass(c)[0])}</span><span class="pill">${clean(c.category)}</span>${list.length?`<span class="pill good">${list.length} job links</span>`:''}${monitoringBadge(c.name)}</div></div></div><p>${clean(c.fit||'Finance / investment roles')}</p><div class="tilecontrols"><button class="savedbtn ${x.saved?'on':''}" data-save-firm="${clean(c.id)}" title="Save as target employer">${x.saved?'★ Saved':'☆ Save'}</button><button class="btn" data-open-firm="${clean(c.id)}" aria-label="Open career guide for ${clean(c.name)}">View firm →</button></div></article>`}).join('')+(found.length>n?`<div style="padding:14px 0"><button id="showMore" class="btn">Show all ${found.length} firms ↓</button></div>`:''):'<div class="empty">No firms match these filters. Clear the search or choose a different sector.</div>';
  renderChips()
 }
 const GUIDES={
@@ -179,6 +237,10 @@ function renderDashboard(){
  const applied=jobs.filter(j=>entry(kjob(j)).applied).sort((a,b)=>(entry(kjob(b)).date||'').localeCompare(entry(kjob(a)).date||''));
  const savedFirms=companies.filter((c,i)=>entry(kcompany(i)).saved);
  const renderRole=(j,details)=>`<div class="dashitem"><div><strong>${clean(j.title)}</strong><small>${clean(j.company)}${details?' · '+clean(details):''}</small></div><a href="${href(j.url)}" target="_blank" rel="noopener">Open ↗</a></div>`;
+ const queue=active.filter(j=>!entry(kjob(j)).applied&&targetScore(j)>=55&&intake(j)[0]!=='later'&&intake(j)[0]!=='summer').sort((a,b)=>targetScore(b)-targetScore(a)).slice(0,6);
+ const summer=active.filter(j=>!entry(kjob(j)).applied&&intake(j)[0]==='summer').sort((a,b)=>targetScore(b)-targetScore(a)).slice(0,8);
+ $('summerQueue').innerHTML=summer.length?summer.map(j=>renderRole(j,intake(j)[1])).join(''):'<div class="dashmute">No unsubmitted summer links identified in the current feed. Check employer portals.</div>';
+ $('targetQueue').innerHTML=queue.length?queue.map(j=>renderRole(j,intake(j)[1])).join(''):'<div class="dashmute">No high-fit unsubmitted links in the current feed. Check the firm directory.</div>';
  $('newJobs').innerHTML=newJobs.length?newJobs.slice(0,5).map(j=>renderRole(j,when(j.publishedAt||j.firstSeen))).join(''):'<div class="dashmute">No roles added in the last seven days among sources represented in this tracker. Employer coverage is incomplete.</div>';
  $('closingJobs').innerHTML=soon.length?soon.slice(0,4).map(j=>renderRole(j,when(verifiedDeadline(j)))).join(''):'<div class="dashmute">No verified deadlines within 7 days. Most employer feeds do not supply closing dates.</div>';
  $('myApplications').innerHTML=applied.length?applied.slice(0,4).map(j=>renderRole(j,entry(kjob(j)).stage||'Applied')).join(''):'<div class="dashmute">Nothing marked Applied yet. Open a role and tick Applied when you submit.</div>';
@@ -205,6 +267,7 @@ function setPanel(name,updateHash=true){
  const allowed=['openings','dashboard','companies','notes'];
  if(!allowed.includes(name))name='openings';
  document.body.dataset.panel=name;
+ $('atlasTitle').textContent=({dashboard:'Your next move.',openings:'Find your next opportunity.',companies:'The employer directory.',notes:'Your application workspace.'})[name];
  document.querySelectorAll('.nav a[data-panel]').forEach(a=>{
   const selected=a.dataset.panel===name;
   a.classList.toggle('active',selected);
@@ -229,10 +292,17 @@ window.addEventListener('hashchange',()=>{
  const name=location.hash.slice(1);
  if(['openings','dashboard','companies','notes'].includes(name))setPanel(name,false);
 });
-setPanel(['openings','dashboard','companies','notes'].includes(location.hash.slice(1))?location.hash.slice(1):'openings',false);
+setPanel(['openings','dashboard','companies','notes'].includes(location.hash.slice(1))?location.hash.slice(1):'dashboard',false);
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-intake-shortcut],[data-track-shortcut]');if(!b)return;
+ $('searchInput').value='';$('roleStatus').value='';$('roleCategory').value='';$('experienceFilter').value='';$('eligibilityFilter').value='';$('locationFilter').value='';$('roleSort').value='priority';
+ $('intakeFilter').value=b.hasAttribute('data-intake-shortcut')?b.dataset.intakeShortcut:'';
+ $('careerTrack').value=b.hasAttribute('data-track-shortcut')?b.dataset.trackShortcut:'';
+ setPanel('openings');renderJobs();
+});
 $('navSearch').addEventListener('click',()=>{setPanel('companies');$('companySearch').focus()});
-$('searchButton').addEventListener('click',()=>renderJobs());$('clearButton').addEventListener('click',()=>{['searchInput','roleCategory','roleStatus','experienceFilter','eligibilityFilter','locationFilter'].forEach(id=>$(id).value='');renderJobs()});
-['searchInput','roleCategory','roleStatus','roleSort','experienceFilter','eligibilityFilter','locationFilter'].forEach(x=>$(x).addEventListener('input',renderJobs));
+$('searchButton').addEventListener('click',()=>renderJobs());$('clearButton').addEventListener('click',()=>{['searchInput','roleCategory','roleStatus','experienceFilter','eligibilityFilter','locationFilter','intakeFilter','careerTrack'].forEach(id=>$(id).value='');renderJobs()});
+['searchInput','roleCategory','roleStatus','roleSort','experienceFilter','eligibilityFilter','locationFilter','intakeFilter','careerTrack'].forEach(x=>$(x).addEventListener('input',renderJobs));
 $('companySearchButton').addEventListener('click',renderCompanies);['companySearch','companySector','companyFilter'].forEach(x=>$(x).addEventListener('input',renderCompanies));
 $('companyList').addEventListener('click',e=>{let saveBtn=e.target.closest('[data-save-firm]');if(saveBtn){let i=companies.findIndex(c=>c.id===saveBtn.dataset.saveFirm);if(i>=0){let x=entry(kcompany(i));x.saved=!x.saved;persist();renderCompanies();updateStats()}return;}if(e.target.id==='showMore'){showAll=true;renderCompanies()}let el=e.target.closest('[data-open-firm]');if(el)openFirm(el.dataset.openFirm)});
 $('sectorChips').addEventListener('click',e=>{let el=e.target.closest('[data-sector]');if(el){$('companySector').value=el.dataset.sector;renderCompanies()}});

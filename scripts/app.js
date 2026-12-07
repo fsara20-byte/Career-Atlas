@@ -11,11 +11,11 @@ const lastVisitAt=saved.lastVisitAt||'';
 saved.lastVisitAt=new Date().toISOString();
 const newSince=job=>!!(lastVisitAt && job.firstSeenAt && Date.parse(job.firstSeenAt)>Date.parse(lastVisitAt));
 const addedThisWeek=job=>{
- const since=job.firstSeenAt||job.firstSeen||job.publishedAt||'';
+ const since=publishedDate(job);
  if(!since)return false;
- const instant=Date.parse(since.length===10?since+'T00:00:00Z':since);
- const delta=Date.now()-instant;
- return Number.isFinite(instant)&&delta>=-86400000&&delta<=7*86400000;
+ const instant=Date.parse(since+'T00:00:00Z');
+ const delta=Date.parse(today()+'T00:00:00Z')-instant;
+ return Number.isFinite(instant)&&delta>=0&&delta<7*86400000;
 };
 const daysUntil=d=>{if(!d)return Infinity;const date=new Date(d+'T12:00:00');return Math.ceil((date-new Date(today()+'T12:00:00'))/(86400000))};
 const verifiedDeadline=j=>j.deadline&&j.deadlineSource&&(/employer/i).test(j.deadlineSource)?j.deadline:'';
@@ -107,7 +107,7 @@ function jobCard(job,compact=false){
  const scoreTag=match?(match.score!==null?'<span class="pill '+(match.score>=75?'good':match.score<45?'warn':'')+'">CV fit '+match.score+'/100</span>':match.state==='eligibility_check'?'<span class="pill warn">Eligibility check</span>':''):'';
  const deadline=published?'<span class="pill '+(published<today()?'warn':'')+'">Deadline '+clean(when(published))+'</span>':'';
  const stage=x.stage&&x.stage!=='To review'?'<span class="pill">'+clean(x.stage)+'</span>':'';
- const added=addedThisWeek(job)&&!old?'<span class="pill good">Added this week</span>':'';
+ const added=addedThisWeek(job)&&!old?'<span class="pill good">Published this week</span>':'';
  const oldTag=old?'<span class="pill warn">Archived · verify reopening</span>':'';
  return '<article class="listitem cvJobCard"><div class="jobrow"><div class="jobInfo"><div class="jobtitle">'+clean(job.title)+'</div>'+
  '<div class="jobmeta">'+clean(job.company)+' · '+clean(job.location||'Location not specified')+'</div>'+
@@ -198,8 +198,8 @@ function roleTable(list,scope){
  if(!list.length)return '<div class="empty">No matching job links. Adjust your filters or check employer portals.</div>';
  const body=list.map(j=>{
   const x=entry(kjob(j)),c=companies.find(z=>z.name===j.company),fc=c?firmClass(c):['Unclassified',4],d=verifiedDeadline(j),days=daysUntil(d),old=isArchived(j),newly=addedThisWeek(j)&&!old,match=window.CareerCV&&window.CareerCV.ready()?window.CareerCV.score(j):null;
-  const status=old?'Archived':feedFresh(j)?'Feed-listed':'Verify listing',posted=publishedDate(j);
-  return '<tr class="roleTableRow'+(newly?' recentRow':'')+'"><td class="detectedCell"><strong>'+clean(detectedLabel(j))+'</strong>'+(newly?'<span class="newRoleLabel">NEW</span>':'')+'</td><td class="publishedCell">'+(posted?'<time datetime="'+clean(posted)+'" title="Recorded employer posting date; verify on official listing">'+clean(when(posted))+'</time>':'<span class="dateUnknown">Not confirmed</span>')+'</td><td><span class="firmTypeTag">'+clean(fc[0])+'</span></td><td><div class="tableEmployer">'+brandLogo(j.company)+'<strong>'+clean(j.company)+'</strong></div></td><td class="tableRole"><button type="button" class="tableRoleButton" data-role-details="'+clean(j.id)+'" aria-expanded="false">'+clean(j.title)+'</button><div class="tableRoleMeta"><span class="pill tier'+roleTier(j)+'">Tier '+roleTier(j)+'</span><span>'+clean(status)+'</span>'+(j.eligibilityFlags?.length?'<span class="roleCaution">Check eligibility</span>':'')+(match?.score!=null?'<span>CV '+match.score+'/100</span>':'')+'</div></td><td><span class="contractTag">'+clean(contractLabel(j))+'</span></td><td>'+clean(divisionLabel(j))+'</td><td>'+clean(j.location||'Not confirmed')+'</td><td>'+clean(intake(j)[1])+'</td><td>'+ (d?'<strong class="'+(days>=0&&days<=7?'urgentDate':'')+'">'+clean(when(d))+'</strong><small>'+clean(days<0?'Passed':days===0?'Today':days+'d left')+'</small>':'<span class="dateUnknown">Not confirmed</span>')+'</td><td><a class="tableApply" href="'+href(j.url)+'" target="_blank" rel="noopener">Apply ↗</a><label class="tableApplied"><input type="checkbox" data-key="'+clean(kjob(j))+'" data-field="applied" '+(x.applied?'checked':'')+'> Applied</label></td><td><button class="roleSave '+(x.saved?'isSaved':'')+'" type="button" data-save-role="'+clean(j.id)+'" aria-label="'+(x.saved?'Unsave':'Save')+' role" aria-pressed="'+!!x.saved+'">'+(x.saved?'★':'☆')+'</button></td></tr>';
+  const status=old?'Archived':feedFresh(j)?'Feed-listed':'Verify listing',posted=publishedDate(j),external=/corroborated external/i.test(j.publicationDateSource||'');
+  return '<tr class="roleTableRow'+(newly?' recentRow':'')+'"><td class="detectedCell"><strong>'+clean(detectedLabel(j))+'</strong>'+(newly?'<span class="newRoleLabel" title="Published within the last seven calendar days">NEW</span>':'')+'</td><td class="publishedCell">'+(posted?'<time datetime="'+clean(posted)+'" title="'+clean(j.publicationDateSource||'Recorded posting date; verify on official listing')+'">'+clean(when(posted))+'</time>'+(external?'<small>Reported date · verify</small>':''):'<span class="dateUnknown">Not confirmed</span>')+'</td><td><span class="firmTypeTag">'+clean(fc[0])+'</span></td><td><div class="tableEmployer">'+brandLogo(j.company)+'<strong>'+clean(j.company)+'</strong></div></td><td class="tableRole"><button type="button" class="tableRoleButton" data-role-details="'+clean(j.id)+'" aria-expanded="false">'+clean(j.title)+'</button><div class="tableRoleMeta"><span class="pill tier'+roleTier(j)+'">Tier '+roleTier(j)+'</span><span>'+clean(status)+'</span>'+(j.eligibilityFlags?.length?'<span class="roleCaution">Check eligibility</span>':'')+(match?.score!=null?'<span>CV '+match.score+'/100</span>':'')+'</div></td><td><span class="contractTag">'+clean(contractLabel(j))+'</span></td><td>'+clean(divisionLabel(j))+'</td><td>'+clean(j.location||'Not confirmed')+'</td><td>'+clean(intake(j)[1])+'</td><td>'+ (d?'<strong class="'+(days>=0&&days<=7?'urgentDate':'')+'">'+clean(when(d))+'</strong><small>'+clean(days<0?'Passed':days===0?'Today':days+'d left')+'</small>':'<span class="dateUnknown">Not confirmed</span>')+'</td><td><a class="tableApply" href="'+href(j.url)+'" target="_blank" rel="noopener">Apply ↗</a><label class="tableApplied"><input type="checkbox" data-key="'+clean(kjob(j))+'" data-field="applied" '+(x.applied?'checked':'')+'> Applied</label></td><td><button class="roleSave '+(x.saved?'isSaved':'')+'" type="button" data-save-role="'+clean(j.id)+'" aria-label="'+(x.saved?'Unsave':'Save')+' role" aria-pressed="'+!!x.saved+'">'+(x.saved?'★':'☆')+'</button></td></tr>';
  }).join('');
  return '<div class="roleTableScroll" tabindex="0" aria-label="Scrollable vacancies table"><table class="roleTable"><thead><tr><th>Detected</th><th>Date published</th><th>Company type</th><th>Company</th><th>Role</th><th>Contract</th><th>Division</th><th>Location</th><th>Start</th><th>Application deadline</th><th>Apply</th><th>Save</th></tr></thead><tbody>'+body+'</tbody></table></div>';
 }
@@ -220,7 +220,7 @@ return (!q||[j.company,j.title,j.location,j.programme,j.division].join(' ').toLo
 &&(!loc||(loc==='uae'&&r.uae)||(loc==='uncertain'&&!r.uae))
 ;
 }));
-$('openingsSummary').textContent=found.length+' job links shown · '+jobs.filter(j=>!isArchived(j)&&addedThisWeek(j)&&!roleSignals(j).onlyNational&&!roleSignals(j).priorIntake).length+' relevant links added this week · '+jobs.filter(isArchived).length+' archived · '+(coverage.verifiedFeeds||0)+' verified feeds. Monitoring incomplete.';
+$('openingsSummary').textContent=found.length+' job links shown · '+jobs.filter(j=>!isArchived(j)&&addedThisWeek(j)&&!roleSignals(j).onlyNational&&!roleSignals(j).priorIntake).length+' relevant links published this week · '+jobs.filter(isArchived).length+' archived · '+(coverage.verifiedFeeds||0)+' verified feeds. Monitoring incomplete.';
 $('jobList').innerHTML=found.length?roleTable(found,'openings'):'<div class="empty">No matching job links. Try fewer filters or visit the firm directory.</div>'; }
 function avatar(name){let bits=name.replace(/[^\p{L}\p{N} ]/gu,'').split(/\s+/).filter(Boolean);return clean((bits.length>1?bits.slice(0,2).map(b=>b[0]).join(''):name.slice(0,2)).toUpperCase())}
 function filterCompanies(){let q=$('companySearch').value.trim().toLowerCase(),sector=$('companySector').value,filter=$('companyFilter').value;
@@ -268,7 +268,7 @@ function renderDashboard(){
  const summer=active.filter(j=>!entry(kjob(j)).applied&&intake(j)[0]==='summer').sort((a,b)=>targetScore(b)-targetScore(a)).slice(0,8);
  $('summerQueue').innerHTML=summer.length?summer.map(j=>renderRole(j,intake(j)[1])).join(''):'<div class="dashmute">No unsubmitted summer links identified in the current feed. Check employer portals.</div>';
  $('targetQueue').innerHTML=queue.length?queue.map(j=>renderRole(j,intake(j)[1])).join(''):'<div class="dashmute">No high-fit unsubmitted links in the current feed. Check the firm directory.</div>';
- $('newJobs').innerHTML=roleTable(active.slice().sort((a,b)=>detectedAt(b).localeCompare(detectedAt(a))).slice(0,12),'recent');
+ $('newJobs').innerHTML=roleTable(active.filter(j=>publishedDate(j)).sort((a,b)=>publishedDate(b).localeCompare(publishedDate(a))||detectedAt(b).localeCompare(detectedAt(a))).slice(0,12),'recent');
  $('closingJobs').innerHTML=soon.length?soon.slice(0,4).map(j=>renderRole(j,when(verifiedDeadline(j)))).join(''):'<div class="dashmute">No verified deadlines within 7 days. Most employer feeds do not supply closing dates.</div>';
  $('myApplications').innerHTML=applied.length?applied.slice(0,4).map(j=>renderRole(j,entry(kjob(j)).stage||'Applied')).join(''):'<div class="dashmute">Nothing marked Applied yet. Open a role and tick Applied when you submit.</div>';
  $('priorityFirms').innerHTML=savedFirms.length?savedFirms.slice(0,5).map(c=>`<div class="dashitem"><div><strong>${clean(c.name)}</strong><small>${clean(c.category)}</small></div><button class="savedbtn on" data-dashboard-firm="${clean(c.id)}">Open →</button></div>`).join(''):'<div class="dashmute">Save companies in Explore firms to create your priority shortlist.</div>';
@@ -352,7 +352,7 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('[data-role-details]');if(b){const row=b.closest('tr'),j=jobs.find(z=>z.id===b.dataset.roleDetails);if(!j||!row)return;
  if(row.nextElementSibling?.classList.contains('roleExpanded')){row.nextElementSibling.remove();b.setAttribute('aria-expanded','false');return}
  const detail=document.createElement('tr');detail.className='roleExpanded';const cell=document.createElement('td');cell.colSpan=12;cell.innerHTML=jobCard(j).replaceAll('priority-note-'+clean(j.id),'priority-expanded-'+(b.closest('#newJobs')?'recent-':'all-')+clean(j.id));cell.querySelector('details')?.setAttribute('open','');detail.append(cell);row.after(detail);b.setAttribute('aria-expanded','true');return}
- const recent=e.target.closest('[data-recent-shortcut]');if(recent){for(const k of ['searchInput','roleCategory','roleStatus','experienceFilter','eligibilityFilter','locationFilter','intakeFilter','careerTrack'])$(k).value='';$('roleSort').value='recent';setPanel('openings');renderJobs()}
+ const recent=e.target.closest('[data-recent-shortcut]');if(recent){for(const k of ['searchInput','roleCategory','roleStatus','experienceFilter','eligibilityFilter','locationFilter','intakeFilter','careerTrack'])$(k).value='';$('roleSort').value='published';setPanel('openings');renderJobs()}
 });
 if(window.CareerCV)window.CareerCV.onChange(()=>{renderJobs();updateStats()});
 $('copyChecklist').addEventListener('click',()=>{const s='Application checklist\n1. Confirm location, eligibility, experience and deadline\n2. Tailor CV to role\n3. Apply on official employer portal\n4. Save requisition ID and apply date\n5. Record assessment/interview dates and follow-up';if(navigator.clipboard)navigator.clipboard.writeText(s).catch(()=>{});else alert(s)});

@@ -2428,7 +2428,7 @@
       "location": "Dubai, UAE",
       "programme": "Graduate / full-time",
       "deadline": "2027-02-28",
-      "publishedAt": "",
+      "publishedAt": "2026-12-01",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05",
       "source": "curated",
@@ -2439,9 +2439,12 @@
       "eligibilityFlags": [
         "Final-year or graduated in last 12 months; confirm timing and master's eligibility."
       ],
-      "note": "Official job description and link supplied by user; live feed verification pending. Rolling recruitment.",
+      "note": "Official job description and link supplied by user; live feed verification pending. Rolling recruitment. Publication date of 1 Dec 2026 corroborated by external listings; official posting date not independently verified. Career Atlas first detected 5 Dec.",
       "deadlineSource": "Employer job description supplied by user",
-      "deadlineVerifiedAt": "2026-12-05"
+      "deadlineVerifiedAt": "2026-12-05",
+      "publicationDateSource": "Corroborated external posting dates; employer date not independently verified",
+      "publicationDateSourceUrl": "https://financeroles.co/jobs/mufg-mufg-earlycareers-mufg-global-corporate-investment-banking-rotational-analyst-dubai-f1428b8cc4316ca3",
+      "startDate": "2027-07-01"
     },
     {
       "id": "mufg-10081179-wd",
@@ -2451,7 +2454,7 @@
       "location": "Dubai, UAE",
       "programme": "Summer internship",
       "deadline": "2027-02-28",
-      "publishedAt": "",
+      "publishedAt": "2026-12-01",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05",
       "source": "curated",
@@ -2462,9 +2465,12 @@
       "eligibilityFlags": [
         "Penultimate-year students; confirm postgraduate eligibility."
       ],
-      "note": "Official job description and link supplied by user; live feed verification pending. Rolling recruitment.",
+      "note": "Official job description and link supplied by user; live feed verification pending. Rolling recruitment. Publication date of 1 Dec 2026 corroborated by external listings; official posting date not independently verified. Career Atlas first detected 5 Dec.",
       "deadlineSource": "Employer job description supplied by user",
-      "deadlineVerifiedAt": "2026-12-05"
+      "deadlineVerifiedAt": "2026-12-05",
+      "publicationDateSource": "Corroborated external posting dates; employer date not independently verified",
+      "publicationDateSourceUrl": "https://jobs.wealthyhealthy.pro/job/workday%3Amufgub%3Awd3%3Amufg-earlycareers%3A/job/Dubai/Summer-Analyst--Global-Corporate-and-Investment-Banking_10081179-WD",
+      "startDate": "2027-05-17"
     },
     {
       "id": "workday-17105b031def91ceb2",

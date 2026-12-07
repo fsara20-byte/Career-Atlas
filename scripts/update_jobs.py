@@ -14,7 +14,7 @@ import sys
 import time
 from urllib.error import HTTPError
 from urllib.parse import unquote
-from datetime import datetime, timezone
+from datetime import datetime, timezone, date
 from urllib.parse import quote, urlparse
 from urllib.request import Request, urlopen
 
@@ -248,6 +248,20 @@ def smartrecruiters_details(board,ident):
                 'url':doc.get('postingUrl') or doc.get('applyUrl') or ''}
     except Exception:return {}
 
+def exact_posting_date(*values):
+    """Accept only explicit absolute dates, never relative labels or discovery dates."""
+    for value in values:
+        raw = str(value or '')
+        if not re.match(r'^\d{4}-\d{2}-\d{2}(?:$|T)', raw):
+            continue
+        try:
+            day = date.fromisoformat(raw[:10])
+            if day.isoformat() <= TODAY:
+                return day.isoformat()
+        except ValueError:
+            pass
+    return ''
+
 def workday_normalize(raw,company,base):
     title=str(raw.get('title') or '').strip()
     location=str(raw.get('locationsText') or '')
@@ -257,7 +271,7 @@ def workday_normalize(raw,company,base):
     return {'id':'workday-'+hashlib.sha256((company+external).encode()).hexdigest()[:18],
             'company':company,'title':title,'url':url,'location':location,
             'programme':programme_from_title(title),'eligibilityFlags':flags_from_title(title),
-            'deadline':'','publishedAt':'','source':'workday','sourceBoard':company,
+            'deadline':'','publishedAt':exact_posting_date(raw.get('postedOn'),raw.get('datePosted'),raw.get('publishedAt')),'source':'workday','sourceBoard':company,
             'status':'active','guidance':cv_guidance(title),
             'note':'Employer Workday listing; confirm location, eligibility and deadline on the official posting.'}
 
@@ -340,6 +354,15 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json):
                     if old.get('eligibilityFlags'):
                         item['eligibilityFlags']=list(dict.fromkeys(item.get('eligibilityFlags',[])+old.get('eligibilityFlags',[])))
                     detail=workday_details(base,str(raw.get('externalPath') or ''))
+                    official_date=exact_posting_date(detail.get('postedOn'),detail.get('datePosted'),detail.get('publishedAt'),raw.get('postedOn'),raw.get('datePosted'),raw.get('publishedAt'))
+                    if official_date:
+                        item['publishedAt']=official_date
+                        item['publicationDateSource']='Employer Workday posting date'
+                        item['publicationDateSourceUrl']=item['url']
+                    else:
+                        item['publicationDateSource']=old.get('publicationDateSource','')
+                        item['publicationDateSourceUrl']=old.get('publicationDateSourceUrl','')
+                    if old.get('startDate'):item['startDate']=old['startDate']
                     item['description']=re.sub(r'<[^>]*>',' ',str(detail.get('jobDescription') or ''))[:12000] or old.get('description','')
                     item['guidance']=cv_guidance(item['title'],item['description'])
                     item['deadline']=old.get('deadline','')

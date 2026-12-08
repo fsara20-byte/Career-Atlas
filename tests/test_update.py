@@ -179,3 +179,41 @@ class MultiBoardWorkdayTests(unittest.TestCase):
                     self.assertEqual(len(result['jobs']),1)
                     self.assertEqual(result['jobs'][0]['id'],'manual-mufg')
                     self.assertEqual(result['jobs'][0]['deadline'],'2027-02-28')
+
+class RateLimitAndScheduleTests(unittest.TestCase):
+    def test_priority_and_rotating_shards(self):
+        feeds=[{'company':'MUFG','priority':'high'}]+[{'company':str(i),'priority':'standard'} for i in range(12)]
+        groups=[update_jobs.selected_feeds(feeds,'slot'+str(i)) for i in range(4)]
+        self.assertTrue(all(g[0]['company']=='MUFG' for g in groups))
+        self.assertEqual(sorted(x['company'] for g in groups for x in g[1:]),sorted(str(i) for i in range(12)))
+
+    def test_geographic_first_without_global_scan(self):
+        source={**WorkdayFallbackTests.SOURCE,'prefer_geographic':True}
+        calls=[]
+        def fetch(term,offset):
+            calls.append(term)
+            return {'total':0,'jobPostings':[]}
+        _,_,scope=update_jobs.fetch_workday(source,page_fetcher=fetch)
+        self.assertEqual(scope,'partial')
+        self.assertEqual(calls,['Dubai','Abu Dhabi','United Arab Emirates','UAE'])
+
+    def test_429_not_retried_and_cooldown_recorded(self):
+        from unittest.mock import patch
+        from urllib.error import HTTPError
+        from urllib.request import Request
+        host='example.wd1.myworkdayjobs.com'
+        req=Request('https://'+host+'/jobs')
+        update_jobs.HOST_COOLDOWNS.clear()
+        update_jobs.WORKDAY_THROTTLED_HOSTS.clear()
+        update_jobs.WORKDAY_COOLDOWN_UNTIL=0
+        with patch.object(update_jobs,'urlopen',side_effect=HTTPError(req.full_url,429,'Too Many Requests',{'Retry-After':'28800'},None)) as op:
+            with self.assertRaises(HTTPError):update_jobs.request_json(req,10)
+            with self.assertRaises(update_jobs.DeferredFeed):update_jobs.request_json(req,10)
+            self.assertEqual(op.call_count,1)
+        self.assertGreater(update_jobs.HOST_COOLDOWNS[host],update_jobs.time.time()+28790)
+        update_jobs.HOST_COOLDOWNS.clear()
+
+    def test_absolute_dates_only(self):
+        self.assertEqual(update_jobs.exact_iso_day('2027-02-28'),'2027-02-28')
+        self.assertEqual(update_jobs.exact_iso_day('2027-02-30','Posted 3 Days Ago'),'')
+        self.assertEqual(update_jobs.exact_posting_date('Posted Today'),'')

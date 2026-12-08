@@ -15,6 +15,7 @@ import time
 from urllib.error import HTTPError
 from urllib.parse import unquote
 from datetime import datetime, timezone, date
+from email.utils import parsedate_to_datetime
 from urllib.parse import quote, urlparse
 from urllib.request import Request, urlopen
 
@@ -23,6 +24,50 @@ DATA = ROOT / 'data/jobs.json'
 SOURCES = ROOT / 'config/sources.json'
 NOW = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z')
 TODAY = NOW[:10]
+HOST_COOLDOWNS = {}
+HOST_LAST_REQUEST = {}
+WORKDAY_THROTTLED_HOSTS = set()
+WORKDAY_COOLDOWN_UNTIL = 0.0
+DETAIL_MAX_AGE = 48 * 3600
+
+class DeferredFeed(OSError):
+    pass
+
+def active_cooldown(host):
+    return max(HOST_COOLDOWNS.get(host,0), WORKDAY_COOLDOWN_UNTIL if 'myworkdayjobs.com' in host else 0)
+
+def retry_after_seconds(header, now):
+    try: return max(0,int(header))
+    except (ValueError,TypeError):
+        try: return max(0,parsedate_to_datetime(header).timestamp()-now)
+        except (ValueError,TypeError,OverflowError): return 0
+
+def note_throttle(host, header=None):
+    global WORKDAY_COOLDOWN_UNTIL
+    now=time.time()
+    until=now+max(6*3600,retry_after_seconds(header,now))
+    HOST_COOLDOWNS[host]=max(HOST_COOLDOWNS.get(host,0),until)
+    if 'myworkdayjobs.com' in host:
+        WORKDAY_THROTTLED_HOSTS.add(host)
+        if len(WORKDAY_THROTTLED_HOSTS)>=3:
+            WORKDAY_COOLDOWN_UNTIL=max(WORKDAY_COOLDOWN_UNTIL,now+6*3600)
+
+def iso_timestamp(v):
+    try: return datetime.fromisoformat(str(v).replace('Z','+00:00')).timestamp()
+    except (TypeError,ValueError,OverflowError): return 0
+
+def should_fetch_details(old):
+    return not old.get('description') or time.time()-iso_timestamp(old.get('detailsCheckedAt'))>=DETAIL_MAX_AGE
+
+def selected_feeds(feeds, mode='all'):
+    if mode=='all': return feeds
+    priority=[f for f in feeds if f.get('priority')=='high']
+    normal=[f for f in feeds if f.get('priority')!='high']
+    if mode.startswith('slot') and mode[-1:] in ('0','1','2','3'):
+        return priority+normal[int(mode[-1])::4]
+    if mode=='priority': return priority
+    raise ValueError('Unknown scan mode: '+mode)
+
 
 def source_key(source):
     return '|'.join([source['company'],source['provider'],source.get('host',''),source['board']])
@@ -36,18 +81,26 @@ def legacy_source_key(job, feeds):
         candidates=[f for f in candidates if u.netloc.lower()==f.get('host','').lower() and f.get('site') in parts]
     return source_key(candidates[0]) if len(candidates)==1 else ''
 
-def request_json(req, timeout, retries=2):
-    """Bounded backoff; respect Retry-After, do not hammer a throttled endpoint."""
+def request_json(req, timeout, retries=1):
+    """Pace requests by host; never retry 429 within a scan or evade restrictions."""
+    host=urlparse(req.full_url).hostname or ''
+    if active_cooldown(host)>time.time():
+        raise DeferredFeed('Rate-limit cooldown active; request not sent')
     for attempt in range(retries+1):
+        pause=max(0,1.0-(time.monotonic()-HOST_LAST_REQUEST.get(host,0)))
+        if pause:time.sleep(pause)
+        HOST_LAST_REQUEST[host]=time.monotonic()
         try:
             with urlopen(req,timeout=timeout) as res:
                 return json.load(res)
         except HTTPError as exc:
-            if exc.code not in (429,502,503,504) or attempt==retries: raise
-            header=exc.headers.get('Retry-After','') if exc.headers else ''
-            if header and not header.isdigit(): raise
-            delay=max(2**(attempt+1),int(header or 0))
-            if delay>30: raise
+            header=exc.headers.get('Retry-After') if exc.headers else None
+            if exc.code==429:
+                note_throttle(host,header)
+                raise
+            if exc.code not in (502,503,504) or attempt==retries:raise
+            delay=max(4,retry_after_seconds(header,time.time()))
+            if delay>30:raise
             time.sleep(delay)
 
 def fetch_json(url: str):
@@ -180,6 +233,20 @@ def fetch_workday(source, page_fetcher=None):
             if not batch:break
         return result
 
+    if source.get('prefer_geographic'):
+        scoped={};successful=0;errors=[]
+        for term in ('Dubai','Abu Dhabi','United Arab Emirates','UAE'):
+            try:
+                for job in page_through(term):
+                    key=job.get('externalPath') or (job.get('title',''),job.get('locationsText',''))
+                    scoped[str(key)]=job
+                successful+=1
+            except (ValueError,OSError) as exc:
+                errors.append(str(exc)[:90])
+                if isinstance(exc,DeferredFeed) or isinstance(exc,HTTPError) and exc.code==429:break
+        if not successful:raise OSError('UAE search unavailable: '+'; '.join(errors))
+        return list(scoped.values()),base,'partial'
+
     try:
         return page_through(''),base,'complete'
     except (ValueError, OSError) as original_error:
@@ -206,7 +273,7 @@ def workday_details(base,external):
     if not external.startswith('/'):return {}
     try:
         req=Request(base+external,headers={'User-Agent':'Mozilla/5.0','Accept':'application/json'})
-        with urlopen(req,timeout=12) as res:doc=json.load(res)
+        doc=request_json(req,12,retries=0)
         return doc.get('jobPostingInfo') or {}
     except Exception:return {}
 
@@ -248,6 +315,14 @@ def smartrecruiters_details(board,ident):
                 'url':doc.get('postingUrl') or doc.get('applyUrl') or ''}
     except Exception:return {}
 
+def exact_iso_day(*values):
+    for value in values:
+        raw=str(value or '')
+        if not re.match(r'^\d{4}-\d{2}-\d{2}(?:$|T)',raw):continue
+        try:return date.fromisoformat(raw[:10]).isoformat()
+        except ValueError:pass
+    return ''
+
 def exact_posting_date(*values):
     """Accept only explicit absolute dates, never relative labels or discovery dates."""
     for value in values:
@@ -275,18 +350,31 @@ def workday_normalize(raw,company,base):
             'status':'active','guidance':cv_guidance(title),
             'note':'Employer Workday listing; confirm location, eligibility and deadline on the official posting.'}
 
-def update(path=DATA, config_path=SOURCES, fetcher=fetch_json):
+def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
+    global WORKDAY_COOLDOWN_UNTIL
+    HOST_COOLDOWNS.clear();HOST_LAST_REQUEST.clear();WORKDAY_THROTTLED_HOSTS.clear();WORKDAY_COOLDOWN_UNTIL=0.0
     cfg = json.loads(config_path.read_text())
     doc = json.loads(path.read_text())
     existing = {x['id']:x for x in doc.get('jobs',[]) if x.get('id')}
     for old in existing.values():
         if not old.get('sourceKey'):
             old['sourceKey']=legacy_source_key(old,cfg['feeds'])
+    previous=doc.get('meta') or {}
+    for host,until in (previous.get('hostCooldowns') or {}).items():
+        if isinstance(until,(int,float)) and until>time.time():HOST_COOLDOWNS[host]=until
+    WORKDAY_COOLDOWN_UNTIL=float(previous.get('workdayCooldownUntil') or 0)
+    previous_health={r.get('sourceKey'):r for r in previous.get('sources',[]) if r.get('sourceKey')}
     outcomes=[]; num_added=0; num_changed=0; changed_ids=[]
-    for source in cfg['feeds']:
+    selected=selected_feeds(cfg['feeds'],scan_mode)
+    for source in selected:
         board, company = source['board'], source['company']
         provider=source['provider']
         key_for_board=source_key(source)
+        host=source.get('host','')
+        if host and active_cooldown(host)>time.time():
+            old_health=previous_health.get(key_for_board,{})
+            outcomes.append({**old_health,'company':company,'board':board,'sourceKey':key_for_board,'provider':provider,'status':'deferred','count':None,'lastAttemptAt':NOW,'error':'Rate-limit cooldown active; no new request sent','nextEligibleAt':datetime.fromtimestamp(active_cooldown(host),timezone.utc).isoformat()})
+            continue
         if provider=='smartrecruiters':
             try:
                 records=fetch_smartrecruiters(board)
@@ -301,8 +389,11 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json):
                     if item['id'] in existing and existing[item['id']].get('sourceKey')!=key_for_board:
                         item['id']='smartrecruiters-'+hashlib.sha256((key_for_board+str(raw.get('id'))).encode()).hexdigest()[:18]
                     count+=1;old=existing.get(item['id'],{})
-                    detail=smartrecruiters_details(board,raw.get('id'))
+                    detail=smartrecruiters_details(board,raw.get('id')) if should_fetch_details(old) else {}
+                    item['detailsCheckedAt']=NOW if detail else old.get('detailsCheckedAt','')
                     if detail.get('url','').startswith('https://'):item['url']=detail['url']
+                    elif old.get('url'):item['url']=old['url']
+                    item['publishedAt']=item.get('publishedAt') or old.get('publishedAt','')
                     item['description']=detail.get('description') or old.get('description','')
                     item['guidance']=cv_guidance(item['title'],item['description'])
                     item['firstSeen']=old.get('firstSeen',TODAY)
@@ -353,7 +444,8 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json):
                     item['publishedAt']=item.get('publishedAt') or old.get('publishedAt','')
                     if old.get('eligibilityFlags'):
                         item['eligibilityFlags']=list(dict.fromkeys(item.get('eligibilityFlags',[])+old.get('eligibilityFlags',[])))
-                    detail=workday_details(base,str(raw.get('externalPath') or ''))
+                    detail=workday_details(base,str(raw.get('externalPath') or '')) if should_fetch_details(old) else {}
+                    item['detailsCheckedAt']=NOW if detail else old.get('detailsCheckedAt','')
                     official_date=exact_posting_date(detail.get('postedOn'),detail.get('datePosted'),detail.get('publishedAt'),raw.get('postedOn'),raw.get('datePosted'),raw.get('publishedAt'))
                     if official_date:
                         item['publishedAt']=official_date
@@ -365,8 +457,15 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json):
                     if old.get('startDate'):item['startDate']=old['startDate']
                     item['description']=re.sub(r'<[^>]*>',' ',str(detail.get('jobDescription') or ''))[:12000] or old.get('description','')
                     item['guidance']=cv_guidance(item['title'],item['description'])
-                    item['deadline']=old.get('deadline','')
-                    item['deadlineSource']=old.get('deadlineSource','')
+                    deadline=exact_iso_day(detail.get('applicationDeadline'),detail.get('validThrough'),detail.get('endDate'),raw.get('applicationDeadline'),raw.get('validThrough'))
+                    item['deadline']=deadline or old.get('deadline','')
+                    item['deadlineSource']='Employer Workday structured deadline' if deadline else old.get('deadlineSource','')
+                    item['deadlineVerifiedAt']=TODAY if deadline else old.get('deadlineVerifiedAt','')
+                    item['previousDeadline']=old.get('previousDeadline','')
+                    item['deadlineChangedAt']=old.get('deadlineChangedAt','')
+                    if old and deadline and deadline!=old.get('deadline',''):
+                        item['previousDeadline']=old.get('deadline','');item['deadlineChangedAt']=NOW
+                        num_changed+=1;changed_ids.append(item['id'])
                     if old.get('guidance'):item['guidance']=old['guidance']
                     if not old:num_added+=1
                     existing[item['id']]=item
@@ -417,6 +516,7 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json):
                 old=existing.get(item['id'],{})
                 if not item.get('description') and old.get('description'):
                     item['description']=old['description']; item['guidance']=old.get('guidance',cv_guidance(item['title'],old['description']))
+                item['publishedAt']=item.get('publishedAt') or old.get('publishedAt','')
                 item['firstSeen']=old.get('firstSeen',TODAY)
                 item['firstSeenAt']=old.get('firstSeenAt',NOW)
                 item['lastSeen']=TODAY
@@ -447,9 +547,22 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json):
         except Exception as exc:
             outcomes.append({'company':company,'board':board,'sourceKey':key_for_board,'status':'failed','count':None,'checkedAt':NOW,'provider':provider,'error':str(exc)[:160]})
     good=any(x['status'] in ('ok','partial') for x in outcomes)
-    previous=doc.get('meta') or {}
+    attempted=len(outcomes)
+    # Preserve the last scan results for feeds outside this time slot.
+    merged={**previous_health,**{x['sourceKey']:x for x in outcomes}}
+    outcomes=[merged[source_key(f)] for f in cfg['feeds'] if source_key(f) in merged]
+    for row in outcomes:
+        if row['status'] in ('ok','partial') and time.time()-iso_timestamp(row.get('checkedAt'))>36*3600:
+            row['status']='stale';row['error']='Last successful scan is older than 36 hours'
+    # Retain application-linked metadata across all provider normalizations.
+    for j in existing.values():
+        old=next((x for x in doc.get('jobs',[]) if x.get('id')==j.get('id')), {})
+        for k in ('startDate','publicationDateSource','publicationDateSourceUrl','deadlineVerifiedAt','previousDeadline','deadlineChangedAt','detailsCheckedAt','legacyIndex','descriptionSourceUrl'):
+            if k not in j and k in old:j[k]=old[k]
     meta={'generatedAt':NOW,'lastAttemptAt':NOW,
           'lastSuccessfulAt':NOW if good else previous.get('lastSuccessfulAt'),
+          'scanMode':scan_mode,'feedsAttemptedLastRun':attempted,'configuredFeeds':len(cfg['feeds']),
+          'hostCooldowns':{h:u for h,u in HOST_COOLDOWNS.items() if u>time.time()},'workdayCooldownUntil':WORKDAY_COOLDOWN_UNTIL if WORKDAY_COOLDOWN_UNTIL>time.time() else 0,
           'newRolesLastRun':num_added,'deadlineChangesLastRun':num_changed,'deadlineChangedIds':changed_ids,'sources':outcomes,
           'note':'Only successfully completed full-board scans are comprehensive for a configured feed. Workday geographic fallback scans are partial and may miss UAE jobs. Other employer portals need separate monitoring; missing deadlines remain blank.',
           'sourceCoverage':'Verified complete: '+', '.join(x['company'] for x in outcomes if x['status']=='ok')+'. Geographic partial: '+', '.join(x['company'] for x in outcomes if x['status']=='partial')+'. Other employers: official career portals.'}
@@ -460,4 +573,4 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json):
     # No failed scrape should break publishing, as long as the existing JSON stays usable.
     return doc
 
-if __name__=='__main__': update()
+if __name__=='__main__': update(scan_mode=os.environ.get('ATLAS_SCAN_MODE','all'))

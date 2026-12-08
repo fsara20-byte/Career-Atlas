@@ -1,54 +1,89 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T17:57:13Z",
-    "lastAttemptAt": "2026-12-08T17:57:13Z",
-    "lastSuccessfulAt": "2026-12-08T17:57:13Z",
+    "generatedAt": "2026-12-08T18:00:20Z",
+    "lastAttemptAt": "2026-12-08T18:00:20Z",
+    "lastSuccessfulAt": "2026-12-08T18:00:20Z",
     "scanMode": "slot0",
-    "feedsAttemptedLastRun": 23,
-    "configuredFeeds": 47,
+    "feedsAttemptedLastRun": 26,
+    "configuredFeeds": 50,
     "hostCooldowns": {
       "fil.wd3.myworkdayjobs.com": 1796774239.4797494,
       "wellington.wd5.myworkdayjobs.com": 1796774239.5227602,
       "mufgub.wd3.myworkdayjobs.com": 1796774244.2952793
     },
     "workdayCooldownUntil": 1796774244.2952793,
-    "newRolesLastRun": 0,
-    "deadlineChangesLastRun": 1,
-    "deadlineChangedIds": [
-      "workday-0c644a08fe63cda801"
-    ],
+    "newRolesLastRun": 5,
+    "deadlineChangesLastRun": 0,
+    "deadlineChangedIds": [],
     "sources": [
+      {
+        "company": "Goldman Sachs",
+        "board": "CampusHiring",
+        "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
+        "status": "partial",
+        "count": 4,
+        "checkedAt": "2026-12-08T18:00:20Z",
+        "provider": "oracle",
+        "warning": "UAE keyword scan; no closure inferred. "
+      },
+      {
+        "company": "JPMorgan Chase",
+        "board": "CX_1002",
+        "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
+        "status": "partial",
+        "count": 1,
+        "checkedAt": "2026-12-08T18:00:20Z",
+        "provider": "oracle",
+        "warning": "UAE keyword scan; no closure inferred. "
+      },
+      {
+        "company": "JPMorgan Chase",
+        "board": "CX_1001",
+        "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
+        "status": "partial",
+        "count": 1,
+        "checkedAt": "2026-12-08T18:00:20Z",
+        "provider": "oracle",
+        "warning": "UAE keyword scan; no closure inferred. "
+      },
       {
         "company": "FTI Consulting",
         "board": "FTIConsultingCareers",
         "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
-        "status": "partial",
-        "count": 2,
+        "status": "deferred",
+        "count": null,
         "checkedAt": "2026-12-08T17:57:13Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 5,
         "scanMode": "partial",
-        "warning": "Geography keyword search may miss UAE jobs; do not infer absence."
+        "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
         "company": "Fidelity International",
         "board": "001",
         "sourceKey": "Fidelity International|workday|fil.wd3.myworkdayjobs.com|001",
-        "status": "failed",
+        "status": "deferred",
         "count": null,
         "checkedAt": "2026-12-08T17:57:13Z",
         "provider": "workday",
-        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+        "error": "Rate-limit cooldown active; no new request sent",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
+        "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
         "company": "Wellington Management",
         "board": "External",
         "sourceKey": "Wellington Management|workday|wellington.wd5.myworkdayjobs.com|External",
-        "status": "failed",
+        "status": "deferred",
         "count": null,
         "checkedAt": "2026-12-08T17:57:13Z",
         "provider": "workday",
-        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+        "error": "Rate-limit cooldown active; no new request sent",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
+        "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
         "company": "Roland Berger",
@@ -56,7 +91,7 @@
         "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-08T17:57:13Z",
+        "checkedAt": "2026-12-08T18:00:20Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 215
       },
@@ -64,11 +99,13 @@
         "company": "MUFG",
         "board": "MUFG-Careers",
         "sourceKey": "MUFG|workday|mufgub.wd3.myworkdayjobs.com|MUFG-Careers",
-        "status": "failed",
+        "status": "deferred",
         "count": null,
         "checkedAt": "2026-12-08T17:57:13Z",
         "provider": "workday",
-        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+        "error": "Rate-limit cooldown active; no new request sent",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
+        "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
         "company": "MUFG",
@@ -79,7 +116,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
@@ -88,7 +125,7 @@
         "sourceKey": "Point72|greenhouse||point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-08T17:57:13Z",
+        "checkedAt": "2026-12-08T18:00:20Z",
         "provider": "greenhouse"
       },
       {
@@ -100,7 +137,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
@@ -112,7 +149,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
@@ -124,7 +161,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
@@ -136,7 +173,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
@@ -150,7 +187,7 @@
         "totalBoardPostingsScanned": 46,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
@@ -165,7 +202,7 @@
         "totalBoardPostingsScanned": 23,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
@@ -178,7 +215,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
@@ -188,7 +225,7 @@
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
@@ -198,7 +235,7 @@
         "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-08T17:57:13Z",
+        "checkedAt": "2026-12-08T18:00:20Z",
         "provider": "greenhouse"
       },
       {
@@ -234,7 +271,7 @@
         "sourceKey": "Third Bridge|greenhouse||thirdbridge",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-08T17:57:13Z",
+        "checkedAt": "2026-12-08T18:00:20Z",
         "provider": "greenhouse"
       },
       {
@@ -280,7 +317,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
@@ -322,7 +359,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
@@ -364,7 +401,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
@@ -405,7 +442,7 @@
         "sourceKey": "Swissquote|smartrecruiters||Swissquote",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-08T17:57:13Z",
+        "checkedAt": "2026-12-08T18:00:20Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 35
       },
@@ -456,7 +493,7 @@
         "totalBoardPostingsScanned": 9,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
@@ -500,7 +537,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-08T17:57:13Z",
+        "lastAttemptAt": "2026-12-08T18:00:20Z",
         "nextEligibleAt": "2026-12-08T23:57:24.295279+00:00"
       },
       {
@@ -534,7 +571,7 @@
       }
     ],
     "note": "Only successfully completed full-board scans are comprehensive for a configured feed. Workday geographic fallback scans are partial and may miss UAE jobs. Other employer portals need separate monitoring; missing deadlines remain blank.",
-    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, AllianceBernstein, GAM Investments, Bank of Singapore, Swissquote, Apollo Global Management, Bain Capital, Blue Owl Capital, General Atlantic, Oaktree Capital Management, TPG. Geographic partial: FTI Consulting. Other employers: official career portals."
+    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, AllianceBernstein, GAM Investments, Bank of Singapore, Swissquote, Apollo Global Management, Bain Capital, Blue Owl Capital, General Atlantic, Oaktree Capital Management, TPG. Geographic partial: Goldman Sachs, JPMorgan Chase, JPMorgan Chase. Other employers: official career portals."
   },
   "jobs": [
     {
@@ -1558,6 +1595,195 @@
       "deadlineChangedAt": ""
     },
     {
+      "id": "oracle-d510b8c2604d2f12ff",
+      "company": "Goldman Sachs",
+      "title": "2027 | EMEA | Dubai | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/189835",
+      "source": "oracle",
+      "sourceBoard": "Goldman Sachs",
+      "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
+      "status": "active",
+      "programme": "Off-cycle internship",
+      "eligibilityFlags": [
+        "Student or graduation rules – check eligibility"
+      ],
+      "description": " ",
+      "guidance": {
+        "showcase": [
+          "Quantified achievements and analytical projects."
+        ],
+        "workOn": [
+          "Review employer requirements and prepare relevant examples."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "firstSeen": "2026-12-08",
+      "firstSeenAt": "2026-12-08T18:00:20Z",
+      "lastSeen": "2026-12-08",
+      "lastSeenAt": "2026-12-08T18:00:20Z",
+      "detailsCheckedAt": "2026-12-08T18:00:20Z",
+      "publishedAt": "2026-11-25",
+      "deadline": "",
+      "publicationDateSource": "Employer Oracle posting date",
+      "publicationDateSourceUrl": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/189835",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": "",
+      "note": "Official Oracle Candidate Experience posting; UAE keyword scan is partial. Check full eligibility and live status."
+    },
+    {
+      "id": "oracle-db011ca44a8bb1be32",
+      "company": "Goldman Sachs",
+      "title": "2027 | EMEA | Dubai | Investment Banking, Classic | Seasonal/Off Cycle Internship",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/170837",
+      "source": "oracle",
+      "sourceBoard": "Goldman Sachs",
+      "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
+      "status": "active",
+      "programme": "Off-cycle internship",
+      "eligibilityFlags": [
+        "Student or graduation rules – check eligibility"
+      ],
+      "description": " ",
+      "guidance": {
+        "showcase": [
+          "Quantify financing transactions and credit assessment experience.",
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Review credit ratios, cash-flow analysis and financing structures.",
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "firstSeen": "2026-12-08",
+      "firstSeenAt": "2026-12-08T18:00:20Z",
+      "lastSeen": "2026-12-08",
+      "lastSeenAt": "2026-12-08T18:00:20Z",
+      "detailsCheckedAt": "2026-12-08T18:00:20Z",
+      "publishedAt": "2026-08-15",
+      "deadline": "",
+      "publicationDateSource": "Employer Oracle posting date",
+      "publicationDateSourceUrl": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/170837",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": "",
+      "note": "Official Oracle Candidate Experience posting; UAE keyword scan is partial. Check full eligibility and live status."
+    },
+    {
+      "id": "oracle-3e3ae3565adeac99a7",
+      "company": "Goldman Sachs",
+      "title": "2027 | EMEA | Dubai | Wealth Management, Private Wealth Management | Seasonal/Off-Cycle Internship",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/170881",
+      "source": "oracle",
+      "sourceBoard": "Goldman Sachs",
+      "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
+      "status": "active",
+      "programme": "Off-cycle internship",
+      "eligibilityFlags": [
+        "Student or graduation rules – check eligibility"
+      ],
+      "description": " ",
+      "guidance": {
+        "showcase": [
+          "Quantified achievements and analytical projects."
+        ],
+        "workOn": [
+          "Review employer requirements and prepare relevant examples."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "firstSeen": "2026-12-08",
+      "firstSeenAt": "2026-12-08T18:00:20Z",
+      "lastSeen": "2026-12-08",
+      "lastSeenAt": "2026-12-08T18:00:20Z",
+      "detailsCheckedAt": "2026-12-08T18:00:20Z",
+      "publishedAt": "2026-08-15",
+      "deadline": "",
+      "publicationDateSource": "Employer Oracle posting date",
+      "publicationDateSourceUrl": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/170881",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": "",
+      "note": "Official Oracle Candidate Experience posting; UAE keyword scan is partial. Check full eligibility and live status."
+    },
+    {
+      "id": "oracle-05ebc0fe471f9d7a50",
+      "company": "Goldman Sachs",
+      "title": "Private Wealth Management, PWM COO team, Analyst, Dubai",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/188643",
+      "source": "oracle",
+      "sourceBoard": "Goldman Sachs",
+      "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
+      "status": "active",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [],
+      "description": "OUR IMPACT   Private Wealth Management (PWM)&nbsp;secures, develops and manages relationships with high net worth individuals, their families, family offices and foundations. PWM assists clients with building and preserving their financial wealth by creating and implementing long-term asset allocation within the context of each client’s particular risk tolerance, and by providing access to innovative investment ideas and opportunities. PWM professionals develop customized investment strategies and offer a full array of wealth management products and services, including private banking and trust company services.&nbsp;  &nbsp;   YOUR IMPACT   Successful applicant will be a key member of the COO Team, responsible for assisting the COO in implementing regulatory change, strategic initiatives and efficiencies into the PWM business.&nbsp;  The role will include:&nbsp;   Involvement in the design, scoping and implementation of key projects and initiatives to meet regulatory obligations and make strategic enhancements to the PWM business  Collecting, analysing and presenting data to support the COO and key stakeholders in project decision-making  Working closely with and communicating effectively with key stakeholders to help develop and implement PWMs growth strategy and change within the business  Representing the PWM business in project working groups  Identifying operational risks to the business within projects  Developing the PWM platform to align with PWMs growth strategy  The employee will have a strong stakeholder relationship with PWM Business, Legal, Compliance, Operations, Engineering and other functional teams, who they work with closely with on the above processes.    &nbsp;    REQUIREMENTS    1-5 years’ relevant experience, in a comparable role preferably including regulatory change, consulting, and/or experience in a wealth management client facing role&nbsp;  English language is required.  Have a strategic mindset with strong problem-solving skills, data analysis skills, and able to provide creative &amp; innovative solutions  Proven experience in building and managing senior stakeholder relationships, and influencing them to focus on the key problems and outcomes  Drive to execute, ability to collaborate and learn from others in the team and deliver high quality deliverables  Excellent communication and interpersonal skills, written and oral; confident in interaction with senior stakeholders  Ability to manage multiple tasks and priorities effectively   &nbsp;   ABOUT GOLDMAN SACHS   At Goldman Sachs, we commit our people, capital and ideas to help our clients, shareholders and the communities we serve to grow. Founded in 1869, we are a leading global investment banking, securities and investment management firm. Headquartered in New York, we maintain offices around the world.&nbsp;  We believe who you are makes you better at what you do. We're committed to fostering and advancing diversity and inclusion in our own workplace and beyond by ensuring every individual within our firm has a number of opportunities to grow professionally and personally, from our training and development opportunities and firmwide networks to benefits, wellness and personal finance offerings and mindfulness programs. Learn more about our culture, benefits, and people at GS.com/careers.&nbsp;  We’re committed to finding reasonable accommodations for candidates with special needs or disabilities during our recruiting process. Learn more: https://www.goldmansachs.com/careers/footer/disability-statement.html  © The Goldman Sachs Group, Inc., 2026. All rights reserved.  Goldman Sachs is an equal opportunity employer and does not discriminate on the basis of race, color, religion, sex, national origin, age, veterans status, disability, or any other characteristic protected by applicable law.",
+      "guidance": {
+        "showcase": [
+          "Quantify financing transactions and credit assessment experience.",
+          "Show client-facing projects and structured commercial problem solving.",
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Review credit ratios, cash-flow analysis and financing structures.",
+          "Practice profitability, market sizing and market entry cases.",
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "firstSeen": "2026-12-08",
+      "firstSeenAt": "2026-12-08T18:00:20Z",
+      "lastSeen": "2026-12-08",
+      "lastSeenAt": "2026-12-08T18:00:20Z",
+      "detailsCheckedAt": "2026-12-08T18:00:20Z",
+      "publishedAt": "2026-11-09",
+      "deadline": "",
+      "publicationDateSource": "Employer Oracle posting date",
+      "publicationDateSourceUrl": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/188643",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": "",
+      "note": "Official Oracle Candidate Experience posting; UAE keyword scan is partial. Check full eligibility and live status."
+    },
+    {
+      "id": "oracle-659481b65eaba1f7eb",
+      "company": "JPMorgan Chase",
+      "title": "Asset Management - Sales Analyst/Associate - Dubai",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813891",
+      "source": "oracle",
+      "sourceBoard": "JPMorgan Chase",
+      "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
+      "status": "active",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [],
+      "description": "Join our dynamic team at J.P. Morgan Asset Management, covering Institutional Clients in the Middle East from our Dubai office. We're seeking a talented, collaborative, and motivated team member with an entrepreneurial and sales-oriented mindset. You'll work with a diverse team from various markets and functions, providing a unique opportunity to elevate your career. Our $4.8tn+ Asset Management business is a global leader, delivering top-tier advice, service, capabilities, and solutions to clients worldwide, helping them navigate the complex financial landscape.  \n  As an Asset Management - Sales Analyst/Associate within J.P. Morgan Asset Management, you will have an exciting opportunity to join a dynamic team covering Institutional Clients in the Middle East. This role is based in our Dubai office. We are actively seeking an exceptionally talented team member who is collaborative, confident, and motivated to provide a first-class experience to clients. An entrepreneurial and sales-oriented mindset is essential, as is the desire to constantly challenge yourself. You will be working alongside a team of talented colleagues from other markets, businesses, and functions, providing you with the opportunity to take your career to the next level.  \n   Job Responsibilities   \n \n   Partner with senior sales team to support the sales effort and business development  \n   Respond to client requests and manage client communications efforts to promote continuous sales dialogue and build client relationships  \n   Maintain regular contact with product specialists and other teams globally  \n   Understand and adhere to the regulatory and compliance framework  \n \n   Required qualifications, capabilities and skills&nbsp;   \n \n   University degree required and other professional qualification strongly recommended (e.g. CFA)  \n   Asset Management or banking &amp; finance experience&nbsp;  \n   Pro-active attitude,&nbsp;ability to follow-up on issues and ensure timely responses  \n   Strong organizational, interpersonal and time management skills  \n   Self-starter, hardworking and eager to learn  \n \n   Preferred qualifications, capabilities and skills&nbsp;   \n \n   Professional qualifications preferred (e.g. CFA)  \n   Fluent spoken and written English, with Arabic being an advantage  \n   Entrepreneurial spirit and passion for client development  \n   Good technical and analytic skills. An understanding of investment processes, risks, market and macro-economic framework is an advantage",
+      "guidance": {
+        "showcase": [
+          "Quantify financing transactions and credit assessment experience.",
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Review credit ratios, cash-flow analysis and financing structures.",
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "firstSeen": "2026-12-08",
+      "firstSeenAt": "2026-12-08T18:00:20Z",
+      "lastSeen": "2026-12-08",
+      "lastSeenAt": "2026-12-08T18:00:20Z",
+      "detailsCheckedAt": "2026-12-08T18:00:20Z",
+      "publishedAt": "2026-12-03",
+      "deadline": "",
+      "publicationDateSource": "Employer Oracle posting date",
+      "publicationDateSourceUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813891",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": "",
+      "note": "Official Oracle Candidate Experience posting; UAE keyword scan is partial. Check full eligibility and live status."
+    },
+    {
       "id": "workday-61f936e0b092c3a212",
       "company": "MUFG",
       "title": "Vice President Global Subsidiary Banking",
@@ -1623,7 +1849,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-08",
-      "lastSeenAt": "2026-12-08T17:57:13Z",
+      "lastSeenAt": "2026-12-08T18:00:20Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1659,7 +1885,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-08",
-      "lastSeenAt": "2026-12-08T17:57:13Z",
+      "lastSeenAt": "2026-12-08T18:00:20Z",
       "deadlineSource": ""
     },
     {
@@ -1691,7 +1917,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-08",
-      "lastSeenAt": "2026-12-08T17:57:13Z",
+      "lastSeenAt": "2026-12-08T18:00:20Z",
       "deadlineSource": ""
     },
     {

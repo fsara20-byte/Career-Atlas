@@ -40,7 +40,7 @@ const roleSignals=j=>{const t=(j.title||'').toLowerCase();return {
  senior:/\b(director|principal|vice president|vp|senior|lead|head of)\b/.test(t),
  mba:/\bmba\b/.test(t),
  national:/uae national|emirati|emiratization|emiratisation/.test(t),
- onlyNational:/uae nationals? only|emiratis? only|emiratization|emiratisation/.test(t),
+ onlyNational:/uae nationals? only|emiratis? only|emiratization|emiratisation|uae nationality required/i.test(t+' '+(j.eligibilityFlags||[]).join(' ')),
  priorIntake:(t.match(/\b20\d{2}\b/g)||[]).some(y=>Number(y)<new Date().getFullYear())&&!(t.match(/\b20\d{2}\b/g)||[]).some(y=>Number(y)>=new Date().getFullYear()),
  quant:/quant|systematic|algorithmic|trader/.test(t),
  commercial:/sales|business development|client service|customer success/.test(t)&&!/sales.{0,12}trading|institutional sales|investment sales|mea sales/i.test(t),
@@ -100,7 +100,7 @@ function priorityPanel(job){
 }
 
 function jobCard(job,compact=false){
- const x=entry(kjob(job)),feed=['ashby','greenhouse','workday','smartrecruiters'].includes(job.source);
+ const x=entry(kjob(job)),feed=['ashby','greenhouse','workday','smartrecruiters','oracle'].includes(job.source);
  const available=job.status==='active'&&feed&&feedFresh(job);
  const status=job.status==='not_in_latest_feed'?'Not in latest feed':available?'Recently feed-listed':feedPartial(job)?'Recently found · partial scan':feed?'Feed listing · verify':'Reference link · verify';
  const published=verifiedDeadline(job),old=isArchived(job),match=window.CareerCV&&window.CareerCV.ready()?window.CareerCV.score(job):null;
@@ -198,7 +198,7 @@ function roleTable(list,scope){
  if(!list.length)return '<div class="empty">No matching job links. Adjust your filters or check employer portals.</div>';
  const body=list.map(j=>{
   const x=entry(kjob(j)),c=companies.find(z=>z.name===j.company),fc=c?firmClass(c):['Unclassified',4],d=verifiedDeadline(j),days=daysUntil(d),old=isArchived(j),newly=addedThisWeek(j)&&!old,match=window.CareerCV&&window.CareerCV.ready()?window.CareerCV.score(j):null;
-  const status=old?'Archived':feedFresh(j)?'Feed-listed':'Verify listing',posted=publishedDate(j),external=/corroborated external/i.test(j.publicationDateSource||'');
+  const status=old?'Archived':feedFresh(j)?'Feed-listed':feedPartial(j)?'Partial feed · verify':'Verify listing',posted=publishedDate(j),external=/corroborated external/i.test(j.publicationDateSource||'');
   const place=String(j.location||'Not confirmed').replace(/Dubai International Financial Centre, Dubai/g,'Dubai, DIFC');
   const start=intake(j)[1];
   return '<tr class="roleTableRow'+(newly?' recentRow':'')+'"><td class="publishedCell" data-label="Published">'+(posted?'<time datetime="'+clean(posted)+'" title="'+clean(j.publicationDateSource||'Recorded posting date; verify on official listing')+'">'+clean(when(posted))+'</time>'+(external?'<small>Reported · verify</small>':''):'<span class="dateUnknown">Not confirmed</span>')+(newly?'<span class="newRoleLabel" title="Published within the last seven calendar days">NEW</span>':'')+'<small class="detectedNote" title="Tracker discovery date">Detected '+clean(detectedLabel(j))+'</small></td><td class="companyCell" data-label="Company"><div class="tableEmployer">'+brandLogo(j.company)+'<div><strong>'+clean(j.company)+'</strong><small>'+clean(fc[0])+'</small></div></div></td><td class="tableRole" data-label="Role"><button type="button" class="tableRoleButton" data-role-details="'+clean(j.id)+'" aria-expanded="false">'+clean(j.title)+'</button><div class="tableRoleMeta"><span class="contractTag">'+clean(contractLabel(j))+'</span><span>'+clean(divisionLabel(j))+'</span><span class="pill tier'+roleTier(j)+'">Tier '+roleTier(j)+'</span></div><div class="tableRoleMeta tableSignals"><span>'+clean(status)+'</span>'+(j.eligibilityFlags?.length?'<span class="roleCaution">Check eligibility</span>':'')+(match?.score!=null?'<span>CV '+match.score+'/100</span>':'')+'</div></td><td class="locationCell" data-label="Location / start"><strong>'+clean(place)+'</strong><small>'+clean(start)+'</small></td><td class="deadlineCell" data-label="Deadline">'+(d?'<time datetime="'+clean(d)+'" class="'+(days>=0&&days<=7?'urgentDate':'')+'">'+clean(when(d))+'</time><small>'+clean(days<0?'Passed':days===0?'Today':days+'d left')+'</small>':'<span class="dateUnknown">Not confirmed</span>')+'</td><td class="actionCell" data-label="Actions"><div class="roleActionTop"><a class="tableApply" href="'+href(j.url)+'" target="_blank" rel="noopener">Apply ↗</a><button class="roleSave '+(x.saved?'isSaved':'')+'" type="button" data-save-role="'+clean(j.id)+'" aria-label="'+(x.saved?'Unsave':'Save')+' role" aria-pressed="'+!!x.saved+'">'+(x.saved?'★':'☆')+'</button></div><label class="tableApplied"><input type="checkbox" data-key="'+clean(kjob(j))+'" data-field="applied" '+(x.applied?'checked':'')+'> Applied</label></td></tr>';
@@ -215,7 +215,7 @@ return (!q||[j.company,j.title,j.location,j.programme,j.division].join(' ').toLo
 &&(!$('careerTrack').value||careerTrackFor(j)===$('careerTrack').value)
 &&(!$('intakeFilter').value||intake(j)[0]===$('intakeFilter').value)
 &&(!t||roleType(j)===t)
-&&(!f||(f==='feed'&&['ashby','greenhouse','workday','smartrecruiters'].includes(j.source)&&j.status==='active')||(f==='manual'&&j.source==='curated')||(f==='applied'&&apply)||(f==='saved'&&entry(kjob(j)).saved)||(f==='week'&&addedThisWeek(j))||(f==='soon'&&days>=0&&days<=7)||(f==='archive'&&isArchived(j))||(f==='expired'&&days<0)||(f==='unknown'&&!deadline)||(f==='watch'&&!!j.deadlineChangedAt))
+&&(!f||(f==='feed'&&['ashby','greenhouse','workday','smartrecruiters','oracle'].includes(j.source)&&j.status==='active')||(f==='manual'&&j.source==='curated')||(f==='applied'&&apply)||(f==='saved'&&entry(kjob(j)).saved)||(f==='week'&&addedThisWeek(j))||(f==='soon'&&days>=0&&days<=7)||(f==='archive'&&isArchived(j))||(f==='expired'&&days<0)||(f==='unknown'&&!deadline)||(f==='watch'&&!!j.deadlineChangedAt))
 &&(!exp||(exp==='intern'&&r.intern)||(exp==='senior'&&r.senior)||(exp==='early'&&!r.senior&&!r.intern))
 &&(!elig||(elig==='mba'&&r.mba)||(elig==='national'&&r.national)||(elig==='quant'&&r.quant)||(elig==='nominal'&&!r.mba&&!r.national&&!r.quant))
 &&(!loc||(loc==='uae'&&r.uae)||(loc==='uncertain'&&!r.uae))

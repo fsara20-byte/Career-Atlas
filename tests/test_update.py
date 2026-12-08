@@ -217,3 +217,38 @@ class RateLimitAndScheduleTests(unittest.TestCase):
         self.assertEqual(update_jobs.exact_iso_day('2027-02-28'),'2027-02-28')
         self.assertEqual(update_jobs.exact_iso_day('2027-02-30','Posted 3 Days Ago'),'')
         self.assertEqual(update_jobs.exact_posting_date('Posted Today'),'')
+
+class OracleRecruitingTests(unittest.TestCase):
+    def test_oracle_scoped_listing_and_requisition_dedup(self):
+        source={'company':'JPMorgan Chase','host':'example.fa.oraclecloud.com','site':'CX_1001','board':'CX_1001','provider':'oracle'}
+        calls=[]
+        def fetch(url):
+            calls.append(url)
+            return {'items':[{'TotalJobsCount':1,'requisitionList':[{'Id':'210123456','Title':'Finance Analyst','PrimaryLocation':'Dubai, United Arab Emirates','PostedDate':'2026-11-01'}]}]}
+        result,warnings=update_jobs.oracle_requisitions(source,fetch)
+        self.assertEqual(len(result),1)
+        self.assertEqual(len(calls),3)
+        self.assertEqual(warnings,[])
+        self.assertIn('Dubai',update_jobs.oracle_locations(result[0]))
+
+    def test_oracle_empty_schema_is_not_success(self):
+        source={'host':'example.fa.oraclecloud.com','site':'CX_1001'}
+        with self.assertRaises(OSError):
+            update_jobs.oracle_requisitions(source,lambda _: {'items':[{'TotalJobsCount':0}]})
+
+    def test_oracle_preserves_curated_id_and_explicit_dates(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as d:
+            root=pathlib.Path(d);a=root/'j.json';b=root/'c.json'
+            src={'company':'JPMorgan Chase','host':'example.fa.oraclecloud.com','site':'CX_1001','board':'CX_1001','provider':'oracle'}
+            url='https://example.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210123456'
+            a.write_text(json.dumps({'meta':{},'jobs':[{'id':'seed-jpm','company':'JPMorgan Chase','url':url,'source':'curated','title':'Finance Analyst'}]}))
+            b.write_text(json.dumps({'feeds':[src],'location_keywords':['dubai'],'include_title_regex':'(?i)analyst'}))
+            records=[{'Id':'210123456','Title':'Finance Analyst','PrimaryLocation':'Dubai','PostedDate':'2026-11-01'}]
+            with patch.object(update_jobs,'oracle_requisitions',return_value=(records,[])),patch.object(update_jobs,'oracle_details',return_value={'ExternalDescriptionStr':'Finance role. UAE nationals only.','ExternalPostedEndDate':'2027-02-28'}):
+                result=update_jobs.update(a,b)
+            self.assertEqual(len(result['jobs']),1)
+            self.assertEqual(result['jobs'][0]['id'],'seed-jpm')
+            self.assertEqual(result['jobs'][0]['deadline'],'2027-02-28')
+            self.assertIn('UAE nationality required – ineligible without UAE citizenship',result['jobs'][0]['eligibilityFlags'])
+            self.assertEqual(result['meta']['sources'][0]['status'],'partial')

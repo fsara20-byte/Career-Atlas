@@ -1,6 +1,30 @@
 {
   "feeds": [
     {
+      "company": "Goldman Sachs",
+      "host": "hdpc.fa.us2.oraclecloud.com",
+      "site": "CampusHiring",
+      "board": "CampusHiring",
+      "provider": "oracle",
+      "priority": "high"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "host": "jpmc.fa.oraclecloud.com",
+      "site": "CX_1002",
+      "board": "CX_1002",
+      "provider": "oracle",
+      "priority": "high"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "host": "jpmc.fa.oraclecloud.com",
+      "site": "CX_1001",
+      "board": "CX_1001",
+      "provider": "oracle",
+      "priority": "high"
+    },
+    {
       "company": "FTI Consulting",
       "provider": "workday",
       "board": "FTIConsultingCareers",

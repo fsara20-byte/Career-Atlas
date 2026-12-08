@@ -16,7 +16,7 @@ from urllib.error import HTTPError
 from urllib.parse import unquote
 from datetime import datetime, timezone, date
 from email.utils import parsedate_to_datetime
-from urllib.parse import quote, urlparse
+from urllib.parse import quote, urlparse, urlencode
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -141,7 +141,15 @@ def flags_from_title(title, location='', description=''):
     if re.search(r'\b(quant|quantitative|trader|systematic)\b', t):flags.append('Quantitative skills may be required')
     if re.search(r'uae nationals? only|emiratis? only|emiratization|emiratisation', t):flags.append('UAE nationality required – ineligible without UAE citizenship')
     elif re.search(r'uae nationals? preferred|emiratis? preferred',t):flags.append('UAE nationals preferred – check whether other applicants are accepted')
-    return flags
+    if description:
+        body=re.sub(r'<[^>]*>',' ',description).lower()
+        if re.search(r'\b(?:uae|emirati) nationals?\s+only\b|\bonly\s+(?:for\s+)?(?:uae|emirati) nationals?\b',body):
+            flags.append('UAE nationality required – ineligible without UAE citizenship')
+        if re.search(r'\bpenultimate[ -]year\b',body):
+            flags.append('Penultimate-year student requirement – verify degree eligibility')
+        if re.search(r'\bfinal[ -]year\b',body):
+            flags.append('Final-year requirement – verify graduation date')
+    return list(dict.fromkeys(flags))
 
 def programme_from_title(title, label=''):
     t=(title+' '+label).lower()
@@ -315,6 +323,57 @@ def smartrecruiters_details(board,ident):
                 'url':doc.get('postingUrl') or doc.get('applyUrl') or ''}
     except Exception:return {}
 
+def oracle_requisitions(source, fetcher=fetch_json):
+    """Public Oracle Candidate Experience UAE keyword searches; partial coverage only."""
+    base='https://'+source['host']+'/hcmRestApi/resources/latest/recruitingCEJobRequisitions'
+    found={};successful=0;errors=[]
+    for term in ('Dubai','Abu Dhabi','United Arab Emirates'):
+        try:
+            offset=0
+            while True:
+                finder='findReqs;siteNumber='+source['site']+',keyword="'+term+'",limit=50,offset='+str(offset)+',sortBy=POSTING_DATES_DESC'
+                params=urlencode({'onlyData':'true','expand':'requisitionList.secondaryLocations','finder':finder})
+                doc=fetcher(base+'?'+params)
+                blocks=doc.get('items')
+                if not isinstance(blocks,list) or not blocks or not isinstance(blocks[0].get('requisitionList'),list):
+                    raise ValueError('Oracle response lacks requisitionList')
+                block=blocks[0];batch=block['requisitionList']
+                total=int(block['TotalJobsCount'])
+                if total>500:raise ValueError('Oracle keyword result exceeds 500-posting budget')
+                for raw in batch:
+                    if raw.get('Id') is not None:found[str(raw['Id'])]=raw
+                if not batch and offset<total:raise ValueError('Incomplete Oracle pagination')
+                offset+=len(batch)
+                if offset>=total or not batch:break
+            successful+=1
+        except (OSError,ValueError,KeyError,TypeError) as exc:
+            errors.append(str(exc)[:120])
+            if isinstance(exc,DeferredFeed) or isinstance(exc,HTTPError) and exc.code==429:break
+    if not successful:raise OSError('Oracle UAE search unavailable: '+'; '.join(errors))
+    return list(found.values()),errors
+
+def oracle_locations(raw):
+    locations=[str(raw.get('PrimaryLocation') or '')]
+    secondary=raw.get('secondaryLocations') or []
+    if isinstance(secondary,dict):secondary=secondary.get('items',[])
+    for r in secondary:
+        if isinstance(r,dict):
+            locations.append(str(r.get('LocationName') or r.get('Location') or r.get('Name') or ''))
+    return ', '.join(dict.fromkeys(x for x in locations if x))
+
+def oracle_details(source, ident):
+    base='https://'+source['host']+'/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails'
+    params=urlencode({'onlyData':'true','expand':'all','finder':'ById;Id="'+ident+'",siteNumber='+source['site']})
+    try:
+        data=fetch_json(base+'?'+params).get('items') or []
+        return data[0] if data else {}
+    except (OSError,ValueError,TypeError,KeyError):return {}
+
+def oracle_id_from_url(url):
+    parsed=urlparse(str(url))
+    m=re.search(r'/job/(\d+)(?:/|$)',parsed.path)
+    return (parsed.hostname,m.group(1)) if m else None
+
 def exact_iso_day(*values):
     for value in values:
         raw=str(value or '')
@@ -374,6 +433,49 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
         if host and active_cooldown(host)>time.time():
             old_health=previous_health.get(key_for_board,{})
             outcomes.append({**old_health,'company':company,'board':board,'sourceKey':key_for_board,'provider':provider,'status':'deferred','count':None,'lastAttemptAt':NOW,'error':'Rate-limit cooldown active; no new request sent','nextEligibleAt':datetime.fromtimestamp(active_cooldown(host),timezone.utc).isoformat()})
+            continue
+        if provider=='oracle':
+            try:
+                records,warnings=oracle_requisitions(source,fetcher)
+                count=0
+                for raw in records:
+                    title=str(raw.get('Title') or '').strip()
+                    loc=oracle_locations(raw)
+                    ident=str(raw.get('Id') or '')
+                    if not ident.isdigit() or not title or not relevant({'title':title,'location':loc},cfg):continue
+                    count+=1
+                    url='https://'+host+'/hcmUI/CandidateExperience/en/sites/'+source['site']+'/job/'+ident
+                    canonical=(host,ident)
+                    seed=next((j for j in existing.values() if j.get('company')==company and oracle_id_from_url(j.get('url',''))==canonical),None)
+                    ident_key=seed['id'] if seed else 'oracle-'+hashlib.sha256((company+'|'+host+'|'+ident).encode()).hexdigest()[:18]
+                    old=existing.get(ident_key,{})
+                    detail=oracle_details(source,ident) if should_fetch_details(old) else {}
+                    description=' '.join(str(detail.get(k) or '') for k in ('ExternalDescriptionStr','ExternalQualificationsStr','ExternalResponsibilitiesStr'))
+                    description=re.sub(r'<[^>]*>',' ',description).strip()[:12000] or old.get('description','') or re.sub(r'<[^>]*>',' ',str(raw.get('ShortDescriptionStr') or ''))[:12000]
+                    published=exact_posting_date(detail.get('ExternalPostedStartDate'),raw.get('PostedDate'))
+                    deadline=exact_iso_day(detail.get('ApplicationDeadline'),detail.get('ExternalPostedEndDate'),raw.get('ApplicationDeadline'))
+                    flags=list(dict.fromkeys(flags_from_title(title,loc,description)+old.get('eligibilityFlags',[])))
+                    item={**old,'id':ident_key,'company':company,'title':title,'location':loc,'url':url,
+                          'source':'oracle','sourceBoard':company,'sourceKey':key_for_board,'status':'active',
+                          'programme':programme_from_title(title),'eligibilityFlags':flags,
+                          'description':description,'guidance':cv_guidance(title,description),
+                          'firstSeen':old.get('firstSeen',TODAY),'firstSeenAt':old.get('firstSeenAt') or old.get('firstSeen',NOW),
+                          'lastSeen':TODAY,'lastSeenAt':NOW,'detailsCheckedAt':NOW if detail else old.get('detailsCheckedAt',''),
+                          'publishedAt':published or old.get('publishedAt',''),'deadline':deadline or old.get('deadline',''),
+                          'publicationDateSource':'Employer Oracle posting date' if published else old.get('publicationDateSource',''),
+                          'publicationDateSourceUrl':url if published else old.get('publicationDateSourceUrl',''),
+                          'deadlineSource':'Employer Oracle structured deadline' if deadline else old.get('deadlineSource',''),
+                          'deadlineVerifiedAt':TODAY if deadline else old.get('deadlineVerifiedAt',''),
+                          'note':'Official Oracle Candidate Experience posting; UAE keyword scan is partial. Check full eligibility and live status.'}
+                    if old and deadline and deadline!=old.get('deadline',''):
+                        item['previousDeadline']=old.get('deadline','');item['deadlineChangedAt']=NOW
+                        num_changed+=1;changed_ids.append(ident_key)
+                    if not old:num_added+=1
+                    existing[ident_key]=item
+                # A scoped search cannot prove a missing job closed.
+                outcomes.append({'company':company,'board':board,'sourceKey':key_for_board,'status':'partial','count':count,'checkedAt':NOW,'provider':provider,'warning':'UAE keyword scan; no closure inferred. '+('; '.join(warnings) if warnings else '')})
+            except Exception as exc:
+                outcomes.append({'company':company,'board':board,'sourceKey':key_for_board,'status':'failed','count':None,'checkedAt':NOW,'provider':provider,'error':str(exc)[:160]})
             continue
         if provider=='smartrecruiters':
             try:
@@ -457,7 +559,8 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
                     if old.get('startDate'):item['startDate']=old['startDate']
                     item['description']=re.sub(r'<[^>]*>',' ',str(detail.get('jobDescription') or ''))[:12000] or old.get('description','')
                     item['guidance']=cv_guidance(item['title'],item['description'])
-                    deadline=exact_iso_day(detail.get('applicationDeadline'),detail.get('validThrough'),detail.get('endDate'),raw.get('applicationDeadline'),raw.get('validThrough'))
+                    item['eligibilityFlags']=list(dict.fromkeys(item.get('eligibilityFlags',[])+flags_from_title(item['title'],item['location'],item['description'])))
+                    deadline=exact_iso_day(detail.get('applicationDeadline'),detail.get('validThrough'),raw.get('applicationDeadline'),raw.get('validThrough'))
                     item['deadline']=deadline or old.get('deadline','')
                     item['deadlineSource']='Employer Workday structured deadline' if deadline else old.get('deadlineSource','')
                     item['deadlineVerifiedAt']=TODAY if deadline else old.get('deadlineVerifiedAt','')

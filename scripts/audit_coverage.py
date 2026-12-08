@@ -29,7 +29,7 @@ for company in companies:
     status=('not_configured' if not boards else
             'verified_feed' if all(x=='ok' for x in statuses) else
             'partial_feed' if any(x in ('ok','partial') for x in statuses) else
-            'failed' if 'failed' in statuses else 'awaiting_first_scan')
+            'failed' if any(x in ('failed','deferred','stale') for x in statuses) else 'awaiting_first_scan')
     if status=='verified_feed' and secondary.get(name):status='partial_feed'
     counts=[s['count'] for s in scans if s['count'] is not None]
     rows.append({'company':name,'careersUrl':company.get('url',''),

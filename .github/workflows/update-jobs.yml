@@ -7,9 +7,15 @@ on:
       - 'scripts/update_jobs.py'
       - 'tests/test_update.py'
       - 'data/jobs.json'
+      - 'scripts/discover_all_employers.py'
+      - 'scripts/audit_coverage.py'
+      - '.github/workflows/update-jobs.yml'
   schedule:
-    # Daily at 08:17 Dubai time (UTC+4); GitHub may delay scheduled runs.
-    - cron: '17 4 * * *'
+    # Priority boards every six hours; rotate the rest across four daily slots.
+    - cron: '17 0 * * *'
+    - cron: '17 6 * * *'
+    - cron: '17 12 * * *'
+    - cron: '17 18 * * *'
   workflow_dispatch:
 
 permissions:
@@ -41,9 +47,22 @@ jobs:
           python -m unittest discover -s tests -v
           node --check scripts/app.js
           node --check scripts/cv_match.js
+      - name: Select scan group
+        shell: bash
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          case "$SCHEDULE" in
+            '17 0 * * *') echo 'ATLAS_SCAN_MODE=slot0' >> "$GITHUB_ENV" ;;
+            '17 6 * * *') echo 'ATLAS_SCAN_MODE=slot1' >> "$GITHUB_ENV" ;;
+            '17 12 * * *') echo 'ATLAS_SCAN_MODE=slot2' >> "$GITHUB_ENV" ;;
+            '17 18 * * *') echo 'ATLAS_SCAN_MODE=slot3' >> "$GITHUB_ENV" ;;
+            *) if [ "$EVENT" = 'workflow_dispatch' ]; then echo 'ATLAS_SCAN_MODE=all' >> "$GITHUB_ENV"; else echo 'ATLAS_SCAN_MODE=slot0' >> "$GITHUB_ENV"; fi ;;
+          esac
       - name: Pull official job postings
         run: python scripts/update_jobs.py
-      - name: Discover official careers pages across all 177 employers
+      - name: Discover supplementary official career pages
         run: python scripts/discover_all_employers.py
       - name: Audit all employer feed coverage
         run: python scripts/audit_coverage.py

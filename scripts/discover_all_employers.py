@@ -3,7 +3,7 @@
 This is NOT equivalent to a verified ATS feed: inaccessible and JS-only sites are
 reported as unverified, never as having zero vacancies.
 """
-import concurrent.futures, html, json, re, hashlib, ssl
+import concurrent.futures, html, json, re, hashlib, ssl, os
 from datetime import datetime,timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -11,7 +11,9 @@ from urllib.parse import urljoin,urlparse
 from urllib.request import Request,urlopen
 ROOT=Path(__file__).resolve().parents[1]
 COMPANIES=json.loads((ROOT/'data/companies.json').read_text())
-FEEDS=json.loads((ROOT/'config/sources.json').read_text())['feeds']
+CONFIG=json.loads((ROOT/'config/sources.json').read_text())
+FEEDS=CONFIG['feeds']
+EXTRA=CONFIG.get('official_discovery_pages',{})
 FEED_NAMES={x['company'] for x in FEEDS}
 OUT=ROOT/'data/discovery.json'
 NOW=datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace('+00:00','Z')
@@ -44,7 +46,7 @@ def extract_jobs(doc):
 def check(c):
     name=c['name'];url=c.get('url','')
     result={'company':name,'careersUrl':url,'checkedAt':NOW,'status':'unverified','jobs':[],'detectedPlatforms':[]}
-    if name in FEED_NAMES:
+    if name in FEED_NAMES and not c.get('supplementary'):
         result['status']='handled_by_configured_feed';return result
     try:
         page,final=fetch(url)
@@ -76,7 +78,7 @@ def check(c):
                     if not re.search(r'analyst|intern|consult|strateg|finance|bank|investment|risk|credit|valuation|treasury|research|transaction|advisory|graduate',title,re.I):continue
                     if link in seen:continue
                     seen.add(link)
-                    result['jobs'].append({'id':'discovery-'+hashlib.sha256((name+link).encode()).hexdigest()[:18],'company':name,'title':title,'url':link,'location':location,'description':re.sub('<[^>]+>',' ',html.unescape(str(job.get('description') or '')))[:12000],'deadline':str(job.get('validThrough') or '')[:10],'status':'needs_verification','source':'jsonld_discovery','discoveredAt':NOW})
+                    result['jobs'].append({'id':'discovery-'+hashlib.sha256((name+link).encode()).hexdigest()[:18],'company':name,'title':title,'url':link,'location':location,'description':re.sub('<[^>]+>',' ',html.unescape(str(job.get('description') or '')))[:12000],'deadline':str(job.get('validThrough') or '')[:10],'publishedAt':str(job.get('datePosted') or '')[:10],'status':'needs_verification','source':'jsonld_discovery','discoveredAt':NOW})
             except (ValueError,TypeError):continue
         result['status']='structured_jobs_found' if result['jobs'] else 'page_reachable_no_verified_feed'
         result['finalUrl']=final
@@ -84,8 +86,17 @@ def check(c):
         result['status']='fetch_failed';result['error']=str(exc)[:160]
     return result
 def main():
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        results=list(pool.map(check,COMPANIES))
+    mode=os.environ.get('ATLAS_SCAN_MODE','all')
+    supplementary=[{'name':name,'url':url,'supplementary':True} for name,urls in EXTRA.items() for url in urls]
+    # Keep broad directory discovery daily, not on every priority run.
+    full=mode in ('all','slot0')
+    targets=(COMPANIES if full else [])+supplementary
+    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+        results=list(pool.map(check,targets))
+    if not full and OUT.exists():
+        previous=json.loads(OUT.read_text()).get('results',[])
+        refreshed={(r['company'],r['careersUrl']):r for r in results}
+        results=list({**{(r['company'],r['careersUrl']):r for r in previous},**refreshed}.values())
     report={'generatedAt':NOW,'employers':len(results),'results':results,
             'note':'Discovery is not complete ATS monitoring. No results means unknown, not no vacancies. JSON-LD jobs require verification.'}
     OUT.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')

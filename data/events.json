@@ -1225,14 +1225,14 @@
       "location": "Ami Woodear, Shop 302, 18 Chater Road, Central, Hong Kong",
       "eventDate": "2026-12-16",
       "deadline": null,
-      "status": "check",
+      "status": "open",
       "priority": "P3",
       "fit": "Moderate",
       "eligibility": "100WF members may RSVP; one-time nonmember guest registration explicitly offered subject to space. No Hong Kong university enrollment requirement stated.",
       "restriction": "travel",
-      "notes": "6:00 PM HKT registration, 6:30 PM start. Self-sponsored food and drinks. Networking rather than an employer recruitment programme. Travel support not advertised; worthwhile only if already in Hong Kong. Exact live registration page checked on 2026-11-23 and displays member login and guest registration. Live RSVP inaccessible on 2026-11-27; current status unverified.",
+      "notes": "6 PM HKT registration, 6:30 PM start. Self-sponsored food and drinks. Exact RSVP page confirms open to paid-access members and one-time guests subject to capacity. No travel support advertised.",
       "url": "https://app.100women.org/pages/event_registration.php?e=4581",
-      "lastReviewedAt": "2026-11-27"
+      "lastReviewedAt": "2026-12-10"
     },
     {
       "id": "100wf-abu-dhabi-leaders-lounge-dec2026",
@@ -1246,14 +1246,59 @@
       "location": "Eclipse Lounge, Four Seasons Hotel, Abu Dhabi, UAE",
       "eventDate": "2026-12-09",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P1",
       "fit": "Good",
       "eligibility": "Paid-access 100WF members and one-time guests subject to capacity; no nationality or student enrollment restriction stated.",
       "restriction": "In-person; limited capacity; no travel support advertised",
       "notes": "6–8 PM GST during Abu Dhabi Finance Week. Hosted by Maysaffron, Morgan Lewis and Standard Chartered. Exact live RSVP page confirms member and guest registration; no published deadline.",
       "url": "https://app.100women.org/pages/event_registration.php?e=4591",
-      "lastReviewedAt": "2026-11-27"
+      "lastReviewedAt": "2026-12-10",
+      "closedReason": "Event date passed"
+    },
+    {
+      "id": "100wf-4575",
+      "firm": "100 Women in Finance",
+      "name": "GFWW Virtual Session - The Multiplier Effect Report: Women in Investing",
+      "type": "Webinar",
+      "theme": "Women in Finance",
+      "regions": [
+        "Global",
+        "UAE"
+      ],
+      "location": "Virtual",
+      "eventDate": "2026-12-11",
+      "deadline": null,
+      "status": "open",
+      "priority": "P1",
+      "fit": "Strong",
+      "eligibility": "Paid-access members; guest policy subject to capacity, but webinar registration page directs new users to membership.",
+      "restriction": "Membership/access fee may apply",
+      "notes": "6 PM GST. Exact RSVP page confirms open; limited spaces, register promptly. No fixed deadline published.",
+      "url": "https://app.100women.org/pages/event_registration.php?e=4575",
+      "lastReviewedAt": "2026-12-10"
+    },
+    {
+      "id": "100wf-4589",
+      "firm": "100 Women in Finance",
+      "name": "GFWW Virtual Session - The Power of LP-GP Partnerships When Building GPs",
+      "type": "Webinar",
+      "theme": "Women in Finance",
+      "regions": [
+        "Global",
+        "UAE"
+      ],
+      "location": "Virtual",
+      "eventDate": "2026-12-11",
+      "deadline": null,
+      "status": "open",
+      "priority": "P1",
+      "fit": "Strong",
+      "eligibility": "Paid-access members; guest policy subject to capacity, but webinar registration page directs new users to membership.",
+      "restriction": "Membership/access fee may apply",
+      "notes": "8 PM GST. Exact RSVP page confirms open; limited spaces, register promptly. No fixed deadline published.",
+      "url": "https://app.100women.org/pages/event_registration.php?e=4589",
+      "lastReviewedAt": "2026-12-10"
     }
   ]
 }

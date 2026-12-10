@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T21:16:50.634423+00:00",
+  "generatedAt": "2026-12-10T03:04:26.591367+00:00",
   "employers": 179,
-  "verifiedFeeds": 11,
+  "verifiedFeeds": 10,
   "notConfigured": 131,
   "rows": [
     {
@@ -120,16 +120,16 @@
       "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-08T15:31:18Z",
       "matchingJobs": null,
-      "error": "capitalgroupcareers: HTTP Error 429: Too Many Requests",
+      "error": "capitalgroupcareers: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "capitalgroupcareers",
           "sourceKey": "Capital Group|workday|capgroup.wd1.myworkdayjobs.com|capitalgroupcareers",
           "provider": "workday",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-08T15:31:18Z",
           "count": null,
-          "error": "HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -174,16 +174,16 @@
       "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-09T21:16:29Z",
       "matchingJobs": null,
-      "error": "001: UAE search unavailable: HTTP Error 429: Too Many Requests",
+      "error": "001: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "001",
           "sourceKey": "Fidelity International|workday|fil.wd3.myworkdayjobs.com|001",
           "provider": "workday",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-09T21:16:29Z",
           "count": null,
-          "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": [
@@ -340,16 +340,16 @@
       "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-08T15:31:18Z",
       "matchingJobs": null,
-      "error": "Search: HTTP Error 429: Too Many Requests",
+      "error": "Search: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "Search",
           "sourceKey": "Nuveen|workday|tiaa.wd1.myworkdayjobs.com|Search",
           "provider": "workday",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-08T15:31:18Z",
           "count": null,
-          "error": "HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -468,16 +468,16 @@
       "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-09T21:16:29Z",
       "matchingJobs": null,
-      "error": "External: UAE search unavailable: HTTP Error 429: Too Many Requests",
+      "error": "External: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "External",
           "sourceKey": "Wellington Management|workday|wellington.wd5.myworkdayjobs.com|External",
           "provider": "workday",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-09T21:16:29Z",
           "count": null,
-          "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -489,16 +489,16 @@
       "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-08T15:31:18Z",
       "matchingJobs": null,
-      "error": "AccentureCareers: HTTP Error 429: Too Many Requests",
+      "error": "AccentureCareers: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "AccentureCareers",
           "sourceKey": "Accenture Strategy|workday|accenture.wd103.myworkdayjobs.com|AccentureCareers",
           "provider": "workday",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-08T15:31:18Z",
           "count": null,
-          "error": "HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -638,19 +638,19 @@
       "company": "FTI Consulting",
       "careersUrl": "https://www.fticonsulting.com/careers",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
+      "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-09T21:16:29Z",
-      "matchingJobs": 1,
-      "error": "FTIConsultingCareers: Geography keyword search may miss UAE jobs; do not infer absence.",
+      "matchingJobs": null,
+      "error": "FTIConsultingCareers: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "FTIConsultingCareers",
           "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
           "provider": "workday",
-          "status": "partial",
+          "status": "deferred",
           "checkedAt": "2026-12-09T21:16:29Z",
-          "count": 1,
-          "error": "Geography keyword search may miss UAE jobs; do not infer absence."
+          "count": null,
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -813,7 +813,7 @@
       "careersUrl": "https://www.rolandberger.com/en/Locations/Middle-East/Career/",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-09T21:16:29Z",
+      "lastCheckedAt": "2026-12-10T03:04:11Z",
       "matchingJobs": 2,
       "error": "",
       "boards": [
@@ -822,7 +822,7 @@
           "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
           "provider": "smartrecruiters",
           "status": "ok",
-          "checkedAt": "2026-12-09T21:16:29Z",
+          "checkedAt": "2026-12-10T03:04:11Z",
           "count": 2,
           "error": ""
         }
@@ -856,7 +856,7 @@
       "careersUrl": "https://www.teneo.com/careers/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-08T15:31:18Z",
+      "lastCheckedAt": "2026-12-10T03:04:11Z",
       "matchingJobs": 3,
       "error": "",
       "boards": [
@@ -865,7 +865,7 @@
           "sourceKey": "Teneo|greenhouse||teneolinkedin",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-08T15:31:18Z",
+          "checkedAt": "2026-12-10T03:04:11Z",
           "count": 3,
           "error": ""
         }
@@ -1065,16 +1065,16 @@
       "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-09T21:16:29Z",
       "matchingJobs": null,
-      "error": "MUFG-Careers: UAE search unavailable: HTTP Error 429: Too Many Requests; MUFG-EarlyCareers: Rate-limit cooldown active; no new request sent",
+      "error": "MUFG-Careers: Rate-limit cooldown active; no new request sent; MUFG-EarlyCareers: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "MUFG-Careers",
           "sourceKey": "MUFG|workday|mufgub.wd3.myworkdayjobs.com|MUFG-Careers",
           "provider": "workday",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-09T21:16:29Z",
           "count": null,
-          "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         },
         {
           "board": "MUFG-EarlyCareers",
@@ -1117,16 +1117,16 @@
       "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-08T15:31:18Z",
       "matchingJobs": null,
-      "error": "northerntrust: HTTP Error 429: Too Many Requests",
+      "error": "northerntrust: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "northerntrust",
           "sourceKey": "Northern Trust|workday|ntrs.wd1.myworkdayjobs.com|northerntrust",
           "provider": "workday",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-08T15:31:18Z",
           "count": null,
-          "error": "HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -1367,7 +1367,7 @@
       "careersUrl": "https://careers.point72.com/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-09T21:16:29Z",
+      "lastCheckedAt": "2026-12-10T03:04:11Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -1376,7 +1376,7 @@
           "sourceKey": "Point72|greenhouse||point72",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-09T21:16:29Z",
+          "checkedAt": "2026-12-10T03:04:11Z",
           "count": 1,
           "error": ""
         }
@@ -1570,7 +1570,7 @@
       "careersUrl": "https://www.goldmansachs.com/careers/",
       "provider": "oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-09T21:16:29Z",
+      "lastCheckedAt": "2026-12-10T03:04:11Z",
       "matchingJobs": 4,
       "error": "CampusHiring: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -1579,7 +1579,7 @@
           "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
           "provider": "oracle",
           "status": "partial",
-          "checkedAt": "2026-12-09T21:16:29Z",
+          "checkedAt": "2026-12-10T03:04:11Z",
           "count": 4,
           "error": "UAE keyword scan; no closure inferred. "
         }
@@ -1623,7 +1623,7 @@
       "careersUrl": "https://careers.jpmorgan.com/",
       "provider": "oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-09T21:16:29Z",
+      "lastCheckedAt": "2026-12-10T03:04:11Z",
       "matchingJobs": 2,
       "error": "CX_1002: UAE keyword scan; no closure inferred. ; CX_1001: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -1632,7 +1632,7 @@
           "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
           "provider": "oracle",
           "status": "partial",
-          "checkedAt": "2026-12-09T21:16:29Z",
+          "checkedAt": "2026-12-10T03:04:11Z",
           "count": 1,
           "error": "UAE keyword scan; no closure inferred. "
         },
@@ -1641,7 +1641,7 @@
           "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
           "provider": "oracle",
           "status": "partial",
-          "checkedAt": "2026-12-09T21:16:29Z",
+          "checkedAt": "2026-12-10T03:04:11Z",
           "count": 1,
           "error": "UAE keyword scan; no closure inferred. "
         }
@@ -1965,19 +1965,19 @@
       "company": "Bain Capital",
       "careersUrl": "https://www.baincapital.com/careers",
       "provider": "workday",
-      "monitoringStatus": "verified_feed",
+      "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-08T15:31:18Z",
-      "matchingJobs": 0,
-      "error": "",
+      "matchingJobs": null,
+      "error": "External_Public: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "External_Public",
           "sourceKey": "Bain Capital|workday|baincapital.wd1.myworkdayjobs.com|External_Public",
           "provider": "workday",
-          "status": "ok",
+          "status": "deferred",
           "checkedAt": "2026-12-08T15:31:18Z",
-          "count": 0,
-          "error": ""
+          "count": null,
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -2129,16 +2129,16 @@
       "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-08T15:31:18Z",
       "matchingJobs": null,
-      "error": "external_careers: HTTP Error 429: Too Many Requests",
+      "error": "external_careers: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "external_careers",
           "sourceKey": "ICG|workday|icg.wd3.myworkdayjobs.com|external_careers",
           "provider": "workday",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-08T15:31:18Z",
           "count": null,
-          "error": "HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -2355,16 +2355,16 @@
       "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-08T15:31:18Z",
       "matchingJobs": null,
-      "error": "Careers: HTTP Error 429: Too Many Requests",
+      "error": "Careers: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "Careers",
           "sourceKey": "LSEG|workday|lseg.wd3.myworkdayjobs.com|Careers",
           "provider": "workday",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-08T15:31:18Z",
           "count": null,
-          "error": "HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []

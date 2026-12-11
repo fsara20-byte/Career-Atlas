@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T22:59:20Z",
-    "lastAttemptAt": "2026-12-10T22:59:20Z",
-    "lastSuccessfulAt": "2026-12-10T22:59:20Z",
-    "scanMode": "slot1",
+    "generatedAt": "2026-12-11T05:54:24Z",
+    "lastAttemptAt": "2026-12-11T05:54:24Z",
+    "lastSuccessfulAt": "2026-12-11T05:54:24Z",
+    "scanMode": "slot2",
     "feedsAttemptedLastRun": 26,
     "configuredFeeds": 50,
     "hostCooldowns": {
-      "fil.wd3.myworkdayjobs.com": 1796965176.8293488,
-      "wellington.wd5.myworkdayjobs.com": 1796965176.901583,
-      "mufgub.wd3.myworkdayjobs.com": 1796965181.6011903
+      "fil.wd3.myworkdayjobs.com": 1796990075.4767704,
+      "wellington.wd5.myworkdayjobs.com": 1796990075.5354447,
+      "mufgub.wd3.myworkdayjobs.com": 1796990078.3623705
     },
-    "workdayCooldownUntil": 1796965181.6011903,
+    "workdayCooldownUntil": 1796990078.3623705,
     "newRolesLastRun": 0,
     "deadlineChangesLastRun": 0,
     "deadlineChangedIds": [],
@@ -22,7 +22,7 @@
         "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
         "status": "partial",
         "count": 4,
-        "checkedAt": "2026-12-10T22:59:20Z",
+        "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. "
       },
@@ -32,7 +32,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-10T22:59:20Z",
+        "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. "
       },
@@ -42,7 +42,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-10T22:59:20Z",
+        "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. "
       },
@@ -52,7 +52,7 @@
         "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-10T22:59:20Z",
+        "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 4,
         "scanMode": "partial",
@@ -64,7 +64,7 @@
         "sourceKey": "Fidelity International|workday|fil.wd3.myworkdayjobs.com|001",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-10T22:59:20Z",
+        "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "workday",
         "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
       },
@@ -74,7 +74,7 @@
         "sourceKey": "Wellington Management|workday|wellington.wd5.myworkdayjobs.com|External",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-10T22:59:20Z",
+        "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "workday",
         "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
       },
@@ -84,7 +84,7 @@
         "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-10T22:59:20Z",
+        "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 214
       },
@@ -94,7 +94,7 @@
         "sourceKey": "MUFG|workday|mufgub.wd3.myworkdayjobs.com|MUFG-Careers",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-10T22:59:20Z",
+        "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "workday",
         "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
       },
@@ -107,8 +107,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T22:59:20Z",
-        "nextEligibleAt": "2026-12-11T04:59:41.601190+00:00"
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Point72",
@@ -116,7 +116,7 @@
         "sourceKey": "Point72|greenhouse||point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-10T22:59:20Z",
+        "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "greenhouse"
       },
       {
@@ -130,9 +130,9 @@
         "totalBoardPostingsScanned": 0,
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
-        "lastAttemptAt": "2026-12-10T22:59:20Z",
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-11T04:59:41.601190+00:00"
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Barclays",
@@ -143,8 +143,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T22:59:20Z",
-        "nextEligibleAt": "2026-12-11T04:59:41.601190+00:00"
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Citi",
@@ -155,8 +155,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T22:59:20Z",
-        "nextEligibleAt": "2026-12-11T04:59:41.601190+00:00"
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Julius Baer",
@@ -167,8 +167,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T22:59:20Z",
-        "nextEligibleAt": "2026-12-11T04:59:41.601190+00:00"
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Houlihan Lokey",
@@ -181,9 +181,9 @@
         "totalBoardPostingsScanned": 46,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-10T22:59:20Z",
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-11T04:59:41.601190+00:00"
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Moelis & Company",
@@ -196,9 +196,9 @@
         "totalBoardPostingsScanned": 23,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-10T22:59:20Z",
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-11T04:59:41.601190+00:00"
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "PJT Partners",
@@ -209,8 +209,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T22:59:20Z",
-        "nextEligibleAt": "2026-12-11T04:59:41.601190+00:00"
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Deutsche Bank",
@@ -219,9 +219,9 @@
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-10T22:59:20Z",
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-11T04:59:41.601190+00:00"
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Schonfeld Strategic Advisors",
@@ -247,7 +247,7 @@
         "sourceKey": "Teneo|greenhouse||teneolinkedin",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-10T03:04:11Z",
+        "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "greenhouse"
       },
       {
@@ -292,8 +292,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T03:04:11Z",
-        "nextEligibleAt": "2026-12-10T03:16:43.214793+00:00"
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "GAM Investments",
@@ -343,8 +343,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T03:04:11Z",
-        "nextEligibleAt": "2026-12-10T03:16:43.214793+00:00"
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "State Street",
@@ -391,8 +391,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T03:04:11Z",
-        "nextEligibleAt": "2026-12-10T03:16:43.214793+00:00"
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Booz Allen Hamilton",
@@ -439,8 +439,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T03:04:11Z",
-        "nextEligibleAt": "2026-12-10T03:16:43.214793+00:00"
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Bank of Singapore",
@@ -493,9 +493,9 @@
         "totalBoardPostingsScanned": 32,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-10T03:04:11Z",
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-10T03:16:43.214793+00:00"
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Blue Owl Capital",
@@ -545,8 +545,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T03:04:11Z",
-        "nextEligibleAt": "2026-12-10T03:16:43.214793+00:00"
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Oaktree Capital Management",
@@ -593,8 +593,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T03:04:11Z",
-        "nextEligibleAt": "2026-12-10T03:16:43.214793+00:00"
+        "lastAttemptAt": "2026-12-11T05:54:24Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "S&P Global Ratings",
@@ -1660,8 +1660,8 @@
       },
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
-      "lastSeen": "2026-12-10",
-      "lastSeenAt": "2026-12-10T22:59:20Z",
+      "lastSeen": "2026-12-11",
+      "lastSeenAt": "2026-12-11T05:54:24Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-11-25",
       "deadline": "",
@@ -1699,8 +1699,8 @@
       },
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
-      "lastSeen": "2026-12-10",
-      "lastSeenAt": "2026-12-10T22:59:20Z",
+      "lastSeen": "2026-12-11",
+      "lastSeenAt": "2026-12-11T05:54:24Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -1736,8 +1736,8 @@
       },
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
-      "lastSeen": "2026-12-10",
-      "lastSeenAt": "2026-12-10T22:59:20Z",
+      "lastSeen": "2026-12-11",
+      "lastSeenAt": "2026-12-11T05:54:24Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -1775,8 +1775,8 @@
       },
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
-      "lastSeen": "2026-12-10",
-      "lastSeenAt": "2026-12-10T22:59:20Z",
+      "lastSeen": "2026-12-11",
+      "lastSeenAt": "2026-12-11T05:54:24Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-11-09",
       "deadline": "",
@@ -1812,8 +1812,8 @@
       },
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
-      "lastSeen": "2026-12-10",
-      "lastSeenAt": "2026-12-10T22:59:20Z",
+      "lastSeen": "2026-12-11",
+      "lastSeenAt": "2026-12-11T05:54:24Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-12-03",
       "deadline": "",
@@ -1888,8 +1888,8 @@
       "sourceKey": "Point72|greenhouse||point72",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
-      "lastSeen": "2026-12-10",
-      "lastSeenAt": "2026-12-10T22:59:20Z",
+      "lastSeen": "2026-12-11",
+      "lastSeenAt": "2026-12-11T05:54:24Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1924,8 +1924,8 @@
       "description": " Roland Berger, founded in 1967, is the only leading consultancy with German heritage and European origin. By joining Roland Berger, you choose an employer who has supported diversity of cultures, mentalities, and perspectives since its founding. We believe that great ideas and new perspectives are inspired by diverse teams from a variety of backgrounds. That's why we want you to be authentic, be yourself. Be the Original You.   Are you a motivated and analytical student looking to gain hands-on experience in strategy consulting? Join our team in  Abu Dhabi&#xa0; as a Consulting Intern and build a strong foundation in problem-solving, business analysis, and client engagement.    UAE Nationals ONLY   Collaborate with project teams on assignments for top companies in various industries  Conduct research and gather data to support project objectives  Assist in analyzing complex business problems and developing innovative solutions  Prepare presentations and reports to communicate findings and recommendations  Participate in client meetings and interviews to gather information and present results  Support the development of project deliverables, including strategic plans and organizational redesigns  Contribute to internal knowledge-building initiatives and team discussions  Assist in market analysis, production strategies, and sourcing optimization projects.     Bachelors Degree in Business Administration, STEM, Data Analytics  Excellent academic record   Applicant preferably based in Abu Dhabi   Demonstrated analytical and problem-solving skills  Excellent English and Arabic&#xa0;communication skills  Proficiency in Microsoft Excel and PowerPoint  Ability to work collaboratively in a fast-paced, team-oriented environment  Proactive, hard-working, and enthusiastic attitude with a willingness to learn  Confident and personable demeanor with a sense of humor  Adaptability and openness to feedback and continuous improvement  Strong time management and organizational skills  Ability to think critically and make data-driven decisions  Previous internship or relevant experience.     Start Date:  Immediate start   ",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
-      "lastSeen": "2026-12-10",
-      "lastSeenAt": "2026-12-10T22:59:20Z",
+      "lastSeen": "2026-12-11",
+      "lastSeenAt": "2026-12-11T05:54:24Z",
       "deadlineSource": ""
     },
     {
@@ -1956,8 +1956,8 @@
       "description": " Roland Berger, founded in 1967, is the only leading consultancy with German heritage and European origin. By joining Roland Berger, you choose an employer who has supported diversity of cultures, mentalities, and perspectives since its founding. We believe that great ideas and new perspectives are inspired by diverse teams from a variety of backgrounds. That's why we want you to be authentic, be yourself. Be the Original You.   Are you a motivated and analytical student looking to gain hands-on experience in strategy consulting? Join our team in  Dubai&#xa0; as a Consulting Intern and build a strong foundation in problem-solving, business analysis, and client engagement.   Collaborate with project teams on assignments for top companies in various industries  Conduct research and gather data to support project objectives  Assist in analyzing complex business problems and developing innovative solutions  Prepare presentations and reports to communicate findings and recommendations  Participate in client meetings and interviews to gather information and present results  Support the development of project deliverables, including strategic plans and organizational redesigns  Contribute to internal knowledge-building initiatives and team discussions  Assist in market analysis, production strategies, and sourcing optimization projects.     Bachelors Degree in Business Administration, STEM, Data Analytics  Excellent academic record   Applicant preferably based in Dubai   Demonstrated analytical and problem-solving skills  Excellent English and Arabic&#xa0;communication skills  Proficiency in Microsoft Excel and PowerPoint  Ability to work collaboratively in a fast-paced, team-oriented environment  Proactive, hard-working, and enthusiastic attitude with a willingness to learn  Confident and personable demeanor with a sense of humor  Adaptability and openness to feedback and continuous improvement  Strong time management and organizational skills  Ability to think critically and make data-driven decisions  Previous internship or relevant experience.     Start Date: Immediately  ",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
-      "lastSeen": "2026-12-10",
-      "lastSeenAt": "2026-12-10T22:59:20Z",
+      "lastSeen": "2026-12-11",
+      "lastSeenAt": "2026-12-11T05:54:24Z",
       "deadlineSource": ""
     },
     {
@@ -1992,8 +1992,8 @@
       "sourceKey": "Teneo|greenhouse||teneolinkedin",
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
-      "lastSeen": "2026-12-10",
-      "lastSeenAt": "2026-12-10T03:04:11Z",
+      "lastSeen": "2026-12-11",
+      "lastSeenAt": "2026-12-11T05:54:24Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -2030,8 +2030,8 @@
       "sourceKey": "Teneo|greenhouse||teneolinkedin",
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
-      "lastSeen": "2026-12-10",
-      "lastSeenAt": "2026-12-10T03:04:11Z",
+      "lastSeen": "2026-12-11",
+      "lastSeenAt": "2026-12-11T05:54:24Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -2070,8 +2070,8 @@
       "sourceKey": "Teneo|greenhouse||teneolinkedin",
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
-      "lastSeen": "2026-12-10",
-      "lastSeenAt": "2026-12-10T03:04:11Z",
+      "lastSeen": "2026-12-11",
+      "lastSeenAt": "2026-12-11T05:54:24Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:16:06.380483+00:00",
+  "generatedAt": "2026-12-11T10:18:10.568494+00:00",
   "employers": 179,
   "verifiedFeeds": 10,
   "notConfigured": 131,
@@ -813,7 +813,7 @@
       "careersUrl": "https://www.rolandberger.com/en/Locations/Middle-East/Career/",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-11T09:15:50Z",
+      "lastCheckedAt": "2026-12-11T10:16:10Z",
       "matchingJobs": 2,
       "error": "",
       "boards": [
@@ -822,7 +822,7 @@
           "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
           "provider": "smartrecruiters",
           "status": "ok",
-          "checkedAt": "2026-12-11T09:15:50Z",
+          "checkedAt": "2026-12-11T10:16:10Z",
           "count": 2,
           "error": ""
         }
@@ -1367,7 +1367,7 @@
       "careersUrl": "https://careers.point72.com/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-11T09:15:50Z",
+      "lastCheckedAt": "2026-12-11T10:16:10Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -1376,7 +1376,7 @@
           "sourceKey": "Point72|greenhouse||point72",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-11T09:15:50Z",
+          "checkedAt": "2026-12-11T10:16:10Z",
           "count": 1,
           "error": ""
         }
@@ -1399,7 +1399,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/schonfeld",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-10T14:34:34Z",
+      "lastCheckedAt": "2026-12-11T10:16:10Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -1408,7 +1408,7 @@
           "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-10T14:34:34Z",
+          "checkedAt": "2026-12-11T10:16:10Z",
           "count": 0,
           "error": ""
         }
@@ -1570,7 +1570,7 @@
       "careersUrl": "https://www.goldmansachs.com/careers/",
       "provider": "oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-11T09:15:50Z",
+      "lastCheckedAt": "2026-12-11T10:16:10Z",
       "matchingJobs": 4,
       "error": "CampusHiring: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -1579,7 +1579,7 @@
           "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
           "provider": "oracle",
           "status": "partial",
-          "checkedAt": "2026-12-11T09:15:50Z",
+          "checkedAt": "2026-12-11T10:16:10Z",
           "count": 4,
           "error": "UAE keyword scan; no closure inferred. "
         }
@@ -1623,7 +1623,7 @@
       "careersUrl": "https://careers.jpmorgan.com/",
       "provider": "oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-11T09:15:50Z",
+      "lastCheckedAt": "2026-12-11T10:16:10Z",
       "matchingJobs": 2,
       "error": "CX_1002: UAE keyword scan; no closure inferred. ; CX_1001: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -1632,7 +1632,7 @@
           "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
           "provider": "oracle",
           "status": "partial",
-          "checkedAt": "2026-12-11T09:15:50Z",
+          "checkedAt": "2026-12-11T10:16:10Z",
           "count": 1,
           "error": "UAE keyword scan; no closure inferred. "
         },
@@ -1641,7 +1641,7 @@
           "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
           "provider": "oracle",
           "status": "partial",
-          "checkedAt": "2026-12-11T09:15:50Z",
+          "checkedAt": "2026-12-11T10:16:10Z",
           "count": 1,
           "error": "UAE keyword scan; no closure inferred. "
         }
@@ -1880,7 +1880,7 @@
       "careersUrl": "https://www.swissquote.com/en/careers",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-10T14:34:34Z",
+      "lastCheckedAt": "2026-12-11T10:16:10Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -1889,7 +1889,7 @@
           "sourceKey": "Swissquote|smartrecruiters||Swissquote",
           "provider": "smartrecruiters",
           "status": "ok",
-          "checkedAt": "2026-12-10T14:34:34Z",
+          "checkedAt": "2026-12-11T10:16:10Z",
           "count": 0,
           "error": ""
         }
@@ -2460,7 +2460,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/thirdbridge",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-10T14:34:34Z",
+      "lastCheckedAt": "2026-12-11T10:16:10Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -2469,7 +2469,7 @@
           "sourceKey": "Third Bridge|greenhouse||thirdbridge",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-10T14:34:34Z",
+          "checkedAt": "2026-12-11T10:16:10Z",
           "count": 0,
           "error": ""
         }

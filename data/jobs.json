@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T09:15:50Z",
-    "lastAttemptAt": "2026-12-11T09:15:50Z",
-    "lastSuccessfulAt": "2026-12-11T09:15:50Z",
-    "scanMode": "slot3",
+    "generatedAt": "2026-12-11T10:16:10Z",
+    "lastAttemptAt": "2026-12-11T10:16:10Z",
+    "lastSuccessfulAt": "2026-12-11T10:16:10Z",
+    "scanMode": "slot0",
     "feedsAttemptedLastRun": 26,
     "configuredFeeds": 50,
     "hostCooldowns": {
@@ -22,7 +22,7 @@
         "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
         "status": "partial",
         "count": 4,
-        "checkedAt": "2026-12-11T09:15:50Z",
+        "checkedAt": "2026-12-11T10:16:10Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. "
       },
@@ -32,7 +32,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-11T09:15:50Z",
+        "checkedAt": "2026-12-11T10:16:10Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. "
       },
@@ -42,7 +42,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-11T09:15:50Z",
+        "checkedAt": "2026-12-11T10:16:10Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. "
       },
@@ -57,7 +57,7 @@
         "totalBoardPostingsScanned": 4,
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
@@ -70,7 +70,7 @@
         "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
@@ -82,7 +82,7 @@
         "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
@@ -91,7 +91,7 @@
         "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-11T09:15:50Z",
+        "checkedAt": "2026-12-11T10:16:10Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 216
       },
@@ -104,7 +104,7 @@
         "checkedAt": "2026-12-11T05:54:24Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
@@ -116,7 +116,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
@@ -125,7 +125,7 @@
         "sourceKey": "Point72|greenhouse||point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-11T09:15:50Z",
+        "checkedAt": "2026-12-11T10:16:10Z",
         "provider": "greenhouse"
       },
       {
@@ -139,7 +139,7 @@
         "totalBoardPostingsScanned": 0,
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
@@ -152,7 +152,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
@@ -164,7 +164,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
@@ -176,7 +176,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
@@ -190,7 +190,7 @@
         "totalBoardPostingsScanned": 46,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
@@ -205,7 +205,7 @@
         "totalBoardPostingsScanned": 23,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
@@ -218,7 +218,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
@@ -228,7 +228,7 @@
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
@@ -238,7 +238,7 @@
         "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-10T14:34:34Z",
+        "checkedAt": "2026-12-11T10:16:10Z",
         "provider": "greenhouse"
       },
       {
@@ -274,7 +274,7 @@
         "sourceKey": "Third Bridge|greenhouse||thirdbridge",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-10T14:34:34Z",
+        "checkedAt": "2026-12-11T10:16:10Z",
         "provider": "greenhouse"
       },
       {
@@ -328,8 +328,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T14:34:34Z",
-        "nextEligibleAt": "2026-12-10T20:34:48.848882+00:00"
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "MFS Investment Management",
@@ -376,8 +376,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T14:34:34Z",
-        "nextEligibleAt": "2026-12-10T20:34:48.848882+00:00"
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "Vontobel Asset Management",
@@ -424,8 +424,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T14:34:34Z",
-        "nextEligibleAt": "2026-12-10T20:34:48.848882+00:00"
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "DBS Bank",
@@ -472,9 +472,9 @@
         "sourceKey": "Swissquote|smartrecruiters||Swissquote",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-10T14:34:34Z",
+        "checkedAt": "2026-12-11T10:16:10Z",
         "provider": "smartrecruiters",
-        "totalBoardPostings": 36
+        "totalBoardPostings": 35
       },
       {
         "company": "Apollo Global Management",
@@ -532,9 +532,9 @@
         "totalBoardPostingsScanned": 9,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-10T14:34:34Z",
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-10T20:34:48.848882+00:00"
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "General Atlantic",
@@ -581,8 +581,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-10T14:34:34Z",
-        "nextEligibleAt": "2026-12-10T20:34:48.848882+00:00"
+        "lastAttemptAt": "2026-12-11T10:16:10Z",
+        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
       },
       {
         "company": "TPG",
@@ -622,43 +622,6 @@
     "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG. Geographic partial: Goldman Sachs, JPMorgan Chase, JPMorgan Chase. Other employers: official career portals."
   },
   "jobs": [
-    {
-      "id": "manual-standard-bank-744000166597529",
-      "company": "Standard Bank Group",
-      "title": "Corporate & Investment Banking Summer Internship 2027",
-      "url": "https://www.standardbank.com/sbg/standard-bank-group/careers/apply/jobs/view-all-jobs/job-detail?jobID=744000166597529",
-      "location": "Dubai, UAE",
-      "programme": "Summer internship",
-      "eligibilityFlags": [
-        "2027 graduates or qualifying recent graduates – definition unconfirmed",
-        "UK 2:1 equivalent or above",
-        "Legal right to work in UAE required"
-      ],
-      "deadline": "",
-      "publishedAt": "2026-12-11",
-      "source": "curated",
-      "sourceBoard": "Standard Bank Group",
-      "status": "verify_on_employer_site",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "startDate": "2027-06-07",
-      "endDate": "2027-07-30",
-      "description": "Eight-week Corporate & Investment Banking internship connecting international clients and capital with African markets. Open to students expected to graduate in 2027 or qualifying recent graduates, all degree disciplines, UK 2:1 equivalent or above, and legal right to work in UAE for the full internship. High performers may be considered for graduate opportunities.",
-      "note": "High priority Summer 2027. Employer job overview supplied by user: Standard Bank of South Africa Dubai Branch, Financial Center street; part-time; ref 80457924A-0001; date posted 12/11/2026 interpreted as December 11. Deadline and recent graduate definition unconfirmed. BBA 2024 / MAF 2028 eligibility requires clarification. Desk allocation not guaranteed.",
-      "guidance": {
-        "showcase": [
-          "Use Citi corporate banking CV; highlight AED 20M+ financing facilities, credit assessment and corporate client experience."
-        ],
-        "workOn": [
-          "Research African markets and cross-border financing; clarify recent graduate eligibility and UAE work authorization."
-        ],
-        "method": "Manual assessment"
-      },
-      "publicationDateSource": "Employer job overview supplied by user; MM/DD/YYYY assumed",
-      "publicationDateSourceUrl": "https://www.standardbank.com/sbg/standard-bank-group/careers/apply/jobs/view-all-jobs/job-detail?jobID=744000166597529",
-      "requisitionId": "80457924A-0001",
-      "employmentType": "Part-time"
-    },
     {
       "id": "seed-0dc8fa2a79421b6",
       "company": "Addepar",
@@ -1707,7 +1670,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-11",
-      "lastSeenAt": "2026-12-11T09:15:50Z",
+      "lastSeenAt": "2026-12-11T10:16:10Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-11-25",
       "deadline": "",
@@ -1746,7 +1709,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-11",
-      "lastSeenAt": "2026-12-11T09:15:50Z",
+      "lastSeenAt": "2026-12-11T10:16:10Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -1783,7 +1746,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-11",
-      "lastSeenAt": "2026-12-11T09:15:50Z",
+      "lastSeenAt": "2026-12-11T10:16:10Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -1822,7 +1785,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-11",
-      "lastSeenAt": "2026-12-11T09:15:50Z",
+      "lastSeenAt": "2026-12-11T10:16:10Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-11-09",
       "deadline": "",
@@ -1859,7 +1822,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-11",
-      "lastSeenAt": "2026-12-11T09:15:50Z",
+      "lastSeenAt": "2026-12-11T10:16:10Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-12-03",
       "deadline": "",
@@ -1935,7 +1898,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-11",
-      "lastSeenAt": "2026-12-11T09:15:50Z",
+      "lastSeenAt": "2026-12-11T10:16:10Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1971,7 +1934,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-11",
-      "lastSeenAt": "2026-12-11T09:15:50Z",
+      "lastSeenAt": "2026-12-11T10:16:10Z",
       "deadlineSource": ""
     },
     {
@@ -2003,7 +1966,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-11",
-      "lastSeenAt": "2026-12-11T09:15:50Z",
+      "lastSeenAt": "2026-12-11T10:16:10Z",
       "deadlineSource": ""
     },
     {
@@ -3168,6 +3131,44 @@
       "deadlineVerifiedAt": "",
       "relistedAt": "",
       "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld"
+    },
+    {
+      "id": "manual-standard-bank-744000166597529",
+      "company": "Standard Bank Group",
+      "title": "Corporate & Investment Banking Summer Internship 2027",
+      "url": "https://www.standardbank.com/sbg/standard-bank-group/careers/apply/jobs/view-all-jobs/job-detail?jobID=744000166597529",
+      "location": "Dubai, UAE",
+      "programme": "Summer internship",
+      "eligibilityFlags": [
+        "2027 graduates or qualifying recent graduates – definition unconfirmed",
+        "UK 2:1 equivalent or above",
+        "Legal right to work in UAE required"
+      ],
+      "deadline": "",
+      "publishedAt": "2026-12-11",
+      "source": "curated",
+      "sourceBoard": "Standard Bank Group",
+      "status": "verify_on_employer_site",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "startDate": "2027-06-07",
+      "endDate": "2027-07-30",
+      "description": "Eight-week Corporate & Investment Banking internship connecting international clients and capital with African markets. Open to students expected to graduate in 2027 or qualifying recent graduates, all degree disciplines, UK 2:1 equivalent or above, and legal right to work in UAE for the full internship. High performers may be considered for graduate opportunities.",
+      "note": "High priority Summer 2027. Employer job overview supplied by user: Standard Bank of South Africa Dubai Branch, Financial Center street; part-time; ref 80457924A-0001; date posted 12/11/2026 interpreted as December 11. Deadline and recent graduate definition unconfirmed. BBA 2024 / MAF 2028 eligibility requires clarification. Desk allocation not guaranteed.",
+      "guidance": {
+        "showcase": [
+          "Use Citi corporate banking CV; highlight AED 20M+ financing facilities, credit assessment and corporate client experience."
+        ],
+        "workOn": [
+          "Research African markets and cross-border financing; clarify recent graduate eligibility and UAE work authorization."
+        ],
+        "method": "Manual assessment"
+      },
+      "publicationDateSource": "Employer job overview supplied by user; MM/DD/YYYY assumed",
+      "publicationDateSourceUrl": "https://www.standardbank.com/sbg/standard-bank-group/careers/apply/jobs/view-all-jobs/job-detail?jobID=744000166597529",
+      "requisitionId": "80457924A-0001",
+      "employmentType": "Part-time",
+      "sourceKey": ""
     },
     {
       "id": "sc-treasury-intern-2027",

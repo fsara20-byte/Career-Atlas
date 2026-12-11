@@ -623,6 +623,39 @@
   },
   "jobs": [
     {
+      "id": "manual-standard-bank-744000166597529",
+      "company": "Standard Bank Group",
+      "title": "Corporate & Investment Banking Summer Internship 2027",
+      "url": "https://www.standardbank.com/sbg/standard-bank-group/careers/apply/jobs/view-all-jobs/job-detail?jobID=744000166597529",
+      "location": "Dubai, UAE",
+      "programme": "Summer internship",
+      "eligibilityFlags": [
+        "2027 graduates or qualifying recent graduates – definition unconfirmed",
+        "UK 2:1 equivalent or above",
+        "Legal right to work in UAE required"
+      ],
+      "deadline": "",
+      "publishedAt": "",
+      "source": "manual",
+      "sourceBoard": "Standard Bank Group",
+      "status": "active",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "startDate": "2027-06-07",
+      "endDate": "2027-07-30",
+      "description": "Eight-week Corporate & Investment Banking internship connecting international clients and capital with African markets. Open to students expected to graduate in 2027 or qualifying recent graduates, all degree disciplines, UK 2:1 equivalent or above, and legal right to work in UAE for the full internship. High performers may be considered for graduate opportunities.",
+      "note": "High priority Summer 2027. Official URL and job description supplied by user; live status, publication date, deadline and recent graduate definition not independently verified. BBA 2024 / MAF 2028 eligibility requires clarification. Desk allocation not guaranteed.",
+      "guidance": {
+        "showcase": [
+          "Use Citi corporate banking CV; highlight AED 20M+ financing facilities, credit assessment and corporate client experience."
+        ],
+        "workOn": [
+          "Research African markets and cross-border financing; clarify recent graduate eligibility and UAE work authorization."
+        ],
+        "method": "Manual assessment"
+      }
+    },
+    {
       "id": "seed-0dc8fa2a79421b6",
       "company": "Addepar",
       "title": "Solutions Consultant",

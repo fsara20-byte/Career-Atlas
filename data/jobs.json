@@ -635,16 +635,16 @@
         "Legal right to work in UAE required"
       ],
       "deadline": "",
-      "publishedAt": "",
-      "source": "manual",
+      "publishedAt": "2026-12-11",
+      "source": "curated",
       "sourceBoard": "Standard Bank Group",
-      "status": "active",
+      "status": "verify_on_employer_site",
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-11",
       "startDate": "2027-06-07",
       "endDate": "2027-07-30",
       "description": "Eight-week Corporate & Investment Banking internship connecting international clients and capital with African markets. Open to students expected to graduate in 2027 or qualifying recent graduates, all degree disciplines, UK 2:1 equivalent or above, and legal right to work in UAE for the full internship. High performers may be considered for graduate opportunities.",
-      "note": "High priority Summer 2027. Official URL and job description supplied by user; live status, publication date, deadline and recent graduate definition not independently verified. BBA 2024 / MAF 2028 eligibility requires clarification. Desk allocation not guaranteed.",
+      "note": "High priority Summer 2027. Employer job overview supplied by user: Standard Bank of South Africa Dubai Branch, Financial Center street; part-time; ref 80457924A-0001; date posted 12/11/2026 interpreted as December 11. Deadline and recent graduate definition unconfirmed. BBA 2024 / MAF 2028 eligibility requires clarification. Desk allocation not guaranteed.",
       "guidance": {
         "showcase": [
           "Use Citi corporate banking CV; highlight AED 20M+ financing facilities, credit assessment and corporate client experience."
@@ -653,7 +653,11 @@
           "Research African markets and cross-border financing; clarify recent graduate eligibility and UAE work authorization."
         ],
         "method": "Manual assessment"
-      }
+      },
+      "publicationDateSource": "Employer job overview supplied by user; MM/DD/YYYY assumed",
+      "publicationDateSourceUrl": "https://www.standardbank.com/sbg/standard-bank-group/careers/apply/jobs/view-all-jobs/job-detail?jobID=744000166597529",
+      "requisitionId": "80457924A-0001",
+      "employmentType": "Part-time"
     },
     {
       "id": "seed-0dc8fa2a79421b6",

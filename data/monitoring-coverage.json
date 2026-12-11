@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:21:51.477061+00:00",
+  "generatedAt": "2026-12-11T23:42:15.818071+00:00",
   "employers": 179,
   "verifiedFeeds": 10,
   "notConfigured": 131,
@@ -172,7 +172,7 @@
       "careersUrl": "https://careers.fidelityinternational.com/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-11T15:20:06Z",
+      "lastCheckedAt": "2026-12-11T23:41:47Z",
       "matchingJobs": null,
       "error": "001: UAE search unavailable: HTTP Error 429: Too Many Requests",
       "boards": [
@@ -181,7 +181,7 @@
           "sourceKey": "Fidelity International|workday|fil.wd3.myworkdayjobs.com|001",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-11T15:20:06Z",
+          "checkedAt": "2026-12-11T23:41:47Z",
           "count": null,
           "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
         }
@@ -465,19 +465,19 @@
       "company": "Wellington Management",
       "careersUrl": "https://www.wellington.com/en/careers",
       "provider": "workday",
-      "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-11T15:20:06Z",
-      "matchingJobs": null,
-      "error": "External: UAE search unavailable: HTTP Error 429: Too Many Requests",
+      "monitoringStatus": "partial_feed",
+      "lastCheckedAt": "2026-12-11T23:41:47Z",
+      "matchingJobs": 0,
+      "error": "External: Geography keyword search may miss UAE jobs; do not infer absence.",
       "boards": [
         {
           "board": "External",
           "sourceKey": "Wellington Management|workday|wellington.wd5.myworkdayjobs.com|External",
           "provider": "workday",
-          "status": "failed",
-          "checkedAt": "2026-12-11T15:20:06Z",
-          "count": null,
-          "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+          "status": "partial",
+          "checkedAt": "2026-12-11T23:41:47Z",
+          "count": 0,
+          "error": "Geography keyword search may miss UAE jobs; do not infer absence."
         }
       ],
       "otherUnmonitoredBoards": []
@@ -639,7 +639,7 @@
       "careersUrl": "https://www.fticonsulting.com/careers",
       "provider": "workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-11T15:20:06Z",
+      "lastCheckedAt": "2026-12-11T23:41:47Z",
       "matchingJobs": 1,
       "error": "FTIConsultingCareers: Geography keyword search may miss UAE jobs; do not infer absence.",
       "boards": [
@@ -648,7 +648,7 @@
           "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
           "provider": "workday",
           "status": "partial",
-          "checkedAt": "2026-12-11T15:20:06Z",
+          "checkedAt": "2026-12-11T23:41:47Z",
           "count": 1,
           "error": "Geography keyword search may miss UAE jobs; do not infer absence."
         }
@@ -813,7 +813,7 @@
       "careersUrl": "https://www.rolandberger.com/en/Locations/Middle-East/Career/",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-11T15:20:06Z",
+      "lastCheckedAt": "2026-12-11T23:41:47Z",
       "matchingJobs": 2,
       "error": "",
       "boards": [
@@ -822,7 +822,7 @@
           "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
           "provider": "smartrecruiters",
           "status": "ok",
-          "checkedAt": "2026-12-11T15:20:06Z",
+          "checkedAt": "2026-12-11T23:41:47Z",
           "count": 2,
           "error": ""
         }
@@ -1063,7 +1063,7 @@
       "careersUrl": "https://careers.mufgamericas.com/",
       "provider": "workday",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-11T15:20:06Z",
+      "lastCheckedAt": "2026-12-11T23:41:47Z",
       "matchingJobs": null,
       "error": "MUFG-Careers: UAE search unavailable: HTTP Error 429: Too Many Requests; MUFG-EarlyCareers: Rate-limit cooldown active; no new request sent",
       "boards": [
@@ -1072,7 +1072,7 @@
           "sourceKey": "MUFG|workday|mufgub.wd3.myworkdayjobs.com|MUFG-Careers",
           "provider": "workday",
           "status": "failed",
-          "checkedAt": "2026-12-11T15:20:06Z",
+          "checkedAt": "2026-12-11T23:41:47Z",
           "count": null,
           "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
         },
@@ -1367,7 +1367,7 @@
       "careersUrl": "https://careers.point72.com/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-11T15:20:06Z",
+      "lastCheckedAt": "2026-12-11T23:41:47Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -1376,7 +1376,7 @@
           "sourceKey": "Point72|greenhouse||point72",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-11T15:20:06Z",
+          "checkedAt": "2026-12-11T23:41:47Z",
           "count": 1,
           "error": ""
         }
@@ -1570,7 +1570,7 @@
       "careersUrl": "https://www.goldmansachs.com/careers/",
       "provider": "oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-11T15:20:06Z",
+      "lastCheckedAt": "2026-12-11T23:41:47Z",
       "matchingJobs": 4,
       "error": "CampusHiring: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -1579,7 +1579,7 @@
           "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
           "provider": "oracle",
           "status": "partial",
-          "checkedAt": "2026-12-11T15:20:06Z",
+          "checkedAt": "2026-12-11T23:41:47Z",
           "count": 4,
           "error": "UAE keyword scan; no closure inferred. "
         }
@@ -1622,28 +1622,28 @@
       "company": "JPMorgan Chase",
       "careersUrl": "https://careers.jpmorgan.com/",
       "provider": "oracle",
-      "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-11T15:20:06Z",
-      "matchingJobs": 2,
-      "error": "CX_1002: UAE keyword scan; no closure inferred. ; CX_1001: UAE keyword scan; no closure inferred. ",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-11T23:41:47Z",
+      "matchingJobs": null,
+      "error": "CX_1002: Oracle UAE search unavailable: HTTP Error 403: Forbidden; HTTP Error 403: Forbidden; HTTP Error 403: Forbidden; CX_1001: Oracle UAE search unavailable: HTTP Error 403: Forbidden; HTTP Error 403: Forbidden; HTTP Error 403: Forbidden",
       "boards": [
         {
           "board": "CX_1002",
           "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
           "provider": "oracle",
-          "status": "partial",
-          "checkedAt": "2026-12-11T15:20:06Z",
-          "count": 1,
-          "error": "UAE keyword scan; no closure inferred. "
+          "status": "failed",
+          "checkedAt": "2026-12-11T23:41:47Z",
+          "count": null,
+          "error": "Oracle UAE search unavailable: HTTP Error 403: Forbidden; HTTP Error 403: Forbidden; HTTP Error 403: Forbidden"
         },
         {
           "board": "CX_1001",
           "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
           "provider": "oracle",
-          "status": "partial",
-          "checkedAt": "2026-12-11T15:20:06Z",
-          "count": 1,
-          "error": "UAE keyword scan; no closure inferred. "
+          "status": "failed",
+          "checkedAt": "2026-12-11T23:41:47Z",
+          "count": null,
+          "error": "Oracle UAE search unavailable: HTTP Error 403: Forbidden; HTTP Error 403: Forbidden; HTTP Error 403: Forbidden"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -2084,7 +2084,7 @@
       "careersUrl": "https://www.generalatlantic.com/careers/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-10T22:59:20Z",
+      "lastCheckedAt": "2026-12-11T23:41:47Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -2093,7 +2093,7 @@
           "sourceKey": "General Atlantic|greenhouse||generalatlantic",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-10T22:59:20Z",
+          "checkedAt": "2026-12-11T23:41:47Z",
           "count": 0,
           "error": ""
         }
@@ -2256,7 +2256,7 @@
       "careersUrl": "https://www.tpg.com/careers",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-10T22:59:20Z",
+      "lastCheckedAt": "2026-12-11T23:41:47Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -2265,7 +2265,7 @@
           "sourceKey": "TPG|greenhouse||tpgcareers",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-10T22:59:20Z",
+          "checkedAt": "2026-12-11T23:41:47Z",
           "count": 0,
           "error": ""
         }
@@ -2288,7 +2288,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/addepar1",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-10T22:59:20Z",
+      "lastCheckedAt": "2026-12-11T23:41:47Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -2297,7 +2297,7 @@
           "sourceKey": "Addepar|greenhouse||addepar1",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-10T22:59:20Z",
+          "checkedAt": "2026-12-11T23:41:47Z",
           "count": 1,
           "error": ""
         }

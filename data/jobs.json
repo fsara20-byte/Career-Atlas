@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T05:53:30Z",
-    "lastAttemptAt": "2026-12-12T05:53:30Z",
-    "lastSuccessfulAt": "2026-12-12T05:53:30Z",
-    "scanMode": "slot2",
+    "generatedAt": "2026-12-12T09:37:57Z",
+    "lastAttemptAt": "2026-12-12T09:37:57Z",
+    "lastSuccessfulAt": "2026-12-12T09:37:57Z",
+    "scanMode": "slot3",
     "feedsAttemptedLastRun": 26,
     "configuredFeeds": 50,
     "hostCooldowns": {
@@ -22,7 +22,7 @@
         "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
         "status": "partial",
         "count": 4,
-        "checkedAt": "2026-12-12T05:53:30Z",
+        "checkedAt": "2026-12-12T09:37:57Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. "
       },
@@ -32,7 +32,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-12T05:53:30Z",
+        "checkedAt": "2026-12-12T09:37:57Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. "
       },
@@ -42,7 +42,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-12T05:53:30Z",
+        "checkedAt": "2026-12-12T09:37:57Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. "
       },
@@ -50,35 +50,43 @@
         "company": "FTI Consulting",
         "board": "FTIConsultingCareers",
         "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
-        "status": "partial",
-        "count": 1,
+        "status": "deferred",
+        "count": null,
         "checkedAt": "2026-12-12T05:53:30Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 6,
         "scanMode": "partial",
-        "warning": "Geography keyword search may miss UAE jobs; do not infer absence."
+        "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
         "company": "Fidelity International",
         "board": "001",
         "sourceKey": "Fidelity International|workday|fil.wd3.myworkdayjobs.com|001",
-        "status": "partial",
-        "count": 0,
+        "status": "deferred",
+        "count": null,
         "checkedAt": "2026-12-12T05:53:30Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 0,
         "scanMode": "partial",
-        "warning": "Geography keyword search may miss UAE jobs; do not infer absence."
+        "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
         "company": "Wellington Management",
         "board": "External",
         "sourceKey": "Wellington Management|workday|wellington.wd5.myworkdayjobs.com|External",
-        "status": "failed",
+        "status": "deferred",
         "count": null,
         "checkedAt": "2026-12-12T05:53:30Z",
         "provider": "workday",
-        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+        "error": "Rate-limit cooldown active; no new request sent",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
+        "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
         "company": "Roland Berger",
@@ -86,7 +94,7 @@
         "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-12T05:53:30Z",
+        "checkedAt": "2026-12-12T09:37:57Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 216
       },
@@ -94,11 +102,13 @@
         "company": "MUFG",
         "board": "MUFG-Careers",
         "sourceKey": "MUFG|workday|mufgub.wd3.myworkdayjobs.com|MUFG-Careers",
-        "status": "failed",
+        "status": "deferred",
         "count": null,
         "checkedAt": "2026-12-12T05:53:30Z",
         "provider": "workday",
-        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+        "error": "Rate-limit cooldown active; no new request sent",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
+        "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
         "company": "MUFG",
@@ -109,7 +119,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-12T05:53:30Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
@@ -118,7 +128,7 @@
         "sourceKey": "Point72|greenhouse||point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-12T05:53:30Z",
+        "checkedAt": "2026-12-12T09:37:57Z",
         "provider": "greenhouse"
       },
       {
@@ -132,7 +142,7 @@
         "totalBoardPostingsScanned": 0,
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
-        "lastAttemptAt": "2026-12-12T05:53:30Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
@@ -145,7 +155,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-12T05:53:30Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
@@ -157,7 +167,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-12T05:53:30Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
@@ -169,7 +179,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-12T05:53:30Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
@@ -183,7 +193,7 @@
         "totalBoardPostingsScanned": 46,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-12T05:53:30Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
@@ -198,7 +208,7 @@
         "totalBoardPostingsScanned": 23,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-12T05:53:30Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
@@ -211,7 +221,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-12T05:53:30Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
@@ -221,7 +231,7 @@
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-12T05:53:30Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
@@ -258,7 +268,7 @@
         "sourceKey": "Guidepoint|greenhouse||guidepoint",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-11T09:15:50Z",
+        "checkedAt": "2026-12-12T09:37:57Z",
         "provider": "greenhouse"
       },
       {
@@ -308,9 +318,9 @@
         "totalBoardPostingsScanned": 0,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
+        "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
         "company": "M&G Investments",
@@ -357,8 +367,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
-        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
+        "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
         "company": "T. Rowe Price",
@@ -405,8 +415,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
-        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
+        "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
         "company": "Protiviti",
@@ -455,9 +465,9 @@
         "totalBoardPostingsScanned": 1199,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
+        "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
         "company": "Swissquote",
@@ -510,9 +520,9 @@
         "totalBoardPostingsScanned": 57,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
+        "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
         "company": "Fortress Investment Group",
@@ -561,9 +571,9 @@
         "totalBoardPostingsScanned": 48,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
+        "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       },
       {
         "company": "Sixth Street",
@@ -607,12 +617,12 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-11T09:15:50Z",
-        "nextEligibleAt": "2026-12-11T11:54:38.362370+00:00"
+        "lastAttemptAt": "2026-12-12T09:37:57Z",
+        "nextEligibleAt": "2026-12-12T11:53:46.293816+00:00"
       }
     ],
     "note": "Only successfully completed full-board scans are comprehensive for a configured feed. Workday geographic fallback scans are partial and may miss UAE jobs. Other employer portals need separate monitoring; missing deadlines remain blank.",
-    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG. Geographic partial: Goldman Sachs, JPMorgan Chase, JPMorgan Chase, FTI Consulting, Fidelity International. Other employers: official career portals."
+    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG. Geographic partial: Goldman Sachs, JPMorgan Chase, JPMorgan Chase. Other employers: official career portals."
   },
   "jobs": [
     {
@@ -1704,7 +1714,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-12",
-      "lastSeenAt": "2026-12-12T05:53:30Z",
+      "lastSeenAt": "2026-12-12T09:37:57Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-11-25",
       "deadline": "",
@@ -1743,7 +1753,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-12",
-      "lastSeenAt": "2026-12-12T05:53:30Z",
+      "lastSeenAt": "2026-12-12T09:37:57Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -1780,7 +1790,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-12",
-      "lastSeenAt": "2026-12-12T05:53:30Z",
+      "lastSeenAt": "2026-12-12T09:37:57Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -1819,7 +1829,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-12",
-      "lastSeenAt": "2026-12-12T05:53:30Z",
+      "lastSeenAt": "2026-12-12T09:37:57Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-11-09",
       "deadline": "",
@@ -1856,7 +1866,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-12",
-      "lastSeenAt": "2026-12-12T05:53:30Z",
+      "lastSeenAt": "2026-12-12T09:37:57Z",
       "detailsCheckedAt": "2026-12-10T22:59:20Z",
       "publishedAt": "2026-12-03",
       "deadline": "",
@@ -1932,7 +1942,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-12",
-      "lastSeenAt": "2026-12-12T05:53:30Z",
+      "lastSeenAt": "2026-12-12T09:37:57Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1968,7 +1978,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-12",
-      "lastSeenAt": "2026-12-12T05:53:30Z",
+      "lastSeenAt": "2026-12-12T09:37:57Z",
       "deadlineSource": ""
     },
     {
@@ -2000,7 +2010,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-12",
-      "lastSeenAt": "2026-12-12T05:53:30Z",
+      "lastSeenAt": "2026-12-12T09:37:57Z",
       "deadlineSource": ""
     },
     {

@@ -1,5 +1,26 @@
 [
   {
+    "name": "Accor",
+    "id": "accor",
+    "category": "Corporate finance",
+    "geo": "Dubai / UAE",
+    "url": "https://careers.accor.com/",
+    "priority": "Medium",
+    "fit": "Corporate finance, treasury, development and internal audit",
+    "tier": "Global / established",
+    "presence": "Dubai vacancy reported",
+    "presenceStatus": "UAE vacancy reported",
+    "presenceEvidence": "https://careers.accor.com/es/es/job/internship-internal-audit-and-strategic-support-mea-apac-in-dubai-united-arab-emirates-jid-84520",
+    "hq": "France",
+    "tags": [
+      "corporate finance",
+      "internal audit"
+    ],
+    "aliases": [],
+    "divisions": [],
+    "legacyIds": []
+  },
+  {
     "name": "abrdn",
     "category": "Asset management",
     "geo": "Dubai / UAE",

@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
     paths:
+      - 'index.template.html'
+      - 'scripts/app.js'
+      - 'data/companies.json'
       - 'config/sources.json'
       - 'scripts/update_jobs.py'
       - 'tests/test_update.py'

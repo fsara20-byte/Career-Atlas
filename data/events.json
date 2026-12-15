@@ -1225,14 +1225,14 @@
       "location": "Ami Woodear, Shop 302, 18 Chater Road, Central, Hong Kong",
       "eventDate": "2026-12-16",
       "deadline": null,
-      "status": "open",
+      "status": "waitlist",
       "priority": "P3",
       "fit": "Moderate",
       "eligibility": "100WF members may RSVP; one-time nonmember guest registration explicitly offered subject to space. No Hong Kong university enrollment requirement stated.",
       "restriction": "travel",
-      "notes": "6 PM HKT registration, 6:30 PM start. Self-sponsored food and drinks. Exact RSVP page confirms open to paid-access members and one-time guests subject to capacity. No travel support advertised.",
+      "notes": "Official current event detail confirms fully booked, waitlist only; no walk-ins. Self-funded food and drinks; no travel support advertised.",
       "url": "https://app.100women.org/pages/event_registration.php?e=4581",
-      "lastReviewedAt": "2026-12-10"
+      "lastReviewedAt": "2026-12-15"
     },
     {
       "id": "100wf-abu-dhabi-leaders-lounge-dec2026",
@@ -1269,14 +1269,15 @@
       "location": "Virtual",
       "eventDate": "2026-12-11",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P1",
       "fit": "Strong",
       "eligibility": "Paid-access members; guest policy subject to capacity, but webinar registration page directs new users to membership.",
       "restriction": "Membership/access fee may apply",
-      "notes": "6 PM GST. Exact RSVP page confirms open; limited spaces, register promptly. No fixed deadline published.",
+      "notes": "Event date passed (11 December 2026).",
       "url": "https://app.100women.org/pages/event_registration.php?e=4575",
-      "lastReviewedAt": "2026-12-10"
+      "lastReviewedAt": "2026-12-15",
+      "closedReason": "Event concluded"
     },
     {
       "id": "100wf-4589",
@@ -1291,14 +1292,15 @@
       "location": "Virtual",
       "eventDate": "2026-12-11",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P1",
       "fit": "Strong",
       "eligibility": "Paid-access members; guest policy subject to capacity, but webinar registration page directs new users to membership.",
       "restriction": "Membership/access fee may apply",
-      "notes": "8 PM GST. Exact RSVP page confirms open; limited spaces, register promptly. No fixed deadline published.",
+      "notes": "Event date passed (11 December 2026).",
       "url": "https://app.100women.org/pages/event_registration.php?e=4589",
-      "lastReviewedAt": "2026-12-10"
+      "lastReviewedAt": "2026-12-15",
+      "closedReason": "Event concluded"
     }
   ]
 }

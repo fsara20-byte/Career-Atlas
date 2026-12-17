@@ -8,6 +8,10 @@ const when=s=>s?new Date(s+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric
 const STORE='career_watch_live_v1';let saved={entries:{},notes:'',setup:[]};try{let x=JSON.parse(localStorage.getItem(STORE)||'null');if(x&&typeof x==='object')saved={...saved,...x}}catch(e){}
 if(!Object.prototype.hasOwnProperty.call(saved.entries,'job:accor-ref5862w')) saved.entries['job:accor-ref5862w']={applied:true,stage:'Applied',ref:'REF5862W'};
 if(saved.entries['job:accor-ref5862w']&&!saved.entries['job:accor-ref5862w'].ref)saved.entries['job:accor-ref5862w'].ref='REF5862W';
+// Preserve the submitted Amazon application alongside existing tracked roles.
+const amazonApplicationJob={"id":"amazon-2027-financial-analyst-intern-ww-ops-finance-cf-support","company":"Amazon","title":"2027 Financial Analyst Intern, WW Ops Finance-CF Support","url":"https://www.amazon.jobs/en/jobs/10615306/2027-financial-analyst-intern","location":"Dubai, UAE","programme":"Internship","deadline":"","publishedAt":"","source":"curated","status":"verify_on_employer_site","note":"Application recorded; current vacancy status and deadline unverified.","eligibilityFlags":[],"description":"","sourceKey":""};
+if(!STATIC_JOBS.some(j=>j.id===amazonApplicationJob.id)) STATIC_JOBS.push(amazonApplicationJob);
+if(!Object.prototype.hasOwnProperty.call(saved.entries,'job:'+amazonApplicationJob.id)) saved.entries['job:'+amazonApplicationJob.id]={applied:true,stage:'Applied',date:'2026-12-06'};
 let companies=STATIC_COMPANIES,jobs=STATIC_JOBS,meta=STATIC_META,coverage=STATIC_COVERAGE,showAll=false;
 const lastVisitAt=saved.lastVisitAt||'';
 saved.lastVisitAt=new Date().toISOString();

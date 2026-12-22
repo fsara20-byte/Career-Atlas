@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:16:27.799357+00:00",
+  "generatedAt": "2026-12-22T19:21:16.603440+00:00",
   "employers": 180,
   "verifiedFeeds": 10,
   "notConfigured": 132,
@@ -185,16 +185,16 @@
       "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-22T14:16:00Z",
       "matchingJobs": null,
-      "error": "001: UAE search unavailable: HTTP Error 429: Too Many Requests",
+      "error": "001: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "001",
           "sourceKey": "Fidelity International|workday|fil.wd3.myworkdayjobs.com|001",
           "provider": "workday",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-22T14:16:00Z",
           "count": null,
-          "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": [
@@ -476,19 +476,19 @@
       "company": "Wellington Management",
       "careersUrl": "https://www.wellington.com/en/careers",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
+      "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-22T14:16:00Z",
-      "matchingJobs": 0,
-      "error": "External: Geography keyword search may miss UAE jobs; do not infer absence.",
+      "matchingJobs": null,
+      "error": "External: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "External",
           "sourceKey": "Wellington Management|workday|wellington.wd5.myworkdayjobs.com|External",
           "provider": "workday",
-          "status": "partial",
+          "status": "deferred",
           "checkedAt": "2026-12-22T14:16:00Z",
-          "count": 0,
-          "error": "Geography keyword search may miss UAE jobs; do not infer absence."
+          "count": null,
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -649,19 +649,19 @@
       "company": "FTI Consulting",
       "careersUrl": "https://www.fticonsulting.com/careers",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
+      "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-22T14:16:00Z",
-      "matchingJobs": 0,
-      "error": "FTIConsultingCareers: Geography keyword search may miss UAE jobs; do not infer absence.",
+      "matchingJobs": null,
+      "error": "FTIConsultingCareers: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "FTIConsultingCareers",
           "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
           "provider": "workday",
-          "status": "partial",
+          "status": "deferred",
           "checkedAt": "2026-12-22T14:16:00Z",
-          "count": 0,
-          "error": "Geography keyword search may miss UAE jobs; do not infer absence."
+          "count": null,
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -824,7 +824,7 @@
       "careersUrl": "https://www.rolandberger.com/en/Locations/Middle-East/Career/",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-22T14:16:00Z",
+      "lastCheckedAt": "2026-12-22T19:21:00Z",
       "matchingJobs": 2,
       "error": "",
       "boards": [
@@ -833,7 +833,7 @@
           "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
           "provider": "smartrecruiters",
           "status": "ok",
-          "checkedAt": "2026-12-22T14:16:00Z",
+          "checkedAt": "2026-12-22T19:21:00Z",
           "count": 2,
           "error": ""
         }
@@ -867,7 +867,7 @@
       "careersUrl": "https://www.teneo.com/careers/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-21T21:04:42Z",
+      "lastCheckedAt": "2026-12-22T19:21:00Z",
       "matchingJobs": 3,
       "error": "",
       "boards": [
@@ -876,7 +876,7 @@
           "sourceKey": "Teneo|greenhouse||teneolinkedin",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-21T21:04:42Z",
+          "checkedAt": "2026-12-22T19:21:00Z",
           "count": 3,
           "error": ""
         }
@@ -1076,16 +1076,16 @@
       "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-22T14:16:00Z",
       "matchingJobs": null,
-      "error": "MUFG-Careers: UAE search unavailable: HTTP Error 429: Too Many Requests; MUFG-EarlyCareers: Rate-limit cooldown active; no new request sent",
+      "error": "MUFG-Careers: Rate-limit cooldown active; no new request sent; MUFG-EarlyCareers: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "MUFG-Careers",
           "sourceKey": "MUFG|workday|mufgub.wd3.myworkdayjobs.com|MUFG-Careers",
           "provider": "workday",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-22T14:16:00Z",
           "count": null,
-          "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         },
         {
           "board": "MUFG-EarlyCareers",
@@ -1378,7 +1378,7 @@
       "careersUrl": "https://careers.point72.com/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-22T14:16:00Z",
+      "lastCheckedAt": "2026-12-22T19:21:00Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -1387,7 +1387,7 @@
           "sourceKey": "Point72|greenhouse||point72",
           "provider": "greenhouse",
           "status": "ok",
-          "checkedAt": "2026-12-22T14:16:00Z",
+          "checkedAt": "2026-12-22T19:21:00Z",
           "count": 1,
           "error": ""
         }
@@ -1488,16 +1488,16 @@
       "monitoringStatus": "failed",
       "lastCheckedAt": "2026-12-22T14:16:00Z",
       "matchingJobs": null,
-      "error": "lateral-us: UAE search unavailable: HTTP Error 429: Too Many Requests",
+      "error": "lateral-us: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "lateral-us",
           "sourceKey": "Bank of America|workday|ghr.wd1.myworkdayjobs.com|lateral-us",
           "provider": "workday",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-22T14:16:00Z",
           "count": null,
-          "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -1581,7 +1581,7 @@
       "careersUrl": "https://www.goldmansachs.com/careers/",
       "provider": "oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-22T14:16:00Z",
+      "lastCheckedAt": "2026-12-22T19:21:00Z",
       "matchingJobs": 3,
       "error": "CampusHiring: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -1590,7 +1590,7 @@
           "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
           "provider": "oracle",
           "status": "partial",
-          "checkedAt": "2026-12-22T14:16:00Z",
+          "checkedAt": "2026-12-22T19:21:00Z",
           "count": 3,
           "error": "UAE keyword scan; no closure inferred. "
         }
@@ -1634,7 +1634,7 @@
       "careersUrl": "https://careers.jpmorgan.com/",
       "provider": "oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-22T14:16:00Z",
+      "lastCheckedAt": "2026-12-22T19:21:00Z",
       "matchingJobs": 2,
       "error": "CX_1002: UAE keyword scan; no closure inferred. ; CX_1001: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -1643,7 +1643,7 @@
           "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
           "provider": "oracle",
           "status": "partial",
-          "checkedAt": "2026-12-22T14:16:00Z",
+          "checkedAt": "2026-12-22T19:21:00Z",
           "count": 1,
           "error": "UAE keyword scan; no closure inferred. "
         },
@@ -1652,7 +1652,7 @@
           "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
           "provider": "oracle",
           "status": "partial",
-          "checkedAt": "2026-12-22T14:16:00Z",
+          "checkedAt": "2026-12-22T19:21:00Z",
           "count": 1,
           "error": "UAE keyword scan; no closure inferred. "
         }

@@ -74,7 +74,7 @@ function panel(job,escape=clean){
  const label=r.state==='no_cv'?'Add CV privately':r.state==='no_jd'?'Full JD unavailable':r.state==='limited_jd'?'Limited JD evidence':r.state==='eligibility_check'?'Eligibility review required':r.score+'/100';
  const pill=r.score!==null?(r.score>=75?'good':r.score<45?'warn':''):'line';
  const text=r.state==='no_cv'
-  ? '<p class="small">Paste your CV once in <a href="#cvPrivate">Private CV matching</a> to compare your evidence with this job description.</p>'
+  ? '<p class="small">Paste your CV once in <a href="#notes">Private CV matching</a> to compare your evidence with this job description.</p>'
   : r.state==='no_jd'
   ? '<p class="small">No full JD is saved for this link. A reliable CV match cannot be calculated; open the employer posting.</p>'
   : '<p class="small"><b>Relevant evidence:</b> '+escape(r.matched.slice(0,5).join(' · ')||'No matching skills detected in the pasted CV.')+'</p>'
@@ -97,7 +97,7 @@ function clear(){
  $('privateCvText').value='';status();notify();
 }
 function onChange(fn){notify=fn}
-window.CareerCV={score,panel,ready,onChange};
+window.CareerCV={score,panel,ready,onChange,save,clear,status};
 const ta=$('privateCvText');if(ta)ta.value=cv;
 $('privateCvSave')?.addEventListener('click',save);
 $('privateCvClear')?.addEventListener('click',clear);

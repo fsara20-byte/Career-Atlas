@@ -1,131 +1,104 @@
-(()=>{
+
 'use strict';
-const $=id=>document.getElementById(id);
-const clean=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
-const href=s=>/^https:\/\/[\w.\-]+(?:[/:?#]|$)/i.test(String(s))?clean(s):'#';
-const today=()=>{let d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
-const when=s=>s?new Date(s+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):'';
-const STORE='career_watch_live_v1';let saved={entries:{},notes:'',setup:[]};try{let x=JSON.parse(localStorage.getItem(STORE)||'null');if(x&&typeof x==='object')saved={...saved,...x}}catch(e){}
-// Recover existing, locally stored applications without shipping example records.
-for (const [key,x] of Object.entries(saved.entries)) {
- if (!key.startsWith('job:') || !x.applied || STATIC_JOBS.some(j=>j.id===key.slice(4))) continue;
- const id=key.slice(4);
- STATIC_JOBS.push(x.jobSnapshot||{id,company:'Saved application',title:id.replace(/-/g,' '),location:'',url:'',status:'private',eligibilityFlags:[]})
+const $=id=>document.getElementById(id), root=$('root'),drawer=$('drawer');
+const clean=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const plain=v=>String(v||'').replace(/&#xa0;/gi,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&#39;|&apos;/g,"'").replace(/&nbsp;/g,' ').replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
+const safe=v=>/^https:\/\/[a-z\d.-]+(?:\/|$)/i.test(v||'')&&!/linkedin\.com|indeed\.com|efinancialcareers|wealthyhealthy/i.test(v)?clean(v):'';
+const date=v=>String(v||'').slice(0,10);
+const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Dubai'}).format(new Date());
+const diff=d=>d&&Number.isFinite(Date.parse(d))?Math.round((Date.parse(date(d))-Date.parse(today()))/86400000):Infinity;
+const when=(d,year=false)=>d&&Number.isFinite(Date.parse(d))?new Date(d.length===7?d+'-01T12:00:00Z':d.slice(0,10)+'T12:00:00Z').toLocaleDateString('en-GB',{day:d.length===7?undefined:'numeric',month:'short',year:year||d.length===7?'numeric':undefined,timeZone:'UTC'}):'—';
+const elapsed=d=>!d?'—':diff(d)===0?'Today':diff(d)===-1?'Yesterday':diff(d)<0&&diff(d)>-30?-diff(d)+'d ago':when(d,true);
+const left=d=>diff(d)===0?'Today':diff(d)===1?'Tomorrow':diff(d)<0?`${-diff(d)}d overdue`:`${diff(d)}d left`;
+const uid=()=>crypto.randomUUID?.()||`${Date.now()}-${Math.random().toString(36).slice(2)}`;
+const icons={plus:'M12 5v14M5 12h14',bookmark:'M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z',search:'M17 17l4 4 M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0',sliders:'M4 6h5m4 0h7M4 12h10m4 0h2M4 18h2m4 0h10M9 4v4m7 2v4m-8 2v4',right:'M5 12h14m-6-6 6 6-6 6',arrow:'M6 18 18 6M6 6h12v12',close:'M6 6l12 12M18 6 6 18',calendar:'M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM7 3v4m10-4v4M3 10h18m-13 4h1m3 0h1m3 0h1m-9 3h1m3 0h1',brief:'M4 7h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Zm4 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12q10 4 20 0M12 12v4',clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7v5l3 2',layers:'m2 8 10-5 10 5-10 5Zm1 4 9 5 9-5M3 16l9 5 9-5',people:'M14 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-2a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2M17 4q6 4 0 8M20 15q2 1 2 5',tick:'m5 12 4 4L19 6',pulse:'M2 12h5l3-8 4 16 3-8h5',down:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',check:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0m-13 0 3 3 5-6'};
+const icon=(k,n=18)=>`<svg width="${n}" height="${n}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icons[k]}"/></svg>`;
+const btn=(act,label,id='',cls='',title='')=>`<button type="button" data-act="${act}" data-id="${clean(id)}" class="${cls}" ${title?`title="${clean(title)}" aria-label="${clean(title)}"`:''}>${label}</button>`;
+const link=(url,label='Official posting',cls='btn')=>safe(url)?`<a class="${cls}" href="${safe(url)}" target="_blank" rel="noopener noreferrer">${clean(label)} ${icon('arrow',13)}</a>`:'';
+const opts=(items,val)=>items.map(i=>{let [v,l]=Array.isArray(i)?i:[i,i];return `<option value="${clean(v)}" ${v===val?'selected':''}>${clean(l)}</option>`}).join('');
+const tag=(v,cls='')=>`<span class="pill ${cls}">${clean(v)}</span>`;
+const dl=(a,b)=>`<div class="dl"><span>${clean(a)}</span><span>${clean(b)}</span></div>`;
+const empty=(t,m='',action='')=>`<div class="empty"><b>${clean(t)}</b>${clean(m)}${action}</div>`;
+const heading=(t,sub='',a='')=>`<div class="titleRow"><div><h1>${clean(t)}</h1>${sub?`<p>${clean(sub)}</p>`:''}</div><div class="actions">${a}</div></div>`;
+const section=(t,a='')=>`<div class="sectionTop"><h2>${clean(t)}</h2>${a}</div>`;
+const search=(label,v='',id='find')=>`<div class="search">${icon('search')}<input type="search" id="${id}" aria-label="${clean(label)}" placeholder="${clean(label)}" value="${clean(v)}" autocomplete="off"></div>`;
+const fld=(n,l,v='',type='text',wide=false,extra='')=>`<label class="${wide?'wide':''}">${clean(l)}${Array.isArray(type)?`<select name="${n}" ${extra}>${opts(type,v)}</select>`:type==='area'?`<textarea name="${n}" ${extra}>${clean(v)}</textarea>`:`<input type="${type}" name="${n}" value="${clean(v)}" ${extra}>`}</label>`;
+const dataKey='career_watch_live_v1',cvKey='career_atlas_private_cv_v1',eventsKey='career_atlas_events_v1';
+let storageOK=true,saveTimer;
+function read(k,f={}){try{return JSON.parse(localStorage.getItem(k)||'null')||f}catch{storageOK=false;return f}}
+const saved=read(dataKey);
+saved.entries ||= {};saved.profile ||= {};saved.contacts ||= [];saved.prep ||= {};saved.custom ||= {};
+const state=k=>saved.entries[k]||{}, edit=k=>saved.entries[k]||=(Object.create(null)), key=j=>'job:'+j.id, app=j=>state(key(j));
+function persist(){try{if(!storageOK)throw Error();localStorage.setItem(dataKey,JSON.stringify(saved));return true}catch{document.getElementById('storageWarning').hidden=false;return false}}
+function toast(s,error=false){let t=$('feedback');(drawer.open?drawer:document.body).append(t);t.hidden=false;t.textContent=s;t.className=error?'error':'';clearTimeout(saveTimer);saveTimer=setTimeout(()=>{t.hidden=true},3500)}
+function show(title,body){if($('feedback'))document.body.append($('feedback'));drawer.innerHTML=`<div class="drawerHead between"><h2 id="drawerTitle">${clean(title)}</h2>${btn('close',icon('close'),'','icon','Close')}</div><div class="drawerBody">${body}</div>`;if(!drawer.open)drawer.showModal();drawer.scrollTop=0}
+function hide(){drawer.close()}
+let jobs=[],companies=STATIC_COMPANIES,coverage=STATIC_COVERAGE,meta=STATIC_META,rawJobs=STATIC_JOBS;
+const firm=n=>companies.find(c=>c.name===n),byId=id=>jobs.find(j=>j.id===id),health=n=>coverage.rows.find(x=>x.company===n)||{};
+const closed=s=>['Rejected','Withdrawn','Offer declined','Offer accepted','Closed'].includes(s);
+const stages=['Applied','Screening','Online assessment invited','Online assessment completed','HireVue invited','HireVue completed','PRVI invited','PRVI completed','Round 1 scheduled','Round 1 completed','Round 2 scheduled','Round 2 completed','Round 3 scheduled','Round 3 completed','Case / modelling test scheduled','Case / modelling test completed','Assessment centre scheduled','Assessment centre completed','Superday scheduled','Superday completed','Final interview scheduled','Final interview completed','Awaiting decision','Offer','Offer accepted','Offer declined','Rejected','Withdrawn','Closed'];
+const interview=s=>/round [123]|superday|interview|assessment centre/i.test(s),test=s=>/hirevue|prvi|assessment|case|test/i.test(s);
+const submitted=()=>jobs.filter(j=>app(j).applied);
+const due=j=>j.deadline&&/employer/i.test(j.deadlineSource||'')?date(j.deadline):'';
+const archived=j=>!!(j.deadline&&diff(j.deadline)<0)||/\b2025\b/.test(j.title)||j.status==='not_in_latest_feed'||(due(j)&&diff(due(j))<0)||j.status==='closed'||(j.endDate&&diff(j.endDate)<0);
+const recent=d=>!!d&&diff(d)>-7&&diff(d)<=0;
+const fresh=j=>recent(j.firstSeenAt||j.firstSeen);
+const posted=j=>j.publishedAt&&!/external|assum/i.test(j.publicationDateSource||'')?date(j.publishedAt):'';
+const compare=(a,b)=>String(b||'').localeCompare(String(a||''));
+const shortPlace=j=>/dubai/i.test(j.location)&&/abu dhabi/i.test(j.location)?'Dubai / Abu Dhabi':/dubai/i.test(j.location)?'Dubai':/abu dhabi/i.test(j.location)?'Abu Dhabi':j.location||'Location unconfirmed';
+const deadlineText=j=>due(j)?`<strong class="${diff(due(j))<=7?'urgent':''}">${when(due(j))}</strong><small>${diff(due(j))<0?'Passed':left(due(j))}</small>`:'<span class="sub">Unconfirmed</span>';
+const isOnly=j=>/uae nationals?(?![ -]+preferred)/i.test(j.title)||/\b(?:uae nationals? only|uae nationality required|emiratis? only|emiratisation|emiratization|only (?:for )?uae nationals?)\b/i.test([j.title,...(j.eligibilityFlags||[]),j.description].join(' '))||/\((?:uae nationals?|emiratis?)\)/i.test(j.title);
+function canonical(j){
+ if(j.company==='Roland Berger'&&/hema internship.*dubai/i.test(j.title))return 'Roland Berger|hema-dubai';
+ const u=String(j.url||'').split('#')[0].replace(/\/$/,'');
+ let match=u.match(/\.myworkdayjobs\.com\/.*_([\w-]+)$/i)||u.match(/\.tal\.net\/.*\/opp\/(\d+)/i)||u.match(/oraclecloud\.com\/.*\/job\/(\d+)/i);
+ const t=j.title.toLowerCase().replace(/[^a-z0-9]/g,'');
+ if(/^(Barclays|Citi)$/.test(j.company)&&/^(salestradingandstructuringoffcycle|corporatebankingfulltimeanalyst|equitycapitalmarketsplacement|servicesprogramanalyst)/.test(t))return j.company+'|'+t;
+ return j.company.replace(/^PwC .*/,'PwC')+'|'+(j.mirrorKey||match?.[1]?.toLowerCase()||u||j.id)
 }
-let companies=STATIC_COMPANIES,jobs=STATIC_JOBS,meta=STATIC_META,coverage=STATIC_COVERAGE,showAll=false;
-const lastVisitAt=saved.lastVisitAt||'';
-saved.lastVisitAt=new Date().toISOString();
-const newSince=job=>!!(lastVisitAt && job.firstSeenAt && Date.parse(job.firstSeenAt)>Date.parse(lastVisitAt));
-const addedThisWeek=job=>{
- const since=publishedDate(job);
- if(!since)return false;
- const instant=Date.parse(since+'T00:00:00Z');
- const delta=Date.parse(today()+'T00:00:00Z')-instant;
- return Number.isFinite(instant)&&delta>=0&&delta<7*86400000;
-};
-const daysUntil=d=>{if(!d)return Infinity;const date=new Date(d+'T12:00:00');return Math.ceil((date-new Date(today()+'T12:00:00'))/(86400000))};
-const verifiedDeadline=j=>j.deadline&&j.deadlineSource&&(/employer/i).test(j.deadlineSource)?j.deadline:'';
-const archiveReason=j=>{
- const d=verifiedDeadline(j);
- if(d&&d<today())return 'Recorded deadline passed: '+when(d)+'. Recheck official portal if it reopens.';
- if(j.status==='not_in_latest_feed')return 'No longer in last successful feed; closure not independently established.';
- return '';
-};
-const isArchived=j=>!!archiveReason(j);
-const monitoringFor=name=>(coverage.rows||[]).find(r=>r.company===name)||null;
-const monitoringBadge=name=>{
- const st=monitoringFor(name)?.monitoringStatus||'not_configured';
- const labels={verified_feed:'Feed checked',partial_feed:'Partial coverage',failed:'Feed failed',not_configured:'Not auto-monitored',awaiting_first_scan:'Unverified'};
- return '<span class="pill '+(st==='verified_feed'?'good':st==='failed'||st==='partial_feed'?'warn':'line')+'">'+clean(labels[st]||'Unverified')+'</span>';
-};
-
-const feedFresh=j=>{let a=(meta.sources||[]).find(s=>j.sourceKey?s.sourceKey===j.sourceKey:!s.sourceKey&&s.company===j.sourceBoard);return !!(a&&a.status==='ok'&&j.lastSeenAt&&j.lastSeenAt===a.checkedAt)};
-const feedPartial=j=>{let a=(meta.sources||[]).find(s=>j.sourceKey?s.sourceKey===j.sourceKey:!s.sourceKey&&s.company===j.sourceBoard);return !!(a&&a.status==='partial'&&j.lastSeenAt&&j.lastSeenAt===a.checkedAt)};
-const roleSignals=j=>{const t=(j.title||'').toLowerCase();return {
- intern:roleType(j)==='intern'||/graduate|campus/.test(t),
- senior:/\b(director|principal|vice president|vp|senior|lead|head of)\b/.test(t),
- mba:/\bmba\b/.test(t),
- national:/uae national|emirati|emiratization|emiratisation/.test(t),
- onlyNational:/uae nationals? only|emiratis? only|emiratization|emiratisation|uae nationality required/i.test(t+' '+(j.eligibilityFlags||[]).join(' ')),
- priorIntake:(t.match(/\b20\d{2}\b/g)||[]).some(y=>Number(y)<new Date().getFullYear())&&!(t.match(/\b20\d{2}\b/g)||[]).some(y=>Number(y)>=new Date().getFullYear()),
- quant:/quant|systematic|algorithmic|trader/.test(t),
- commercial:/sales|business development|client service|customer success/.test(t)&&!/sales.{0,12}trading|institutional sales|investment sales|mea sales/i.test(t),
- strong:/investment|financial|finance|analyst|strategy|consult|credit|risk|portfolio|capital markets|banking|deals|valuation|research|treasury/.test(t),
- uae:/dubai|abu dhabi|united arab emirates|\buae\b|\bdifc\b/i.test(j.location||'')
-}};
-
-function persist(){try{localStorage.setItem(STORE,JSON.stringify(saved))}catch(e){$('notesSaved').textContent='Browser storage unavailable; use backup export.'}}
-function entry(k){return saved.entries[k]||(saved.entries[k]={})}
-function kjob(job){return 'job:'+job.id}
-function kcompany(i){return 'firm:'+companies[i].id}
-function reviewDate(i){let d=new Date();d.setDate(d.getDate()+(i%7));return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
-function isDue(c,i){let x=entry(kcompany(i));return !x.applied&&(x.check||reviewDate(i))<=today()}
-function datePill(job){const x=entry(kjob(job));const date=verifiedDeadline(job),custom=x.deadline;
- let s=date?`<span class="pill ${date<today()?'warn':'good'}">${date<today()?'Published deadline passed':'Published deadline'}: ${clean(when(date))}</span>`:'<span class="pill line">Employer deadline not available</span>';
- if(custom)s+=`<span class="pill">My reminder: ${clean(when(custom))}</span>`;
- if(job.deadlineChangedAt)s+=`<span class="pill warn">Published deadline changed · recheck</span>`;
- return s;}
-function roleType(job){return String(job.programme||'').toLowerCase().includes('intern')||/spring|summer|off-cycle/i.test(job.programme||'')?'intern':'full'}
-function jobTrack(job){let k=kjob(job),x=entry(k),safe=clean(k);return `<div class="track"><label class="fieldlabel">Application stage<select data-key="${safe}" data-field="stage">${['To review','Preparing','Applied','Screening','Online assessment invited','Online assessment completed','HireVue / PRVI invited','HireVue / PRVI completed','Assessment','Interview','Round 1 scheduled','Round 1 completed','Round 2 scheduled','Round 2 completed','Round 3 scheduled','Round 3 completed','Case / modelling test scheduled','Case / modelling test completed','Assessment centre scheduled','Assessment centre completed','Superday scheduled','Superday completed','Final interview scheduled','Final interview completed','Awaiting decision','Offer','Offer accepted','Offer declined','Rejected','Withdrawn','Closed'].map(s=>`<option ${x.stage===s?'selected':''}>${s}</option>`).join('')}</select></label><label class="fieldlabel">Date applied<input type="date" data-key="${safe}" data-field="date" value="${clean(x.date||'')}"></label><label class="fieldlabel">Follow-up date<input type="date" data-key="${safe}" data-field="followdate" value="${clean(x.followdate||'')}"></label><label class="fieldlabel">Personal deadline override<input type="date" data-key="${safe}" data-field="deadline" value="${clean(x.deadline||'')}"></label><label class="fieldlabel">Application / job ID<input type="text" data-key="${safe}" data-field="ref" value="${clean(x.ref||'')}" placeholder="Paste requisition ID"></label><label class="fieldlabel">Recruiter / contact<input type="text" data-key="${safe}" data-field="recruiter" value="${clean(x.recruiter||'')}" placeholder="Name or email"></label></div><label class="fieldlabel">Process notes<textarea data-key="${safe}" data-field="notes" placeholder="Screening → online assessment → case/interview → offer; record what happened and next step">${clean(x.notes||'')}</textarea></label>`}
-
-/* Personal career-fit assessment: transparent heuristics, not hiring probabilities. */
-function careerPriority(job){
- const title=String(job.title||'').toLowerCase(),company=String(job.company||'').toLowerCase();
- const desc=String(job.description||'').toLowerCase(),flags=(job.eligibilityFlags||[]).join(' ').toLowerCase();
- const text=title+' '+desc;
- let score=35,reasons=[],gaps=[];
- const add=(n,why)=>{score+=n;reasons.push(why)};
- if(/capital advisor|investment bank|financial restructur|corporate finance|m&a|mergers|transaction advisor|valuation/.test(text))add(27,'Direct exposure to transactions, valuation or corporate finance aligns with your deal-side goal.');
- else if(/strateg|management consult|associate consultant/.test(title))add(27,'Strategy consulting is a primary career track alongside investment banking.');
- else if(/relationship analyst|corporate bank|coverage|credit analyst|client service/.test(title))add(21,'Your corporate financing, relationship management and credit experience is transferable.');
- else if(/investment analyst|research analyst|portfolio analyst/.test(title))add(17,'Investment analysis is relevant, though your direct investment experience is limited.');
- if(/fti consulting/.test(company)&&/capital advisor/.test(title))add(12,'FTI Capital Advisors is a particularly strong route toward investment banking.');
- if(/wellington/.test(company)&&/relationship analyst/.test(title))add(13,'Your client coverage and relationship-management experience closely matches the role.');
- if(/teneo/.test(company)&&/associate consultant/.test(title))add(12,'Your business degree and client-facing work offer a credible entry point.');
- if(/intern|graduate|analyst|associate consultant|relationship analyst/.test(title))add(10,'Career stage is broadly compatible with your early-career profile.');
- if(/manager|director|partner|portfolio manager|principal|head of/.test(title)&&!/relationship manager/.test(title)){score-=48;gaps.push('Likely seniority mismatch; check required years of experience.')}
- if(/mba intern|mba student|mba required/.test(text)){score-=45;gaps.push('MBA-specific role; a Master of Applied Finance is not an MBA.')}
- if(/emiratization|emiratisation|uae nationals? only|emiratis? only/.test(title+' '+flags)){score-=60;gaps.push('UAE-nationals-only vacancy; not eligible without UAE citizenship.')}
- else if(/uae nationals? preferred/.test(title+' '+flags)){score-=5;gaps.push('UAE nationals are preferred; check whether other applicants are considered.')}
- if(/graduat(?:ion|ing).*2028|penultimate.year/.test(text)){score-=20;gaps.push('Check the exact graduation-year requirement before preparing an application.')}
- if(/cubist portfolio manager/.test(title)){score-=35;gaps.push('Portfolio-manager experience requirements are unlikely to match.')}
- if(/commercial|sales executive|business development/.test(title)){score-=18;gaps.push('Commercial focus offers less direct progression into investment banking or consulting.')}
- if(/financial restructur|capital advisor|corporate finance|investment bank|valuation/.test(text))gaps.push('Strengthen three-statement modelling, valuation and transaction interview preparation.');
- if(/consult/.test(title))gaps.push('Prepare structured case interviews and commercial problem solving.');
- if(/relationship analyst/.test(title))gaps.push('Build familiarity with institutional asset management products and client reporting.');
- if(!reasons.length)reasons.push('Some finance-sector relevance, but the description does not establish a strong role-specific match.');
- const d=verifiedDeadline(job);if(d&&daysUntil(d)<0){score-=35;gaps.unshift('Published application deadline has passed; verify whether applications are still accepted.')}
- const level=score>=75?'Top priority':score>=55?'High priority':score>=35?'Selective':'Low priority';
- return {score:Math.max(0,Math.min(100,score)),level,why:reasons.slice(0,3),gaps:gaps.slice(0,3),caveat:'Rule-based career fit, not an offer probability. Confirm eligibility against the full official job description.'};
-}
-function priorityPanel(job){
- const x=entry(kjob(job)),assessment=window.CareerCV?window.CareerCV.panel(job,clean):'<strong>CV matching unavailable</strong>';
- return '<section class="priorityPanel">'+assessment+
- '<label class="small" for="priority-note-'+clean(job.id)+'">My assessment / comments</label>'+
- '<textarea id="priority-note-'+clean(job.id)+'" data-key="'+clean(kjob(job))+'" data-field="priorityNote" rows="2" placeholder="Role fit, questions, follow-up actions">'+clean(x.priorityNote||'')+'</textarea></section>';
-}
-
-function jobCard(job,compact=false){
- const x=entry(kjob(job)),feed=['ashby','greenhouse','workday','smartrecruiters','oracle'].includes(job.source);
- const available=job.status==='active'&&feed&&feedFresh(job);
- const status=job.status==='not_in_latest_feed'?'Not in latest feed':available?'Recently feed-listed':feedPartial(job)?'Recently found · partial scan':feed?'Feed listing · verify':'Reference link · verify';
- const published=verifiedDeadline(job),old=isArchived(job),match=window.CareerCV&&window.CareerCV.ready()?window.CareerCV.score(job):null;
- const scoreTag=match?(match.score!==null?'<span class="pill '+(match.score>=75?'good':match.score<45?'warn':'')+'">CV fit '+match.score+'/100</span>':match.state==='eligibility_check'?'<span class="pill warn">Eligibility check</span>':''):'';
- const deadline=published?'<span class="pill '+(published<today()?'warn':'')+'">Deadline '+clean(when(published))+'</span>':'';
- const stage=x.stage&&x.stage!=='To review'?'<span class="pill">'+clean(x.stage)+'</span>':'';
- const added=addedThisWeek(job)&&!old?'<span class="pill good">Published this week</span>':'';
- const oldTag=old?'<span class="pill warn">Archived · verify reopening</span>':'';
- return '<article class="listitem cvJobCard"><div class="jobrow"><div class="jobInfo"><div class="jobtitle">'+clean(job.title)+'</div>'+
- '<div class="jobmeta">'+clean(job.company)+' · '+clean(job.location||'Location not specified')+'</div>'+
- '<div class="pills"><span class="pill">'+clean(job.programme||'Role')+'</span><span class="pill '+(available&&!old?'good':'line')+'">'+clean(status)+'</span>'+'<span class="pill tier'+roleTier(job)+'">Role tier '+roleTier(job)+'</span><span class="pill">'+clean(intake(job)[1])+'</span>'+oldTag+added+scoreTag+deadline+stage+'</div></div>'+
- '<div class="jobactions"><a class="btn primary" href="'+href(job.url)+'" target="_blank" rel="noopener">Official posting ↗</a>'+
- '<label class="checklabel"><input type="checkbox" data-key="'+clean(kjob(job))+'" data-field="applied" '+(x.applied?'checked':'')+'> Applied</label></div></div>'+
- '<details class="roleDetails"><summary>CV match, requirements & application notes</summary>'+
- (old?'<p class="jobflag">'+clean(archiveReason(job))+'</p>':'')+priorityPanel(job)+
- (job.eligibilityFlags?.length?'<p class="jobflag"><b>Eligibility to verify:</b> '+clean(job.eligibilityFlags.join(' · '))+'</p>':'')+
- (job.note?'<p class="small"><b>Source note:</b> '+clean(job.note)+'</p>':'')+
- (job.guidance?'<p class="small"><b>Application guidance:</b> '+clean((job.guidance.showcase||[]).join(' · '))+'</p>':'')+
- jobTrack(job)+'</details></article>';
+function build(){
+ const groups=new Map();
+ for(const j of rawJobs){let k=canonical(j);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(j)}
+ jobs=[];const seen=new Set();
+ for(const g of groups.values()){
+  g.sort((a,b)=>Number(!!due(b))-Number(!!due(a))||Number(!!posted(b))-Number(!!posted(a))||compare(b.firstSeen,a.firstSeen));
+  const j={...g[0]}, ids=g.map(r=>r.id);
+  ids.forEach(i=>seen.add(i));
+  const latest=g.slice().sort((a,b)=>compare(a.lastSeenAt||a.lastSeen,b.lastSeenAt||b.lastSeen))[0];
+  j.firstSeen=g.map(i=>i.firstSeen||date(i.firstSeenAt)).filter(Boolean).sort()[0]||'';
+  j.firstSeenAt=g.map(i=>i.firstSeenAt||i.firstSeen).filter(Boolean).sort()[0]||'';
+  if(latest.url&&latest.status==='active')j.url=latest.url;
+  j.lastSeen=latest.lastSeen;j.lastSeenAt=latest.lastSeenAt;
+  j.publishedAt=g.map(posted).filter(Boolean).sort()[0]||'';
+  j.description=g.map(i=>i.description||'').sort((a,b)=>b.length-a.length)[0];
+  j.eligibilityFlags=[...new Set(g.flatMap(i=>i.eligibilityFlags||[]))];
+  if(g.some(i=>i.status==='active'))j.status='active';
+  j.boardSeenAt=g.map(i=>i.boardSeenAt||'').sort().pop();
+  j.criteria=g.find(i=>i.criteria)?.criteria||{};
+  j.duration=g.find(i=>i.duration)?.duration||'';
+  j.startDate=g.find(i=>i.startDate)?.startDate||'';
+  const active=ids.map(i=>[i,state('job:'+i)]).filter(([i,x])=>Object.keys(x).length).sort((a,b)=>Number(!!b[1].applied)-Number(!!a[1].applied)||Number(!!b[1].saved)-Number(!!a[1].saved));
+  if(active.length){
+   const x=edit(key(j));
+   for(const [i,old] of active)if(i!==j.id){
+    for(const [k,v] of Object.entries(old))if(!x[k]&&v)x[k]=v;
+    if(old.notes&&x.notes&&!x.notes.includes(old.notes))x.notes+='\n'+old.notes;
+    saved.mergedRecords ||= {};saved.mergedRecords[i]=old;delete saved.entries['job:'+i]
+   }
+  }
+  jobs.push(j)
+ }
+ for(const [k,x] of Object.entries(saved.entries)){
+  const id=k.slice(4);if(!k.startsWith('job:')||seen.has(id)||(!x.applied&&!x.saved&&!saved.custom[id]))continue;
+  const label=id.replace(/-/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+  const local=saved.custom[id]||x.jobSnapshot||{company:label.split(' ')[0],title:label.split(' ').slice(1).join(' ')||label,orphan:true};
+  jobs.push({...local,id,local:true,eligibilityFlags:local.eligibilityFlags||[]})
+ }
+ for(const j of jobs)if((app(j).applied||app(j).saved)&&!j.local){
+  const {id,company,title,location,url,programme,startDate,deadline,deadlineSource,publishedAt}=j;
+  edit(key(j)).jobSnapshot={id,company,title,location,url,programme,startDate,deadline,deadlineSource,publishedAt}
+ }
+ persist()
 }
 
 function firmClass(c){
@@ -138,6 +111,7 @@ function firmClass(c){
  if(/^(deloitte deals|kpmg deal advisory|pwc deals)$/.test(n))return ['Big Four Deals',2];
  if(/^(alvarez & marsal|alixpartners|kroll|bdo|grant thornton|teneo)$/.test(n))return ['Financial advisory',2];
  if(n==='jefferies')return ['Independent investment bank',1];
+ if(g==='Corporate finance')return ['Corporate finance',3];
  if(g==='Investment banking')return ['Investment bank',2];
  if(g==='Global & corporate banking')return ['CIB / Corporate banking',2];
  if(g==='Private equity & credit')return ['PE / Private credit',2];
@@ -147,99 +121,8 @@ function firmClass(c){
  if(g==='Private banking & wealth')return ['PB / Wealth management',3];
  return ['Research / Data / Ratings',3];
 }
-function intake(j){
- const raw=String(j.startDate||j.start_date||'');
- if(/^2027-0[34]/.test(raw))return ['target','March–April 2027'];
- if(/^2027-0[12]/.test(raw))return ['early','Earlier start · check availability'];
- if(/^2027-0[56]/.test(raw))return ['summer','May–June 2027 · high priority'];
- if(/^2027-0[78]/.test(raw))return ['summer','July–August 2027 · high priority'];
- if(/^2027-(09|1[012])/.test(raw))return ['later','Later 2027 intake'];
- const t=(j.title+' '+(j.programme||'')).toLowerCase();
- if(/march|april/.test(t)&&/2027/.test(t))return ['target','March–April signal · verify'];
- if(/summer/.test(t)&&/2027/.test(t))return ['summer','Summer 2027 · verify start'];
- if(/autumn|fall/.test(t)&&/2027/.test(t))return ['later','Later intake signal · verify'];
- return ['unknown','Start date unconfirmed'];
-}
-function careerTrackFor(j){
- const t=(j.title||'').toLowerCase(),c=companies.find(x=>x.name===j.company);
- if(/strategic communications|public relations|marketing|communications consultant/.test(t))return 'other';
- if(/investment bank|capital advisor|mergers|m&a|equity capital markets|debt capital markets|leveraged finance/.test(t))return 'ib';
- if(/corporate bank|structured finance|credit analyst|transaction advisory|transaction services|due diligence|valuation|restructur|corporate finance|project finance|financial advisory/.test(t))return 'finance';
- if(/strategy|management consult|associate consultant|business analyst|consultant|associate|analyst/.test(t)&&c&&/MBB|Strategy consulting/.test(firmClass(c)[0]))return 'strategy';
- if(/strategy consult|strategic transformation|strategy & transformation|corporate strategy/.test(t))return 'strategy';
- if(c&&c.category==='Investment banking'&&/analyst|intern|associate/.test(t)&&!/sales|trading|wealth|risk|compliance|operations|technology|engineer|audit|human resources/.test(t))return 'ib';
- return 'other';
-}
-function targetScore(j){
- const p=careerPriority(j),r=roleSignals(j),t=intake(j)[0],x=entry(kjob(j));
- if(r.onlyNational||r.priorIntake||isArchived(j))return -100;
- let v=p.score+(['ib','strategy'].includes(careerTrackFor(j))?12:0)+(t==='target'||t==='summer'?25:t==='later'?-15:t==='early'?-8:0);
- if(r.senior||r.mba)v-=35;
- if(x.applied)v-=40;
- if(!r.uae)v-=12;
- if(/\b(compliance|internal audit|cybersecurity|public relations|strategic communications|marketing|software engineer|recruiter)\b/i.test(j.title))v-=45;
- const d=daysUntil(verifiedDeadline(j));if(d>=0&&d<=7)v+=8;
- return v;
-}
-function roleTier(j){const p=careerPriority(j).score;return p>=72?1:p>=55?2:p>=35?3:4}
-
-
 const logoDomains={'Addepar':'addepar.com','Barclays':'barclays.com','Citi':'citi.com','FTI Consulting':'fticonsulting.com','FTI Capital Advisors':'fticapitaladvisors.com','MUFG':'mufg.jp','Point72':'point72.com','Roland Berger':'rolandberger.com','Teneo':'teneo.com','Bank of America':'bankofamerica.com','Boston Consulting Group':'bcg.com','Capgemini':'capgemini.com','Capgemini Invent':'capgemini.com','Fidelity International':'fidelityinternational.com','Goldman Sachs':'goldmansachs.com','Grant Thornton':'grantthornton.global','Houlihan Lokey':'hl.com','JPMorgan Chase':'jpmorganchase.com','JPMorgan':'jpmorgan.com','Jefferies':'jefferies.com','Julius Baer':'juliusbaer.com','Kearney':'kearney.com','Lazard':'lazard.com','McKinsey & Company':'mckinsey.com','Morgan Stanley':'morganstanley.com','PwC Consulting':'pwc.com','PwC Deals':'pwc.com','Schonfeld Strategic Advisors':'schonfeld.com','Standard Chartered':'sc.com','Wellington Management':'wellington.com','UBS':'ubs.com','Deutsche Bank':'db.com','HSBC':'hsbc.com','Crédit Agricole CIB':'ca-cib.com','Mirabaud':'mirabaud.com','Schroders':'schroders.com','EY-Parthenon':'ey.com','Bain & Company':'bain.com','Strategy&':'strategyand.pwc.com','Oliver Wyman':'oliverwyman.com','Deloitte Deals':'deloitte.com','KPMG Deal Advisory':'kpmg.com','Alvarez & Marsal':'alvarezandmarsal.com','Evercore':'evercore.com','Moelis & Company':'moelis.com','Rothschild & Co':'rothschildandco.com'};
-function brandLogo(name){
- if(/^MUFG(?:\s|$)/i.test(name))return "<span class=\"employerLogo\" aria-hidden=\"true\"><svg viewBox=\"0 0 40 40\" width=\"30\" height=\"30\"><circle cx=\"20\" cy=\"20\" r=\"15\" fill=\"none\" stroke=\"#d71920\" stroke-width=\"5\"/><circle cx=\"20\" cy=\"20\" r=\"7\" fill=\"#d71920\"/></svg></span>";
- const c=companies.find(z=>z.name===name);let domain=logoDomains[name]||'';
- if(!domain&&c?.url){try{const h=new URL(c.url).hostname.replace(/^www\./,'');if(!/workdayjobs|greenhouse|ashbyhq|smartrecruiters|tal\.net|linkedin|successfactors|oraclecloud|icims|taleo|myworkday|eightfold/.test(h))domain=h}catch(_){}}
- return '<span class="employerLogo" aria-hidden="true"><span>'+avatar(name)+'</span>'+(domain?'<img src="https://www.google.com/s2/favicons?domain='+encodeURIComponent(domain)+'&amp;sz=64" alt="" width="30" height="30" loading="lazy" decoding="async" referrerpolicy="no-referrer">':'')+'</span>';
-}
-function detectedAt(j){return j.firstSeenAt||j.firstSeen||''}
-function detectedLabel(j){const raw=detectedAt(j);if(!raw)return 'Not recorded';if(raw.length===10)return when(raw);const d=Date.parse(raw);if(!Number.isFinite(d))return 'Not recorded';const h=Math.floor((Date.now()-d)/3600000);if(h>=0&&h<1)return '<1h ago';if(h>=1&&h<24)return h+'h ago';if(h>=24&&h<168)return Math.floor(h/24)+'d ago';return when(new Date(d).toISOString().slice(0,10))}
-function contractLabel(j){const t=(j.title+' '+(j.programme||'')).toLowerCase();return /off.?cycle/.test(t)?'Off-cycle':/summer/.test(t)?'Summer':/spring/.test(t)?'Spring':/graduate|rotational/.test(t)?'Graduate':/intern/.test(t)?'Internship':j.programme||'Full-time / other'}
-function divisionLabel(j){const k=careerTrackFor(j),c=companies.find(z=>z.name===j.company);return j.division||({ib:'Investment banking',strategy:'Strategy consulting',finance:'Corporate finance & deals',other:c?.category||'Other'})[k]}
-function publishedDate(j){
- const d=String(j.publishedAt||'').slice(0,10);
- if(!/^\d{4}-\d{2}-\d{2}$/.test(d))return '';
- const v=new Date(d+'T00:00:00Z');
- return Number.isFinite(v.getTime())&&v.toISOString().slice(0,10)===d?d:'';
-}
-function roleTable(list,scope){
- if(!list.length)return '<div class="empty">No matching job links. Adjust your filters or check employer portals.</div>';
- const body=list.map(j=>{
-  const x=entry(kjob(j)),c=companies.find(z=>z.name===j.company),fc=c?firmClass(c):['Unclassified',4],d=verifiedDeadline(j),days=daysUntil(d),old=isArchived(j),newly=addedThisWeek(j)&&!old,match=window.CareerCV&&window.CareerCV.ready()?window.CareerCV.score(j):null;
-  const status=old?'Archived':feedFresh(j)?'Feed-listed':feedPartial(j)?'Partial feed · verify':'Verify listing',posted=publishedDate(j),external=/corroborated external/i.test(j.publicationDateSource||'');
-  const place=String(j.location||'Not confirmed').replace(/Dubai International Financial Centre, Dubai/g,'Dubai, DIFC');
-  const start=intake(j)[1];
-  return '<tr class="roleTableRow'+(newly?' recentRow':'')+'"><td class="publishedCell" data-label="Published">'+(posted?'<time datetime="'+clean(posted)+'" title="'+clean(j.publicationDateSource||'Recorded posting date; verify on official listing')+'">'+clean(when(posted))+'</time>'+(external?'<small>Reported · verify</small>':''):'<span class="dateUnknown">Not confirmed</span>')+(newly?'<span class="newRoleLabel" title="Published within the last seven calendar days">NEW</span>':'')+'<small class="detectedNote" title="Tracker discovery date">Detected '+clean(detectedLabel(j))+'</small></td><td class="companyCell" data-label="Company"><div class="tableEmployer">'+brandLogo(j.company)+'<div><strong>'+clean(j.company)+'</strong><small>'+clean(fc[0])+'</small></div></div></td><td class="tableRole" data-label="Role"><button type="button" class="tableRoleButton" data-role-details="'+clean(j.id)+'" aria-expanded="false">'+clean(j.title)+'</button><div class="tableRoleMeta"><span class="contractTag">'+clean(contractLabel(j))+'</span><span>'+clean(divisionLabel(j))+'</span><span class="pill tier'+roleTier(j)+'">Tier '+roleTier(j)+'</span></div><div class="tableRoleMeta tableSignals"><span>'+clean(status)+'</span>'+(j.eligibilityFlags?.length?'<span class="roleCaution">Check eligibility</span>':'')+(match?.score!=null?'<span>CV '+match.score+'/100</span>':'')+'</div></td><td class="locationCell" data-label="Location / start"><strong>'+clean(place)+'</strong><small>'+clean(start)+'</small></td><td class="deadlineCell" data-label="Deadline">'+(d?'<time datetime="'+clean(d)+'" class="'+(days>=0&&days<=7?'urgentDate':'')+'">'+clean(when(d))+'</time><small>'+clean(days<0?'Passed':days===0?'Today':days+'d left')+'</small>':'<span class="dateUnknown">Not confirmed</span>')+'</td><td class="actionCell" data-label="Actions"><div class="roleActionTop"><a class="tableApply" href="'+href(j.url)+'" target="_blank" rel="noopener">Apply ↗</a><button class="roleSave '+(x.saved?'isSaved':'')+'" type="button" data-save-role="'+clean(j.id)+'" aria-label="'+(x.saved?'Unsave':'Save')+' role" aria-pressed="'+!!x.saved+'">'+(x.saved?'★':'☆')+'</button></div><label class="tableApplied"><input type="checkbox" data-key="'+clean(kjob(j))+'" data-field="applied" '+(x.applied?'checked':'')+'> Applied</label></td></tr>';
- }).join('');
- return '<div class="roleTableScroll"><table class="roleTable"><colgroup><col class="colPublished"><col class="colCompany"><col class="colRole"><col class="colLocation"><col class="colDeadline"><col class="colAction"></colgroup><thead><tr><th>Published</th><th>Company / type</th><th>Role / division</th><th>Location / start</th><th>Deadline</th><th>Actions</th></tr></thead><tbody>'+body+'</tbody></table></div>';
-}
-function sortJobs(list){let sort=$('roleSort').value,fit=j=>window.CareerCV&&window.CareerCV.ready()?(window.CareerCV.score(j).score??-1):careerPriority(j).score;return list.sort((a,b)=>sort==='priority'?targetScore(b)-targetScore(a)||fit(b)-fit(a)||a.company.localeCompare(b.company):sort==='company'?a.company.localeCompare(b.company)||a.title.localeCompare(b.title):sort==='deadline'?(verifiedDeadline(a)||'9999').localeCompare(verifiedDeadline(b)||'9999'):sort==='published'?publishedDate(b).localeCompare(publishedDate(a))||detectedAt(b).localeCompare(detectedAt(a)):detectedAt(b).localeCompare(detectedAt(a))||a.company.localeCompare(b.company))}
-function renderJobs(){let q=$('searchInput').value.trim().toLowerCase(),t=$('roleCategory').value,f=$('roleStatus').value,exp=$('experienceFilter').value,elig=$('eligibilityFilter').value,loc=$('locationFilter').value;
-let found=sortJobs(jobs.filter(j=>{const r=roleSignals(j),deadline=verifiedDeadline(j),days=daysUntil(deadline),apply=entry(kjob(j)).applied;
-if(isArchived(j)&&f!=='archive'&&f!=='applied')return false;
-if(f==='archive'&&!isArchived(j))return false;
-if((r.onlyNational||r.priorIntake)&&elig!=='national'&&!apply)return false;
-return (!q||[j.company,j.title,j.location,j.programme,j.division].join(' ').toLowerCase().includes(q))
-&&(!$('careerTrack').value||careerTrackFor(j)===$('careerTrack').value)
-&&(!$('intakeFilter').value||intake(j)[0]===$('intakeFilter').value)
-&&(!t||roleType(j)===t)
-&&(!f||(f==='feed'&&['ashby','greenhouse','workday','smartrecruiters','oracle'].includes(j.source)&&j.status==='active')||(f==='manual'&&j.source==='curated')||(f==='applied'&&apply)||(f==='saved'&&entry(kjob(j)).saved)||(f==='week'&&addedThisWeek(j))||(f==='soon'&&days>=0&&days<=7)||(f==='archive'&&isArchived(j))||(f==='expired'&&days<0)||(f==='unknown'&&!deadline)||(f==='watch'&&!!j.deadlineChangedAt))
-&&(!exp||(exp==='intern'&&r.intern)||(exp==='senior'&&r.senior)||(exp==='early'&&!r.senior&&!r.intern))
-&&(!elig||(elig==='mba'&&r.mba)||(elig==='national'&&r.national)||(elig==='quant'&&r.quant)||(elig==='nominal'&&!r.mba&&!r.national&&!r.quant))
-&&(!loc||(loc==='uae'&&r.uae)||(loc==='uncertain'&&!r.uae))
-;
-}));
-$('openingsSummary').textContent=found.length+' job links shown · '+jobs.filter(j=>!isArchived(j)&&addedThisWeek(j)&&!roleSignals(j).onlyNational&&!roleSignals(j).priorIntake).length+' relevant links published this week · '+jobs.filter(isArchived).length+' archived · '+(coverage.verifiedFeeds||0)+' verified feeds. Monitoring incomplete.';
-$('jobList').innerHTML=found.length?roleTable(found,'openings'):'<div class="empty">No matching job links. Try fewer filters or visit the firm directory.</div>'; }
 function avatar(name){let bits=name.replace(/[^\p{L}\p{N} ]/gu,'').split(/\s+/).filter(Boolean);return clean((bits.length>1?bits.slice(0,2).map(b=>b[0]).join(''):name.slice(0,2)).toUpperCase())}
-function filterCompanies(){let q=$('companySearch').value.trim().toLowerCase(),sector=$('companySector').value,filter=$('companyFilter').value;
-return companies.map((c,i)=>({...c,_i:i})).filter(c=>{let list=jobs.filter(j=>j.company===c.name&&!isArchived(j));let x=entry(kcompany(c._i));return (!q||[c.name,c.category,c.geo,c.fit,firmClass(c)[0],'Tier '+firmClass(c)[1],...(c.aliases||[]),...(c.divisions||[]),...(c.tags||[]),...list.map(j=>j.title)].join(' ').toLowerCase().includes(q))&&(!sector||sector===c.category)&&(!filter||(filter==='withjobs'&&list.length)||(filter==='due'&&isDue(c,c._i))||(filter==='tier'+firmClass(c)[1])||(filter==='saved'&&x.saved)||(filter==='verified'&&c.presenceStatus==='Verified UAE vacancy example'))}).sort((a,b)=>(!!entry(kcompany(b._i)).saved)-(!!entry(kcompany(a._i)).saved)||firmClass(a)[1]-firmClass(b)[1]||a.name.localeCompare(b.name));}
-function renderChips(){let sec=$('companySector').value;let count={};companies.forEach(c=>count[c.category]=(count[c.category]||0)+1);$('sectorChips').innerHTML=`<button class="${sec?'':'selected'}" data-sector="">All sectors · ${companies.length}</button>`+Object.keys(count).sort().map(x=>`<button data-sector="${clean(x)}" class="${sec===x?'selected':''}">${clean(x)} · ${count[x]}</button>`).join('')}
-function renderCompanies(){let found=filterCompanies(),q=$('companySearch').value.trim().toLowerCase(),sector=$('companySector').value,filter=$('companyFilter').value;
- const n=showAll||q||sector||filter?found.length:Math.min(found.length,40);
- $('companySummary').textContent=found.length+' matching international employers · select a firm to open its application guide';
- $('companyList').innerHTML=found.length?found.slice(0,n).map(c=>{let list=jobs.filter(j=>j.company===c.name&&!isArchived(j)),x=entry(kcompany(c._i));return `<article class="firmtile"><div class="tileupper">${brandLogo(c.name)}<div style="min-width:0"><h3>${clean(c.name)}</h3><div class="pills"><span class="pill tier${firmClass(c)[1]}">Tier ${firmClass(c)[1]}</span><span class="pill">${clean(firmClass(c)[0])}</span><span class="pill">${clean(c.category)}</span>${list.length?`<span class="pill good">${list.length} job links</span>`:''}${monitoringBadge(c.name)}</div></div></div><p>${clean(c.fit||'Finance / investment roles')}</p><div class="tilecontrols"><button class="savedbtn ${x.saved?'on':''}" data-save-firm="${clean(c.id)}" title="Save as target employer">${x.saved?'★ Saved':'☆ Save'}</button><button class="btn" data-open-firm="${clean(c.id)}" aria-label="Open career guide for ${clean(c.name)}">View firm →</button></div></article>`}).join('')+(found.length>n?`<div style="padding:14px 0"><button id="showMore" class="btn">Show all ${found.length} firms ↓</button></div>`:''):'<div class="empty">No firms match these filters. Clear the search or choose a different sector.</div>';
- renderChips()
-}
 const GUIDES={
  'Asset management':{about:'Global investment managers allocate client capital across equities, fixed income, alternatives and multi-asset portfolios. Investment research, portfolio evaluation and risk analysis are central to many roles.',roles:['Investment Research Analyst','Equity Research Analyst','Fixed Income / Credit Analyst','Portfolio Analyst','Investment Risk Analyst','Institutional Investment Associate'],prep:'Be able to discuss an investment thesis, portfolio risk and performance, financial statements and asset-allocation decisions.'},
  'Hedge funds':{about:'International alternative managers use fundamental, macro, credit or systematic strategies. Research, portfolio risk and investment operations roles differ substantially in quantitative requirements.',roles:['Investment Analyst','Fundamental Equity Analyst','Credit Analyst','Portfolio Risk Analyst','Investment Strategy Associate','Investor Relations Analyst'],prep:'Prepare a stock or credit investment thesis, explain risk/reward and catalysts, and understand derivatives. Quantitative roles can require advanced mathematics, programming and statistics.'},
@@ -250,137 +133,417 @@ const GUIDES={
  'Consulting & deals':{about:'Established international consultancies work on corporate strategy, restructuring, business transformation, transaction due diligence and value creation. Financial analysis and transaction experience are especially relevant to financial-services and deals teams.',roles:['Strategy Consultant','Financial Services Consultant','Transaction Advisory Analyst','Commercial Due Diligence Analyst','Restructuring Analyst','Valuations Associate'],prep:'Practise case interviews with MECE frameworks, market sizing, profitability and market entry. For Deals, add financial modelling, accounting and valuation.'},
  'Ratings, research & data':{about:'International rating agencies, investment data firms and analytics providers support capital markets through credit opinions, quantitative research, financial information and risk tools.',roles:['Credit Ratings Analyst','Investment Research Analyst','Financial Research Analyst','Market Data Analyst','Portfolio Analytics Associate','Risk Analyst'],prep:'Be comfortable interpreting financial statements, cash flows and debt metrics; discuss industry risks, financial markets and clear research conclusions.'}
 };
-function guideFor(c){return GUIDES[c.category]||GUIDES['Asset management']}
-function profileBody(c){let i=companies.findIndex(x=>x.id===c.id),key=kcompany(i),x=entry(key),g=guideFor(c),list=jobs.filter(j=>j.company===c.name&&!isArchived(j)),isCareers=/careers|career|jobs|recrutement|graduate|job-search|job-boards/i.test(c.url);
- let stages=['Find an eligible role','Tailor CV and application','Employer screening / assessments','Interview preparation and follow-up'];
- let desc=['Verify the Dubai/UAE location, experience level, degree, internship eligibility and any published deadline.','Connect your private-credit, transactions, financial-statement and analytical experience to the specific position.','Recruitment steps depend on the firm and role. Track screening calls, numerical tests, case studies, technical tests and interview dates.','Prepare 2–3 relevant examples, a market or transaction discussion, and technical topics for your target role. Save your next action.'];
- return `<div class="profilehero"><div class="eyebrow">INTERNATIONAL FIRM PROFILE <span class="hseparator"></span> ${clean(c.category).toUpperCase()}</div><h2>${clean(c.name)}</h2><p>${clean(g.about)}</p><div class="profiletags"><span class="pill">${clean(c.priority)} tracking priority</span><span class="pill">${clean(c.tier||'International firm')}</span><span class="pill">${clean(c.presenceStatus||'UAE presence not independently checked')}</span>${monitoringBadge(c.name)}</div>${c.divisions?.length?`<div class="eligibilitynote">Divisions covered by this official portal: ${clean(c.divisions.join(' · '))}</div>`:''}<div class="profilecta"><a class="btn primary" target="_blank" rel="noopener" href="${href(c.url)}">${isCareers?'Official careers / applications ↗':'Official website ↗'}</a><a class="btn" href="#openings" data-close-profile="1">Browse direct job links</a></div></div>
- <div class="profilebody"><div class="profileleft"><section class="profileblock"><h3>Career development pathways</h3><p>Relevant skills and requirements depend on the specific role and employer.</p><div class="targetlist">${g.roles.map(r=>`<span>${clean(r)}</span>`).join('')}</div></section>
- <section class="profileblock"><h3>How to apply · step by step</h3><p class="tiny">Practical general process, not a verified company-specific hiring timeline.</p>${stages.map((v,i)=>`<div class="processitem"><div class="processnum">${i+1}</div><div><b>${clean(v)}</b><p>${clean(desc[i])}</p></div></div>`).join('')}</section>
- <section class="profileblock"><h3>What to prepare</h3><p>${clean(g.prep)}</p></section>
- <section class="profileblock"><div class="sectionline"><h3>Job postings linked to this firm</h3><span class="pill">${list.length} direct / feed links</span></div>${list.length?list.map(j=>`<div class="profilejob"><b>${clean(j.title)}</b><p>${clean(j.location)} · ${clean(j.programme)} ${j.deadline?'· Deadline '+clean(when(j.deadline)):''}</p><a target="_blank" rel="noopener" href="${href(j.url)}">View official job posting ↗</a> <span class="tiny">${feedFresh(j)?'Verified in latest feed':'Verify posting status'}</span></div>`).join(''):'<div class="empty">No specific Dubai vacancy is linked yet. Check the official applications page. The separate daily ChatGPT alert may flag future roles.</div>'}</section>
- </div><div class="profileright"><div class="profilebox"><h3>Your application checklist</h3><div class="companyrow"><label class="checklabel"><input type="checkbox" data-key="${clean(key)}" data-field="saved" ${x.saved?'checked':''}> ★ Save firm</label><label class="checklabel"><input type="checkbox" data-key="${clean(key)}" data-field="reviewed" ${x.reviewed?'checked':''}> Reviewed</label><label class="checklabel"><input type="checkbox" data-key="${clean(key)}" data-field="applied" ${x.applied?'checked':''}> Applied</label></div><div class="track"><label class="fieldlabel">Next check<input type="date" data-key="${clean(key)}" data-field="check" value="${clean(x.check||reviewDate(i))}"></label><label class="fieldlabel">Application role / link<input type="text" data-key="${clean(key)}" data-field="url" value="${clean(x.url||'')}" placeholder="Paste a role URL"></label></div><label class="fieldlabel">My notes<textarea data-key="${clean(key)}" data-field="notes" placeholder="Who contacted me? What is the interview process? Next steps…">${clean(x.notes||'')}</textarea></label><p class="profilenote">Saved privately in this browser. Open Notes to download a backup.</p></div><div class="profilebox"><h3>Good target titles</h3><p>${clean(c.fit)}</p><div class="separator"></div><p class="tiny">Check the employer's career portal for actual vacancies and eligibility. Directory inclusion does not mean it is hiring in Dubai now.</p></div></div></div>`;
-}
-let activeFirm=null;
-function openFirm(id){let c=companies.find(x=>x.id===id);if(!c)return;activeFirm=c.id;$('firmModalBody').innerHTML=profileBody(c);$('firmModal').hidden=false;document.body.style.overflow='hidden';history.replaceState(null,'','#firm/'+encodeURIComponent(c.id));$('firmModal').querySelector('.modalpage').scrollTop=0}
-function closeFirm(){if($('firmModal').hidden)return;$('firmModal').hidden=true;document.body.style.overflow='';activeFirm=null;setPanel('companies')}
-function searchFirms(q){q=(q||'').trim().toLowerCase();if(!q)return[];return companies.map(c=>({...c,score:(c.name.toLowerCase()===q?100:c.name.toLowerCase().startsWith(q)?70:c.name.toLowerCase().includes(q)?50:0)+(c.fit||'').toLowerCase().includes(q)*10+(c.category||'').toLowerCase().includes(q)*5+[...(c.tags||[]) ,...(c.aliases||[]),...(c.divisions||[])].some(t=>t.toLowerCase().includes(q))*20+(c.priority==='High'?1:0)})).filter(c=>c.score>0).sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name))}
-function suggest(q){let found=searchFirms(q).slice(0,9);$('globalResults').hidden=!q.trim();$('globalResults').innerHTML=found.length?found.map((c,i)=>`<button role="option" class="suggestion" data-suggest="${clean(c.id)}"><span><span class="suggname">${clean(c.name)}</span><br><span class="suggmeta">${clean(c.category)} · ${clean(c.fit)}</span></span><span class="keyhint">Open ↗</span></button>`).join(''):'<div class="empty">No match. Try a sector such as asset management, credit or consulting.</div>'}
-let applicationFilter='all',applicationQuery='',applicationExpanded=new Set();
-function renderApplications(){
- const all=jobs.filter(j=>entry(kjob(j)).applied).sort((a,b)=>(entry(kjob(b)).date||'').localeCompare(entry(kjob(a)).date||''));
- const stage=j=>entry(kjob(j)).stage||'Applied', closed=j=>['Rejected','Closed','Withdrawn','Offer declined','Offer accepted'].includes(stage(j)), interview=j=>/assessment|hirevue|prvi|interview|round [123]|case|modelling|superday/i.test(stage(j));
- for(const j of all){const x=entry(kjob(j));x.jobSnapshot={id:j.id,company:j.company,title:j.title,url:j.url,location:j.location,programme:j.programme,source:j.source,status:j.status,deadline:j.deadline||'',publishedAt:j.publishedAt||'',eligibilityFlags:[]};}
- persist();
- $('applicationCounts').innerHTML=[['all','All',all.length],['active','In progress',all.filter(j=>!closed(j)&&stage(j)!=='Offer').length],['interview','Interviews / tests',all.filter(interview).length],['offer','Offers',all.filter(j=>stage(j)==='Offer').length],['closed','Closed',all.filter(closed).length]].map(([k,label,n])=>`<button type="button" class="appFilter ${applicationFilter===k?'selected':''}" data-app-filter="${k}">${label} <b>${n}</b></button>`).join('');
- const list=all.filter(j=>(applicationFilter==='all'||applicationFilter==='active'&&!closed(j)&&stage(j)!=='Offer'||applicationFilter==='interview'&&interview(j)||applicationFilter==='offer'&&stage(j)==='Offer'||applicationFilter==='closed'&&closed(j))&&[j.company,j.title,stage(j)].join(' ').toLowerCase().includes(applicationQuery));
- $('applicationList').innerHTML=list.length?list.map(j=>{const x=entry(kjob(j)),k=clean(kjob(j)),st=stage(j),next=x.interviewDate||x.followdate||'',open=applicationExpanded.has(j.id);return `<article class="appRow"><button type="button" class="appRowMain" data-app-expand="${clean(j.id)}" aria-expanded="${open}"><span class="appIdentity">${brandLogo(j.company)}<span><strong>${clean(j.title)}</strong><small>${clean(j.company)} · ${clean(j.location||'')}</small></span></span><span class="appDate"><small>Applied</small>${clean(when(x.date)||'—')}</span><span class="appStage" data-stage="${clean(st)}">${clean(st)}</span><span class="appDate"><small>Next date</small>${clean(when(next)||'—')}</span><span class="appExpand">${open?'−':'+'} <small>Notes</small></span></button>${open?`<div class="appDetails">${jobTrack(j)}<label class="fieldlabel">Interview / assessment date<input type="date" data-key="${k}" data-field="interviewDate" value="${clean(x.interviewDate||'')}"></label><div class="appDetailFooter"><a href="${href(j.url)}" target="_blank" rel="noopener">Official listing ↗</a><label><input type="checkbox" data-key="${k}" data-field="applied" checked> Applied</label><small>Saved locally</small></div></div>`:''}</article>`;}).join(''):'<div class="empty">No applications match this view.</div>';
-}
-document.addEventListener('click',e=>{const f=e.target.closest('[data-app-filter]');if(f){applicationFilter=f.dataset.appFilter;renderApplications();return}const b=e.target.closest('[data-app-expand]');if(b){const id=b.dataset.appExpand;if(applicationExpanded.has(id))applicationExpanded.delete(id);else applicationExpanded.add(id);renderApplications();}});
-$('applicationSearch').addEventListener('input',e=>{applicationQuery=e.target.value.trim().toLowerCase();renderApplications()});
-function renderDashboard(){
- let now=today(),active=jobs.filter(j=>!isArchived(j)&&!roleSignals(j).onlyNational&&!roleSignals(j).priorIntake),newJobs=active.filter(addedThisWeek).sort((a,b)=>(b.firstSeenAt||b.publishedAt||'').localeCompare(a.firstSeenAt||a.publishedAt||''));
- const soon=active.filter(j=>{const d=daysUntil(verifiedDeadline(j));return d>=0&&d<=7&&!entry(kjob(j)).applied}).sort((a,b)=>verifiedDeadline(a).localeCompare(verifiedDeadline(b)));
- const applied=jobs.filter(j=>entry(kjob(j)).applied).sort((a,b)=>(entry(kjob(b)).date||'').localeCompare(entry(kjob(a)).date||''));
- const savedFirms=companies.filter((c,i)=>entry(kcompany(i)).saved);
- const renderRole=(j,details)=>`<div class="dashitem"><div class="dashEmployer">${brandLogo(j.company)}<div><strong>${clean(j.title)}</strong><small>${clean(j.company)}${details?' · '+clean(details):''}</small></div></div><a href="${href(j.url)}" target="_blank" rel="noopener">Open ↗</a></div>`;
- const queue=active.filter(j=>!entry(kjob(j)).applied&&targetScore(j)>=55&&intake(j)[0]!=='later'&&intake(j)[0]!=='summer').sort((a,b)=>targetScore(b)-targetScore(a)).slice(0,6);
- const summer=active.filter(j=>!entry(kjob(j)).applied&&intake(j)[0]==='summer').sort((a,b)=>targetScore(b)-targetScore(a)).slice(0,8);
- $('summerQueue').innerHTML=summer.length?summer.map(j=>renderRole(j,intake(j)[1])).join(''):'<div class="dashmute">No unsubmitted summer links identified in the current feed. Check employer portals.</div>';
- $('targetQueue').innerHTML=queue.length?queue.map(j=>renderRole(j,intake(j)[1])).join(''):'<div class="dashmute">No high-fit unsubmitted links in the current feed. Check the firm directory.</div>';
- $('newJobs').innerHTML=roleTable(active.filter(j=>publishedDate(j)).sort((a,b)=>publishedDate(b).localeCompare(publishedDate(a))||detectedAt(b).localeCompare(detectedAt(a))).slice(0,12),'recent');
- $('closingJobs').innerHTML=soon.length?soon.slice(0,4).map(j=>renderRole(j,when(verifiedDeadline(j)))).join(''):'<div class="dashmute">No verified deadlines within 7 days. Most employer feeds do not supply closing dates.</div>';
- $('myApplications').innerHTML=applied.length?applied.slice(0,4).map(j=>renderRole(j,entry(kjob(j)).stage||'Applied')).join(''):'<div class="dashmute">Nothing marked Applied yet. Open a role and tick Applied when you submit.</div>';
- $('priorityFirms').innerHTML=savedFirms.length?savedFirms.slice(0,5).map(c=>`<div class="dashitem"><div><strong>${clean(c.name)}</strong><small>${clean(c.category)}</small></div><button class="savedbtn on" data-dashboard-firm="${clean(c.id)}">Open →</button></div>`).join(''):'<div class="dashmute">Save companies in Explore firms to create your priority shortlist.</div>';
- const expired=jobs.filter(isArchived).length;
- $('dashboardFooter').innerHTML=`<b>${expired} archived or withdrawn link${expired===1?'':'s'}</b> · ${jobs.filter(j=>!verifiedDeadline(j)).length} links have no published employer deadline · ${meta.sources?.filter(x=>x.status==='ok').length||0} complete and ${meta.sources?.filter(x=>x.status==='partial').length||0} partial scans of ${meta.sources?.length||5} configured feeds. <a href="#companies">Browse monitoring status</a>`;
-}
-function updateStats(){ $('companyCount').textContent=companies.length;$('heroFirmCount').textContent=companies.length;$('roleCount').textContent=jobs.filter(j=>!roleSignals(j).onlyNational&&!roleSignals(j).priorIntake).length;let appliedJobs=jobs.filter(j=>entry(kjob(j)).applied).length;let appliedFirms=new Set(jobs.filter(j=>entry(kjob(j)).applied).map(j=>j.company));companies.forEach((c,i)=>{if(entry(kcompany(i)).applied)appliedFirms.add(c.name)});$('appliedCount').textContent=appliedFirms.size;let due=companies.map((c,i)=>({c,i})).filter(z=>isDue(z.c,z.i));$('dueCount').textContent=due.length;$('todayList').innerHTML=due.length?due.slice(0,6).map(z=>`<p style="margin:11px 0"><b>${clean(z.c.name)}</b><br><span class="small">Review ${clean(when(entry(kcompany(z.i)).check||reviewDate(z.i)))}</span><br><a target="_blank" rel="noopener" href="${href(z.c.url)}">Open jobs ↗</a></p>`).join(''):'<p>No employer reviews due today.</p>';renderDashboard();renderApplications();}
-function renderHealth(){const ok=meta.lastSuccessfulAt;const parseDate=d=>{if(!d)return '';try{return new Date(d).toLocaleString('en-GB',{timeZone:'Asia/Dubai',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' Dubai'}catch(e){return d}};const sources=meta.sources||[],complete=sources.filter(x=>x.status==='ok').length,partial=sources.filter(x=>x.status==='partial').length;$('lastChecked').textContent=ok?'Last successful feed check: '+parseDate(ok):'Scheduled feed check not yet confirmed';$('liveText').textContent=ok?'Supported feeds checked; coverage varies':'Preview · deployment required';$('liveDot').className='dot '+(ok?'ok':'warn');$('feedCount').textContent=complete+' complete · '+partial+' partial · '+sources.filter(x=>x.status==='failed').length+' failed / '+(sources.length||5)+' feeds';$('healthList').innerHTML=sources.length?sources.map(s=>`<p><span class="dot ${s.status==='ok'?'ok':'warn'}"></span> <b>${clean(s.company+(s.board?' · '+s.board:''))}</b><br><span class="tiny">${s.status==='ok'?s.count+' UAE-matching roles · full board scan':s.status==='partial'?s.count+' UAE-matching roles · keyword scan only; may miss jobs':s.status==='failed'?'Feed unavailable; last known roles retained'+(s.error?' · '+clean(s.error):''):clean(s.status)}</span></p>`).join(''):'<p>The live updater has not run yet. Follow the setup guide to activate automatic checks.</p>'}
-function renderSetup(){let done=(saved.setup||[]).filter(Boolean).length;$('setupProgress').style.width=(done/6*100)+'%';$('setupProgressText').textContent=done+' / 6 complete';document.querySelectorAll('[data-setup]').forEach(x=>x.checked=!!saved.setup[+x.dataset.setup])}
-function updateForm(ev){let t=ev.target,k=t.dataset.key,field=t.dataset.field;if(!k||!field)return;let x=entry(k);x[field]=t.type==='checkbox'?t.checked:t.value;if(field==='applied'&&t.checked){if(!x.date)x.date=today();if(!x.stage||x.stage==='To review')x.stage='Applied'}persist();updateStats();if(['applied','deadline','check','saved'].includes(field)){renderJobs();renderCompanies();if(activeFirm&&$('firmModal')&&!$('firmModal').hidden){let c=companies.find(z=>z.id===activeFirm);if(c)$('firmModalBody').innerHTML=profileBody(c)}}}
-function download(name,contents,mime){let u=URL.createObjectURL(new Blob([contents],{type:mime}));let a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
-function exportBackup(){download('career-watch-private-backup.json',JSON.stringify({format:'career-watch-v1',savedAt:new Date().toISOString(),state:saved},null,2),'application/json')}
-function exportCsv(){const rows=[['Company','Role','URL','Source','Published deadline','Personal deadline','Applied','Applied date','Stage','Follow up','Reference','Recruiter','Notes']];jobs.forEach(j=>{let s=entry(kjob(j));rows.push([j.company,j.title,j.url,j.source,j.deadline||'',s.deadline||'',s.applied?'Yes':'No',s.date||'',s.stage||'',s.followdate||'',s.ref||'',s.recruiter||'',s.notes||''])});download('career-watch-applications.csv',rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n'),'text/csv;charset=utf-8')}
-function parseBackup(x){if(x.format==='career-watch-v1'&&x.state)return x.state;
- // Import backups from the prior version: c0..c104 and r0..r7.
- if(x&&typeof x==='object'&&Object.keys(x).some(k=>/^c\d+$|^r\d+$/.test(k))){let old={entries:{},notes:'',setup:saved.setup||[]};Object.entries(x).forEach(([key,val])=>{if(/^c\d+$/.test(key))old.entries[key]=val;else if(/^r\d+$/.test(key)){let ix=Number(key.slice(1));let found=jobs.find(j=>j.legacyIndex===ix);if(found)old.entries[kjob(found)]=val}else if(key==='generalnotes')old.notes=typeof val==='string'?val:val?.text||''});return old}
- return null}
-async function loadLive(){if(location.protocol==='file:'){renderHealth();return}try{let r=await fetch('data/jobs.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);let d=await r.json();if(!Array.isArray(d.jobs))throw Error('Invalid jobs file');const keep=new Map(d.jobs.map(j=>[j.id,j]));for(const j of [...STATIC_JOBS,...jobs])if(!keep.has(j.id)&&(j.id==='accor-ref5862w'||entry(kjob(j)).applied))keep.set(j.id,j);for(const [k,x] of Object.entries(saved.entries))if(k.startsWith('job:')&&x.applied&&x.jobSnapshot&&!keep.has(k.slice(4)))keep.set(k.slice(4),x.jobSnapshot);jobs=[...keep.values()];meta=d.meta||{};renderHealth();renderJobs();renderCompanies();updateStats()}catch(e){renderHealth();$('lastChecked').textContent='Using bundled data · live feed unavailable: '+String(e.message)}}
-// Preserve accessible notes saved under old key if this is first run in the same origin.
-try{let legacy=localStorage.getItem('career_watch_v3');if(legacy&&!localStorage.getItem(STORE)){let old=parseBackup(JSON.parse(legacy));if(old){saved={...saved,...old};persist()}}}catch(e){}
-$('notesInput').value=saved.notes||'';$('notesInput').addEventListener('input',e=>{saved.notes=e.target.value;persist();$('notesSaved').textContent='Saved in this browser'});
-function setPanel(name,updateHash=true){
- const allowed=['openings','dashboard','companies','notes','applications'];
- if(!allowed.includes(name))name='openings';
- document.body.dataset.panel=name;
- $('atlasTitle').textContent=({dashboard:'Dashboard',openings:'Opportunities',companies:'Employer directory',notes:'Application notes',applications:'My Applications'})[name];
- document.querySelectorAll('.nav a[data-panel]').forEach(a=>{
-  const selected=a.dataset.panel===name;
-  a.classList.toggle('active',selected);
-  if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
- });
- if(updateHash)history.replaceState(null,'','#'+name);
- window.scrollTo(0,0);
-}
-document.addEventListener('click',e=>{
- const a=e.target.closest('a[href^="#"]');
- if(!a)return;
- const h=a.getAttribute('href');
- if(h==='#cvPrivate'){
-  e.preventDefault();setPanel('openings');$('cvPrivate').querySelector('details').open=true;return;
- }
- const name=h.slice(1);
- if(['openings','dashboard','companies','notes','applications'].includes(name)){
-  e.preventDefault();setPanel(name);
- }
-});
-window.addEventListener('hashchange',()=>{
- const name=location.hash.slice(1);
- if(['openings','dashboard','companies','notes','applications'].includes(name))setPanel(name,false);
-});
-setPanel(['openings','dashboard','companies','notes','applications'].includes(location.hash.slice(1))?location.hash.slice(1):'openings',false);
-document.addEventListener('click',e=>{
- const b=e.target.closest('[data-intake-shortcut],[data-track-shortcut]');if(!b)return;
- $('searchInput').value='';$('roleStatus').value='';$('roleCategory').value='';$('experienceFilter').value='';$('eligibilityFilter').value='';$('locationFilter').value='';$('roleSort').value='priority';
- $('intakeFilter').value=b.hasAttribute('data-intake-shortcut')?b.dataset.intakeShortcut:'';
- $('careerTrack').value=b.hasAttribute('data-track-shortcut')?b.dataset.trackShortcut:'';
- setPanel('openings');renderJobs();
-});
-$('navSearch').addEventListener('click',()=>{setPanel('companies');$('companySearch').focus()});
-$('searchButton').addEventListener('click',()=>renderJobs());$('clearButton').addEventListener('click',()=>{['searchInput','roleCategory','roleStatus','experienceFilter','eligibilityFilter','locationFilter','intakeFilter','careerTrack'].forEach(id=>$(id).value='');renderJobs()});
-['searchInput','roleCategory','roleStatus','roleSort','experienceFilter','eligibilityFilter','locationFilter','intakeFilter','careerTrack'].forEach(x=>$(x).addEventListener('input',renderJobs));
-$('companySearchButton').addEventListener('click',renderCompanies);['companySearch','companySector','companyFilter'].forEach(x=>$(x).addEventListener('input',renderCompanies));
-$('companyList').addEventListener('click',e=>{let saveBtn=e.target.closest('[data-save-firm]');if(saveBtn){let i=companies.findIndex(c=>c.id===saveBtn.dataset.saveFirm);if(i>=0){let x=entry(kcompany(i));x.saved=!x.saved;persist();renderCompanies();updateStats()}return;}if(e.target.id==='showMore'){showAll=true;renderCompanies()}let el=e.target.closest('[data-open-firm]');if(el)openFirm(el.dataset.openFirm)});
-$('sectorChips').addEventListener('click',e=>{let el=e.target.closest('[data-sector]');if(el){$('companySector').value=el.dataset.sector;renderCompanies()}});
-$('globalSearch').addEventListener('input',e=>suggest(e.target.value));
-$('globalSearch').addEventListener('keydown',e=>{if(e.key==='Enter'){let f=searchFirms(e.target.value)[0];if(f){openFirm(f.id);$('globalResults').hidden=true}}else if(e.key==='Escape')$('globalResults').hidden=true});
-$('globalSearchButton').addEventListener('click',()=>{let found=searchFirms($('globalSearch').value);if(found.length){openFirm(found[0].id);$('globalResults').hidden=true}else if($('globalSearch').value.trim()){$('companySearch').value=$('globalSearch').value;renderCompanies();setPanel('companies')}else{$('globalSearch').focus()}});
-$('globalResults').addEventListener('click',e=>{let btn=e.target.closest('[data-suggest]');if(btn){openFirm(btn.dataset.suggest);$('globalResults').hidden=true}});
-document.addEventListener('click',e=>{if(!e.target.closest('.finder'))$('globalResults').hidden=true});
-$('closeFirm').addEventListener('click',closeFirm);$('backToFirms').addEventListener('click',closeFirm);
-$('firmModal').addEventListener('click',e=>{if(e.target.closest('[data-close-profile]')){closeFirm();setPanel('openings')}else if(e.target.closest('[data-close-firm]'))closeFirm()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('firmModal').hidden)closeFirm()});
-$('firmModal').addEventListener('change',updateForm);
-$('firmModal').addEventListener('input',e=>{let t=e.target;if(t.tagName==='TEXTAREA'||t.type==='text'){let k=t.dataset.key,f=t.dataset.field;if(k&&f){entry(k)[f]=t.value;persist()}}});
 
-for(let id of ['jobList','companyList','newJobs','applicationList']){let el=$(id);el.addEventListener('change',updateForm);el.addEventListener('input',e=>{let t=e.target;if(t.tagName==='TEXTAREA'||t.type==='text'){let k=t.dataset.key,f=t.dataset.field;if(k&&f){entry(k)[f]=t.value;persist()}}})}
+const logo=n=>{
+ const d=logoDomains[n];
+ return `<span class="logo" aria-hidden="true"><span>${avatar(n)}</span>${n==='MUFG'?'<svg width="27" height="27" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#d92630"/><circle cx="16" cy="16" r="9" fill="white"/><circle cx="16" cy="16" r="6" fill="#d92630"/></svg>':d?`<img alt="" loading="lazy" referrerpolicy="no-referrer" src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(d)}&amp;sz=64">`:''}</span>`;
+};
+document.addEventListener('load',e=>{if(e.target.matches?.('.logo img')&&e.target.naturalWidth>12)e.target.classList.add('loaded')},true);
+function track(j){
+ const t=j.title;
+ for(const [re,name] of [
+ [/kyc|compliance|aml|audit|operations analyst|quality review|services program|client service|assurance|risk - it/i,'Operations & risk'],
+ [/wealth|private bank/i,'Wealth management'],
+ [/asset management.*sales|intermediary sales|sales internship/i,'AM distribution'],
+ [/trading|ficc|\bstructuring|fixed income/i,'Markets'],
+ [/asset management|portfolio|investment research|equity research/i,'Investing & research'],
+ [/corporate.{0,8}investment banking|investment.{0,8}corporate banking/i,'CIB'],
+ [/capital advisors|restructuring|financing solutions|debt advisory/i,'Debt advisory & restructuring'],
+ [/m&a tax|tax advisory|forensic/i,'Tax & forensics'],
+ [/investment banking|m&a|equity capital|debt capital|banking off cycle/i,'Investment banking'],
+ [/credit|financing|corporate banking|commercial banking/i,'Corporate banking & credit'],
+ [/deals|transaction advisory|due diligence|valuation/i,'Deals'],
+ [/solutions consultant|strategic communication|architect|engineer|cloud|technology|data intern/i,'Other'],
+ [/strategy|business analyst|management consulting|consultant|consulting/i,'Consulting'],
+ [/treasury|financial planning|fp&a|corporate finance|feasibility|finance analyst|development analyst/i,'Corporate finance'],
+ [/hema internship/i,'Consulting']
+ ])if(re.test(t))return name;
+ return 'Other'
+}
+const priority=j=>{
+ if(/manager|director|vice president|principal|senior (consultant|associate|business)|\bVP\b/i.test(j.title))return 4;
+ const t=track(j);
+ if(['Investment banking','Debt advisory & restructuring','Deals','Consulting'].includes(t))return 1;
+ if(['CIB','Corporate banking & credit','Investing & research','Corporate finance'].includes(t))return 2;
+ if(['AM distribution','Wealth management','Markets'].includes(t))return 3;
+ return 4
+};
+const intake=j=>/summer/i.test(j.title+' '+j.programme)?'Summer':/off.?cycle|long.term|seasonal|placement/i.test(j.title+' '+j.programme)?'Off-cycle':/intern/i.test(j.title+' '+j.programme)?'Internship':/graduate|full.time|rotational/i.test(j.title)?'Graduate / full-time':'Other';
+const current=j=>!archived(j)&&!j.local;
+const last=j=>[date(j.boardSeenAt),date(j.lastSeenAt),date(j.lastSeen)].sort().pop();
+const live=j=>current(j)&&j.status==='active'&&recent(last(j));
+const spring=j=>/^2027-0[234]/.test(j.startDate)||/(?:spring|february|march|april) 2027/i.test(j.title);
+const summer=j=>intake(j)==='Summer'&&(j.title.includes('2027')||/^2027/.test(j.startDate));
+const activeApps=()=>submitted().filter(j=>!closed(app(j).stage));
+const caps={
+ 'Bank of America':[1,'EMEA student programmes · one office and division per year','https://careers.bankofamerica.com/en-us/students/application-process'],
+ 'Rothschild & Co':[7,'Student opportunities per recruiting cycle','https://www.rothschildandco.com/en/careers/students-and-graduates/faqs/'],
+ 'Goldman Sachs':[4,'Campus business and location combinations per recruiting year · check your programme','https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/183943']
+};
+const cycle=j=>app(j).cycle||j.title.match(/\b202[6-9]\b/)?.[0]||date(j.startDate).slice(0,4)||'';
+function risks(j){
+ let cap=caps[j.company], used=submitted().filter(k=>k.id!==j.id&&k.company===j.company&&(!cycle(k)||!cycle(j)||cycle(k)===cycle(j))),notes=[];
+ if(used.length)notes.push(`${used.length} other application${used.length>1?'s':''} at this firm in the same or an unknown cycle. ${cap&&used.length>=cap[0]?'Possible application limit reached. ':''}Check programme exclusions before applying.`);
+ const range=k=>{
+  const start=app(k).start||k.startDate,end=app(k).end||k.endDate,duration=String(k.duration||'').match(/(\d+)\s*(months?|weeks?)/i);
+  if(!start)return null;
+  let d=new Date(start.slice(0,10));if(isNaN(d))return null;
+  let a=d.getTime();
+  if(end)return [a,Date.parse(end)];
+  if(duration){if(duration[2].startsWith('week'))d.setUTCDate(d.getUTCDate()+7*Number(duration[1]));else d.setUTCMonth(d.getUTCMonth()+Number(duration[1]));return [a,d.getTime()-1]}
+  return [a,a]
+ };
+ const a=range(j);
+ for(let k of activeApps()){
+  if(k.id===j.id)continue;
+  const b=range(k);
+  if((a&&b&&a[0]<=b[1]&&b[0]<=a[1])||(summer(j)&&summer(k)))notes.push(`Possible date conflict with ${k.company} · ${k.title}. Check exact commitments.`)
+ }
+ return {cap,used,notes}
+}
+function evaluate(j){
+ const p=saved.profile,r=j.criteria||{},x=app(j),block=[],why=[...(j.eligibilityFlags||[])];
+ if(isOnly(j))(p.national==='No'?block:why).push('Restricted to UAE nationals.');
+ if(r.graduateBy||r.graduateFrom){
+  let fail=p.grad&&((r.graduateBy&&p.grad>r.graduateBy)||(r.graduateFrom&&p.grad<r.graduateFrom));
+  (fail?block:why).push(`Graduation window ${when(r.graduateFrom)} – ${when(r.graduateBy)}.`)
+ }
+ let degree=r.degree||(/MBA intern/i.test(j.title)?'MBA':/undergraduate enrolment required/i.test(why.join(' '))?'Undergraduate':'');
+ if(degree)(p.degree&&p.degree!==degree&&!(degree==='Masters'&&p.degree==='MBA')?block:why).push(`${degree} programme required.`);
+ if(r.work)(p.rights==='No'?block:why).push('Check local work authorisation.');
+ if(r.study)(p.study&&p.study!==r.study?block:why).push(`${r.study} year required.`);
+ const desc=plain(j.description);
+ if(/candidate must be based in the United Arab Emirates/i.test(desc))why.push('UAE residence required.');
+ if(/prior experience in mergers & acquisitions/i.test(desc))why.push('Prior M&A experience specified.');
+ if(/regional or UAE experience is required/i.test(desc))why.push('Regional or UAE experience required.');
+ if(/start date: ?immediate/i.test(desc))why.push('Immediate start requested.');
+ if(/excellent english and arabic/i.test(desc))why.push('English and Arabic communication skills required.');
+ const years=why.join(' ').match(/at least (\d+) years/i);
+ if(years&&p.years!==''&&p.years!==undefined&&+p.years<+years[1])block.push('Experience below the published minimum.');
+ if(j.startDate&&p.available&&p.available.slice(0,7)>j.startDate.slice(0,7))block.push('Start precedes your availability.');
+ let result=block.length||x.decision==='Ineligible'?'Ineligible':x.decision==='Eligible'&&recent(x.checked)&&!archived(j)&&x.reviewVersion===(saved.profileVersion||0)?'Eligible':!live(j)?'Unverified':why.length||x.decision==='Possible'?'Possible':'Unverified';
+ return {result,why:[...new Set([...block,...why])],block}
+}
+const grade=j=>evaluate(j).result;
+const gradeTag=j=>tag(grade(j),{Eligible:'good',Ineligible:'red',Possible:'blue'}[grade(j)]||'');
+const interesting=j=>current(j)&&!isOnly(j)&&!app(j).applied&&!app(j).hidden&&priority(j)<4&&grade(j)!=='Ineligible';
+const rank=(a,b)=>Number(live(b))-Number(live(a))||Number((summer(b)||spring(b))&&priority(b)<=2)-Number((summer(a)||spring(a))&&priority(a)<=2)||priority(a)-priority(b)||Number(!!due(b))-Number(!!due(a))||compare(posted(a)||a.firstSeen,posted(b)||b.firstSeen);
+const addBtn=()=>btn('add',icon('plus',16)+' Add application','','primary');
+const saveBtn=j=>btn('save',icon('bookmark',17),j.id,'icon'+(app(j).saved?' active':''),app(j).saved?'Remove bookmark':'Save role');
+const identity=(j,tags='',place=true)=>`<div class="identity">${logo(j.company)}<div><div class="company">${clean(j.company)}${place?' · '+clean(shortPlace(j)):''}</div>${btn('role',clean(j.title),j.id,'titleBtn')}${tags?`<div class="tags">${tags}</div>`:''}</div></div>`;
+function vacancy(j,home=false){
+ const x=app(j),t=tag(track(j),'blue')+(x.applied?tag('Applied','good'):gradeTag(j))+(archived(j)?tag('Archived','warn'):!live(j)?tag('Recheck','warn'):fresh(j)?tag('New to Atlas','good'):'');
+ return `<div class="op ${home?'home':'full'}">${identity(j,t,home)}${home?'':`<div class="location">${clean(shortPlace(j))}<small>${intake(j)}</small></div><div class="dateText">${posted(j)?when(posted(j),true):'Unknown'}<small>Found ${when(j.firstSeen)}</small></div>`}<div class="dateText">${deadlineText(j)}</div><div class="actions">${saveBtn(j)}${btn('role','Review',j.id,'act')}</div></div>`
+}
+let page='dashboard',tab='Top picks',q='',filters={},limit=40;
+const chips=(arr,chosen,act='tab',cls='chips')=>`<div class="${cls}">${arr.map(t=>btn(act,clean(t),t,t===chosen?'selected':'')).join('')}</div>`;
+const select=(id,title,arr)=>`<select aria-label="${clean(title)}" data-filter="${id}">${opts([['',title],...arr],filters[id]||'')}</select>`;
+const metric=(a,b,i,c,id)=>btn('go',`<span class="statLabel">${clean(a)}</span><span class="tile ${c}">${icon(i,21)}</span><strong>${b}</strong>`,id,'stat');
+const match=(...s)=>s.join(' ').toLowerCase().includes(q.toLowerCase().trim());
+const views={'Top picks':interesting,'New this week':j=>interesting(j)&&fresh(j),'Spring 2027':j=>interesting(j)&&spring(j),'Summer 2027':j=>interesting(j)&&summer(j),Saved:j=>app(j).saved,'All roles':j=>current(j)&&!isOnly(j)&&!app(j).hidden,'Nationals only':j=>current(j)&&isOnly(j),'Closing soon':j=>interesting(j)&&due(j)&&diff(due(j))<=30,Archived:j=>archived(j)||app(j).hidden};
+const statusLabels={verified_feed:'Verified feed',partial_feed:'Partial feed',deferred:'Deferred',failed:'Failed',not_configured:'Manual only'};
+const stats=()=>Object.entries(statusLabels).map(([k,n],i)=>[k,n,coverage.rows.filter(r=>r.monitoringStatus===k).length,['#15735b','#649cd2','#edb25e','#d97f77','#dde4eb'][i]]);
+function monitor(){
+ let rows=stats();
+ return `<section class="panel pad"><div class="between"><h2>Feed coverage</h2>${btn('health','Details '+icon('right',13),'','plain textlink')}</div><p class="space">${companies.length} employers · ${coverage.employers-coverage.notConfigured} connected</p><div class="pbar">${rows.map(([,,n,c])=>`<i style="--color:${c};width:${100*n/companies.length}%"></i>`).join('')}</div>${rows.map(([k,t,n,c])=>`<button class="plain dl" style="width:100%" data-act="coverage" data-id="${k}"><span><i class="dot" style="--color:${c}"></i>${t}</span><b>${n}</b></button>`).join('')}</section>`
+}
+function tasks(){
+ let arr=[];
+ for(let j of jobs){
+  let x=app(j);
+  if(x.applied&&!closed(x.stage)){
+   for(let [d,t] of [[x.followdate,'Follow up'],[x.deadline,'Assessment due'],[x.interviewDate,'Interview']])if(d&&Number.isFinite(diff(d))&&(t==='Follow up'||diff(d)>=0))arr.push([d,j.company,t,'role',j.id])
+  }else if(!x.applied&&due(j)&&(interesting(j)||x.saved)&&diff(due(j))>=0)arr.push([due(j),j.company,'Apply by · '+track(j),'role',j.id])
+ }
+ for(let c of companies){let x=state(fkey(c));if(x.next)arr.push([x.next,c.name,'Check employer board','firm',c.id])}
+ for(let x of saved.contacts)if(x.next)arr.push([x.next,x.name,'Reconnect · '+x.company,'contact',x.id]);
+ return arr.sort((a,b)=>a[0].localeCompare(b[0]))
+}
+function timeline(arr){
+ return `<div class="timeline">${arr.map(([d,n,t,a,id])=>btn(a,`<span class="cal"><small>${when(d).split(' ')[1]}</small>${Number(d.slice(8,10))}</span><span><strong>${clean(n)}</strong><small>${clean(t)}${diff(d)<1?' · '+left(d):''}</small></span>`,id,'plain')).join('')||empty('Nothing due','Add follow-ups to your applications.')}</div>`
+}
+function dashboard(){
+ let list=jobs.filter(views[tab]).sort(rank),todo=tasks();
+ return heading('Today',new Date(today()+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Dubai'})+'  ·  Dubai & Abu Dhabi',addBtn())+
+ `<div class="metrics">${metric('New this week',jobs.filter(views['New this week']).length,'layers','','New this week')}${metric('Saved roles',jobs.filter(views.Saved).length,'bookmark','blue','Saved')}${metric('Active applications',activeApps().length,'brief','indigo','Active')}${metric('Due in 7 days',todo.filter(([d])=>diff(d)<7&&diff(d)>=0).length,'calendar','amber','Agenda')}</div>
+ <div class="grid"><section class="panel">${section('Priority roles',btn('go','View all '+icon('right',14),tab,'plain textlink'))}${chips(Object.keys(views).slice(0,5),tab,'tab','tabs')}${list.slice(0,7).map(j=>vacancy(j,true)).join('')||empty('No matches here','Start with the employer directory for boards that need a manual check.') }<div class="quick">Sorted by recent board evidence and role fit. New means first detected in the last seven days.</div></section><aside class="stack"><section class="panel">${section('Up next',btn('agenda','Calendar '+icon('right',13),'','plain textlink'))}${timeline(todo.slice(0,4))}</section>${monitor()}</aside></div>`
+}
+function openings(){
+ let list=jobs.filter(views[tab]).filter(j=>match(j.title,j.company,track(j),j.location,j.requisitionId)&&(!filters.track||track(j)===filters.track)&&(!filters.type||intake(j)===filters.type)&&(!filters.grade||grade(j)===filters.grade)&&(!filters.city||shortPlace(j).includes(filters.city)));
+ let sort={'Publication date':(a,b)=>compare(posted(a),posted(b)),'First detected':(a,b)=>compare(a.firstSeenAt,b.firstSeenAt),'Deadline':(a,b)=>diff(due(a))-diff(due(b)),'CV match':(a,b)=>(CareerCV.score(b).score??-1)-(CareerCV.score(a).score??-1)};
+ list.sort(sort[filters.order]||rank);
+ return heading('Opportunities','Review eligibility and live status on the employer’s application page.',addBtn())+`<section class="panel"><div class="filters">${search('Role, employer or reference',q)}${select('track','All disciplines',[...new Set(jobs.map(track))].sort())}${select('type','All programmes',[...new Set(jobs.map(intake))])}${select('city','All cities',['Dubai','Abu Dhabi'])}${select('grade','Eligibility',['Eligible','Possible','Ineligible','Unverified'])}${select('order','Best match',Object.keys(sort))}</div><div class="filterBar">${chips(Object.keys(views),tab)}${btn('reset',list.length+' roles · Reset','','plain textlink')}</div><div class="colheads"><span>Company & role</span><span>Location</span><span>Published</span><span>Deadline</span><span>Actions</span></div>${list.slice(0,limit).map(j=>vacancy(j)).join('')||empty('No matching roles','Try another filter or check the employer directory.')}${more(list)}</section>`
+}
+function more(list){return list.length>limit?`<div class="quick">${btn('more',`Show more · ${list.length-limit} remaining`)}</div>`:''}
 
-document.addEventListener('error',e=>{if(e.target?.matches?.('.employerLogo img'))e.target.hidden=true},true);
-document.addEventListener('click',e=>{
- const save=e.target.closest('[data-save-role]');if(save){const j=jobs.find(z=>z.id===save.dataset.saveRole);if(!j)return;const x=entry(kjob(j));x.saved=!x.saved;persist();renderJobs();updateStats();return}
- const b=e.target.closest('[data-role-details]');if(b){const row=b.closest('tr'),j=jobs.find(z=>z.id===b.dataset.roleDetails);if(!j||!row)return;
- if(row.nextElementSibling?.classList.contains('roleExpanded')){row.nextElementSibling.remove();b.setAttribute('aria-expanded','false');return}
- const detail=document.createElement('tr');detail.className='roleExpanded';const cell=document.createElement('td');cell.colSpan=6;cell.innerHTML=jobCard(j).replaceAll('priority-note-'+clean(j.id),'priority-expanded-'+(b.closest('#newJobs')?'recent-':'all-')+clean(j.id));cell.querySelector('details')?.setAttribute('open','');detail.append(cell);row.after(detail);b.setAttribute('aria-expanded','true');return}
- const recent=e.target.closest('[data-recent-shortcut]');if(recent){for(const k of ['searchInput','roleCategory','roleStatus','experienceFilter','eligibilityFilter','locationFilter','intakeFilter','careerTrack'])$(k).value='';$('roleSort').value='published';setPanel('openings');renderJobs()}
+
+const stageOptions=x=>opts(x.stage&&!stages.includes(x.stage)?[x.stage,...stages]:stages,x.stage||'Applied');
+const inHistory=(x,pred)=>[x.stage,...(x.history||[]).map(e=>e.stage)].some(s=>pred(s||''));
+function setStage(x,stage){
+ x.history ||= [];
+ if(x.stage&&x.stage!==stage&&!x.history.length)x.history.push({stage:x.stage,at:x.updated||x.date||''});
+ if(x.stage!==stage)x.history.push({stage,at:today()});
+ if(x.stage!==stage&&/completed/i.test(stage)){
+  if(interview(stage))x.interviewDate='';
+  if(test(stage))x.deadline=''
+ }
+ x.stage=stage;x.updated=today()
+}
+function applications(){
+ const all=submitted(),active=activeApps();
+ let groups={All:()=>true,Active:x=>!closed(x.stage),Assessments:x=>inHistory(x,test),Interviews:x=>inHistory(x,interview),'Follow up':x=>!closed(x.stage)&&diff(x.followdate)<=7,Offers:x=>inHistory(x,s=>/^Offer/.test(s)),Closed:x=>closed(x.stage)};
+ const count=f=>all.filter(j=>inHistory(app(j),f)).length;
+ const list=all.filter(j=>groups[tab](app(j))&&match(j.title,j.company,app(j).ref,app(j).notes,app(j).stage)).sort((a,b)=>filters.sort==='Next follow-up'?diff(app(a).followdate)-diff(app(b).followdate):compare(app(a).date,app(b).date));
+ const entered=count(interview);
+ return heading('Applications','Only on this browser · '+all.length+' recorded · '+(all.length?Math.round(entered*100/all.length)+'% reached a live interview':'Log a submission to track progress'),btn('backup','Back up')+addBtn())+
+ `<div class="metrics">${metric('Active',active.length,'brief','','Active')}${metric('Assessments',count(test),'layers','blue','Assessments')}${metric('Interviews',entered,'people','indigo','Interviews')}${metric('Offers',count(s=>/^Offer/.test(s)),'tick','amber','Offers')}</div>
+ <section class="panel"><div class="filters">${search('Find an application',q)}${select('stage','All stages',stages)}${select('sort','Most recent',['Next follow-up'])}</div><div class="filterBar">${chips(Object.keys(groups),tab)}${btn('reset','Reset filters','','plain textlink')}</div><div class="colheads apphead"><span>Company & role</span><span>Applied</span><span>Update stage</span><span>Follow-up</span><span>Details</span></div>${list.filter(j=>!filters.stage||app(j).stage===filters.stage).map(j=>{
+ let x=app(j);
+ return `<div class="app">${identity(j,x.cv?tag(x.cv):'')}<div class="dateText">${when(x.date,true)}<small>${elapsed(x.date)}</small></div><select class="${closed(x.stage)?'closed':''}" aria-label="Application stage at ${clean(j.company)}" data-stage="${clean(j.id)}">${stageOptions(x)}</select><div class="dateText">${closed(x.stage)?'Closed':x.followdate?when(x.followdate,true)+`<small class="${diff(x.followdate)<=0?'urgent':''}">${left(x.followdate)}</small>`:btn('edit','Set date',j.id,'plain textlink')}</div><div class="actions">${btn('edit','Edit',j.id,'act')}${btn('role',icon('right',15),j.id,'icon','Review role')}</div></div>`
+ }).join('')||empty(all.length?'No matching applications':'Your tracker is private',all.length?'Select another stage or clear your filters.':'Add a submission here or select “Log application” on a role.',all.length?'':addBtn())}<div class="quick">Totals use recorded stage history. Use the dropdown to change a stage, or Edit to update dates, contacts, notes and CV versions.</div></section>`
+}
+function editApp(j){
+ const x=j?app(j):{},custom=!j||j.local,id=j?.id||'';
+ let details=custom?`<datalist id="firms">${companies.map(c=>`<option value="${clean(c.name)}"></option>`).join('')}</datalist>${fld('company','Employer',j?.company,'text',false,'list="firms" required')}${fld('location','Location',j?.location||'Dubai')}${fld('title','Role',j?.title,'text',true,'required')}${fld('url','Employer posting URL (optional)',j?.url,'url',true)}`:'';
+ show(x.applied?'Edit application':'Log application',`${j?identity(j):''}<form data-form="application" data-id="${clean(id)}" class="formgrid">${details}${fld('date','Date applied',x.date||today(),'date',false,`required max="${today()}"`)}<label>Stage<select name="stage">${stageOptions(x)}</select></label>${fld('cycle','Recruitment cycle',x.cycle||(j?cycle(j):''),'text',false,'placeholder="e.g. 2027"')}${fld('ref','Job reference',x.ref||j?.requisitionId)}${fld('cv','CV version',x.cv)}${fld('recruiter','Contact',x.recruiter)}${fld('followdate','Next follow-up',x.followdate,'date')}${fld('interviewDate','Interview',x.interviewDate,'date')}${fld('deadline','Assessment due',x.deadline,'date')}${fld('action','Next action',x.action)}${fld('start','Exact start',x.start||(j?.startDate?.length===10?j.startDate:''),'date')}${fld('end','Exact end',x.end||j?.endDate,'date')}${fld('notes','Notes & feedback',x.notes,'area',true)}
+ <div class="wide actions"><button class="primary">Save application</button>${btn('close','Cancel')}${x.applied?btn('unlog','Remove from tracker',id,'plain warnText'):''}</div></form>
+ ${(x.history||[]).length?`<section><h3>Stage history</h3>${[...x.history].reverse().map(h=>dl(h.stage,when(h.at,true))).join('')}</section>`:''}`)
+}
+function role(j){
+ let x=app(j),{cap,notes}=risks(j),e=evaluate(j),c=firm(j.company);
+ show('Role details',`<div>${identity(j,tag(track(j),'blue')+gradeTag(j))}</div>
+ <div class="actions">${link(j.url,j.local?'Saved link':'Employer posting','btn primary')}${btn('edit',x.applied?'Edit application':'Log application',j.id)}${saveBtn(j)}</div>
+ ${x.applied?`<div class="notice">${clean(x.stage)} · Applied ${when(x.date,true)}${x.action?'<br>'+clean(x.action):''}</div>`:''}
+ ${!live(j)?`<div class="notice amber">${archived(j)?'Archived or past deadline.':j.local?'Personal record.':'No recent confirmation.'} Verify availability directly with the employer.</div>`:''}
+ ${notes.map(n=>`<div class="notice amber">${clean(n)}</div>`).join('')}
+ <section><h3>Dates & evidence</h3>${dl('Published',when(posted(j),true))}${dl('First detected',when(j.firstSeen,true))}${dl('Last seen',when(last(j),true))}${dl('Application deadline',due(j)?when(due(j),true):'Unconfirmed')}${dl('Start',when(j.startDate,true))}${dl('Duration',j.duration||'Unconfirmed')}${j.requisitionId?dl('Requisition',j.requisitionId):''}${j.note?`<p class="space">${clean(j.note)}</p>`:''}<div class="actions">${link(j.deadlineUrl||j.boardUrl,'Employer board','textlink')}${c?btn('firm','Employer details',c.id,'plain textlink'):''}</div></section>
+ <section><div class="between"><h3>Eligibility</h3>${gradeTag(j)}</div><p>${e.result==='Eligible'?'You marked the requirements as met on '+when(x.checked,true)+'.':e.result==='Ineligible'?'A recorded restriction or your own review indicates a mismatch.':'Check the live description for enrolment, graduation, work rights, experience and dates.'}</p><ul>${e.why.map(v=>`<li>${clean(v)}</li>`).join('')}</ul>
+ <div class="notice space">${cap?`Application limit · ${cap[0]}<br>${clean(cap[1])}. ${link(cap[2],'Check scope','textlink')}`:'Application cap unknown. Check the employer’s policy before submitting a second application.'}</div>
+ <form class="formgrid" data-form="decision" data-id="${clean(j.id)}">${fld('decision','Your review',x.decision||'Unverified',['Unverified','Possible','Eligible','Ineligible'])}<label>Profile<a href="#notes" class="textlink">Edit private criteria ${icon('right',12)}</a></label>${fld('evidence','Requirement or question to verify',x.evidence,'area',true)}<div class="wide actions"><button>Save review</button><small>Only mark eligible after checking all requirements. Recheck after 7 days.</small></div></form></section>
+ ${plain(j.description)?`<details><summary>Captured job description</summary><p>${clean(plain(j.description))}</p></details>`:''}
+ <section>${CareerCV.panel(j,clean)}</section>
+ <div class="actions">${btn('prepare','Interview prep',j.id)}${btn('contactFor','Add contact',j.company)}${btn('dismiss',x.hidden?'Restore':'Hide role',j.id,'plain textlink')}</div>`)
+}
+const firmById=id=>companies.find(c=>c.id===id);
+const fkey=c=>'firm:'+c.id;
+const coverageTag=c=>{let k=health(c.name).monitoringStatus;return tag(statusLabels[k]||'Manual only',k==='verified_feed'?'good':k==='partial_feed'?'blue':k==='failed'?'warn':'')};
+function directory(){
+ let list=companies.filter(c=>match(c.name,c.category,c.fit,firmClass(c)[0])&&(!filters.cat||c.category===filters.cat)&&(!filters.coverage||health(c.name).monitoringStatus===filters.coverage)&&(!filters.tier||firmClass(c)[1]===+filters.tier)&&(tab==='All firms'||tab==='Saved'&&state(fkey(c)).saved||tab==='Needs checking'&&health(c.name).monitoringStatus!=='verified_feed')).sort((a,b)=>firmClass(a)[1]-firmClass(b)[1]||a.name.localeCompare(b.name));
+ return heading('Employers',`${companies.length} firms and teams · Tiers reflect search priorities. Each role is assessed separately.`,btn('health','Feed coverage'))+
+ `<section class="panel"><div class="filters">${search('Search employers and specialisms',q)}${select('cat','All sectors',[...new Set(companies.map(c=>c.category))].sort())}${select('tier','All tiers',[1,2,3,4].map(n=>[String(n),'Tier '+n]))}${select('coverage','Feed status',Object.entries(statusLabels))}</div><div class="filterBar">${chips(['All firms','Saved','Needs checking'],tab)}${btn('reset',list.length+' employers · Reset','','plain textlink')}</div><div class="quick">BB = bulge bracket banks · EB = elite boutiques · MBB = McKinsey, BCG and Bain</div>${list.slice(0,limit).map(c=>{
+ let x=state(fkey(c)),h=health(c.name);
+ return `<div class="firm separate"><div class="identity">${logo(c.name)}<div>${btn('firm',clean(c.name),c.id,'titleBtn')}<small>Tier ${firmClass(c)[1]} · ${clean(firmClass(c)[0])}</small></div></div><div>${coverageTag(c)}<small>${h.lastCheckedAt?'Checked '+when(h.lastCheckedAt):'Check manually'}</small></div><div>${link(c.url,'Careers','textlink')}<small>${jobs.filter(j=>current(j)&&j.company===c.name&&!isOnly(j)).length} listed roles</small></div><div class="actions">${btn('star',icon('bookmark',16),c.id,'icon'+(x.saved?' active':''),'Bookmark employer')}${btn('firm','View',c.id,'act')}</div></div>`
+ }).join('')||empty('No employers match')}${more(list)}</section>`
+}
+function company(c){
+ let x=state(fkey(c)),h=health(c.name),g=GUIDES[c.category]||{},list=jobs.filter(j=>current(j)&&j.company===c.name&&!isOnly(j));
+ show(c.name,`<div class="identity">${logo(c.name)}<div><h2>${clean(c.name)}</h2><p>Tier ${firmClass(c)[1]} · ${clean(firmClass(c)[0])}</p></div></div><div class="actions">${link(c.url,'Official careers','btn primary')}${btn('star',x.saved?'Unsave firm':'Save firm',c.id)}${btn('contactFor','Add contact',c.name)}</div>
+ <section><h3>${clean(c.category)}</h3><p>${clean(c.fit||g.about)}</p><p class="space">${clean(g.prep)}</p>
+ ${list.map(j=>btn('role',clean(j.title)+' '+icon('right',14),j.id,'plain line')).join('')||'<p>No unrestricted roles captured. Check the employer site.</p>'}</section>
+ <section><div class="between"><h3>Source checks</h3>${coverageTag(c)}</div>${(h.boards||[]).map(b=>`<div class="space">${link(b.url,b.board||'Board','textlink')}<p>${clean(b.status)} · Last success ${when(b.lastSuccessAt,true)}</p><small>${clean(b.error)}</small></div>`).join('')||'<p>Manual checks only.</p>'}</section>
+ <form data-form="company" data-id="${clean(c.id)}" class="formgrid">${fld('check','Last manual check',x.check,'date')}${fld('next','Next check',x.next,'date')}${fld('notes','Private notes',x.notes,'area',true)}<button>Save notes</button></form>`)
+}
+function healthPanel(){
+ show('Feed coverage',`<p>Latest run ${when(meta.lastAttemptAt,true)} · ${meta.feedsAttemptedLastRun??'—'} of ${meta.configuredFeeds} sources attempted. Counts show the last recorded result for each employer. A successful feed can still omit programmes.</p>${monitor()}<section><h3>How to read these results</h3><p>Partial checks cover selected boards, pages or keywords. Deferred feeds wait for their turn or a rate limit to clear. Failed feeds returned no usable result. Open an employer to see each source and check it directly.</p><p class="space">Top picks favour recent board evidence and deal or strategy work. Nationality-restricted roles have a separate filter. “Possible” means there are requirements to check. “Eligible” requires your confirmation.</p></section>`)
+}
+
+
+const contacts=()=>heading('Networking','Keep a private record of conversations, introductions and follow-ups.',btn('contact',icon('plus',15)+' Add contact','','primary'))+
+ `<section class="panel"><div class="filters">${search('Name, employer or team',q)}${select('status','All contacts',['Researching','Introduced','Contacted','Replied','Met','Stay in touch'])}</div>`+
+ (saved.contacts.filter(c=>match(c.name,c.company,c.team,c.notes)&&(!filters.status||filters.status===c.status)).sort((a,b)=>diff(a.next)-diff(b.next)).map(c=>`<div class="contact separate"><div class="identity"><span class="logo">${avatar(c.name)}</span><div>${btn('contact',clean(c.name),c.id,'titleBtn')}<small>${clean([c.company,c.team].filter(Boolean).join(' · '))}</small></div></div><div class="dateText">${tag(c.status,'blue')}<small>${clean(c.source)}</small></div><div class="dateText">${when(c.next,true)}<small>${c.next?left(c.next):'No follow-up'}</small></div>${btn('contact','Edit',c.id)}</div>`).join('')||empty('No contacts here','Save a contact after an event or link a conversation to an employer.'))+'</section>';
+function contact(id='',name=''){
+ const c=saved.contacts.find(c=>c.id===id)||{};
+ show(c.id?'Edit contact':'New contact',`<form data-form="contact" data-id="${clean(c.id)}" class="formgrid">${fld('name','Name',c.name,'text',false,'required')}${fld('company','Employer',c.company||name)}${fld('team','Team & role',c.team)}${fld('status','Relationship',c.status,['Researching','Introduced','Contacted','Replied','Met','Stay in touch'])}${fld('source','Source',c.source,['Employer confirmed','Direct conversation','Public profile','Unconfirmed'].reverse())}${fld('url','Reference URL',c.url,'url')}${fld('last','Last contact',c.last,'date')}${fld('next','Follow up',c.next,'date')}${fld('notes','Context and next question',c.notes,'area',true)}
+ <div class="wide actions"><button class="primary">Save contact</button>${c.id?btn('removeContact','Delete',c.id,'plain warnText'):''}</div></form><p>Names and notes stay in this browser. No messages are sent.</p>`)
+}
+const topics={
+ 'Banking':['Link the three statements after a change in depreciation.','Explain enterprise value, equity value and the bridge between them.','Build a DCF. Defend the discount rate and test the terminal assumptions.','Walk through a recent GCC deal, its valuation and buyer rationale.'],
+ 'Debt advisory':['Size debt using cash flow, interest cover and leverage.','Build a 13-week liquidity forecast and stress delayed collections.','Compare a refinancing, covenant amendment and debt-for-equity swap.','Calculate creditor recoveries across senior and junior tranches.'],
+ 'Consulting':['Clarify the objective. Structure a regional market entry case.','Estimate market size using two independent methods.','Separate volume, mix and margin effects in a profitability case.','Deliver a 60-second recommendation with risks and next steps.'],
+ 'Investing':['Pitch a security with a catalyst and a downside case.','Compare the strategy with a suitable benchmark.','Explain the impact of higher interest rates on portfolio risk.','Identify a client constraint and explain the trade-off.'],
+ 'Corporate finance':['Bridge budget to actual cash flow and isolate the largest drivers.','Model a working capital stress and funding gap.','Compare two projects using NPV and sensitivities.','Explain the investment decision to an operating manager.']
+};
+const topicFor=j=>({'Debt advisory & restructuring':'Debt advisory',Consulting:'Consulting','Investing & research':'Investing','AM distribution':'Investing','Wealth management':'Investing','Corporate finance':'Corporate finance'})[track(j)]||'Banking';
+function prepare(j){
+ const t=j?topicFor(j):tab,id=j?'role:'+j.id:'topic:'+t,x=saved.prep[id]||{};
+ let questions=['Prepare a 90-second introduction and explain why this team in the UAE.','Prepare examples of a tight deadline, a disagreement and a mistake.',...topics[t],'Run a timed mock. Record weak answers and two questions for the interviewer.'];
+ let done=questions.filter((v,i)=>x['q'+i]).length;
+ return `<form data-form="prep" data-id="${clean(id)}" class="stack pad"><div><div class="priorityHead"><h3>${clean(t)}</h3><span>${done} / ${questions.length}</span></div><div class="progress"><i style="width:${100*done/questions.length}%"></i></div></div>
+ ${questions.map((v,i)=>`<label class="check"><input data-prep="${clean(id)}" type="checkbox" name="q${i}" ${x['q'+i]?'checked':''}>${clean(v)}</label>`).join('')}
+ ${fld('official','Employer-confirmed process, source and deal notes',x.official,'area')}${fld('reported','Candidate reports and assumptions to verify',x.reported,'area')}${fld('answers','Answers & mock feedback',x.answers,'area')}<div><button class="primary">Save prep notes</button></div></form>`
+}
+function prep(){
+ let list=jobs.filter(j=>app(j).saved||app(j).applied&&!closed(app(j).stage)||saved.prep['role:'+j.id]);
+ return heading('Interview prep','Practise by discipline or open a specific role to save separate answers.')+`<div class="grid"><section class="panel">${section('Practice checklist')}${chips(Object.keys(topics),tab,'tab','tabs')}${prepare()}</section><aside class="panel">${section('Role-specific prep')}${list.map(j=>`<div class="line separate"><div>${btn('prepare',clean(j.company),j.id,'titleBtn')}<small>${clean(j.title)}</small></div>${btn('prepare',icon('right',16),j.id,'icon','Start prep')}</div>`).join('')||empty('No roles selected','Bookmark an opportunity or log an application to practise here.')}</aside></div>`
+}
+function settings(){
+ let p=saved.profile,yn=[['','Unspecified'],'Yes','No'];
+ return heading('Profile & data','Only enter details you want stored on this device.',btn('backup',icon('down',15)+' Back up or restore','','primary'))+`<div class="grid"><div class="stack"><section class="panel pad"><h2>Eligibility profile</h2><p class="space">These optional fields flag mismatches with recorded requirements. You control final eligibility after reviewing the official posting.</p>
+ <form class="formgrid" data-form="profile">${fld('grad','Expected graduation',p.grad,'month')}${fld('degree','Enrolled degree',p.degree,[['','Unspecified'],'Undergraduate','Masters','MBA','Doctorate','Graduated'])}${fld('study','Year at programme start',p.study,[['','Unspecified'],'Penultimate','Final','Earlier','Graduated'])}${fld('years','Years of relevant experience',p.years,'number',false,'min="0" max="70" step="0.1"')}${fld('available','Available from',p.available,'date')}${fld('rights','UAE work authorisation',p.rights,yn)}${fld('national','UAE national',p.national,yn)}<div class="wide actions"><button class="primary">Save profile</button>${btn('clearProfile','Clear profile','','plain textlink')}</div></form></section>
+ <section class="panel pad"><h2>CV matching</h2><p class="space" id="privateCvStatus"></p><textarea rows="6" id="privateCvText" aria-label="Private CV" placeholder="Paste CV text without contact details"></textarea><div class="actions space">${btn('cvSave','Save CV','','primary')}${btn('cvClear','Clear CV')}</div><p>Matching uses keywords from available descriptions. It cannot predict interview chances.</p></section></div>
+ <aside class="stack"><section class="panel pad"><h2>Storage & privacy</h2><p class="space">Applications, CV text, contacts and notes are stored in this browser. Other people using this browser profile and pages on this same GitHub Pages origin may be able to read them. Clearing site data removes them.</p><p>Export an encrypted backup before changing devices. Keep your password separately. Employer icons may load from Google using public domains only.</p></section><section class="panel pad"><form data-form="notes" class="stack">${fld('notes','Private notes',saved.notes,'area',false,'rows="7"')}<button>Save notes</button></form></section></aside></div>`
+}
+function backup(){
+ show('Backup & restore',`<p>Store applications, private profile, CV, contacts, prep and event progress in a password-protected file. The password cannot be recovered.</p>
+ <form class="stack" data-form="export">${fld('password','Password (at least 10 characters)','','password',false,'required minlength="10" autocomplete="new-password"')}${fld('confirm','Repeat password','','password',false,'required autocomplete="new-password"')}<button class="primary">Download encrypted backup</button></form>
+ <section><h3>Restore from a file</h3><p>Review the counts before importing. Existing entries take priority in a merge. Older Career Watch JSON files are also supported.</p></section><form class="stack" data-form="import">${fld('file','Backup','','file',false,'required accept=".json,.atlas"')}${fld('password','Password (blank for old JSON)','','password',false,'autocomplete="off"')}<button>Preview restore</button></form>`)
+}
+const encode64=bytes=>btoa(Array.from(new Uint8Array(bytes),x=>String.fromCharCode(x)).join(''));
+const decode64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const encoder=new TextEncoder();
+async function backupKey(password,salt){
+ const base=await crypto.subtle.importKey('raw',encoder.encode(password),'PBKDF2',false,['deriveKey']);
+ return crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt,iterations:600000},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
+}
+async function download(data){
+ if(data.password!==data.confirm)return toast('Passwords do not match.',true);
+ const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+ let payload={state:saved,cv:localStorage.getItem(cvKey),events:read(eventsKey)};
+ let sealed=await crypto.subtle.encrypt({name:'AES-GCM',iv},await backupKey(data.password,salt),encoder.encode(JSON.stringify(payload)));
+ let file=JSON.stringify({format:'atlas-encrypted-v1',salt:encode64(salt),iv:encode64(iv),sealed:encode64(sealed)});
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([file],{type:'application/json'}));a.download='Career-Atlas-'+today()+'.atlas';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);hide();toast('Encrypted backup created.')
+}
+let pending=null;
+function parseData(s){return JSON.parse(s,(k,v)=>['__proto__','constructor','prototype'].includes(k)?undefined:v)}
+async function preview(data){
+ if(data.file.size>10000000)throw Error();
+ let r=parseData(await data.file.text());
+ if(r.format==='atlas-encrypted-v1'){
+  const payload=await crypto.subtle.decrypt({name:'AES-GCM',iv:decode64(r.iv)},await backupKey(data.password,decode64(r.salt)),decode64(r.sealed));r=parseData(new TextDecoder().decode(payload))
+ }else if(r.format!=='career-watch-v1')throw Error();
+ let s=r.state;
+ if(!s?.entries||typeof s.entries!=='object'||Array.isArray(s.entries)||Object.values(s.entries).some(x=>!x||typeof x!=='object')||!Array.isArray(s.contacts||[]))throw Error();
+ pending=r;
+ show('Review backup',`<section>${dl('Applications',Object.values(s.entries).filter(x=>x.applied).length)}${dl('Contacts',(s.contacts||[]).length)}${dl('Saved CV',r.cv?'Yes':'No')}</section><p>Merge adds missing entries. Existing records, profile fields, CV and notes take priority on this device.</p>${btn('merge','Merge into this browser','','primary')}${btn('close','Cancel')}`)
+}
+function merge(){
+ if(!pending)return;
+ let s=pending.state;
+ let result={...s,...saved};
+ for(let field of ['entries','custom','profile','prep'])result[field]={...s[field],...saved[field]};
+ result.contacts=[...saved.contacts,...(s.contacts||[]).filter(c=>!saved.contacts.some(x=>x.id===c.id))];result.notes=saved.notes||s.notes||'';
+ if(pending.cv&&!localStorage.getItem(cvKey))localStorage.setItem(cvKey,pending.cv);
+ if(pending.events)localStorage.setItem(eventsKey,JSON.stringify({...pending.events,...read(eventsKey)}));
+ localStorage.setItem(dataKey,JSON.stringify(result));location.reload()
+}
+
+
+const pages={dashboard:['Today',dashboard,'Top picks'],openings:['Opportunities',openings,'Top picks'],applications:['Applications',applications,'All'],companies:['Employers',directory,'All firms'],network:['Networking',contacts,''],prep:['Prep',prep,'Banking'],notes:['Profile',settings,'']};
+function render(){
+ const nav=$('nav');
+ let pos=nav.scrollLeft;
+ nav.innerHTML=Object.keys(pages).filter(k=>k!=='notes').map(k=>`<a href="#${k}" ${page===k?'class="active" aria-current="page"':''}>${pages[k][0]}</a>`).join('')+'<a href="events.html">Events</a>';
+ nav.scrollLeft=pos;
+ $('settings').classList.toggle('active',page==='notes');
+ root.innerHTML=pages[page][1]();
+ if(page==='notes'){try{$('privateCvText').value=localStorage.getItem(cvKey)||''}catch{}CareerCV.status()}
+ $('refresh').innerHTML=icon('pulse',16)+' Last scan '+when(meta.lastAttemptAt,true)+' · '+(meta.lastAttemptAt?new Date(meta.lastAttemptAt).toLocaleTimeString('en-GB',{timeZone:'Asia/Dubai',hour:'2-digit',minute:'2-digit'})+' GST':'')+' · Coverage';
+ for(let el of root.querySelectorAll('.tabs .selected,.chips .selected'))if(el.offsetLeft>el.parentElement.clientWidth-75)el.parentElement.scrollLeft=el.offsetLeft-90
+}
+function route(to,sectionName='',preset={}){
+ if(drawer.open)hide();
+ to=({jobs:'openings',roles:'openings',watchlist:'companies',firms:'companies',cvPrivate:'notes',myApplications:'applications'})[to]||to;
+ if(!Object.hasOwn(pages,to))to='dashboard';
+ page=to;filters=preset;q='';limit=40;tab=sectionName||pages[page][2];render();window.scrollTo(0,0);
+ const a=$('nav').querySelector('.active');if(a)$('nav').scrollLeft=a.offsetLeft-90
+}
+function go(to,sectionName='',preset={}){
+ if(location.hash!=='#'+to)history.pushState(null,'','#'+to);
+ route(to,sectionName,preset)
+}
+function searchResults(v){
+ const has=s=>s.toLowerCase().includes(v.toLowerCase().trim());
+ return [...jobs.filter(j=>(current(j)&&!isOnly(j)||app(j).saved||app(j).applied)&&has(j.company+' '+j.title)).sort(rank).slice(0,9).map(j=>btn('role',clean(j.company)+' · '+clean(j.title)+icon('right',14),j.id,'plain line')),...companies.filter(c=>has(c.name)).slice(0,7).map(c=>btn('firm',clean(c.name)+tag('Employer'),c.id,'plain line'))].join('')||empty('No matches')
+}
+function findAll(){show('Search',`${search('Search roles and employers','','globalFind')}<div id="results">${searchResults('')}</div>`);$('globalFind').focus()}
+function commit(msg='Saved on this browser.'){
+ build();if(drawer.open)hide();render();if($('storageWarning').hidden)toast(msg)
+}
+document.addEventListener('click',ev=>{
+ const a=ev.target.closest('[data-act]');if(!a)return;
+ const {act,id=''}=a.dataset,j=byId(id),c=firmById(id);
+ switch(act){
+ case 'close':hide();break;
+ case 'go':if(id==='Agenda')show('Calendar',timeline(tasks()));else if(['Active','Interviews','Assessments','Offers'].includes(id))go('applications',id);else go('openings',id);break;
+ case 'tab':tab=id;limit=40;render();break;
+ case 'reset':route(page);break;
+ case 'more':limit+=50;render();break;
+ case 'agenda':show('Calendar',timeline(tasks()));break;
+ case 'health':healthPanel();break;
+ case 'coverage':go('companies','All firms',{coverage:id});break;
+ case 'search':findAll();break;
+ case 'role':role(j);break;
+ case 'save':edit(key(j)).saved=!app(j).saved;if(drawer.open){build();role(j);render()}else commit(app(j).saved?'Role saved.':'Bookmark removed.');break;
+ case 'dismiss':edit(key(j)).hidden=!app(j).hidden;commit();break;
+ case 'firm':company(c);break;
+ case 'star':edit(fkey(c)).saved=!state(fkey(c)).saved;persist();render();if(drawer.open)company(c);break;
+ case 'add':editApp(null);break;
+ case 'edit':editApp(j);break;
+ case 'unlog':if(confirm('Remove this application from the tracker? Its notes will remain in saved roles.')){Object.assign(edit(key(j)),{applied:false,saved:true});commit('Moved to saved roles.')}break;
+ case 'contact':contact(id);break;
+ case 'contactFor':contact('',id);break;
+ case 'removeContact':if(confirm('Delete this contact?')){saved.contacts=saved.contacts.filter(x=>x.id!==id);commit('Contact deleted.')}break;
+ case 'prepare':show(j.company+' · Interview prep',identity(j)+prepare(j));break;
+ case 'backup':backup();break;
+ case 'merge':try{merge()}catch{toast('Could not restore. Check storage space.',true)}break;
+ case 'clearProfile':if(confirm('Clear the eligibility profile?')){saved.profile={};saved.profileVersion=Date.now();commit('Profile cleared.')}break;
+ case 'cvSave':CareerCV.save();break;
+ case 'cvClear':if(confirm('Remove the CV from this browser?'))CareerCV.clear();break;
+ }
 });
-if(window.CareerCV)window.CareerCV.onChange(()=>{renderJobs();updateStats()});
-$('copyChecklist').addEventListener('click',()=>{const s='Application checklist\n1. Confirm location, eligibility, experience and deadline\n2. Tailor CV to role\n3. Apply on official employer portal\n4. Save requisition ID and apply date\n5. Record assessment/interview dates and follow-up';if(navigator.clipboard)navigator.clipboard.writeText(s).catch(()=>{});else alert(s)});
-$('exportBackup').addEventListener('click',exportBackup);$('exportCsv').addEventListener('click',exportCsv);$('importBackup').addEventListener('click',()=>$('importFile').click());$('importFile').addEventListener('change',async e=>{let file=e.target.files[0];if(!file)return;try{let newState=parseBackup(JSON.parse(await file.text()));if(!newState||!newState.entries)throw Error('Unrecognized backup file');if(!confirm('Import this backup? It will replace your current local application notes and checkboxes.'))return;saved={entries:newState.entries||{},notes:newState.notes||'',setup:newState.setup||[]};persist();$('notesInput').value=saved.notes;renderJobs();renderCompanies();renderSetup();updateStats();alert('Backup imported.')}catch(err){alert('Could not import backup: '+err.message)}e.target.value=''});
-$('setupSteps').addEventListener('change',e=>{if(e.target.dataset.setup!==undefined){saved.setup=saved.setup||[];saved.setup[+e.target.dataset.setup]=e.target.checked;persist();renderSetup()}});
-$('refreshJobs').addEventListener('click',()=>loadLive());$('dashboard').addEventListener('click',e=>{let b=e.target.closest('[data-dashboard-firm]');if(b)openFirm(b.dataset.dashboardFirm)});$('scrollTop').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
-$('companySector').innerHTML+=[...new Set(companies.map(c=>c.category))].sort().map(c=>`<option>${clean(c)}</option>`).join('');
-// Keep old company-level notes when profiles are consolidated. IDs of parent firms stay stable.
-companies.forEach(c=>{for(const oldId of c.legacyIds||[]){let old=saved.entries['firm:'+oldId];if(old){let key='firm:'+c.id,merged=entry(key);if(old.notes&&!merged.notes)merged.notes=old.notes;if(old.saved)merged.saved=true;if(old.applied)merged.applied=true;delete saved.entries['firm:'+oldId]}}});
-persist();renderSetup();renderHealth();renderJobs();renderCompanies();updateStats();loadLive();setInterval(loadLive,30*60*1000);if(location.hash.startsWith('#firm/')){let id=decodeURIComponent(location.hash.slice(6));openFirm(id)}
-})();
+document.addEventListener('input',e=>{
+ const t=e.target;
+ if(t.id==='find'){let pos=t.selectionStart;q=t.value;limit=40;render();$('find').focus({preventScroll:true});$('find').setSelectionRange(pos,pos)}
+ if(t.id==='globalFind')$('results').innerHTML=searchResults(t.value)
+});
+document.addEventListener('change',e=>{
+ const el=e.target,d=el.dataset;
+ if(d.filter){filters[d.filter]=el.value;limit=40;render()}
+ if(d.stage){const x=edit('job:'+d.stage);setStage(x,el.value);commit('Stage updated.')}
+ if(d.prep){
+ const f=el.form,x=saved.prep[d.prep]||={};x[el.name]=el.checked;persist();
+ let n=f.querySelectorAll('input:checked').length,total=f.querySelectorAll('input').length;
+ f.querySelector('.priorityHead span').textContent=n+' / '+total;f.querySelector('.progress i').style.width=100*n/total+'%'
+ }
+});
+document.addEventListener('submit',async e=>{
+ const f=e.target;if(!f.dataset.form)return;e.preventDefault();
+ const data=Object.fromEntries(new FormData(f));let {id='',form}=f.dataset;
+ for(let k in data)if(typeof data[k]==='string')data[k]=data[k].trim();
+ if(form==='export'||form==='import'){
+   const b=f.querySelector('button');b.disabled=true;
+   try{if(form==='export')await download(data);else await preview(data)}catch{toast(form==='export'?'Backup could not be created. Check secure browser storage.':'Check your file and password. No records were changed.',true)}finally{b.disabled=false}return
+ }
+ if(form==='application'){
+  let {company,title,url,location:city,stage,...values}=data;
+  if(values.start&&values.end&&values.start>values.end)return toast('End must follow the start.',true);
+  if(company!==undefined){
+   if(!company||!title)return toast('Enter the employer and role.',true);
+   if(url&&!safe(url))return toast('Use a direct HTTPS employer link.',true);
+   if(!id){
+    let existing=jobs.find(j=>url&&j.url===url||j.company.toLowerCase()===company.toLowerCase()&&j.title.toLowerCase()===title.toLowerCase());
+    if(existing&&app(existing).applied)return toast('Already tracked. Edit the existing entry.',true);
+    id=existing?.id||'local-'+uid()
+   }
+   if(!byId(id)||byId(id).local)saved.custom[id]={id,company,title,url,location:city}
+  }
+  let x=edit('job:'+id);setStage(x,stage);Object.assign(x,values,{applied:true});
+ }else if(form==='decision'){
+  if(data.decision==='Eligible'&&(evaluate(byId(id)).block.length||archived(byId(id))))return toast('Resolve the eligibility conflict or archived listing first.',true);
+  Object.assign(edit('job:'+id),data,{checked:today(),reviewVersion:saved.profileVersion||0})
+ }else if(form==='company')Object.assign(edit('firm:'+id),data);
+ else if(form==='contact'){
+  if(!data.name)return toast('Enter a name.',true);
+  const c={...data,id:id||uid()};if(id)saved.contacts=saved.contacts.map(x=>x.id===id?c:x);else saved.contacts.push(c)
+ }else if(form==='profile'){saved.profile=data;saved.profileVersion=Date.now()}
+ else if(form==='notes')saved.notes=data.notes;
+ else if(form==='prep')saved.prep[id]=data;
+ commit()
+});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!drawer.open&&!e.target.closest('input,textarea,select')){e.preventDefault();findAll()}});
+drawer.addEventListener('close',()=>{if(!drawer.open){if($('feedback'))document.body.append($('feedback'));drawer.replaceChildren();pending=null}});
+window.addEventListener('hashchange',()=>route(location.hash.slice(1)));
+window.addEventListener('storage',e=>{if(e.key===dataKey&&e.newValue!==JSON.stringify(saved)){storageOK=false;$('storageWarning').hidden=false;$('storageWarning').textContent='Data changed in another tab. Reload before making any further edits.'}});
+$('settings').innerHTML=icon('sliders',19);document.querySelector('[data-act="search"]').innerHTML=icon('search',19);
+build();route(location.hash.slice(1));
+

@@ -15,6 +15,8 @@
 
 The website and repository history are public. Never commit an application, CV, backup, personal identifier or contact record. Tracker data uses local browser storage without account sync. Other people with the same browser profile and scripts sharing this GitHub Pages origin may have access to local storage. Clearing the site's storage can erase it.
 
+On the first visit with saved applications, an encrypted recovery copy is created in browser storage. Access it from **Applications → Back up**. It only contains application records and their local role details. Original records remain in the same browser storage. Clearing site data also removes the local recovery copy and its device key.
+
 Use **Profile & data → Back up or restore** to download a password-protected file before changing devices or clearing data. The file includes CV text if saved, applications, notes, contacts, practice and events. Keep the password separately. Restore previews the file and merges missing records, preserving existing entries on conflicts. Older Career Watch v1 JSON files are supported and should be treated as sensitive plaintext. Standalone exports from the separate events calendar are also plaintext.
 
 ## Maintenance

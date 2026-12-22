@@ -116,6 +116,9 @@ def collect(source,accept,read=read_board):
             label=re.sub(r'^\d+ ','',label)
         deadline=re.search(r'Application Deadline\s*:?\s*(\d{1,2} [A-Za-z]+ \d{4})',context,re.I)
         place=label+' '+context
+        # Accor publishes the property, city and country in each job slug.
+        if source['host']=='careers.accor.com' and not PLACE.search(place):
+            place+=' '+unquote(urlsplit(link).path).replace('-',' ')
         if source.get('city') and not PLACE.search(place) and urlsplit(source['url']).path==urlsplit(final).path:
             place+=' '+source['city']
         add(link,label,place,deadline=deadline[1] if deadline else '')

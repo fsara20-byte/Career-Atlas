@@ -214,10 +214,11 @@ const $=id=>document.getElementById(id), root=$('root'),drawer=$('drawer');
 const clean=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const plain=v=>String(v||'').replace(/&#xa0;/gi,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&#39;|&apos;/g,"'").replace(/&nbsp;/g,' ').replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
 const safe=v=>/^https:\/\/[a-z\d.-]+(?:\/|$)/i.test(v||'')&&!/linkedin\.com|indeed\.com|efinancialcareers|wealthyhealthy/i.test(v)?clean(v):'';
-const date=v=>String(v||'').slice(0,10);
-const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Dubai'}).format(new Date());
+const gulfDay=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Dubai'});
+const date=v=>/T\d\d:\d\d/.test(v)&&Number.isFinite(Date.parse(v))?gulfDay.format(new Date(v)):String(v||'').slice(0,10);
+const today=()=>gulfDay.format(new Date());
 const diff=d=>d&&Number.isFinite(Date.parse(d))?Math.round((Date.parse(date(d))-Date.parse(today()))/86400000):Infinity;
-const when=(d,year=false)=>d&&Number.isFinite(Date.parse(d))?new Date(d.length===7?d+'-01T12:00:00Z':d.slice(0,10)+'T12:00:00Z').toLocaleDateString('en-GB',{day:d.length===7?undefined:'numeric',month:'short',year:year||d.length===7?'numeric':undefined,timeZone:'UTC'}):'—';
+const when=(d,year=false)=>d&&Number.isFinite(Date.parse(d))?new Date(d.length===7?d+'-01T12:00:00Z':date(d)+'T12:00:00Z').toLocaleDateString('en-GB',{day:d.length===7?undefined:'numeric',month:'short',year:year||d.length===7?'numeric':undefined,timeZone:'UTC'}):'—';
 const elapsed=d=>!d?'—':diff(d)===0?'Today':diff(d)===-1?'Yesterday':diff(d)<0&&diff(d)>-30?-diff(d)+'d ago':when(d,true);
 const left=d=>diff(d)===0?'Today':diff(d)===1?'Tomorrow':diff(d)<0?`${-diff(d)}d overdue`:`${diff(d)}d left`;
 const uid=()=>crypto.randomUUID?.()||`${Date.now()}-${Math.random().toString(36).slice(2)}`;
@@ -253,7 +254,7 @@ const due=j=>j.deadline&&/employer/i.test(j.deadlineSource||'')?date(j.deadline)
 const archived=j=>!!(j.deadline&&diff(j.deadline)<0)||/\b2025\b/.test(j.title)||j.status==='not_in_latest_feed'||(due(j)&&diff(due(j))<0)||j.status==='closed'||(j.endDate&&diff(j.endDate)<0);
 const recent=d=>!!d&&diff(d)>-7&&diff(d)<=0;
 const fresh=j=>recent(j.firstSeenAt||j.firstSeen);
-const posted=j=>j.publishedAt&&!/external|assum/i.test(j.publicationDateSource||'')?date(j.publishedAt):'';
+const posted=j=>j.publishedAt&&!/external|assum/i.test(j.publicationDateSource||'')&&(j.source!=='curated'||/employer|official/i.test(j.publicationDateSource||'')||j.employerDate)?String(j.publishedAt).slice(0,10):'';
 const compare=(a,b)=>String(b||'').localeCompare(String(a||''));
 const shortPlace=j=>/dubai/i.test(j.location)&&/abu dhabi/i.test(j.location)?'Dubai / Abu Dhabi':/dubai/i.test(j.location)?'Dubai':/abu dhabi/i.test(j.location)?'Abu Dhabi':j.location||'Location unconfirmed';
 const deadlineText=j=>due(j)?`<strong class="${diff(due(j))<=7?'urgent':''}">${when(due(j))}</strong><small>${diff(due(j))<0?'Passed':left(due(j))}</small>`:'<span class="sub">Unconfirmed</span>';
@@ -275,14 +276,15 @@ function build(){
   const j={...g[0]}, ids=g.map(r=>r.id);
   ids.forEach(i=>seen.add(i));
   const latest=g.slice().sort((a,b)=>compare(a.lastSeenAt||a.lastSeen,b.lastSeenAt||b.lastSeen))[0];
-  j.firstSeen=g.map(i=>i.firstSeen||date(i.firstSeenAt)).filter(Boolean).sort()[0]||'';
+  j.firstSeen=g.map(i=>date(i.firstSeenAt)||i.firstSeen).filter(Boolean).sort()[0]||'';
   j.firstSeenAt=g.map(i=>i.firstSeenAt||i.firstSeen).filter(Boolean).sort()[0]||'';
   if(latest.url&&latest.status==='active')j.url=latest.url;
   j.lastSeen=latest.lastSeen;j.lastSeenAt=latest.lastSeenAt;
-  j.publishedAt=g.map(posted).filter(Boolean).sort()[0]||'';
+  j.publishedAt=g.map(posted).filter(Boolean).sort()[0]||'';j.employerDate=!!j.publishedAt;
   j.description=g.map(i=>i.description||'').sort((a,b)=>b.length-a.length)[0];
   j.eligibilityFlags=[...new Set(g.flatMap(i=>i.eligibilityFlags||[]))];
   if(g.some(i=>i.status==='active'))j.status='active';
+  j.deadlineChangedAt=g.map(i=>i.deadlineChangedAt||'').sort().pop();
   j.boardSeenAt=g.map(i=>i.boardSeenAt||'').sort().pop();
   j.criteria=g.find(i=>i.criteria)?.criteria||{};
   j.duration=g.find(i=>i.duration)?.duration||'';
@@ -414,15 +416,19 @@ function risks(j){
 function evaluate(j){
  const p=saved.profile,r=j.criteria||{},x=app(j),block=[],why=[...(j.eligibilityFlags||[])];
  if(isOnly(j))(p.national==='No'?block:why).push('Restricted to UAE nationals.');
+ if(r.checkDegree)why.push('Confirm which degree counts before applying the graduation cutoff.');
  if(r.graduateBy||r.graduateFrom){
-  let fail=p.grad&&((r.graduateBy&&p.grad>r.graduateBy)||(r.graduateFrom&&p.grad<r.graduateFrom));
-  (fail?block:why).push(`Graduation window ${when(r.graduateFrom)} – ${when(r.graduateBy)}.`)
+  let fail=!r.checkDegree&&p.grad&&((r.graduateBy&&p.grad>r.graduateBy)||(r.graduateFrom&&p.grad<r.graduateFrom));
+  (fail?block:why).push(r.graduateFrom&&r.graduateBy?`Graduation window ${when(r.graduateFrom)} – ${when(r.graduateBy)}.`:r.graduateBy?'Complete the degree by '+when(r.graduateBy)+'.':'Graduate from '+when(r.graduateFrom)+'.')
  }
  let degree=r.degree||(/MBA intern/i.test(j.title)?'MBA':/undergraduate enrolment required/i.test(why.join(' '))?'Undergraduate':'');
  if(degree)(p.degree&&p.degree!==degree&&!(degree==='Masters'&&p.degree==='MBA')?block:why).push(`${degree} programme required.`);
  if(r.work)(p.rights==='No'?block:why).push('Check local work authorisation.');
  if(r.study)(p.study&&p.study!==r.study?block:why).push(`${r.study} year required.`);
  const desc=plain(j.description);
+ if(/must be in your penultimate or final year/i.test(desc))(p.study&&['Earlier','Graduated'].includes(p.study)?block:why).push('Penultimate or final year of a degree required. Confirm whether postgraduate students qualify.');
+ if(/penultimate or final year of university,? or a recent graduate/i.test(desc))why.push('Penultimate year, final year or recent graduate. Verify the recency window.');
+ if(/final year of university or graduated/i.test(desc))why.push('Final-year student or graduate. Confirm which degree the employer assesses.');
  if(/candidate must be based in the United Arab Emirates/i.test(desc))why.push('UAE residence required.');
  if(/prior experience in mergers & acquisitions/i.test(desc))why.push('Prior M&A experience specified.');
  if(/regional or UAE experience is required/i.test(desc))why.push('Regional or UAE experience required.');
@@ -442,7 +448,7 @@ const addBtn=()=>btn('add',icon('plus',16)+' Add application','','primary');
 const saveBtn=j=>btn('save',icon('bookmark',17),j.id,'icon'+(app(j).saved?' active':''),app(j).saved?'Remove bookmark':'Save role');
 const identity=(j,tags='',place=true)=>`<div class="identity">${logo(j.company)}<div><div class="company">${clean(j.company)}${place?' · '+clean(shortPlace(j)):''}</div>${btn('role',clean(j.title),j.id,'titleBtn')}${tags?`<div class="tags">${tags}</div>`:''}</div></div>`;
 function vacancy(j,home=false){
- const x=app(j),t=tag(track(j),'blue')+(x.applied?tag('Applied','good'):gradeTag(j))+(archived(j)?tag('Archived','warn'):!live(j)?tag('Recheck','warn'):fresh(j)?tag('New to Atlas','good'):'');
+ const x=app(j),t=tag(track(j),'blue')+(x.applied?tag('Applied','good'):gradeTag(j))+(due(j)&&recent(j.deadlineChangedAt)?tag('Deadline updated','warn'):'')+(archived(j)?tag('Archived','warn'):!live(j)?tag('Recheck','warn'):fresh(j)?tag('New to Atlas','good'):'');
  return `<div class="op ${home?'home':'full'}">${identity(j,t,home)}${home?'':`<div class="location">${clean(shortPlace(j))}<small>${intake(j)}</small></div><div class="dateText">${posted(j)?when(posted(j),true):'Unknown'}<small>Found ${when(j.firstSeen)}</small></div>`}<div class="dateText">${deadlineText(j)}</div><div class="actions">${saveBtn(j)}${btn('role','Review',j.id,'act')}</div></div>`
 }
 let page='dashboard',tab='Top picks',q='',filters={},limit=40;
@@ -450,9 +456,9 @@ const chips=(arr,chosen,act='tab',cls='chips')=>`<div class="${cls}">${arr.map(t
 const select=(id,title,arr)=>`<select aria-label="${clean(title)}" data-filter="${id}">${opts([['',title],...arr],filters[id]||'')}</select>`;
 const metric=(a,b,i,c,id)=>btn('go',`<span class="statLabel">${clean(a)}</span><span class="tile ${c}">${icon(i,21)}</span><strong>${b}</strong>`,id,'stat');
 const match=(...s)=>s.join(' ').toLowerCase().includes(q.toLowerCase().trim());
-const views={'Top picks':interesting,'New this week':j=>interesting(j)&&fresh(j),'Spring 2027':j=>interesting(j)&&spring(j),'Summer 2027':j=>interesting(j)&&summer(j),Saved:j=>app(j).saved,'All roles':j=>current(j)&&!isOnly(j)&&!app(j).hidden,'Nationals only':j=>current(j)&&isOnly(j),'Closing soon':j=>interesting(j)&&due(j)&&diff(due(j))<=30,Archived:j=>archived(j)||app(j).hidden};
-const statusLabels={verified_feed:'Verified feed',partial_feed:'Partial feed',deferred:'Deferred',failed:'Failed',not_configured:'Manual only'};
-const stats=()=>Object.entries(statusLabels).map(([k,n],i)=>[k,n,coverage.rows.filter(r=>r.monitoringStatus===k).length,['#15735b','#649cd2','#edb25e','#d97f77','#dde4eb'][i]]);
+const views={'Top picks':interesting,'New this week':j=>interesting(j)&&fresh(j),'Spring 2027':j=>interesting(j)&&spring(j),'Summer 2027':j=>interesting(j)&&summer(j),Saved:j=>app(j).saved,'All roles':j=>current(j)&&!isOnly(j)&&!app(j).hidden,'Nationals only':j=>current(j)&&isOnly(j),'Deadline changes':j=>!!due(j)&&recent(j.deadlineChangedAt)&&!isOnly(j)&&!app(j).hidden,'Closing soon':j=>interesting(j)&&due(j)&&diff(due(j))<=30,Archived:j=>archived(j)||app(j).hidden};
+const statusLabels={verified_feed:'Verified feed',partial_feed:'Partial feed',deferred:'Deferred',failed:'Failed',not_configured:'Manual only',stale:'Stale',awaiting_first_scan:'Awaiting first check'};
+const stats=()=>Object.entries(statusLabels).map(([k,n],i)=>[k,n,coverage.rows.filter(r=>r.monitoringStatus===k).length,['#15735b','#649cd2','#edb25e','#d97f77','#dde4eb','#b9a4d0','#b4c7cf'][i]]).filter(r=>r[2]);
 function monitor(){
  let rows=stats();
  return `<section class="panel pad"><div class="between"><h2>Feed coverage</h2>${btn('health','Details '+icon('right',13),'','plain textlink')}</div><p class="space">${companies.length} employers · ${coverage.employers-coverage.notConfigured} connected</p><div class="pbar">${rows.map(([,,n,c])=>`<i style="--color:${c};width:${100*n/companies.length}%"></i>`).join('')}</div>${rows.map(([k,t,n,c])=>`<button class="plain dl" style="width:100%" data-act="coverage" data-id="${k}"><span><i class="dot" style="--color:${c}"></i>${t}</span><b>${n}</b></button>`).join('')}</section>`
@@ -756,6 +762,5 @@ window.addEventListener('hashchange',()=>route(location.hash.slice(1)));
 window.addEventListener('storage',e=>{if(e.key===dataKey&&e.newValue!==JSON.stringify(saved)){storageOK=false;$('storageWarning').hidden=false;$('storageWarning').textContent='Data changed in another tab. Reload before making any further edits.'}});
 $('settings').innerHTML=icon('sliders',19);document.querySelector('[data-act="search"]').innerHTML=icon('search',19);
 build();route(location.hash.slice(1));
-
 </script>
 </body></html>

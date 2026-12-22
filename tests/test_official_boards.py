@@ -18,3 +18,11 @@ class PublicBoards(unittest.TestCase):
     def test_match_campus_url(self):
         self.assertEqual(b.identity('https://a.tal.net/brand-1/opp/1064-Title/en-GB'),b.identity('https://a.tal.net/other/opp/1064-Title/en-GB'))
         self.assertNotEqual(b.identity('https://a.tal.net/opp/10'),b.identity('https://b.tal.net/opp/10'))
+
+class AccorBoard(unittest.TestCase):
+    def test_role_slug_distinguishes_uae_from_other_countries(self):
+        source={'company':'Accor','host':'careers.accor.com','url':'https://careers.accor.com/global/en/jobs?q=finance'}
+        html='<a href="/global/en/job/analyst-in-hotel-dubai-united-arab-emirates-jid-1">Finance Analyst</a><a href="/global/en/job/analyst-in-paris-jid-2">Finance Analyst</a>'
+        results=b.collect(source,lambda t,l:True,lambda _:(html,source['url']))
+        self.assertEqual(len(results),1)
+        self.assertEqual(results[0]['location'].lower(),'dubai, uae')

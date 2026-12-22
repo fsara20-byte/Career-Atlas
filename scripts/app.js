@@ -103,26 +103,6 @@ function build(){
  persist()
 }
 
-function firmClass(c){
- const n=c.name.toLowerCase(),g=c.category;
- if(/^(bank of america|barclays|citi|deutsche bank|goldman sachs|jpmorgan chase|morgan stanley|ubs)$/.test(n))return ['BB · Bulge bracket',1];
- if(/^(evercore|houlihan lokey|lazard|moelis & company|perella weinberg|pjt partners|rothschild & co)$/.test(n))return ['EB · Elite advisory',1];
- if(/^(mckinsey & company|boston consulting group|bain & company)$/.test(n))return ['MBB · Strategy',1];
- if(/^(roland berger|oliver wyman|strategy&|kearney|ey-parthenon|arthur d. little|l.e.k. consulting|simon-kucher|accenture strategy)$/.test(n))return ['Strategy consulting',1];
- if(/^(fti consulting|fti capital advisors)$/.test(n))return ['Capital advisory / consulting',1];
- if(/^(deloitte deals|kpmg deal advisory|pwc deals)$/.test(n))return ['Big Four Deals',2];
- if(/^(alvarez & marsal|alixpartners|kroll|bdo|grant thornton|teneo)$/.test(n))return ['Financial advisory',2];
- if(n==='jefferies')return ['Independent investment bank',1];
- if(g==='Corporate finance')return ['Corporate finance',3];
- if(g==='Investment banking')return ['Investment bank',2];
- if(g==='Global & corporate banking')return ['CIB / Corporate banking',2];
- if(g==='Private equity & credit')return ['PE / Private credit',2];
- if(g==='Consulting & deals')return [n==='protiviti'?'Risk / Transaction advisory':'Management / Specialist consulting',/mercer|ibm|capgemini|publicis|gartner/.test(n)?4:3];
- if(g==='Asset management')return ['AM · Asset management',3];
- if(g==='Hedge funds')return ['HF · Hedge fund',3];
- if(g==='Private banking & wealth')return ['PB / Wealth management',3];
- return ['Research / Data / Ratings',3];
-}
 const logoDomains={'Addepar':'addepar.com','Barclays':'barclays.com','Citi':'citi.com','FTI Consulting':'fticonsulting.com','FTI Capital Advisors':'fticapitaladvisors.com','MUFG':'mufg.jp','Point72':'point72.com','Roland Berger':'rolandberger.com','Teneo':'teneo.com','Bank of America':'bankofamerica.com','Boston Consulting Group':'bcg.com','Capgemini':'capgemini.com','Capgemini Invent':'capgemini.com','Fidelity International':'fidelityinternational.com','Goldman Sachs':'goldmansachs.com','Grant Thornton':'grantthornton.global','Houlihan Lokey':'hl.com','JPMorgan Chase':'jpmorganchase.com','JPMorgan':'jpmorgan.com','Jefferies':'jefferies.com','Julius Baer':'juliusbaer.com','Kearney':'kearney.com','Lazard':'lazard.com','McKinsey & Company':'mckinsey.com','Morgan Stanley':'morganstanley.com','PwC Consulting':'pwc.com','PwC Deals':'pwc.com','Schonfeld Strategic Advisors':'schonfeld.com','Standard Chartered':'sc.com','Wellington Management':'wellington.com','UBS':'ubs.com','Deutsche Bank':'db.com','HSBC':'hsbc.com','Crédit Agricole CIB':'ca-cib.com','Mirabaud':'mirabaud.com','Schroders':'schroders.com','EY-Parthenon':'ey.com','Bain & Company':'bain.com','Strategy&':'strategyand.pwc.com','Oliver Wyman':'oliverwyman.com','Deloitte Deals':'deloitte.com','KPMG Deal Advisory':'kpmg.com','Alvarez & Marsal':'alvarezandmarsal.com','Evercore':'evercore.com','Moelis & Company':'moelis.com','Rothschild & Co':'rothschildandco.com'};
 function avatar(name){let bits=name.replace(/[^\p{L}\p{N} ]/gu,'').split(/\s+/).filter(Boolean);return clean((bits.length>1?bits.slice(0,2).map(b=>b[0]).join(''):name.slice(0,2)).toUpperCase())}
 const GUIDES={
@@ -250,8 +230,8 @@ const views={'Top picks':interesting,'New this week':j=>interesting(j)&&fresh(j)
 const statusLabels={verified_feed:'Verified feed',partial_feed:'Partial feed',deferred:'Deferred',failed:'Failed',not_configured:'Manual only',stale:'Stale',awaiting_first_scan:'Awaiting first check'};
 const stats=()=>Object.entries(statusLabels).map(([k,n],i)=>[k,n,coverage.rows.filter(r=>r.monitoringStatus===k).length,['#15735b','#649cd2','#edb25e','#d97f77','#dde4eb','#b9a4d0','#b4c7cf'][i]]).filter(r=>r[2]);
 function monitor(){
- let rows=stats();
- return `<section class="panel pad"><div class="between"><h2>Feed coverage</h2>${btn('health','Details '+icon('right',13),'','plain textlink')}</div><p class="space">${companies.length} employers · ${coverage.employers-coverage.notConfigured} connected</p><div class="pbar">${rows.map(([,,n,c])=>`<i style="--color:${c};width:${100*n/companies.length}%"></i>`).join('')}</div>${rows.map(([k,t,n,c])=>`<button class="plain dl" style="width:100%" data-act="coverage" data-id="${k}"><span><i class="dot" style="--color:${c}"></i>${t}</span><b>${n}</b></button>`).join('')}</section>`
+ let rows=stats(),late=overdueFirms().length;
+ return `<section class="panel pad"><div class="between"><h2>Feed coverage</h2>${btn('health','Details '+icon('right',13),'','plain textlink')}</div><p class="space">${companies.length} employers · ${coverage.employers-coverage.notConfigured} connected</p>${late?btn('stale',icon('clock',15)+late+' Tier 1 checks overdue '+icon('right',14),'','lateCheck'):''}<div class="pbar">${rows.map(([,,n,c])=>`<i style="--color:${c};width:${100*n/companies.length}%"></i>`).join('')}</div>${rows.map(([k,t,n,c])=>`<button class="plain dl" style="width:100%" data-act="coverage" data-id="${k}"><span><i class="dot" style="--color:${c}"></i>${t}</span><b>${n}</b></button>`).join('')}</section>`
 }
 function tasks(){
  let arr=[];
@@ -332,25 +312,61 @@ function role(j){
 }
 const firmById=id=>companies.find(c=>c.id===id);
 const fkey=c=>'firm:'+c.id;
-const coverageTag=c=>{let k=health(c.name).monitoringStatus;return tag(statusLabels[k]||'Manual only',k==='verified_feed'?'good':k==='partial_feed'?'blue':k==='failed'?'warn':'')};
-function directory(){
- let list=companies.filter(c=>match(c.name,c.category,c.fit,firmClass(c)[0])&&(!filters.cat||c.category===filters.cat)&&(!filters.coverage||health(c.name).monitoringStatus===filters.coverage)&&(!filters.tier||firmClass(c)[1]===+filters.tier)&&(tab==='All firms'||tab==='Saved'&&state(fkey(c)).saved||tab==='Needs checking'&&health(c.name).monitoringStatus!=='verified_feed')).sort((a,b)=>firmClass(a)[1]-firmClass(b)[1]||a.name.localeCompare(b.name));
- return heading('Employers',`${companies.length} firms and teams · Tiers reflect search priorities. Each role is assessed separately.`,btn('health','Feed coverage'))+
- `<section class="panel"><div class="filters">${search('Search employers and specialisms',q)}${select('cat','All sectors',[...new Set(companies.map(c=>c.category))].sort())}${select('tier','All tiers',[1,2,3,4].map(n=>[String(n),'Tier '+n]))}${select('coverage','Feed status',Object.entries(statusLabels))}</div><div class="filterBar">${chips(['All firms','Saved','Needs checking'],tab)}${btn('reset',list.length+' employers · Reset','','plain textlink')}</div><div class="quick">BB = bulge bracket banks · EB = elite boutiques · MBB = McKinsey, BCG and Bain</div>${list.slice(0,limit).map(c=>{
- let x=state(fkey(c)),h=health(c.name);
- return `<div class="firm separate"><div class="identity">${logo(c.name)}<div>${btn('firm',clean(c.name),c.id,'titleBtn')}<small>Tier ${firmClass(c)[1]} · ${clean(firmClass(c)[0])}</small></div></div><div>${coverageTag(c)}<small>${h.lastCheckedAt?'Checked '+when(h.lastCheckedAt):'Check manually'}</small></div><div>${link(c.url,'Careers','textlink')}<small>${jobs.filter(j=>current(j)&&j.company===c.name&&!isOnly(j)).length} listed roles</small></div><div class="actions">${btn('star',icon('bookmark',16),c.id,'icon'+(x.saved?' active':''),'Bookmark employer')}${btn('firm','View',c.id,'act')}</div></div>`
- }).join('')||empty('No employers match')}${more(list)}</section>`
+const coverageTag=c=>{let k=health(c.name).monitoringStatus;if(staleFirm(c)&&['verified_feed','partial_feed'].includes(k))k='stale';return tag(statusLabels[k]||'Manual only',k==='verified_feed'?'good':k==='partial_feed'?'blue':k==='failed'?'warn':'')};
+
+const tiers=[
+  {id:1,label:'Core targets',hint:'Investment banking, strategy, deals and private capital'},
+  {id:2,label:'Related finance & advisory',hint:'Corporate banking, private credit, ratings and consulting'},
+  {id:3,label:'Broader finance',hint:'Investing, markets, wealth and corporate finance'},
+  {id:4,label:'Specialist firms',hint:'Research platforms, technology and specialist consulting'}
+];
+function firmClass(c){
+ const override=Number(state('firm:'+c.id).tier);
+ return [c.peerGroup||c.category, (override>=1&&override<=4?override:c.searchTier)||4]
 }
+const staleFirm=c=>{
+ let r=health(c.name),lastOK=r.lastSuccessAt||(r.boards||[]).map(b=>b.lastSuccessAt||'').sort().pop();
+ return !lastOK||!Number.isFinite(Date.parse(lastOK))||Date.now()-Date.parse(lastOK)>86400000
+};
+const overdueFirms=()=>companies.filter(c=>firmClass(c)[1]===1&&staleFirm(c));
+function companyCard(c){
+ let x=state(fkey(c)),h=health(c.name);
+ const count=jobs.filter(j=>j.company===c.name&&live(j)&&!isOnly(j)&&priority(j)<4).length;
+ const lastOK=h.lastSuccessAt||(h.boards||[]).map(b=>b.lastSuccessAt||'').sort().pop();
+ return `<article class="coCard"><div class="identity">${logo(c.name)}<div>${btn('firm',clean(c.name),c.id,'titleBtn')}<small>${count?`${count} recent role${count===1?'':'s'}`:lastOK?'Last success '+when(lastOK,true):'Needs a direct check'}</small></div></div>${btn('star',icon('bookmark',17),c.id,'icon'+(x.saved?' active':''),(x.saved?'Unsave ':'Save ')+c.name)}<div class="coMeta">${coverageTag(c)}${link(c.url,'Careers','textlink')}</div></article>`
+}
+function tierGroup(t,list,expanded){
+ if(!list.length)return '';
+ let groups=new Map();
+ for(const c of list){let g=firmClass(c)[0];if(!groups.has(g))groups.set(g,[]);groups.get(g).push(c)}
+ return `<details class="tierPanel panel tone${t.id}" data-section="${t.id}" ${expanded?'open':''}><summary><span class="tBadge">Tier ${t.id}</span><div><h2>${t.label}</h2><small>${t.hint}</small></div><strong>${list.length}</strong>${icon('down',16)}</summary>${[...groups].map(([label,arr])=>`<section class="peer"><h3>${clean(label)} <span>${arr.length}</span></h3><div class="firmGrid">${arr.map(companyCard).join('')}</div></section>`).join('')}</details>`
+}
+const expandedTiers=new Set([1]);
+document.addEventListener('toggle',e=>{
+ const t=e.target;if(!t.dataset?.section||!t.isConnected||q||filters.tier||filters.cat||filters.coverage||tab!=='All firms')return;
+ const id=Number(t.dataset.section);if(t.open)expandedTiers.add(id);else expandedTiers.delete(id)
+},true);
+function directory(){
+ const list=companies.filter(c=>match(c.name,c.category,c.fit,firmClass(c)[0],...c.aliases||[])&&(!filters.cat||c.category===filters.cat)&&(!filters.coverage||health(c.name).monitoringStatus===filters.coverage)&&(tab==='All firms'||tab==='Saved'&&state(fkey(c)).saved||tab==='Needs checking'&&health(c.name).monitoringStatus!=='verified_feed'||tab==='Overdue'&&staleFirm(c))).sort((a,b)=>a.groupOrder-b.groupOrder||a.name.localeCompare(b.name));
+ const sets=tiers.map(t=>list.filter(c=>firmClass(c)[1]===t.id)),n=Number(filters.tier||0);
+ const showAll=!!(q||filters.cat||filters.coverage||n||tab!=='All firms');
+ const total=n?sets[n-1].length:list.length;
+ return heading('Companies by tier','Priorities for a UAE finance and strategy search. Open a company to change its tier privately.',btn('health','Feed coverage'))+
+ `<section class="tierNav" aria-label="Filter by tier">${tiers.map((t,i)=>`<button type="button" class="tone${t.id} ${n===t.id?'chosen':''}" data-act="tier" data-id="${t.id}" aria-pressed="${n===t.id}"><span>Tier ${t.id}</span><strong>${sets[i].length}</strong><b>${t.label}</b></button>`).join('')}</section>
+ <section class="panel dirTools"><div class="filters">${search('Find a company or group',q)}${select('cat','All sectors',[...new Set(companies.map(c=>c.category))].sort())}${select('coverage','All feed statuses',Object.entries(statusLabels))}${btn('reset','Reset','','plain textlink')}</div><div class="filterBar">${chips(['All firms','Saved','Needs checking','Overdue'],tab)}<div class="actions"><span class="sub">${total} companies</span>${n?btn('tier','Show all tiers','','plain textlink'):showAll?'':btn('expandTiers',expandedTiers.size===4?'Collapse all':'Expand all','','plain textlink')}</div></div></section>
+ <div class="stack tiers">${total?tiers.map((t,i)=>!n||n===t.id?tierGroup(t,sets[i],showAll||expandedTiers.has(t.id)):'').join(''):empty('No matching companies','Change the tier or reset the filters.',btn('reset','Reset filters'))}</div>`
+}
+
 function company(c){
  let x=state(fkey(c)),h=health(c.name),g=GUIDES[c.category]||{},list=jobs.filter(j=>current(j)&&j.company===c.name&&!isOnly(j));
- show(c.name,`<div class="identity">${logo(c.name)}<div><h2>${clean(c.name)}</h2><p>Tier ${firmClass(c)[1]} · ${clean(firmClass(c)[0])}</p></div></div><div class="actions">${link(c.url,'Official careers','btn primary')}${btn('star',x.saved?'Unsave firm':'Save firm',c.id)}${btn('contactFor','Add contact',c.name)}</div>
- <section><h3>${clean(c.category)}</h3><p>${clean(c.fit||g.about)}</p><p class="space">${clean(g.prep)}</p>
+ show(c.name,`<div class="identity">${logo(c.name)}<div><h2>${clean(c.name)}</h2><p>${clean(firmClass(c)[0])}</p></div></div><div class="actions">${link(c.url,'Official careers','btn primary')}${btn('star',x.saved?'Unsave firm':'Save firm',c.id)}${btn('contactFor','Add contact',c.name)}</div>
+ <label>My priority tier<select data-change-tier="${clean(c.id)}">${opts([['','Default · Tier '+c.searchTier],...tiers.map(t=>[String(t.id),'Tier '+t.id+' · '+t.label])],x.tier||'')}</select></label><section><h3>${clean(c.category)}</h3><p>${clean(c.fit||g.about)}</p><p class="space">${clean(g.prep)}</p>
  ${list.map(j=>btn('role',clean(j.title)+' '+icon('right',14),j.id,'plain line')).join('')||'<p>No unrestricted roles captured. Check the employer site.</p>'}</section>
  <section><div class="between"><h3>Source checks</h3>${coverageTag(c)}</div>${(h.boards||[]).map(b=>`<div class="space">${link(b.url,b.board||'Board','textlink')}<p>${clean(b.status)} · Last success ${when(b.lastSuccessAt,true)}</p><small>${clean(b.error)}</small></div>`).join('')||'<p>Manual checks only.</p>'}</section>
  <form data-form="company" data-id="${clean(c.id)}" class="formgrid">${fld('check','Last manual check',x.check,'date')}${fld('next','Next check',x.next,'date')}${fld('notes','Private notes',x.notes,'area',true)}<button>Save notes</button></form>`)
 }
 function healthPanel(){
- show('Feed coverage',`<p>Latest run ${when(meta.lastAttemptAt,true)} · ${meta.feedsAttemptedLastRun??'—'} of ${meta.configuredFeeds} sources attempted. Counts show the last recorded result for each employer. A successful feed can still omit programmes.</p>${monitor()}<section><h3>How to read these results</h3><p>Partial checks cover selected boards, pages or keywords. Deferred feeds wait for their turn or a rate limit to clear. Failed feeds returned no usable result. Open an employer to see each source and check it directly.</p><p class="space">Top picks favour recent board evidence and deal or strategy work. Nationality-restricted roles have a separate filter. “Possible” means there are requirements to check. “Eligible” requires your confirmation.</p></section>`)
+ show('Feed coverage',`<p>Latest run ${when(meta.lastAttemptAt,true)} · ${meta.feedsAttemptedLastRun??'—'} of ${meta.configuredFeeds} sources attempted. Counts show the last recorded result for each employer. A successful feed can still omit programmes.</p>${monitor()}<section><h3>How to read these results</h3><p>Overdue means there has been no successful board check in 24 hours, including companies that require manual review. Partial checks cover selected boards, pages or keywords. Deferred feeds wait for their turn or a rate limit to clear. Failed feeds returned no usable result. Open an employer to see each source and check it directly.</p><p class="space">Top picks favour recent board evidence and deal or strategy work. Nationality-restricted roles have a separate filter. “Possible” means there are requirements to check. “Eligible” requires your confirmation.</p></section>`)
 }
 
 
@@ -434,7 +450,7 @@ function merge(){
 }
 
 
-const pages={dashboard:['Today',dashboard,'Top picks'],openings:['Opportunities',openings,'Top picks'],applications:['Applications',applications,'All'],companies:['Employers',directory,'All firms'],network:['Networking',contacts,''],prep:['Prep',prep,'Banking'],notes:['Profile',settings,'']};
+const pages={dashboard:['Today',dashboard,'Top picks'],openings:['Opportunities',openings,'Top picks'],applications:['Applications',applications,'All'],companies:['Companies',directory,'All firms'],network:['Networking',contacts,''],prep:['Prep',prep,'Banking'],notes:['Profile',settings,'']};
 function render(){
  const nav=$('nav');
  let pos=nav.scrollLeft;
@@ -476,6 +492,9 @@ document.addEventListener('click',ev=>{
  case 'more':limit+=50;render();break;
  case 'agenda':show('Calendar',timeline(tasks()));break;
  case 'health':healthPanel();break;
+ case 'tier':filters.tier=filters.tier===id?'':id;render();break;
+ case 'expandTiers':if(expandedTiers.size===4)expandedTiers.clear();else tiers.forEach(t=>expandedTiers.add(t.id));render();break;
+ case 'stale':go('companies','Overdue',{tier:'1'});break;
  case 'coverage':go('companies','All firms',{coverage:id});break;
  case 'search':findAll();break;
  case 'role':role(j);break;
@@ -504,6 +523,7 @@ document.addEventListener('input',e=>{
 });
 document.addEventListener('change',e=>{
  const el=e.target,d=el.dataset;
+ if(d.changeTier){const c=firmById(d.changeTier);edit(fkey(c)).tier=el.value;if(persist()){const n=firmClass(c)[1];expandedTiers.add(n);if(filters.tier)filters.tier=String(n);render();toast('Saved in Tier '+n+'.')}}
  if(d.filter){filters[d.filter]=el.value;limit=40;render()}
  if(d.stage){const x=edit('job:'+d.stage);setStage(x,el.value);commit('Stage updated.')}
  if(d.prep){
@@ -551,4 +571,4 @@ drawer.addEventListener('close',()=>{if(!drawer.open){if($('feedback'))document.
 window.addEventListener('hashchange',()=>route(location.hash.slice(1)));
 window.addEventListener('storage',e=>{if(e.key===dataKey&&e.newValue!==JSON.stringify(saved)){storageOK=false;$('storageWarning').hidden=false;$('storageWarning').textContent='Data changed in another tab. Reload before making any further edits.'}});
 $('settings').innerHTML=icon('sliders',19);document.querySelector('[data-act="search"]').innerHTML=icon('search',19);
-build();route(location.hash.slice(1));
+build();route(location.hash.slice(1)||(location.pathname?.endsWith('/companies.html')?'companies':'dashboard'));

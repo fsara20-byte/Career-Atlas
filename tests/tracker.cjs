@@ -38,3 +38,16 @@ console.log('All views, drawers, stages, eligibility, networking, encrypted and 
 })().catch(e=>{console.log(e);process.exitCode=1})
 assert.equal(run("date('2026-01-01T20:05:00Z')"),'2026-01-02');
 assert.equal(run("date('2026-01-01')"),'2026-01-01');
+run("go('companies')");
+assert.equal(run("companies.filter(c=>firmClass(c)[1]===1).length"),40);
+assert.equal((elements.root.innerHTML.match(/<article class="coCard"/g)||[]).length,run("companies.length"));
+assert.equal((elements.root.innerHTML.match(/<details class="tierPanel/g)||[]).length,4);
+click('tier','1');
+assert.equal((elements.root.innerHTML.match(/<article class="coCard"/g)||[]).length,40);
+run("go('companies')");
+let targetCompany=run("companies.find(c=>firmClass(c)[1]===1).id");
+events.change({target:{dataset:{changeTier:targetCompany},value:'4'}});
+assert.equal(run("companies.filter(c=>firmClass(c)[1]===1).length"),39);
+assert.equal(JSON.parse(ls.career_watch_live_v1).entries['firm:'+targetCompany].tier,'4');
+assert.equal(run("companies.filter(c=>c.searchTier===1).length"),40);
+run("go('dashboard')");

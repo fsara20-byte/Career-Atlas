@@ -13,4 +13,5 @@ resources.update({'__RECOVERY_JS__':read('scripts/recovery.js'),'__STYLE__':read
 import re
 out=re.sub('|'.join(resources),lambda match:resources[match.group()],read('index.template.html'))
 (root/'index.html').write_text(out)
+(root/'companies.html').write_text(out)
 print('Built Career Atlas')

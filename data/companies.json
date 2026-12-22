@@ -18,7 +18,10 @@
     ],
     "aliases": [],
     "divisions": [],
-    "legacyIds": []
+    "legacyIds": [],
+    "searchTier": 3,
+    "peerGroup": "Corporate finance & treasury",
+    "groupOrder": 27
   },
   {
     "name": "abrdn",
@@ -32,7 +35,10 @@
     "id": "abrdn",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "AllianceBernstein",
@@ -46,7 +52,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Allianz Global Investors",
@@ -60,7 +69,10 @@
     "id": "allianz-global-investors",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Allspring Global Investments",
@@ -74,7 +86,10 @@
     "id": "allspring-global-investments",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Amundi",
@@ -92,7 +107,10 @@
     "presenceSource": "https://www.dfsa.ae/public-register/firms/amundi-asset-management",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "AXA Investment Managers",
@@ -109,7 +127,10 @@
       "French group"
     ],
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "BlackRock",
@@ -132,7 +153,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Investment management",
+    "groupOrder": 9
   },
   {
     "name": "Candriam",
@@ -146,7 +170,10 @@
     "id": "candriam",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Capgemini",
@@ -160,7 +187,10 @@
     "presence": "Dubai office / recruiting",
     "tier": "Global / established",
     "presenceStatus": "UAE recruitment portal; confirm each programme",
-    "presenceEvidence": "Official Capgemini UAE recruitment page"
+    "presenceEvidence": "Official Capgemini UAE recruitment page",
+    "searchTier": 4,
+    "peerGroup": "Specialist consulting & technology",
+    "groupOrder": 10
   },
   {
     "name": "Capital Group",
@@ -174,7 +204,10 @@
     "id": "capital-group",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Investment management",
+    "groupOrder": 9
   },
   {
     "name": "DWS Group",
@@ -188,7 +221,10 @@
     "id": "dws-group",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Eurizon Capital",
@@ -202,7 +238,10 @@
     "id": "eurizon-capital",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Federated Hermes",
@@ -216,7 +255,10 @@
     "id": "federated-hermes",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Fidelity International",
@@ -230,7 +272,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Investment management",
+    "groupOrder": 9
   },
   {
     "name": "Franklin Templeton",
@@ -244,7 +289,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Franklin Templeton Alternatives",
@@ -258,7 +306,10 @@
     "id": "franklin-templeton-alternatives",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "GAM Investments",
@@ -272,7 +323,10 @@
     "id": "gam-investments",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Invesco",
@@ -295,7 +349,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Janus Henderson",
@@ -309,7 +366,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Lombard Odier Investment Managers",
@@ -323,7 +383,10 @@
     "id": "lombard-odier-investment-managers",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "M&G Investments",
@@ -337,7 +400,10 @@
     "id": "m-g-investments",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "MFS Investment Management",
@@ -351,7 +417,10 @@
     "id": "mfs-investment-management",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Neuberger Berman",
@@ -365,7 +434,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Ninety One",
@@ -379,7 +451,10 @@
     "id": "ninety-one",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Nuveen",
@@ -393,7 +468,10 @@
     "id": "nuveen",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "PIMCO",
@@ -407,7 +485,10 @@
     "id": "pimco",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Investment management",
+    "groupOrder": 9
   },
   {
     "name": "PwC Consulting",
@@ -421,7 +502,10 @@
     "presence": "UAE operations confirmed",
     "tier": "Global / established",
     "presenceStatus": "UAE careers confirmed; posting eligibility varies",
-    "presenceEvidence": "Official PwC Middle East careers portal"
+    "presenceEvidence": "Official PwC Middle East careers portal",
+    "searchTier": 2,
+    "peerGroup": "Advisory & strategy specialists",
+    "groupOrder": 7
   },
   {
     "name": "Robeco",
@@ -435,7 +519,10 @@
     "id": "robeco",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Schroders",
@@ -450,7 +537,10 @@
     "presenceSource": "https://www.schroders.com/en/middle-east/professional/about-us/schroders-middle-east/",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Investment management",
+    "groupOrder": 9
   },
   {
     "name": "State Street",
@@ -464,7 +554,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Fund services & custody",
+    "groupOrder": 13
   },
   {
     "name": "T. Rowe Price",
@@ -478,7 +571,10 @@
     "id": "t-rowe-price",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Vontobel Asset Management",
@@ -492,7 +588,10 @@
     "id": "vontobel-asset-management",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Wellington Management",
@@ -506,7 +605,10 @@
     "id": "wellington-management",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Investment management",
+    "groupOrder": 9
   },
   {
     "name": "Accenture Strategy",
@@ -520,7 +622,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Advisory & strategy specialists",
+    "groupOrder": 7
   },
   {
     "name": "AlixPartners",
@@ -534,7 +639,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Deals & restructuring",
+    "groupOrder": 5
   },
   {
     "name": "Alvarez & Marsal",
@@ -548,7 +656,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Deals & restructuring",
+    "groupOrder": 5
   },
   {
     "name": "Arthur D. Little",
@@ -562,7 +673,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Advisory & strategy specialists",
+    "groupOrder": 7
   },
   {
     "name": "Bain & Company",
@@ -576,7 +690,10 @@
     "tier": "Tier 1",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "MBB · Strategy consulting",
+    "groupOrder": 3
   },
   {
     "name": "BDO",
@@ -590,7 +707,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Consulting & audit",
+    "groupOrder": 22
   },
   {
     "name": "BearingPoint",
@@ -604,7 +724,10 @@
     "id": "bearingpoint",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Consulting & audit",
+    "groupOrder": 22
   },
   {
     "name": "Booz Allen Hamilton",
@@ -618,7 +741,10 @@
     "id": "booz-allen-hamilton",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 4,
+    "peerGroup": "Specialist consulting & technology",
+    "groupOrder": 10
   },
   {
     "name": "Boston Consulting Group",
@@ -632,7 +758,10 @@
     "tier": "Tier 1",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "MBB · Strategy consulting",
+    "groupOrder": 3
   },
   {
     "name": "Capgemini Invent",
@@ -646,7 +775,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 4,
+    "peerGroup": "Specialist consulting & technology",
+    "groupOrder": 10
   },
   {
     "name": "Deloitte Deals",
@@ -669,7 +801,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Deals & restructuring",
+    "groupOrder": 5
   },
   {
     "name": "EY-Parthenon",
@@ -692,7 +827,10 @@
       "ey-strategy-transactions"
     ],
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 1,
+    "peerGroup": "Strategy consulting",
+    "groupOrder": 4
   },
   {
     "name": "FTI Consulting",
@@ -706,7 +844,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Deals & restructuring",
+    "groupOrder": 5
   },
   {
     "name": "Gartner Consulting",
@@ -720,7 +861,10 @@
     "id": "gartner-consulting",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 4,
+    "peerGroup": "Specialist consulting & technology",
+    "groupOrder": 10
   },
   {
     "name": "Grant Thornton",
@@ -734,7 +878,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Consulting & audit",
+    "groupOrder": 22
   },
   {
     "name": "IBM Consulting",
@@ -748,7 +895,10 @@
     "id": "ibm-consulting",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 4,
+    "peerGroup": "Specialist consulting & technology",
+    "groupOrder": 10
   },
   {
     "name": "Kearney",
@@ -762,7 +912,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Strategy consulting",
+    "groupOrder": 4
   },
   {
     "name": "KPMG Deal Advisory",
@@ -776,7 +929,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Deals & restructuring",
+    "groupOrder": 5
   },
   {
     "name": "Kroll",
@@ -790,7 +946,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Advisory & strategy specialists",
+    "groupOrder": 7
   },
   {
     "name": "L.E.K. Consulting",
@@ -804,7 +963,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Advisory & strategy specialists",
+    "groupOrder": 7
   },
   {
     "name": "McKinsey & Company",
@@ -818,7 +980,10 @@
     "tier": "Tier 1",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "MBB · Strategy consulting",
+    "groupOrder": 3
   },
   {
     "name": "Mercer",
@@ -841,7 +1006,10 @@
       "marsh-mclennan"
     ],
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 4,
+    "peerGroup": "Specialist consulting & technology",
+    "groupOrder": 10
   },
   {
     "name": "Oliver Wyman",
@@ -855,7 +1023,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Strategy consulting",
+    "groupOrder": 4
   },
   {
     "name": "Protiviti",
@@ -869,7 +1040,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Consulting & audit",
+    "groupOrder": 22
   },
   {
     "name": "Publicis Sapient",
@@ -883,7 +1057,10 @@
     "id": "publicis-sapient",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 4,
+    "peerGroup": "Specialist consulting & technology",
+    "groupOrder": 10
   },
   {
     "name": "PwC Deals",
@@ -897,7 +1074,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Deals & restructuring",
+    "groupOrder": 5
   },
   {
     "name": "Roland Berger",
@@ -911,7 +1091,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Strategy consulting",
+    "groupOrder": 4
   },
   {
     "name": "Simon-Kucher",
@@ -925,7 +1108,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Advisory & strategy specialists",
+    "groupOrder": 7
   },
   {
     "name": "Strategy&",
@@ -939,7 +1125,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Strategy consulting",
+    "groupOrder": 4
   },
   {
     "name": "Teneo",
@@ -953,7 +1142,10 @@
     "tier": "Global / established",
     "presenceStatus": "Verified UAE vacancy example",
     "presenceEvidence": "https://job-boards.greenhouse.io/teneolinkedin/jobs/8046232003",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Advisory & strategy specialists",
+    "groupOrder": 7
   },
   {
     "name": "Bank of China",
@@ -967,7 +1159,10 @@
     "id": "bank-of-china",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "Bank of New York Mellon",
@@ -981,7 +1176,10 @@
     "id": "bank-of-new-york-mellon",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Fund services & custody",
+    "groupOrder": 13
   },
   {
     "name": "Banque Transatlantique",
@@ -998,7 +1196,10 @@
       "French group"
     ],
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 12
   },
   {
     "name": "BNP Paribas",
@@ -1027,7 +1228,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "BPCE / Groupe BPCE",
@@ -1044,7 +1248,10 @@
       "French group"
     ],
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "China Construction Bank",
@@ -1058,7 +1265,10 @@
     "id": "china-construction-bank",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "CIC (Crédit Mutuel Alliance Fédérale)",
@@ -1075,7 +1285,10 @@
       "French group"
     ],
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "Commerzbank",
@@ -1089,7 +1302,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "Crédit Agricole CIB",
@@ -1107,7 +1323,10 @@
     "presenceSource": "https://www.dfsa.ae/public-register/firms/credit-agricole-corporate-and-investment-bank",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "Crédit Agricole Indosuez",
@@ -1124,7 +1343,10 @@
       "French group"
     ],
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 12
   },
   {
     "name": "Crédit Mutuel",
@@ -1141,7 +1363,10 @@
       "French group"
     ],
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "DBS Bank",
@@ -1155,7 +1380,10 @@
     "id": "dbs-bank",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "HSBC",
@@ -1181,7 +1409,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "ICBC",
@@ -1195,7 +1426,10 @@
     "id": "icbc",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "ING",
@@ -1209,7 +1443,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "Mizuho",
@@ -1223,7 +1460,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "MUFG",
@@ -1237,7 +1477,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "Natixis CIB",
@@ -1254,11 +1497,14 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "Natixis Investment Managers",
-    "category": "Global & corporate banking",
+    "category": "Asset management",
     "geo": "Dubai / UAE",
     "url": "https://www.im.natixis.com/",
     "priority": "Medium",
@@ -1271,7 +1517,10 @@
       "French group"
     ],
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Asset management",
+    "groupOrder": 23
   },
   {
     "name": "Northern Trust",
@@ -1285,7 +1534,10 @@
     "id": "northern-trust",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Fund services & custody",
+    "groupOrder": 13
   },
   {
     "name": "RBC Capital Markets",
@@ -1299,7 +1551,10 @@
     "id": "rbc-capital-markets",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "SMBC",
@@ -1313,7 +1568,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "Société Générale",
@@ -1339,7 +1597,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "Standard Bank Group",
@@ -1353,7 +1614,10 @@
     "id": "standard-bank-group",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "Standard Chartered",
@@ -1367,7 +1631,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "UniCredit",
@@ -1381,7 +1648,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 2,
+    "peerGroup": "Corporate & investment banking",
+    "groupOrder": 20
   },
   {
     "name": "Balyasny Asset Management",
@@ -1396,7 +1666,10 @@
     "tier": "Global / established",
     "presenceSource": "https://www.dfsa.ae/public-register/firms/balyasny-asset-management-middle-east-limited",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Baron Capital",
@@ -1410,7 +1683,10 @@
     "id": "baron-capital",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "BlueCrest Capital Management",
@@ -1424,7 +1700,10 @@
     "id": "bluecrest-capital-management",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Brevan Howard",
@@ -1438,7 +1717,10 @@
     "id": "brevan-howard",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Citadel",
@@ -1452,7 +1734,10 @@
     "id": "citadel",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Citadel Securities",
@@ -1466,7 +1751,10 @@
     "id": "citadel-securities",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Market making",
+    "groupOrder": 14
   },
   {
     "name": "Dymon Asia Capital",
@@ -1480,7 +1768,10 @@
     "id": "dymon-asia-capital",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "ExodusPoint Capital",
@@ -1494,7 +1785,10 @@
     "id": "exoduspoint-capital",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Hudson Bay Capital Management",
@@ -1508,7 +1802,10 @@
     "id": "hudson-bay-capital-management",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Man Group",
@@ -1522,7 +1819,10 @@
     "id": "man-group",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Marshall Wace",
@@ -1536,7 +1836,10 @@
     "id": "marshall-wace",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Millennium Management",
@@ -1550,7 +1853,10 @@
     "id": "millennium-management",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Naya Capital Management",
@@ -1564,7 +1870,10 @@
     "id": "naya-capital-management",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Nine Masts Capital",
@@ -1578,7 +1887,10 @@
     "id": "nine-masts-capital",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "North Rock Capital",
@@ -1592,7 +1904,10 @@
     "id": "north-rock-capital",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Point72",
@@ -1607,7 +1922,10 @@
     "tier": "Global / established",
     "presenceSource": "https://www.dfsa.ae/public-register/firms/point72-difc-limited",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Qube Research & Technologies",
@@ -1621,7 +1939,10 @@
     "id": "qube-research-technologies",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Schonfeld Strategic Advisors",
@@ -1636,7 +1957,10 @@
     "tier": "Global / established",
     "presenceSource": "https://www.dfsa.ae/public-register/firms/schonfeld-strategic-advisors-difc-ltd",
     "presenceStatus": "Verified UAE vacancy example",
-    "presenceEvidence": "https://job-boards.greenhouse.io/schonfeld/jobs/8220506"
+    "presenceEvidence": "https://job-boards.greenhouse.io/schonfeld/jobs/8220506",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Select Equity Group",
@@ -1650,7 +1974,10 @@
     "id": "select-equity-group",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Silver Point Capital",
@@ -1664,7 +1991,10 @@
     "id": "silver-point-capital",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Squarepoint Capital",
@@ -1678,7 +2008,10 @@
     "id": "squarepoint-capital",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Varenne Capital Partners",
@@ -1692,7 +2025,10 @@
     "id": "varenne-capital-partners",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Verition Fund Management",
@@ -1706,7 +2042,10 @@
     "id": "verition-fund-management",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Hedge funds",
+    "groupOrder": 24
   },
   {
     "name": "Bank of America",
@@ -1729,7 +2068,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "BB · Bulge bracket banks",
+    "groupOrder": 0
   },
   {
     "name": "Barclays",
@@ -1743,7 +2085,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "BB · Bulge bracket banks",
+    "groupOrder": 0
   },
   {
     "name": "Citi",
@@ -1757,7 +2102,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "BB · Bulge bracket banks",
+    "groupOrder": 0
   },
   {
     "name": "Deutsche Bank",
@@ -1771,7 +2119,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "BB · Bulge bracket banks",
+    "groupOrder": 0
   },
   {
     "name": "Evercore",
@@ -1785,7 +2136,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "EB · Elite advisory boutiques",
+    "groupOrder": 1
   },
   {
     "name": "Goldman Sachs",
@@ -1799,7 +2153,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "BB · Bulge bracket banks",
+    "groupOrder": 0
   },
   {
     "name": "Houlihan Lokey",
@@ -1813,7 +2170,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "EB · Elite advisory boutiques",
+    "groupOrder": 1
   },
   {
     "name": "Jefferies",
@@ -1827,7 +2187,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Other investment banks",
+    "groupOrder": 2
   },
   {
     "name": "JPMorgan Chase",
@@ -1853,7 +2216,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "BB · Bulge bracket banks",
+    "groupOrder": 0
   },
   {
     "name": "Lazard",
@@ -1880,7 +2246,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "EB · Elite advisory boutiques",
+    "groupOrder": 1
   },
   {
     "name": "Moelis & Company",
@@ -1894,7 +2263,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "EB · Elite advisory boutiques",
+    "groupOrder": 1
   },
   {
     "name": "Morgan Stanley",
@@ -1908,7 +2280,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "BB · Bulge bracket banks",
+    "groupOrder": 0
   },
   {
     "name": "Nomura",
@@ -1922,7 +2297,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Other investment banks",
+    "groupOrder": 2
   },
   {
     "name": "Perella Weinberg",
@@ -1936,7 +2314,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "EB · Elite advisory boutiques",
+    "groupOrder": 1
   },
   {
     "name": "PJT Partners",
@@ -1950,7 +2331,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "EB · Elite advisory boutiques",
+    "groupOrder": 1
   },
   {
     "name": "Rothschild & Co",
@@ -1977,7 +2361,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "EB · Elite advisory boutiques",
+    "groupOrder": 1
   },
   {
     "name": "UBS",
@@ -1991,7 +2378,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "BB · Bulge bracket banks",
+    "groupOrder": 0
   },
   {
     "name": "Bank of Singapore",
@@ -2005,7 +2395,10 @@
     "id": "bank-of-singapore",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 26
   },
   {
     "name": "Edmond de Rothschild",
@@ -2019,7 +2412,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 26
   },
   {
     "name": "EFG International",
@@ -2033,7 +2429,10 @@
     "id": "efg-international",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 26
   },
   {
     "name": "Indosuez Wealth Management",
@@ -2050,7 +2449,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 26
   },
   {
     "name": "J. Safra Sarasin",
@@ -2064,7 +2466,10 @@
     "id": "j-safra-sarasin",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 26
   },
   {
     "name": "Julius Baer",
@@ -2078,7 +2483,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 26
   },
   {
     "name": "Lombard Odier",
@@ -2092,7 +2500,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 26
   },
   {
     "name": "Mirabaud",
@@ -2106,7 +2517,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 26
   },
   {
     "name": "Pictet",
@@ -2129,7 +2543,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 26
   },
   {
     "name": "Swissquote",
@@ -2143,7 +2560,10 @@
     "id": "swissquote",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 26
   },
   {
     "name": "Union Bancaire Privée (UBP)",
@@ -2157,7 +2577,10 @@
     "id": "union-bancaire-priv-e-ubp",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Private banking & wealth",
+    "groupOrder": 26
   },
   {
     "name": "Apollo Global Management",
@@ -2171,7 +2594,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Private equity & credit",
+    "groupOrder": 6
   },
   {
     "name": "Ardian",
@@ -2188,7 +2614,10 @@
       "French group"
     ],
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "Ares Credit Group",
@@ -2202,7 +2631,10 @@
     "id": "ares-credit-group",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "Ares Management",
@@ -2216,7 +2648,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Private equity & credit",
+    "groupOrder": 6
   },
   {
     "name": "Bain Capital",
@@ -2230,7 +2665,10 @@
     "id": "bain-capital",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 1,
+    "peerGroup": "Private equity & credit",
+    "groupOrder": 6
   },
   {
     "name": "Blackstone",
@@ -2244,7 +2682,10 @@
     "id": "blackstone",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 1,
+    "peerGroup": "Private equity & credit",
+    "groupOrder": 6
   },
   {
     "name": "Blue Owl Capital",
@@ -2258,7 +2699,10 @@
     "id": "blue-owl-capital",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "Brookfield",
@@ -2281,7 +2725,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Private equity & credit",
+    "groupOrder": 6
   },
   {
     "name": "Carlyle",
@@ -2304,7 +2751,10 @@
     ],
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Private equity & credit",
+    "groupOrder": 6
   },
   {
     "name": "CVC Capital Partners",
@@ -2318,7 +2768,10 @@
     "id": "cvc-capital-partners",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "EQT",
@@ -2332,7 +2785,10 @@
     "id": "eqt",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "Fortress Investment Group",
@@ -2346,7 +2802,10 @@
     "id": "fortress-investment-group",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "General Atlantic",
@@ -2360,7 +2819,10 @@
     "id": "general-atlantic",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "Hayfin Capital Management",
@@ -2374,7 +2836,10 @@
     "id": "hayfin-capital-management",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "HPS Investment Partners",
@@ -2388,7 +2853,10 @@
     "id": "hps-investment-partners",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "ICG",
@@ -2402,7 +2870,10 @@
     "id": "icg",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "Investcorp",
@@ -2416,7 +2887,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Private equity & credit",
+    "groupOrder": 6
   },
   {
     "name": "KKR",
@@ -2430,7 +2904,10 @@
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
     "presenceEvidence": "",
-    "hq": ""
+    "hq": "",
+    "searchTier": 1,
+    "peerGroup": "Private equity & credit",
+    "groupOrder": 6
   },
   {
     "name": "Oak Hill Advisors",
@@ -2444,7 +2921,10 @@
     "id": "oak-hill-advisors",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "Oaktree Capital Management",
@@ -2458,7 +2938,10 @@
     "id": "oaktree-capital-management",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "Partners Group",
@@ -2472,7 +2955,10 @@
     "id": "partners-group",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "Pemberton Asset Management",
@@ -2486,7 +2972,10 @@
     "id": "pemberton-asset-management",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "Sixth Street",
@@ -2500,7 +2989,10 @@
     "id": "sixth-street",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "Starwood Capital Group",
@@ -2514,7 +3006,10 @@
     "id": "starwood-capital-group",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "TPG",
@@ -2528,7 +3023,10 @@
     "id": "tpg",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 1,
+    "peerGroup": "Private equity & credit",
+    "groupOrder": 6
   },
   {
     "name": "Warburg Pincus",
@@ -2542,7 +3040,10 @@
     "id": "warburg-pincus",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Private capital",
+    "groupOrder": 21
   },
   {
     "name": "Addepar",
@@ -2557,7 +3058,10 @@
     "tier": "Global / established",
     "presenceSource": "https://job-boards.greenhouse.io/addepar1/jobs/8875492002",
     "presenceStatus": "Verified UAE vacancy example",
-    "presenceEvidence": "https://job-boards.greenhouse.io/addepar1/jobs/8875492002"
+    "presenceEvidence": "https://job-boards.greenhouse.io/addepar1/jobs/8875492002",
+    "searchTier": 4,
+    "peerGroup": "Data & expert networks",
+    "groupOrder": 11
   },
   {
     "name": "Bloomberg",
@@ -2571,7 +3075,10 @@
     "id": "bloomberg",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Research & market data",
+    "groupOrder": 25
   },
   {
     "name": "CFA Institute",
@@ -2585,7 +3092,10 @@
     "id": "cfa-institute",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 4,
+    "peerGroup": "Data & expert networks",
+    "groupOrder": 11
   },
   {
     "name": "FactSet",
@@ -2599,7 +3109,10 @@
     "id": "factset",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 4,
+    "peerGroup": "Data & expert networks",
+    "groupOrder": 11
   },
   {
     "name": "Fitch Ratings",
@@ -2613,7 +3126,10 @@
     "id": "fitch-ratings",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Credit research & ratings",
+    "groupOrder": 8
   },
   {
     "name": "LSEG",
@@ -2627,7 +3143,10 @@
     "id": "lseg",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Research & market data",
+    "groupOrder": 25
   },
   {
     "name": "Moody’s",
@@ -2641,7 +3160,10 @@
     "id": "moody-s",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Credit research & ratings",
+    "groupOrder": 8
   },
   {
     "name": "Morningstar",
@@ -2655,7 +3177,10 @@
     "id": "morningstar",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Research & market data",
+    "groupOrder": 25
   },
   {
     "name": "MSCI",
@@ -2669,7 +3194,10 @@
     "id": "msci",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 3,
+    "peerGroup": "Research & market data",
+    "groupOrder": 25
   },
   {
     "name": "S&P Global Ratings",
@@ -2692,7 +3220,10 @@
       "s-p-dow-jones-indices"
     ],
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 2,
+    "peerGroup": "Credit research & ratings",
+    "groupOrder": 8
   },
   {
     "name": "SimCorp",
@@ -2706,7 +3237,10 @@
     "id": "simcorp",
     "tier": "Global / established",
     "presenceStatus": "UAE presence not independently checked",
-    "presenceEvidence": ""
+    "presenceEvidence": "",
+    "searchTier": 4,
+    "peerGroup": "Data & expert networks",
+    "groupOrder": 11
   },
   {
     "name": "Guidepoint",
@@ -2727,7 +3261,10 @@
     ],
     "aliases": [],
     "divisions": [],
-    "legacyIds": []
+    "legacyIds": [],
+    "searchTier": 4,
+    "peerGroup": "Data & expert networks",
+    "groupOrder": 11
   },
   {
     "name": "Third Bridge",
@@ -2748,6 +3285,9 @@
     ],
     "aliases": [],
     "divisions": [],
-    "legacyIds": []
+    "legacyIds": [],
+    "searchTier": 4,
+    "peerGroup": "Data & expert networks",
+    "groupOrder": 11
   }
 ]

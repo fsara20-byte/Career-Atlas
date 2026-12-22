@@ -67,7 +67,7 @@
    body.prepend(panel)
  }
  document.addEventListener('click',e=>{
-   if(e.target.closest('[data-act="backup"]'))queueMicrotask(draw)
+   if(e.target.closest('[data-act="backup"]'))setTimeout(draw,0)
  });
 })();
 

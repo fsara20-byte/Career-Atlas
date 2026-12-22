@@ -6,6 +6,12 @@ on:
       - 'events.html'
       - 'data/events.json'
       - 'index.template.html'
+      - 'scripts/app.js'
+      - 'scripts/recovery.js'
+      - 'scripts/atlas.css'
+      - 'scripts/cv_match.js'
+      - 'scripts/build_site.py'
+      - 'data/companies.json'
       - '.github/workflows/publish-events.yml'
   workflow_dispatch:
 
@@ -27,6 +33,12 @@ jobs:
     steps:
       - name: Checkout latest site
         uses: actions/checkout@v4
+      - name: Build and test the current dashboard
+        run: |
+          python3 scripts/build_site.py
+          node --check scripts/app.js
+          node --check scripts/recovery.js
+          node tests/tracker.cjs
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload complete static website

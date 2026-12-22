@@ -3,16 +3,13 @@ on:
   push:
     branches: [main]
     paths:
-      - 'index.template.html'
-      - 'scripts/app.js'
-      - 'data/companies.json'
       - 'config/sources.json'
       - 'scripts/update_jobs.py'
       - 'tests/test_update.py'
       - 'data/jobs.json'
       - 'scripts/discover_all_employers.py'
       - 'scripts/audit_coverage.py'
-      - '.github/workflows/update-jobs.yml'
+      - 'scripts/official_boards.py'
   schedule:
     # Priority boards every six hours; rotate the rest across four daily slots.
     - cron: '17 0 * * *'
@@ -71,12 +68,14 @@ jobs:
         run: python scripts/audit_coverage.py
       - name: Build updated website
         run: python scripts/build_site.py
+      - name: Check browser logic
+        run: node tests/tracker.cjs
       - name: Commit refreshed listings
         shell: bash
         run: |
           git config user.name 'career-watch-bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/jobs.json data/discovery.json data/monitoring-coverage.json index.html
+          git add data/jobs.json data/discovery.json data/monitoring-coverage.json index.html companies.html
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh official career feeds'
             git push

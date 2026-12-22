@@ -5,29 +5,151 @@ on:
     paths: ['.github/workflows/history-review.yml']
 permissions:
   contents: read
+concurrency:
+  group: career-atlas-update-and-deploy
+  cancel-in-progress: false
 jobs:
   inspect:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Count affected snapshots without printing personal information
+      - name: Validate every version and branch
+        env:
+          APPLY_CHANGES: "no"
         run: |
           python - <<'PY'
-          import collections, re, subprocess
-          def git(*args):
-              return subprocess.check_output(['git',*args])
-          refs=git('for-each-ref','--format=%(refname)','refs/remotes/origin','refs/tags').decode().splitlines()
-          print('References',len(refs),'tags',sum(r.startswith('refs/tags/') for r in refs))
-          pattern=re.compile(r"applied\s*:\s*true|your (?:current )?maste[r]|\buser['’]s\b|external [A-Z]{4} participation|enrollment meets the geographical|campus is not APAC|conflicting with [A-Za-z]+ 20\d\d|master.s ends [A-Za-z]+ 20\d\d|user may be eligible".encode(),re.I)
-          counts=collections.Counter()
-          for line in git('rev-list','--objects',*refs).splitlines():
-              item,_,name=line.partition(b' ')
-              if name.endswith((b'.html',b'.json',b'.md',b'.js',b'.py')) and pattern.search(git('cat-file','blob',item)):
-                  counts[name.decode()]+=1
-          print('Files with review matches',dict(counts))
-          print('Total changesets',git('rev-list','--count',*refs).decode().strip())
+          # Operate only on this site's public, version-controlled files. No tracker storage is read.
+          import collections, functools, json, os, re, subprocess
+          def git(*args, data=None):
+              return subprocess.check_output(['git',*args],input=data)
+          
+          def obj(kind, data):
+              return git('hash-object','-w','-t',kind,'--stdin',data=data).strip()
+          
+          refprefix=b'refs/remotes/origin/'
+          branches={}
+          for ref in git('for-each-ref','--format=%(refname)','refs/remotes/origin').splitlines():
+              if ref!=refprefix+b'HEAD':
+                  branches[ref[len(refprefix):]]=git('rev-parse',ref).strip()
+          assert len(branches)==6 and branches[b'main']==os.environ['GITHUB_SHA'].encode()
+          assert not git('tag','--list')
+          ordered=git('rev-list','--reverse','--topo-order',*branches.values()).splitlines()
+          assert 250<=len(ordered)<=285
+          # Infer campus shorthand from the old explanatory notes. Never print old values.
+          schools=set()
+          msg=collections.Counter()
+          changes=collections.Counter()
+          check=collections.Counter()
+          def blob(oid):
+              return git('cat-file','blob',oid)
+          for line in git('rev-list','--objects',*branches.values()).splitlines():
+              sha,sep,path=line.partition(b' ')
+              if path==b'data/events.json':
+                  schools.update(re.findall(rb'\b([A-Z]{3,8}) (?:enrollment meets the geographical|Dubai campus is not|participation is)',blob(sha)))
+          assert len(schools)==1
+          school=schools.pop().decode()
+          
+          # Remove historic preset submissions, including their shadow job objects and fallback fields.
+          preset=re.compile(r"^(?:if\(!Object\.prototype\.hasOwnProperty\.call\(saved\.entries,'job:.*?applied:\s*true.*|if\(saved\.entries\['job:.*?saved\.entries\['job:.*|// Preserve the submitted .*|const \w+ApplicationJob\s*=.*|if\(!STATIC_JOBS.*?ApplicationJob.*)$\n?",re.M)
+          repls=[
+           (r", conflicting with \w+ 20\d\d master's graduation; ask campus recruiting whether earlier completed BBA qualifies","; confirm which degree qualifies"),
+           (r"; master's ends \w+ 20\d\d",""),
+           (r" User's \w+ 20\d\d master's completion appears incompatible with the stated master's graduation requirement; check employer before applying\.",""),
+           (r"; current master's graduation \w+ 20\d\d likely does not meet requirement",""),
+           (r" User's master's ongoing and direct M&A execution experience not established\.",""),
+           (r" supplied by user",""),
+           (r"; user may be eligible for latter if graduating early 20\d\d",""),
+           (r" Ineligible unless user is Dutch-fluent\.",""),
+           (r" "+school+r" enrollment meets the geographical wording\.",""),
+           (school+r" Dubai campus is not APAC; do not assume eligibility\.","Confirm campus eligibility."),
+           (r"external "+school+r" participation","external student participation"),
+           (school+r" students","students from a different campus"),
+           (r"\b"+school+r"\b","the university")
+          ]
+          repls=[(re.compile(k),v) for k,v in repls]
+          signals={
+           'campus':re.compile(r'\b'+school+r'\b',re.I),
+           'preset':re.compile(r"ApplicationJob|saved\.entries.{0,180}?applied\s*:\s*true|submitted \w+ application|applied on \w+ \d{1,2}, 20\d\d",re.I),
+           'personal note':re.compile(r"\buser['’]s (?:[a-z]+ 20\d\d|master|graduation|experience|degree|background)|user (?:may be eligible|is Dutch)|your (?:current )?master|current master.s graduation|master.s ends",re.I),
+           'possible graduation detail':re.compile(r'\bMar(?:ch)? 2028\b',re.I),
+           'possible school detail':re.compile('Wol'+'longong',re.I)
+          }
+          @functools.lru_cache(None)
+          def cleaned(oid, ext):
+              if ext not in (b'js',b'html',b'json',b'md',b'py',b'txt',b'csv'):return oid
+              raw=blob(oid); s=raw.decode('utf-8')
+              if ext in (b'js',b'html'): s=preset.sub('',s)
+              for pat,value in repls:s=pat.sub(value,s)
+              for name,rex in signals.items():
+                  if rex.search(s):check[name]+=1
+              if raw==s.encode():return oid
+              if ext==b'json':json.loads(s)
+              if ext==b'js':
+                  assert subprocess.run(['node','--check','-'],input=s.encode(),capture_output=True).returncode==0
+              return obj('blob',s.encode())
+          @functools.lru_cache(None)
+          def tree(oid):
+              raw=git('ls-tree','-z',oid)
+              result=[]
+              for row in raw.rstrip(b'\0').split(b'\0'):
+                  if not row:continue
+                  info,filename=row.split(b'\t',1)
+                  mode,kind,original=info.split()
+                  if kind==b'tree': target=tree(original)
+                  elif kind==b'blob':
+                      target=cleaned(original,filename.split(b'.')[-1])
+                      if target!=original:changes[filename.decode()]+=1
+                  else:raise ValueError('Unexpected object type')
+                  result.append(mode+b' '+kind+b' '+target+b'\t'+filename+b'\0')
+              output=b''.join(result)
+              return oid if output==raw else git('mktree','-z',data=output).strip()
+          
+          mapped={}
+          for old in ordered:
+              data=git('cat-file','commit',old)
+              hdr,body=data.split(b'\n\n',1)
+              new=[]
+              for part in re.split(rb'\n(?=[^ ])',hdr):
+                  key,val=part.split(b' ',1)
+                  if key==b'tree':val=tree(val)
+                  if key==b'parent':val=mapped[val]
+                  new.append(key+b' '+val)
+              if re.search(rb'\b(?:applied|submitted|submission|application record|application tracker entry|application for|internship application|intern application|application to|as an application|tracked application)\b',body,re.I) or school.encode() in body:
+                  msg['changed']+=1
+                  body=b'Update career tracker records\n'
+              if re.search(rb'\b(?:application|applicant)\b',body,re.I) and re.search(rb'(?i)\b(?:add|record|log|track|save|mark)\b',body):
+                  msg['additional review']+=1
+              candidate=b'\n'.join(new)+b'\n\n'+body
+              if candidate==data:mapped[old]=old
+              else:
+                  # Rewritten objects cannot retain signatures over the old bytes.
+                  new=[h for h in new if not h.startswith((b'gpgsig ',b'gpgsig-sha256 ',b'mergetag '))]
+                  mapped[old]=obj('commit',b'\n'.join(new)+b'\n\n'+body)
+          print('Rebuilt',sum(a!=b for a,b in mapped.items()),'of',len(ordered),'commits',flush=True)
+          print('Changes by path',dict(changes),'message counts',dict(msg),'review counts',dict(check),flush=True)
+          assert len(set(mapped.values()))==len(ordered)
+          assert len(git('rev-list',*(mapped[v] for v in branches.values())).splitlines())==len(ordered)
+          for name,head in branches.items():
+              delta=git('diff','--name-only',head,mapped[head]).decode().splitlines()
+              print('Checked',name.decode(),len(delta),'files changed at tip',flush=True)
+              if name==b'main':assert not delta
+              else:assert set(delta)<=set(['README.md','data/jobs.json','data/events.json','scripts/app.js','index.html','events.html'])
+          assert not check
+          assert changes['app.js'] and changes['index.html'] and changes['jobs.json'] and changes['events.json'] and changes['README.md']
+          assert all(mapped[x]!=x for x in branches.values())
+          if os.environ.get('APPLY_CHANGES')=='yes':
+              leases=[b'--force-with-lease=refs/heads/'+k+b':'+v for k,v in branches.items()]
+              refspecs=[mapped[v]+b':refs/heads/'+k for k,v in branches.items()]
+              push=subprocess.run(['git','push','--quiet','--atomic',*leases,'origin',*refspecs],capture_output=True)
+              if push.returncode:
+                  for reason in [b'workflow',b'prohibited',b'protected',b'stale info',b'permission',b'non-fast-forward',b'rejected']:
+                      if reason in push.stderr.lower():print('Push issue',reason.decode())
+                  raise RuntimeError('Atomic history update refused')
+              live=dict((ref.split(b'refs/heads/',1)[1],sha) for sha,ref in (line.split() for line in git('ls-remote','--heads','origin').splitlines()))
+              assert all(live[k]==mapped[v] for k,v in branches.items())
+              print('Verified all six remote heads')
           PY

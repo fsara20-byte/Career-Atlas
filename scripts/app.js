@@ -6,6 +6,12 @@ const href=s=>/^https:\/\/[\w.\-]+(?:[/:?#]|$)/i.test(String(s))?clean(s):'#';
 const today=()=>{let d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
 const when=s=>s?new Date(s+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}):'';
 const STORE='career_watch_live_v1';let saved={entries:{},notes:'',setup:[]};try{let x=JSON.parse(localStorage.getItem(STORE)||'null');if(x&&typeof x==='object')saved={...saved,...x}}catch(e){}
+// Recover existing, locally stored applications without shipping example records.
+for (const [key,x] of Object.entries(saved.entries)) {
+ if (!key.startsWith('job:') || !x.applied || STATIC_JOBS.some(j=>j.id===key.slice(4))) continue;
+ const id=key.slice(4);
+ STATIC_JOBS.push(x.jobSnapshot||{id,company:'Saved application',title:id.replace(/-/g,' '),location:'',url:'',status:'private',eligibilityFlags:[]})
+}
 let companies=STATIC_COMPANIES,jobs=STATIC_JOBS,meta=STATIC_META,coverage=STATIC_COVERAGE,showAll=false;
 const lastVisitAt=saved.lastVisitAt||'';
 saved.lastVisitAt=new Date().toISOString();

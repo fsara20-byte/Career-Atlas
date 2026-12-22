@@ -1,0 +1,33 @@
+name: Review historical site data
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/history-review.yml']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Count affected snapshots without printing personal information
+        run: |
+          python - <<'PY'
+          import collections, re, subprocess
+          def git(*args):
+              return subprocess.check_output(['git',*args])
+          refs=git('for-each-ref','--format=%(refname)','refs/remotes/origin','refs/tags').decode().splitlines()
+          print('References',len(refs),'tags',sum(r.startswith('refs/tags/') for r in refs))
+          pattern=re.compile(r"applied\s*:\s*true|your (?:current )?maste[r]|\buser['’]s\b|external [A-Z]{4} participation|enrollment meets the geographical|campus is not APAC|conflicting with [A-Za-z]+ 20\d\d|master.s ends [A-Za-z]+ 20\d\d|user may be eligible".encode(),re.I)
+          counts=collections.Counter()
+          for line in git('rev-list','--objects',*refs).splitlines():
+              item,_,name=line.partition(b' ')
+              if name.endswith((b'.html',b'.json',b'.md',b'.js',b'.py')) and pattern.search(git('cat-file','blob',item)):
+                  counts[name.decode()]+=1
+          print('Files with review matches',dict(counts))
+          print('Total changesets',git('rev-list','--count',*refs).decode().strip())
+          PY

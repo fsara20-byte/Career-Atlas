@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['.github/workflows/history-review.yml']
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: career-atlas-update-and-deploy
   cancel-in-progress: false
@@ -16,10 +16,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          persist-credentials: false
+          persist-credentials: true
       - name: Validate every version and branch
         env:
-          APPLY_CHANGES: "no"
+          APPLY_CHANGES: "yes"
         run: |
           python - <<'PY'
           # Operate only on this site's public, version-controlled files. No tracker storage is read.
@@ -118,7 +118,7 @@ jobs:
                   if key==b'tree':val=tree(val)
                   if key==b'parent':val=mapped[val]
                   new.append(key+b' '+val)
-              if re.search(rb'\b(?:applied|submitted|submission|application record|application tracker entry|application for|internship application|intern application|application to|as an application|tracked application)\b',body,re.I) or school.encode() in body:
+              if re.search(rb'\b(?:applied|submitted|submission|internship to applications|application date|confirmed application status|application record|application tracker entry|application for|internship application|intern application|application to|as an application|tracked application)\b',body,re.I) or school.encode() in body:
                   msg['changed']+=1
                   body=b'Update career tracker records\n'
               if re.search(rb'\b(?:application|applicant)\b',body,re.I) and re.search(rb'(?i)\b(?:add|record|log|track|save|mark)\b',body):
@@ -139,6 +139,7 @@ jobs:
               if name==b'main':assert not delta
               else:assert set(delta)<=set(['README.md','data/jobs.json','data/events.json','scripts/app.js','index.html','events.html'])
           assert not check
+          assert msg["changed"]>=5
           assert changes['app.js'] and changes['index.html'] and changes['jobs.json'] and changes['events.json'] and changes['README.md']
           assert all(mapped[x]!=x for x in branches.values())
           if os.environ.get('APPLY_CHANGES')=='yes':

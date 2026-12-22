@@ -23,13 +23,13 @@ for company in companies:
             scan=next((r for r in legacy if r.get('company')==name and not r.get('sourceKey')),None)
         scan=scan or {}
         scans.append({'board':f['board'],'sourceKey':source_key(f),'provider':f['provider'],
-                      'status':scan.get('status','awaiting_first_scan'),'checkedAt':scan.get('checkedAt'),
+                      'url':f.get('url',''),'lastSuccessAt':scan.get('lastSuccessAt'),'status':scan.get('status','awaiting_first_scan'),'checkedAt':scan.get('checkedAt'),
                       'count':scan.get('count'),'error':scan.get('error') or scan.get('warning','')})
     statuses=[s['status'] for s in scans]
     status=('not_configured' if not boards else
             'verified_feed' if all(x=='ok' for x in statuses) else
             'partial_feed' if any(x in ('ok','partial') for x in statuses) else
-            'failed' if any(x in ('failed','deferred','stale') for x in statuses) else 'awaiting_first_scan')
+            'failed' if 'failed' in statuses else 'deferred' if 'deferred' in statuses else 'stale' if 'stale' in statuses else 'awaiting_first_scan')
     if status=='verified_feed' and secondary.get(name):status='partial_feed'
     counts=[s['count'] for s in scans if s['count'] is not None]
     rows.append({'company':name,'careersUrl':company.get('url',''),

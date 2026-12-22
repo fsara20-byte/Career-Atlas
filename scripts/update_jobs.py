@@ -6,6 +6,7 @@ Run: python scripts/update_jobs.py
 """
 from __future__ import annotations
 import hashlib
+import official_boards
 import json
 import os
 from pathlib import Path
@@ -425,6 +426,11 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
     previous_health={r.get('sourceKey'):r for r in previous.get('sources',[]) if r.get('sourceKey')}
     outcomes=[]; num_added=0; num_changed=0; changed_ids=[]
     selected=selected_feeds(cfg['feeds'],scan_mode)
+    # Fair scheduling after service-wide cooldowns. Give the least recently
+    # attempted Workday boards a turn before repeating earlier requests.
+    wd=[f for f in selected if f['provider']=='workday']
+    wd.sort(key=lambda f:previous_health.get(source_key(f),{}).get('checkedAt') or '')
+    selected=[f for f in selected if f['provider']!='workday']+wd
     for source in selected:
         board, company = source['board'], source['company']
         provider=source['provider']
@@ -433,6 +439,19 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
         if host and active_cooldown(host)>time.time():
             old_health=previous_health.get(key_for_board,{})
             outcomes.append({**old_health,'company':company,'board':board,'sourceKey':key_for_board,'provider':provider,'status':'deferred','count':None,'lastAttemptAt':NOW,'error':'Rate-limit cooldown active; no new request sent','nextEligibleAt':datetime.fromtimestamp(active_cooldown(host),timezone.utc).isoformat()})
+            continue
+        if provider=='official_board':
+            try:
+                pause=1.5-(time.monotonic()-HOST_LAST_REQUEST.get(host,0))
+                if pause>0:time.sleep(pause)
+                HOST_LAST_REQUEST[host]=time.monotonic()
+                rows=official_boards.collect(source,lambda title,loc:relevant({'title':title,'location':loc},cfg))
+                new,changed=official_boards.merge(rows,source,existing,NOW,key_for_board,flags_from_title,programme_from_title)
+                num_added+=len(new); num_changed+=len(changed); changed_ids+=changed
+                outcomes.append(dict(company=company,board=board,sourceKey=key_for_board,provider=provider,status='partial',count=len(rows),checkedAt=NOW,warning='Public listing page only. Additional pages may exist.'))
+            except Exception as exc:
+                if isinstance(exc,HTTPError) and exc.code==429:note_throttle(host,exc.headers.get('Retry-After') if exc.headers else None)
+                outcomes.append(dict(company=company,board=board,sourceKey=key_for_board,provider=provider,status='failed',count=None,checkedAt=NOW,error=str(exc)[:150]))
             continue
         if provider=='oracle':
             try:
@@ -525,7 +544,7 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
                     # Preserve existing job IDs, including previously curated postings.
                     # Match within this board by requisition or canonical URL, not title.
                     item['sourceKey']=key_for_board
-                    req=re.search(r'_(\d[\w-]*)$',str(raw.get('externalPath','')).rstrip('/'))
+                    req=re.search(r'_([A-Za-z0-9-]+)$',str(raw.get('externalPath','')).rstrip('/'))
                     canonical=urlparse(item['url']).path.rstrip('/')
                     same_seed=next((j for j in existing.values()
                                     if j.get('company')==company
@@ -650,7 +669,10 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
         except Exception as exc:
             outcomes.append({'company':company,'board':board,'sourceKey':key_for_board,'status':'failed','count':None,'checkedAt':NOW,'provider':provider,'error':str(exc)[:160]})
     good=any(x['status'] in ('ok','partial') for x in outcomes)
-    attempted=len(outcomes)
+    attempted=sum(x['status']!='deferred' for x in outcomes)
+    for row in outcomes:
+        prev=previous_health.get(row['sourceKey'],{})
+        row['lastSuccessAt']=NOW if row['status'] in ('ok','partial') else prev.get('lastSuccessAt') or (prev.get('checkedAt') if prev.get('status') in ('ok','partial') else None)
     # Preserve the last scan results for feeds outside this time slot.
     merged={**previous_health,**{x['sourceKey']:x for x in outcomes}}
     outcomes=[merged[source_key(f)] for f in cfg['feeds'] if source_key(f) in merged]
@@ -659,8 +681,9 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
             row['status']='stale';row['error']='Last successful scan is older than 36 hours'
     # Retain application-linked metadata across all provider normalizations.
     for j in existing.values():
+        if j.get("boardSeenAt")==NOW:j["status"]="active"
         old=next((x for x in doc.get('jobs',[]) if x.get('id')==j.get('id')), {})
-        for k in ('startDate','publicationDateSource','publicationDateSourceUrl','deadlineVerifiedAt','previousDeadline','deadlineChangedAt','detailsCheckedAt','legacyIndex','descriptionSourceUrl'):
+        for k in ('startDate','endDate','boardUrl','boardSeenAt','deadlineUrl','mirrorKey','directoryOnly','reviewRequired','criteria','publicationDateSource','publicationDateSourceUrl','deadlineVerifiedAt','previousDeadline','deadlineChangedAt','detailsCheckedAt','legacyIndex','descriptionSourceUrl'):
             if k not in j and k in old:j[k]=old[k]
     meta={'generatedAt':NOW,'lastAttemptAt':NOW,
           'lastSuccessfulAt':NOW if good else previous.get('lastSuccessfulAt'),

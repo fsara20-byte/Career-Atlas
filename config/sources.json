@@ -182,7 +182,7 @@
       "company": "Teneo",
       "provider": "greenhouse",
       "board": "teneolinkedin",
-      "priority": "standard"
+      "priority": "high"
     },
     {
       "company": "Guidepoint",
@@ -294,7 +294,7 @@
       "site": "AccentureCareers",
       "board": "AccentureCareers",
       "prefer_geographic": true,
-      "priority": "standard"
+      "priority": "high"
     },
     {
       "company": "Booz Allen Hamilton",
@@ -360,7 +360,7 @@
       "site": "Apollo_Careers",
       "board": "Apollo_Careers",
       "prefer_geographic": true,
-      "priority": "standard"
+      "priority": "high"
     },
     {
       "company": "Bain Capital",
@@ -370,7 +370,7 @@
       "site": "External_Public",
       "board": "External_Public",
       "prefer_geographic": true,
-      "priority": "standard"
+      "priority": "high"
     },
     {
       "company": "Blue Owl Capital",
@@ -396,7 +396,7 @@
       "company": "General Atlantic",
       "provider": "greenhouse",
       "board": "generalatlantic",
-      "priority": "standard"
+      "priority": "high"
     },
     {
       "company": "ICG",
@@ -406,7 +406,7 @@
       "site": "external_careers",
       "board": "external_careers",
       "prefer_geographic": true,
-      "priority": "standard"
+      "priority": "high"
     },
     {
       "company": "Oaktree Capital Management",
@@ -416,7 +416,7 @@
       "site": "Oaktree",
       "board": "Oaktree",
       "prefer_geographic": true,
-      "priority": "standard"
+      "priority": "high"
     },
     {
       "company": "Sixth Street",
@@ -432,7 +432,7 @@
       "company": "TPG",
       "provider": "greenhouse",
       "board": "tpgcareers",
-      "priority": "standard"
+      "priority": "high"
     },
     {
       "company": "LSEG",
@@ -452,7 +452,207 @@
       "site": "SPGI_Careers",
       "board": "SPGI_Careers",
       "prefer_geographic": true,
-      "priority": "standard"
+      "priority": "high"
+    },
+    {
+      "company": "Rothschild & Co",
+      "board": "Campus",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://rothschildandco.tal.net/vx/mobile-0/appcentre-1/brand-4/spa-1/candidate/jobboard/vacancy/2",
+      "host": "rothschildandco.tal.net"
+    },
+    {
+      "company": "Fidelity International",
+      "board": "Campus",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/jobboard/vacancy/1/adv/",
+      "host": "fidelityinternational.tal.net"
+    },
+    {
+      "company": "Bank of America",
+      "board": "Campus",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/jobboard/vacancy/1/adv/",
+      "host": "bankcampuscareers.tal.net"
+    },
+    {
+      "company": "Jefferies",
+      "board": "Campus",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://jefferies.tal.net/candidate/jobboard/vacancy/2/adv/?clear=1",
+      "host": "jefferies.tal.net"
+    },
+    {
+      "company": "Citi",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
+      "host": "jobs.citi.com"
+    },
+    {
+      "company": "Barclays",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://search.jobs.barclays/search-jobs/?alrpm=290557-292224&orgIds=13015",
+      "host": "search.jobs.barclays"
+    },
+    {
+      "company": "HSBC",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://portal.careers.hsbc.com/careers?location=United+Arab+Emirates",
+      "host": "portal.careers.hsbc.com"
+    },
+    {
+      "company": "BlackRock",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://careers.blackrock.com/location/dubai-united-arab-emirates-jobs/45831/290557-292224/3",
+      "host": "careers.blackrock.com"
+    },
+    {
+      "company": "Alvarez & Marsal",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://careers.alvarezandmarsal.com/search/jobs/in/dubai?ns_category=uk-europe-middle-east",
+      "host": "careers.alvarezandmarsal.com"
+    },
+    {
+      "company": "PwC Deals",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
+      "host": "careers.pwc.com"
+    },
+    {
+      "company": "PwC Consulting",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
+      "host": "careers.pwc.com"
+    },
+    {
+      "company": "EY-Parthenon",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://careers.ey.com/ey/search/?q=Parthenon&locationsearch=Dubai",
+      "host": "careers.ey.com"
+    },
+    {
+      "company": "Standard Chartered",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://jobs.standardchartered.com/search/?q=&locationsearch=Dubai",
+      "host": "jobs.standardchartered.com"
+    },
+    {
+      "company": "KPMG Deal Advisory",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://ema-careers.kpmg.com/viewalljobs/",
+      "host": "ema-careers.kpmg.com"
+    },
+    {
+      "company": "McKinsey & Company",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://www.mckinsey.com/careers/search-jobs?countries=United+Arab+Emirates",
+      "host": "www.mckinsey.com"
+    },
+    {
+      "company": "Boston Consulting Group",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://careers.bcg.com/global/en/locations/uae",
+      "host": "careers.bcg.com"
+    },
+    {
+      "company": "Kearney",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://kearney.recsolu.com/job_boards/1?locale=en",
+      "host": "kearney.recsolu.com"
+    },
+    {
+      "company": "Mirabaud",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://www.mirabaud.com/en/careers/job-opportunities",
+      "host": "www.mirabaud.com"
+    },
+    {
+      "company": "Crédit Agricole CIB",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://jobs.ca-cib.com/pages/offre/listeoffre.aspx?LCID=2057&changefacet=1&facet_JobCountry=-79&mode=list",
+      "host": "jobs.ca-cib.com"
+    },
+    {
+      "company": "Oliver Wyman",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://careers.marsh.com/global/en/oliver-wyman-search/",
+      "host": "careers.marsh.com"
+    },
+    {
+      "company": "Morgan Stanley",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://morganstanley.eightfold.ai/careers?filter_distance=160&filter_include_remote=1&location=Dubai%2C++United+Arab+Emirates&sort_by=distance&source=mscom&start=0",
+      "host": "morganstanley.eightfold.ai"
+    },
+    {
+      "company": "Kroll",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://careers.kroll.com/en/listing-page",
+      "host": "careers.kroll.com"
+    },
+    {
+      "company": "Accor",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://careers.accor.com/jobs-in-dubai",
+      "host": "careers.accor.com"
+    },
+    {
+      "company": "Schroders",
+      "board": "Employer listings",
+      "provider": "official_board",
+      "priority": "high",
+      "url": "https://www.schroders.com/en/global/individual/about-us/careers/",
+      "host": "www.schroders.com"
+    },
+    {
+      "company": "Lazard",
+      "board": "LazardStudentCareers",
+      "site": "LazardStudentCareers",
+      "provider": "oracle",
+      "priority": "high",
+      "host": "icbpjb.fa.ocs.oraclecloud.com"
     }
   ],
   "location_keywords": [
@@ -461,47 +661,18 @@
     "united arab emirates",
     "uae"
   ],
-  "include_title_regex": "(?i)\\b(analyst|analytics|investment|finance|financial|strategy|strategic|corporate development|credit|structured|banking|research|treasury|risk|consultant|consulting|portfolio|transaction|capital markets|graduate associate consultant|investment associate|valuation|advisory|internship|intern|graduate)\\b",
+  "include_title_regex": "(?i)\\b(restructuring|feasibility|financing|deals|debt|internships|associate|analyst|analytics|investment|finance|financial|strategy|strategic|corporate development|credit|structured|banking|research|treasury|risk|consultant|consulting|portfolio|transaction|capital markets|graduate associate consultant|investment associate|valuation|advisory|internship|intern|graduate)\\b",
   "exclude_title_regex": "(?i)(sales|business development|account executive|marketing|client service|customer success|recruitment|talent acquisition|human resources|hr business partner|receptionist)",
   "exclude_senior_title_regex": "(?i)\\b(managing director|senior vice president|executive director|head of|chief [a-z]+ officer)\\b",
   "rules_note": "Sales-only commercial roles are excluded by default; investment sales, institutional sales, markets sales/trading, and selected junior client-service roles are retained. A listed employer may use multiple recruitment platforms. Filters apply to titles and locations; eligibility must be verified against the official posting.",
   "include_finance_sales_title_regex": "(?i)(?:sales\\s*[,/&-]?\\s*trading|sales\\s+and\\s+trading|(?:institutional|investment|asset management|fund|MEA)\\s+sales|sales.{0,40}(?:intern|analyst)|(?:client service|investor relations).{0,40}(?:intern|analyst|associate))",
-  "additional_unmonitored_boards": {
-    "Fidelity International": [
-      {
-        "name": "Early Careers Programmes (Tal.net)",
-        "url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/jobboard/vacancy/1/adv/"
-      }
-    ]
-  },
+  "additional_unmonitored_boards": {},
   "official_discovery_pages": {
-    "Bank of America": [
-      "https://careers.bankofamerica.com/en-us/students/job-search",
-      "https://careers.bankofamerica.com/en-us/job-search"
-    ],
     "Goldman Sachs": [
       "https://higher.gs.com/"
     ],
-    "HSBC": [
-      "https://portal.careers.hsbc.com/careers?location=United+Arab+Emirates"
-    ],
-    "Fidelity International": [
-      "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/jobboard/vacancy/1/adv/"
-    ],
-    "Standard Chartered": [
-      "https://jobs.standardchartered.com/"
-    ],
     "JPMorgan Chase": [
       "https://careers.jpmorgan.com/"
-    ],
-    "Crédit Agricole CIB": [
-      "https://jobs.ca-cib.com/"
-    ],
-    "Mirabaud": [
-      "https://www.mirabaud.com/en/careers/job-opportunities"
-    ],
-    "Schroders": [
-      "https://www.schroders.com/en/global/individual/about-us/careers/"
     ]
   }
 }

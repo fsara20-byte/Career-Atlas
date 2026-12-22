@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T19:21:00Z",
-    "lastAttemptAt": "2026-12-22T19:21:00Z",
-    "lastSuccessfulAt": "2026-12-22T19:21:00Z",
-    "scanMode": "slot2",
+    "generatedAt": "2026-12-22T19:45:22Z",
+    "lastAttemptAt": "2026-12-22T19:45:22Z",
+    "lastSuccessfulAt": "2026-12-22T19:45:22Z",
+    "scanMode": "slot0",
     "feedsAttemptedLastRun": 26,
     "configuredFeeds": 50,
     "hostCooldowns": {
@@ -22,7 +22,7 @@
         "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
         "status": "partial",
         "count": 3,
-        "checkedAt": "2026-12-22T19:21:00Z",
+        "checkedAt": "2026-12-22T19:45:22Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. "
       },
@@ -32,7 +32,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-22T19:21:00Z",
+        "checkedAt": "2026-12-22T19:45:22Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. "
       },
@@ -42,7 +42,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-22T19:21:00Z",
+        "checkedAt": "2026-12-22T19:45:22Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. "
       },
@@ -57,7 +57,7 @@
         "totalBoardPostingsScanned": 6,
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
@@ -70,7 +70,7 @@
         "checkedAt": "2026-12-22T14:16:00Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
@@ -84,7 +84,7 @@
         "totalBoardPostingsScanned": 0,
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
@@ -94,7 +94,7 @@
         "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-22T19:21:00Z",
+        "checkedAt": "2026-12-22T19:45:22Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 215
       },
@@ -107,7 +107,7 @@
         "checkedAt": "2026-12-22T14:16:00Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
@@ -119,7 +119,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
@@ -128,7 +128,7 @@
         "sourceKey": "Point72|greenhouse||point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-22T19:21:00Z",
+        "checkedAt": "2026-12-22T19:45:22Z",
         "provider": "greenhouse"
       },
       {
@@ -140,7 +140,7 @@
         "checkedAt": "2026-12-22T14:16:00Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
@@ -152,7 +152,7 @@
         "checkedAt": "2026-12-20T05:14:56Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
@@ -164,7 +164,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
@@ -176,7 +176,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
@@ -190,7 +190,7 @@
         "totalBoardPostingsScanned": 46,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
@@ -205,7 +205,7 @@
         "totalBoardPostingsScanned": 23,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
@@ -218,7 +218,7 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
@@ -228,7 +228,7 @@
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-22T19:21:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
@@ -238,7 +238,7 @@
         "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-22T06:50:00Z",
+        "checkedAt": "2026-12-22T19:45:22Z",
         "provider": "greenhouse"
       },
       {
@@ -274,7 +274,7 @@
         "sourceKey": "Third Bridge|greenhouse||thirdbridge",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-22T06:50:00Z",
+        "checkedAt": "2026-12-22T19:45:22Z",
         "provider": "greenhouse"
       },
       {
@@ -328,8 +328,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-22T06:50:00Z",
-        "nextEligibleAt": "2026-12-22T12:50:15.266210+00:00"
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
+        "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
         "company": "MFS Investment Management",
@@ -376,8 +376,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-22T06:50:00Z",
-        "nextEligibleAt": "2026-12-22T12:50:15.266210+00:00"
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
+        "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
         "company": "Vontobel Asset Management",
@@ -424,8 +424,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-22T06:50:00Z",
-        "nextEligibleAt": "2026-12-22T12:50:15.266210+00:00"
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
+        "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
         "company": "DBS Bank",
@@ -472,9 +472,9 @@
         "sourceKey": "Swissquote|smartrecruiters||Swissquote",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-22T06:50:00Z",
+        "checkedAt": "2026-12-22T19:45:22Z",
         "provider": "smartrecruiters",
-        "totalBoardPostings": 44
+        "totalBoardPostings": 45
       },
       {
         "company": "Apollo Global Management",
@@ -532,9 +532,9 @@
         "totalBoardPostingsScanned": 9,
         "scanMode": "complete",
         "warning": "",
-        "lastAttemptAt": "2026-12-22T06:50:00Z",
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-22T12:50:15.266210+00:00"
+        "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
         "company": "General Atlantic",
@@ -581,8 +581,8 @@
         "checkedAt": "2026-12-08T15:31:18Z",
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
-        "lastAttemptAt": "2026-12-22T06:50:00Z",
-        "nextEligibleAt": "2026-12-22T12:50:15.266210+00:00"
+        "lastAttemptAt": "2026-12-22T19:45:22Z",
+        "nextEligibleAt": "2026-12-22T20:16:19.408447+00:00"
       },
       {
         "company": "TPG",
@@ -1711,7 +1711,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-22",
-      "lastSeenAt": "2026-12-22T19:21:00Z",
+      "lastSeenAt": "2026-12-22T19:45:22Z",
       "detailsCheckedAt": "2026-12-21T21:04:42Z",
       "publishedAt": "2026-11-25",
       "deadline": "",
@@ -1750,7 +1750,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-22",
-      "lastSeenAt": "2026-12-22T19:21:00Z",
+      "lastSeenAt": "2026-12-22T19:45:22Z",
       "detailsCheckedAt": "2026-12-21T21:04:42Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -1787,7 +1787,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-22",
-      "lastSeenAt": "2026-12-22T19:21:00Z",
+      "lastSeenAt": "2026-12-22T19:45:22Z",
       "detailsCheckedAt": "2026-12-21T21:04:42Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -1863,7 +1863,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-22",
-      "lastSeenAt": "2026-12-22T19:21:00Z",
+      "lastSeenAt": "2026-12-22T19:45:22Z",
       "detailsCheckedAt": "2026-12-21T15:40:32Z",
       "publishedAt": "2026-12-03",
       "deadline": "",
@@ -2019,7 +2019,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-22",
-      "lastSeenAt": "2026-12-22T19:21:00Z",
+      "lastSeenAt": "2026-12-22T19:45:22Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -2055,7 +2055,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-22",
-      "lastSeenAt": "2026-12-22T19:21:00Z",
+      "lastSeenAt": "2026-12-22T19:45:22Z",
       "deadlineSource": ""
     },
     {
@@ -2087,7 +2087,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-22",
-      "lastSeenAt": "2026-12-22T19:21:00Z",
+      "lastSeenAt": "2026-12-22T19:45:22Z",
       "deadlineSource": ""
     },
     {

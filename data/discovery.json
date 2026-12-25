@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T06:22:07Z",
-  "employers": 182,
+  "generatedAt": "2026-12-25T13:59:35Z",
+  "employers": 181,
   "results": [
     {
       "company": "Accor",
@@ -1049,10 +1049,16 @@
     {
       "company": "JPMorgan Chase",
       "careersUrl": "https://careers.jpmorgan.com/",
-      "checkedAt": "2026-12-25T06:22:07Z",
-      "status": "handled_by_configured_feed",
+      "checkedAt": "2026-12-25T13:59:35Z",
+      "status": "page_reachable_no_verified_feed",
       "jobs": [],
-      "detectedPlatforms": []
+      "detectedPlatforms": [
+        {
+          "platform": "oracle",
+          "example": "https://jpmc.fa.oraclecloud.com"
+        }
+      ],
+      "finalUrl": "https://www.jpmorganchase.com/careers?redirect=careers_jpm"
     },
     {
       "company": "Lazard",
@@ -1561,25 +1567,11 @@
     {
       "company": "Goldman Sachs",
       "careersUrl": "https://higher.gs.com/",
-      "checkedAt": "2026-12-25T06:22:07Z",
+      "checkedAt": "2026-12-25T13:59:35Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
       "finalUrl": "https://higher.gs.com/results"
-    },
-    {
-      "company": "JPMorgan Chase",
-      "careersUrl": "https://careers.jpmorgan.com/",
-      "checkedAt": "2026-12-25T06:22:07Z",
-      "status": "page_reachable_no_verified_feed",
-      "jobs": [],
-      "detectedPlatforms": [
-        {
-          "platform": "oracle",
-          "example": "https://jpmc.fa.oraclecloud.com"
-        }
-      ],
-      "finalUrl": "https://www.jpmorganchase.com/careers?redirect=careers_jpm"
     }
   ],
   "note": "Discovery is not complete ATS monitoring. No results means unknown, not no vacancies. JSON-LD jobs require verification."

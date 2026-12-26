@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:22:25Z",
+  "generatedAt": "2026-12-26T17:41:55Z",
   "employers": 181,
   "results": [
     {
@@ -1049,7 +1049,7 @@
     {
       "company": "JPMorgan Chase",
       "careersUrl": "https://careers.jpmorgan.com/",
-      "checkedAt": "2026-12-26T13:22:25Z",
+      "checkedAt": "2026-12-26T17:41:55Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [
@@ -1562,7 +1562,7 @@
     {
       "company": "Goldman Sachs",
       "careersUrl": "https://higher.gs.com/",
-      "checkedAt": "2026-12-26T13:22:25Z",
+      "checkedAt": "2026-12-26T17:41:55Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],

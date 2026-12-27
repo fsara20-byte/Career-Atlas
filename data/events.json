@@ -141,7 +141,7 @@
       "fit": "Good subject fit, likely ineligible",
       "eligibility": "Hong Kong INSIGHT application asks about enrollment in an Asia-Pacific programme. Confirm campus eligibility. Confirm with Jane Street recruiter.",
       "restriction": "likely-ineligible",
-      "notes": "3–10 January 2027. Employer asks applicants to select nearest program. Do not misclassify as eligible solely based on parent university in Australia. Official page confirms Jane Street covers travel, housing and meals; overseas APAC-campus requirement needs direct confirmation.",
+      "notes": "3–10 January 2027. Application deadline passed. Employer requests the nearest programme; Asia-Pacific campus condition requires explicit recruiter confirmation. Official overview covers travel, housing and meals.",
       "url": "https://www.janestreet.com/join-jane-street/programs-and-events/insight/",
       "lastReviewedAt": "2026-11-05",
       "closedReason": "Application deadline passed",
@@ -415,7 +415,8 @@
       "dateLabel": "March–May (year not explicitly stated)",
       "eventMonth": "2027-03",
       "travelCost": "Not published",
-      "city": "Singapore"
+      "city": "Singapore",
+      "eventMonthEnd": "2027-05"
     },
     {
       "id": "bcg-amsterdam-grow-2026-27",
@@ -591,7 +592,7 @@
       "kind": "Networking & events",
       "eligibilityStatus": "Confirm access",
       "checkedAt": "2026-11-05",
-      "city": "London / DSQ"
+      "city": "London"
     },
     {
       "id": "jane-street-get-to-know-sales-trading-2026",
@@ -676,7 +677,7 @@
       "kind": "Programme",
       "eligibilityStatus": "Confirm access",
       "checkedAt": "2026-11-23",
-      "city": "Singapore office"
+      "city": "Singapore"
     },
     {
       "id": "jpm-morning-morgan-hk-sg-2027",
@@ -700,7 +701,7 @@
       "kind": "Networking & events",
       "eligibilityStatus": "Confirm access",
       "checkedAt": "2026-11-23",
-      "city": "Hong Kong and Singapore offices"
+      "city": "Hong Kong"
     },
     {
       "id": "nomura-women-markets-sg-2027",
@@ -1332,7 +1333,7 @@
       "kind": "Programme",
       "eligibilityStatus": "Confirm access",
       "checkedAt": "2026-11-23",
-      "city": "Singapore EXPO"
+      "city": "Singapore"
     },
     {
       "id": "cfasgs-damodaran-valuation-nov2026",
@@ -1687,8 +1688,8 @@
       "kind": "Programme",
       "fit": "Strong",
       "eligibility": "Women based in Europe or with strong regional ties; bachelor's/master's/PhD/MBA graduating by 2028 or professionals with up to eight years of experience. Local-language fluency required.",
-      "eligibilityStatus": "Criteria stated",
-      "restriction": "none",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
       "notes": "Competitive selection; up to three offices/practices based on geographic or industry ties. Submit English CV and school/university transcripts.",
       "url": "https://www.mckinsey.com/next-generation-women-leaders",
       "travelCost": "Travel, meals and accommodation covered",
@@ -1746,7 +1747,7 @@
       "url": "https://escp.eu/events/journee-portes-ouvertes-formation-initiale",
       "travelCost": "Fee not published",
       "checkedAt": "2026-12-28",
-      "city": "Paris Champerret"
+      "city": "Paris"
     },
     {
       "id": "essec-paris-open-day-2027",
@@ -1965,7 +1966,8 @@
       "applicationOpenDate": "2027-03-01",
       "eventMonth": "2027-04",
       "theme": "Women in Finance",
-      "city": "Stockholm"
+      "city": "Stockholm",
+      "eventMonthEnd": "2027-05"
     },
     {
       "id": "nordea-wfip-finland-2027",
@@ -1995,7 +1997,8 @@
       "applicationOpenDate": "2027-03-01",
       "eventMonth": "2027-05",
       "theme": "Women in Finance",
-      "city": "Helsinki"
+      "city": "Helsinki",
+      "eventMonthEnd": "2027-06"
     },
     {
       "id": "nordea-wfip-norway-2027",
@@ -2025,7 +2028,7 @@
       "applicationOpenDate": "2027-03-01",
       "eventMonth": null,
       "theme": "Women in Finance",
-      "city": "Oslo / Teams"
+      "city": "Oslo"
     },
     {
       "id": "accuracy-business-cup-2027",
@@ -2056,7 +2059,8 @@
       "dateLabel": "Jan–Apr 2027 (exact dates pending)",
       "eventMonth": "2027-01",
       "secondaryUrl": "https://www.accuracy.com/accuracy-business-cup/applications/",
-      "city": "Participating countries"
+      "city": "Participating countries",
+      "eventMonthEnd": "2027-04"
     },
     {
       "id": "smu-pecc-2027",

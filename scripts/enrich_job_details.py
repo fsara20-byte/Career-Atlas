@@ -300,14 +300,17 @@ def title_matches(candidate, expected):
     return bool(a and b and len(a&b)>=min(2,len(b)) and len(a&b)>=.72*len(b))
 
 def unique_date(values, today, kind):
-    dates={}
+    dates={};rejected=''
     for value,evidence in values:
         d=exact_day(value)
-        if d and (kind!='publishedAt' or d<=today): dates[d]=clean(evidence)[:180]
+        if d and (kind!='publishedAt' or d<=today) and (kind!='deadline' or int(d[:4])<=int(today[:4])+5): dates[d]=clean(evidence)[:180]
+        elif d and kind=='deadline' and int(d[:4])>int(today[:4])+5:
+            rejected=clean(evidence)[:180]
     if len(dates)>1: return {'status':'unavailable','evidence':'Conflicting explicit '+kind+' dates on employer detail; manual verification required'}
     if dates:
         d,evidence=next(iter(dates.items()))
         return {'status':'verified','value':d,'evidence':evidence}
+    if rejected:return {'status':'unavailable','evidence':'Implausible placeholder deadline rejected: '+rejected}
     return {'status':'not_disclosed'}
 
 def date_text(lines,kind):
@@ -501,6 +504,16 @@ def enrich(doc,cfg,companies,limit=28,fetcher=None,now=None):
     now=time.time() if now is None else now
     stamp=utcstamp(now);today=stamp[:10]
     meta=doc.setdefault('meta',{})
+    # Reject implausible far-future system placeholders even when retained from a prior scan.
+    for job in doc.get('jobs',[]):
+        raw=exact_day(job.get('deadline'))
+        if raw and int(raw[:4])>int(today[:4])+5:
+            job['deadline']='';job['deadlineSource']='';job['deadlineVerifiedAt']='';job['deadlineUrl']=''
+            check=job.get('jdCheck') or {}
+            fields=check.get('fields') or {}
+            old_field=fields.get('deadline') or {}
+            fields['deadline']={'status':'unavailable','evidence':'Implausible placeholder deadline rejected: '+str(old_field.get('evidence') or raw)[:160], 'sourceUrl':old_field.get('sourceUrl') or job.get('url',''),'lastAttemptStatus':'unavailable','lastAttemptAt':stamp}
+            check['fields']=fields;job['jdCheck']=check
     old=meta.get('jdEnrichment') or {}
     cooldowns={k:timestamp(v) for k,v in (old.get('hostCooldowns') or {}).items() if timestamp(v)>now}
     for k,v in (meta.get('hostCooldowns') or {}).items():

@@ -338,7 +338,7 @@ class NewPublicATSTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             a,b=self.fixture(d,[self.WORKABLE],[seed])
             result=update_jobs.update(a,b,lambda url:{'jobs':[self.workable(),
-                self.workable('ABC124',loc={'city':'Abu Dhabi'},published_on='2026-01-03'),
+                self.workable('ABC124',loc={'city':'Abu Dhabi'},state='Abu Dhabi',published_on='2026-01-03'),
                 self.workable('ABC125',loc={'city':'London','country_code':'GB'})]})
         self.assertEqual(len(result['jobs']),2)
         self.assertEqual(result['meta']['sources'][0]['status'],'ok')
@@ -375,7 +375,7 @@ class NewPublicATSTests(unittest.TestCase):
     def test_unverified_url_and_undocumented_dates(self):
         item=update_jobs.ats_normalize(self.workable(published_at='Posted 2 days ago'),self.WORKABLE)
         self.assertEqual(item['publishedAt'],'')
-        self.assertIsNone(update_jobs.ats_normalize(self.workable(url='https://evil.example/job',state='draft'),self.WORKABLE))
+        self.assertIsNone(update_jobs.ats_normalize(self.workable(url='https://evil.example/job',job_state='draft'),self.WORKABLE))
         self.assertIsNone(update_jobs.ats_normalize(self.lever(hostedUrl='https://jobs.lever.co/wrong-company/abc'),self.LEVER))
         self.assertIsNone(update_jobs.ats_normalize(self.lever(hostedUrl='https://jobs.lever.co:xyz/example/abc'),self.LEVER))
 

@@ -34,6 +34,16 @@ class DiscoveryTests(TestCase):
         self.assertFalse(any('thirdparty' in x['url'] for x in r['routes']))
         self.assertIsNotNone(r['lastSuccessAt'])
 
+    def test_configured_provider_api_not_duplicated(self):
+        page='<a href="https://jobs.lever.co/employer">Jobs</a>'
+        def fake_fetch(u,origin,accept_json=False):
+            self.assertFalse(accept_json)
+            return page,u,False
+        with patch.object(d,'fetch',side_effect=fake_fetch):
+            r=d.check(COMPANY,configured=[{'provider':'lever','board':'employer'}])
+        self.assertTrue(any(x['evidence']=='configured_provider_feed' for x in r['routes']))
+        self.assertIsNone(r['matchingJobs'])
+
     def test_homepage_failure_retains_previous_success(self):
         old={'lastSuccessAt':'2026-12-26T08:00:00Z','fingerprint':'old'}
         with patch.object(d,'fetch',return_value=('<html>Career homepage</html>',ORIGIN,False)):

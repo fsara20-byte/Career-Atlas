@@ -1106,6 +1106,22 @@
       "host": "careers.grantthornton.ae",
       "city": "United Arab Emirates",
       "fast_priority": true
+    },
+    {
+      "company": "KKR",
+      "provider": "greenhouse",
+      "board": "stage",
+      "priority": "high",
+      "fast_priority": true,
+      "url": "https://www.kkr.com/careers/career-opportunities"
+    },
+    {
+      "company": "KKR",
+      "provider": "greenhouse",
+      "board": "staged",
+      "priority": "high",
+      "fast_priority": true,
+      "url": "https://www.kkr.com/careers/student-careers/student-career-opportunities"
     }
   ],
   "location_keywords": [

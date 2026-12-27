@@ -252,3 +252,13 @@ class OracleRecruitingTests(unittest.TestCase):
             self.assertEqual(result['jobs'][0]['deadline'],'2027-02-28')
             self.assertIn('UAE nationality required – ineligible without UAE citizenship',result['jobs'][0]['eligibilityFlags'])
             self.assertEqual(result['meta']['sources'][0]['status'],'partial')
+
+
+class FastLaneTests(unittest.TestCase):
+    def test_fast_lane_excludes_unapproved_and_workday(self):
+        feeds=[{'company':'NAMAA','provider':'greenhouse','fast_priority':True}, {'company':'A','provider':'official_board','fast_priority':True}, {'company':'B','provider':'workday','fast_priority':True}, {'company':'C','provider':'greenhouse'}]
+        self.assertEqual([f['company'] for f in update_jobs.selected_feeds(feeds,'fast')],['NAMAA','A'])
+    def test_real_estate_analyst_retained(self):
+        config={'location_keywords':['dubai'],'include_title_regex':r'(?i)\b(analyst|real estate|feasibility)\b','exclude_title_regex':r'(?i)sales'}
+        self.assertTrue(update_jobs.relevant({'title':'Real Estate Analyst','location':'Dubai'},config))
+        self.assertFalse(update_jobs.relevant({'title':'Real Estate Sales Agent','location':'Dubai'},config))

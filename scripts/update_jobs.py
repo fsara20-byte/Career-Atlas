@@ -67,6 +67,7 @@ def selected_feeds(feeds, mode='all'):
     if mode.startswith('slot') and mode[-1:] in ('0','1','2','3'):
         return priority+normal[int(mode[-1])::4]
     if mode=='priority': return priority
+    if mode=='fast': return [f for f in feeds if f.get('fast_priority') and f.get('provider') in ('greenhouse','smartrecruiters','ashby','official_board')]
     raise ValueError('Unknown scan mode: '+mode)
 
 
@@ -686,6 +687,8 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
         for k in ('startDate','endDate','boardUrl','boardSeenAt','deadlineUrl','mirrorKey','directoryOnly','reviewRequired','criteria','publicationDateSource','publicationDateSourceUrl','deadlineVerifiedAt','previousDeadline','deadlineChangedAt','detailsCheckedAt','legacyIndex','descriptionSourceUrl','requisitionId','manualVerifiedAt','closedVerifiedAt','closureSourceUrl'):
             if k not in j and k in old:j[k]=old[k]
         # A listing-page link alone does not override a direct employer closure notice.
+        if old.get('manualVerifiedAt'):
+            j['eligibilityFlags']=list(dict.fromkeys(old.get('eligibilityFlags',[])+j.get('eligibilityFlags',[])))
         if j.get('closedVerifiedAt') and not (j.get('manualVerifiedAt','')>j['closedVerifiedAt']):
             j['status']='closed'
     meta={'generatedAt':NOW,'lastAttemptAt':NOW,

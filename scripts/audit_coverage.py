@@ -23,7 +23,7 @@ for company in companies:
             scan=next((r for r in legacy if r.get('company')==name and not r.get('sourceKey')),None)
         scan=scan or {}
         scans.append({'board':f['board'],'sourceKey':source_key(f),'provider':f['provider'],
-                      'url':f.get('url',''),'lastSuccessAt':scan.get('lastSuccessAt'),'status':scan.get('status','awaiting_first_scan'),'checkedAt':scan.get('checkedAt'),
+                      'url':f.get('url',''),'fastPriority':bool(f.get('fast_priority')),'lastSuccessAt':scan.get('lastSuccessAt'),'status':scan.get('status','awaiting_first_scan'),'checkedAt':scan.get('checkedAt'),
                       'count':scan.get('count'),'error':scan.get('error') or scan.get('warning','')})
     statuses=[s['status'] for s in scans]
     status=('not_configured' if not boards else

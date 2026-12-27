@@ -21,7 +21,7 @@ Use **Profile & data → Back up or restore** to download a password-protected f
 
 ## Maintenance
 
-The scheduled GitHub Actions workflow requests a run every six hours at minute 17 UTC. Priority boards run in each group and other boards rotate. Rate limits can defer requests. The coverage report records the most recent outcome per board. Review the source times and counts in the site footer. Scheduled runs can be delayed.
+The scheduled GitHub Actions workflow requests lightweight fast checks every five minutes for explicitly selected public boards, while broader priority and rotating boards retain the six-hour schedule. Fast runs publish only on material posting/health/cooldown changes. Unchanged runs can be checked in Actions history; the dashboard shows the last published evidence, not real-time exhaustive inventory. GitHub scheduling, employer rate limits and posting visibility prevent a same-minute guarantee. Role-first expansion adds verified careers sources in real estate, corporate development, sovereign investing, strategy and commercial finance. See `role-discovery.html`. Rate limits can defer requests. The coverage report records the most recent outcome per board. Review the source times and counts in the site footer. Scheduled runs can be delayed.
 
 1. Maintain the employer directory in `data/companies.json` and approved sources in `config/sources.json`.
 2. The collector in `scripts/update_jobs.py` handles platform feeds and uses `scripts/official_boards.py` for selected public listing pages. Incomplete scans cannot establish that a role closed.

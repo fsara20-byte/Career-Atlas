@@ -128,7 +128,8 @@ function track(j){
  [/wealth|private bank/i,'Wealth management'],
  [/asset management.*sales|intermediary sales|sales internship/i,'AM distribution'],
  [/trading|ficc|\bstructuring|fixed income/i,'Markets'],
- [/asset management|portfolio|investment research|equity research/i,'Investing & research'],
+ [/real estate.*(analyst|investment|acquisit|advisory|feasibility|valuation)|(?:investment|development|acquisitions?) analyst.*(?:real estate|property)|property (?:investment|development|valuation|asset management)|feasibility analyst|development finance/i,'Real estate & development'],
+ [/asset management|portfolio|investment (?:research|analyst|associate)|equity research/i,'Investing & research'],
  [/corporate.{0,8}investment banking|investment.{0,8}corporate banking/i,'CIB'],
  [/capital advisors|restructuring|financing solutions|debt advisory/i,'Debt advisory & restructuring'],
  [/m&a tax|tax advisory|forensic/i,'Tax & forensics'],
@@ -137,7 +138,7 @@ function track(j){
  [/deals|transaction advisory|due diligence|valuation/i,'Deals'],
  [/solutions consultant|strategic communication|architect|engineer|cloud|technology|data intern/i,'Other'],
  [/strategy|business analyst|management consulting|consultant|consulting/i,'Consulting'],
- [/treasury|financial planning|fp&a|corporate finance|feasibility|finance analyst|development analyst/i,'Corporate finance'],
+ [/treasury|financial planning|fp&a|corporate finance|corporate development|project finance|feasibility|financial analyst|finance analyst|development analyst/i,'Corporate finance'],
  [/hema internship/i,'Consulting']
  ])if(re.test(t))return name;
  return 'Other'
@@ -146,12 +147,13 @@ const priority=j=>{
  if(/manager|director|vice president|principal|senior (consultant|associate|business)|\bVP\b/i.test(j.title))return 4;
  const t=track(j);
  if(['Investment banking','Debt advisory & restructuring','Deals','Consulting'].includes(t))return 1;
- if(['CIB','Corporate banking & credit','Investing & research','Corporate finance'].includes(t))return 2;
+ if(['CIB','Corporate banking & credit','Investing & research','Corporate finance','Real estate & development'].includes(t))return 2;
  if(['AM distribution','Wealth management','Markets'].includes(t))return 3;
  return 4
 };
 const intake=j=>/summer/i.test(j.title+' '+j.programme)?'Summer':/off.?cycle|long.term|seasonal|placement/i.test(j.title+' '+j.programme)?'Off-cycle':/intern/i.test(j.title+' '+j.programme)?'Internship':/graduate|full.time|rotational/i.test(j.title)?'Graduate / full-time':'Other';
 const current=j=>!archived(j)&&!j.local;
+const foundAt=j=>{let v=j.firstSeenAt||j.firstSeen;if(!v)return '—';if(!/T\d\d:\d\d/.test(v)||!Number.isFinite(Date.parse(v)))return when(v,true);let dt=new Date(v),minutes=Math.floor((Date.now()-dt.getTime())/60000);if(minutes>=0&&minutes<60)return (minutes===0?'Just now':minutes+' min ago');if(minutes>=60&&minutes<1440)return Math.floor(minutes/60)+' h ago';return new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Dubai',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false}).format(dt)+' GST';};
 const last=j=>[date(j.boardSeenAt),date(j.lastSeenAt),date(j.lastSeen)].sort().pop();
 const live=j=>current(j)&&j.status==='active'&&recent(last(j));
 const spring=j=>/^2027-0[234]/.test(j.startDate)||/(?:spring|february|march|april) 2027/i.test(j.title);
@@ -193,6 +195,14 @@ function evaluate(j){
  }
  let degree=r.degree||(/MBA intern/i.test(j.title)?'MBA':/undergraduate enrolment required/i.test(why.join(' '))?'Undergraduate':'');
  if(degree)(p.degree&&p.degree!==degree&&!(degree==='Masters'&&p.degree==='MBA')?block:why).push(`${degree} programme required.`);
+ if(Array.isArray(r.degreeFields)&&r.degreeFields.length){
+  const field=String(p.bachelorField||'').trim().toLowerCase(), allowed=r.degreeFields.map(s=>String(s).toLowerCase());
+  (field&&!allowed.includes(field)?block:why).push('Specified bachelor’s fields: '+r.degreeFields.join(', ')+'.'+(!field?' Save your actual degree discipline to check eligibility.':''));
+ }
+ if(Number.isFinite(r.minYears)&&r.minYears>0){
+  const known=p.years!==undefined&&p.years!=='';
+  (known&&Number(p.years)<r.minYears?block:why).push('At least '+r.minYears+' years of relevant experience required.');
+ }
  if(r.work)(p.rights==='No'?block:why).push('Check local work authorisation.');
  if(r.study)(p.study&&p.study!==r.study?block:why).push(`${r.study} year required.`);
  const desc=plain(j.description);
@@ -212,26 +222,26 @@ function evaluate(j){
 }
 const grade=j=>evaluate(j).result;
 const gradeTag=j=>tag(grade(j),{Eligible:'good',Ineligible:'red',Possible:'blue'}[grade(j)]||'');
-const interesting=j=>current(j)&&!isOnly(j)&&!app(j).applied&&!app(j).hidden&&priority(j)<4&&grade(j)!=='Ineligible';
+const interesting=j=>current(j)&&!isOnly(j)&&!app(j).applied&&!app(j).hidden&&priority(j)<4&&grade(j)!=='Ineligible'&&(!(j.criteria?.degreeFields?.length)||!!saved.profile.bachelorField)&&(!(j.criteria?.minYears>=4)||saved.profile.years!==undefined&&saved.profile.years!=='');
 const rank=(a,b)=>Number(live(b))-Number(live(a))||Number((summer(b)||spring(b))&&priority(b)<=2)-Number((summer(a)||spring(a))&&priority(a)<=2)||priority(a)-priority(b)||Number(!!due(b))-Number(!!due(a))||compare(posted(a)||a.firstSeen,posted(b)||b.firstSeen);
 const addBtn=()=>btn('add',icon('plus',16)+' Add application','','primary');
 const saveBtn=j=>btn('save',icon('bookmark',17),j.id,'icon'+(app(j).saved?' active':''),app(j).saved?'Remove bookmark':'Save role');
 const identity=(j,tags='',place=true)=>`<div class="identity">${logo(j.company)}<div><div class="company">${clean(j.company)}${place?' · '+clean(shortPlace(j)):''}</div>${btn('role',clean(j.title),j.id,'titleBtn')}${tags?`<div class="tags">${tags}</div>`:''}</div></div>`;
 function vacancy(j,home=false){
  const x=app(j),t=tag(track(j),'blue')+(x.applied?tag('Applied','good'):gradeTag(j))+(due(j)&&recent(j.deadlineChangedAt)?tag('Deadline updated','warn'):'')+(archived(j)?tag('Archived','warn'):!live(j)?tag('Recheck','warn'):fresh(j)?tag('New to Atlas','good'):'');
- return `<div class="op ${home?'home':'full'}">${identity(j,t,home)}${home?'':`<div class="location">${clean(shortPlace(j))}<small>${intake(j)}</small></div><div class="dateText">${posted(j)?when(posted(j),true):'Unknown'}<small>Found ${when(j.firstSeen)}</small></div>`}<div class="dateText">${deadlineText(j)}</div><div class="actions">${saveBtn(j)}${btn('role','Review',j.id,'act')}</div></div>`
+ return `<div class="op ${home?'home':'full'}">${identity(j,t,home)}${home?'':`<div class="location">${clean(shortPlace(j))}<small>${intake(j)}</small></div><div class="dateText">${posted(j)?when(posted(j),true):'Unknown'}<small title="${clean(j.firstSeenAt||j.firstSeen||'')}">Detected ${clean(foundAt(j))}</small></div>`}<div class="dateText">${deadlineText(j)}</div><div class="actions">${saveBtn(j)}${btn('role','Review',j.id,'act')}</div></div>`
 }
 let page='dashboard',tab='Top picks',q='',filters={},limit=40;
 const chips=(arr,chosen,act='tab',cls='chips')=>`<div class="${cls}">${arr.map(t=>btn(act,clean(t),t,t===chosen?'selected':'')).join('')}</div>`;
 const select=(id,title,arr)=>`<select aria-label="${clean(title)}" data-filter="${id}">${opts([['',title],...arr],filters[id]||'')}</select>`;
 const metric=(a,b,i,c,id)=>btn('go',`<span class="statLabel">${clean(a)}</span><span class="tile ${c}">${icon(i,21)}</span><strong>${b}</strong>`,id,'stat');
 const match=(...s)=>s.join(' ').toLowerCase().includes(q.toLowerCase().trim());
-const views={'Top picks':interesting,'New this week':j=>interesting(j)&&fresh(j),'Spring 2027':j=>interesting(j)&&spring(j),'Summer 2027':j=>interesting(j)&&summer(j),Saved:j=>app(j).saved,'All roles':j=>current(j)&&!isOnly(j)&&!app(j).hidden,'Nationals only':j=>current(j)&&isOnly(j),'Deadline changes':j=>!!due(j)&&recent(j.deadlineChangedAt)&&!isOnly(j)&&!app(j).hidden,'Closing soon':j=>interesting(j)&&due(j)&&diff(due(j))<=30,Archived:j=>archived(j)||app(j).hidden};
+const views={'Top picks':interesting,'New this week':j=>interesting(j)&&fresh(j),'All new detections':j=>current(j)&&fresh(j)&&!app(j).hidden,'Spring 2027':j=>interesting(j)&&spring(j),'Summer 2027':j=>interesting(j)&&summer(j),Saved:j=>app(j).saved,'All roles':j=>current(j)&&!isOnly(j)&&!app(j).hidden,'Nationals only':j=>current(j)&&isOnly(j),'Deadline changes':j=>!!due(j)&&recent(j.deadlineChangedAt)&&!isOnly(j)&&!app(j).hidden,'Closing soon':j=>interesting(j)&&due(j)&&diff(due(j))<=30,Archived:j=>archived(j)||app(j).hidden};
 const statusLabels={verified_feed:'Verified feed',partial_feed:'Partial feed',deferred:'Deferred',failed:'Failed',not_configured:'Manual only',stale:'Stale',awaiting_first_scan:'Awaiting first check'};
 const stats=()=>Object.entries(statusLabels).map(([k,n],i)=>[k,n,coverage.rows.filter(r=>r.monitoringStatus===k).length,['#15735b','#649cd2','#edb25e','#d97f77','#dde4eb','#b9a4d0','#b4c7cf'][i]]).filter(r=>r[2]);
 function monitor(){
  let rows=stats(),late=overdueFirms().length;
- return `<section class="panel pad"><div class="between"><h2>Feed coverage</h2>${btn('health','Details '+icon('right',13),'','plain textlink')}</div><p class="space">${companies.length} employers · ${coverage.employers-coverage.notConfigured} connected</p><p><a class="textlink" href="employer-review.html">Latest all-employer review (28 Dec Dubai)</a></p>${late?btn('stale',icon('clock',15)+late+' Tier 1 checks overdue '+icon('right',14),'','lateCheck'):''}<div class="pbar">${rows.map(([,,n,c])=>`<i style="--color:${c};width:${100*n/companies.length}%"></i>`).join('')}</div>${rows.map(([k,t,n,c])=>`<button class="plain dl" style="width:100%" data-act="coverage" data-id="${k}"><span><i class="dot" style="--color:${c}"></i>${t}</span><b>${n}</b></button>`).join('')}</section>`
+ return `<section class="panel pad"><div class="between"><h2>Feed coverage</h2>${btn('health','Details '+icon('right',13),'','plain textlink')}</div><p class="space">${companies.length} employers · ${coverage.employers-coverage.notConfigured} connected</p><p><a class="textlink" href="employer-review.html">Initial 180-employer audit</a> · <a class="textlink" href="role-discovery.html">Role-first expansion & alert cadence</a></p>${late?btn('stale',icon('clock',15)+late+' Tier 1 checks overdue '+icon('right',14),'','lateCheck'):''}<div class="pbar">${rows.map(([,,n,c])=>`<i style="--color:${c};width:${100*n/companies.length}%"></i>`).join('')}</div>${rows.map(([k,t,n,c])=>`<button class="plain dl" style="width:100%" data-act="coverage" data-id="${k}"><span><i class="dot" style="--color:${c}"></i>${t}</span><b>${n}</b></button>`).join('')}</section>`
 }
 function tasks(){
  let arr=[];
@@ -252,7 +262,7 @@ function dashboard(){
  let list=jobs.filter(views[tab]).sort(rank),todo=tasks();
  return heading('Today',new Date(today()+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Dubai'})+'  ·  Dubai & Abu Dhabi',addBtn())+
  `<div class="metrics">${metric('New this week',jobs.filter(views['New this week']).length,'layers','','New this week')}${metric('Saved roles',jobs.filter(views.Saved).length,'bookmark','blue','Saved')}${metric('Active applications',activeApps().length,'brief','indigo','Active')}${metric('Due in 7 days',todo.filter(([d])=>diff(d)<7&&diff(d)>=0).length,'calendar','amber','Agenda')}</div>
- <div class="grid"><section class="panel">${section('Priority roles',btn('go','View all '+icon('right',14),tab,'plain textlink'))}${chips(Object.keys(views).slice(0,5),tab,'tab','tabs')}${list.slice(0,7).map(j=>vacancy(j,true)).join('')||empty('No matches here','Start with the employer directory for boards that need a manual check.') }<div class="quick">Sorted by recent board evidence and role fit. New means first detected in the last seven days.</div></section><aside class="stack"><section class="panel">${section('Up next',btn('agenda','Calendar '+icon('right',13),'','plain textlink'))}${timeline(todo.slice(0,4))}</section>${monitor()}</aside></div>`
+ <div class="grid"><section class="panel">${section('Priority roles',btn('go','View all '+icon('right',14),tab,'plain textlink'))}${chips(Object.keys(views).slice(0,5),tab,'tab','tabs')}${list.slice(0,7).map(j=>vacancy(j,true)).join('')||empty('No matches here','Start with the employer directory for boards that need a manual check.') }<div class="quick">Sorted by recent board evidence and role fit. Detected time is separate from employer publication date. <a class="textlink" href="role-discovery.html">Role-first search & coverage</a></div></section><aside class="stack"><section class="panel">${section('Up next',btn('agenda','Calendar '+icon('right',13),'','plain textlink'))}${timeline(todo.slice(0,4))}</section>${monitor()}</aside></div>`
 }
 function openings(){
  let list=jobs.filter(views[tab]).filter(j=>match(j.title,j.company,track(j),j.location,j.requisitionId)&&(!filters.track||track(j)===filters.track)&&(!filters.type||intake(j)===filters.type)&&(!filters.grade||grade(j)===filters.grade)&&(!filters.city||shortPlace(j).includes(filters.city)));
@@ -362,7 +372,7 @@ function company(c){
  show(c.name,`<div class="identity">${logo(c.name)}<div><h2>${clean(c.name)}</h2><p>${clean(firmClass(c)[0])}</p></div></div><div class="actions">${link(c.url,'Official careers','btn primary')}${btn('star',x.saved?'Unsave firm':'Save firm',c.id)}${btn('contactFor','Add contact',c.name)}</div>
  <label>My priority tier<select data-change-tier="${clean(c.id)}">${opts([['','Default · Tier '+c.searchTier],...tiers.map(t=>[String(t.id),'Tier '+t.id+' · '+t.label])],x.tier||'')}</select></label><section><h3>${clean(c.category)}</h3><p>${clean(c.fit||g.about)}</p><p class="space">${clean(g.prep)}</p>
  ${list.map(j=>btn('role',clean(j.title)+' '+icon('right',14),j.id,'plain line')).join('')||'<p>No unrestricted roles captured. Check the employer site.</p>'}</section>
- <section><div class="between"><h3>Source checks</h3>${coverageTag(c)}</div><p><a class="textlink" href="employer-review.html#${encodeURIComponent(c.id)}">All-employer review record</a></p>${(h.boards||[]).map(b=>`<div class="space">${link(b.url,b.board||'Board','textlink')}<p>${clean(b.status)} · Last success ${when(b.lastSuccessAt,true)}</p><small>${clean(b.error)}</small></div>`).join('')||'<p>Manual checks only.</p>'}</section>
+ <section><div class="between"><h3>Source checks</h3>${coverageTag(c)}</div><p><a class="textlink" href="${c.discoveryLane?'role-discovery.html':'employer-review.html'}#${encodeURIComponent(c.id)}">Employer review record</a></p>${(h.boards||[]).map(b=>`<div class="space">${link(b.url,b.board||'Board','textlink')}<p>${clean(b.status)}${b.fastPriority?' · Fast lane':''} · Last success ${when(b.lastSuccessAt,true)}</p><small>${clean(b.error)}</small></div>`).join('')||'<p>Manual checks only.</p>'}</section>
  <form data-form="company" data-id="${clean(c.id)}" class="formgrid">${fld('check','Last manual check',x.check,'date')}${fld('next','Next check',x.next,'date')}${fld('notes','Private notes',x.notes,'area',true)}<button>Save notes</button></form>`)
 }
 function healthPanel(){
@@ -401,7 +411,7 @@ function prep(){
 function settings(){
  let p=saved.profile,yn=[['','Unspecified'],'Yes','No'];
  return heading('Profile & data','Only enter details you want stored on this device.',btn('backup',icon('down',15)+' Back up or restore','','primary'))+`<div class="grid"><div class="stack"><section class="panel pad"><h2>Eligibility profile</h2><p class="space">These optional fields flag mismatches with recorded requirements. You control final eligibility after reviewing the official posting.</p>
- <form class="formgrid" data-form="profile">${fld('grad','Expected graduation',p.grad,'month')}${fld('degree','Enrolled degree',p.degree,[['','Unspecified'],'Undergraduate','Masters','MBA','Doctorate','Graduated'])}${fld('study','Year at programme start',p.study,[['','Unspecified'],'Penultimate','Final','Earlier','Graduated'])}${fld('years','Years of relevant experience',p.years,'number',false,'min="0" max="70" step="0.1"')}${fld('available','Available from',p.available,'date')}${fld('rights','UAE work authorisation',p.rights,yn)}${fld('national','UAE national',p.national,yn)}<div class="wide actions"><button class="primary">Save profile</button>${btn('clearProfile','Clear profile','','plain textlink')}</div></form></section>
+ <form class="formgrid" data-form="profile">${fld('grad','Expected graduation',p.grad,'month')}${fld('degree','Enrolled degree',p.degree,[['','Unspecified'],'Undergraduate','Masters','MBA','Doctorate','Graduated'])}${fld('bachelorField','Bachelor’s degree discipline',p.bachelorField,[['','Unspecified'],'Business administration','Finance','Economics','Accounting','Real estate','Architecture','Engineering','Mathematics','Physics','Other'])}${fld('study','Year at programme start',p.study,[['','Unspecified'],'Penultimate','Final','Earlier','Graduated'])}${fld('years','Years of relevant experience',p.years,'number',false,'min="0" max="70" step="0.1"')}${fld('available','Available from',p.available,'date')}${fld('rights','UAE work authorisation',p.rights,yn)}${fld('national','UAE national',p.national,yn)}<div class="wide actions"><button class="primary">Save profile</button>${btn('clearProfile','Clear profile','','plain textlink')}</div></form></section>
  <section class="panel pad"><h2>CV matching</h2><p class="space" id="privateCvStatus"></p><textarea rows="6" id="privateCvText" aria-label="Private CV" placeholder="Paste CV text without contact details"></textarea><div class="actions space">${btn('cvSave','Save CV','','primary')}${btn('cvClear','Clear CV')}</div><p>Matching uses keywords from available descriptions. It cannot predict interview chances.</p></section></div>
  <aside class="stack"><section class="panel pad"><h2>Storage & privacy</h2><p class="space">Applications, CV text, contacts and notes are stored in this browser. Other people using this browser profile and pages on this same GitHub Pages origin may be able to read them. Clearing site data removes them.</p><p>Export an encrypted backup before changing devices. Keep your password separately. Employer icons may load from Google using public domains only.</p></section><section class="panel pad"><form data-form="notes" class="stack">${fld('notes','Private notes',saved.notes,'area',false,'rows="7"')}<button>Save notes</button></form></section></aside></div>`
 }

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-27T18:05:43.278284+00:00",
+  "generatedAt": "2026-12-27T21:26:40.536415+00:00",
   "employers": 180,
-  "verifiedFeeds": 10,
-  "notConfigured": 111,
+  "verifiedFeeds": 12,
+  "notConfigured": 103,
   "rows": [
     {
       "company": "Accor",
       "careersUrl": "https://careers.accor.com/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 2,
       "error": "Employer listings: Public listing page only. Additional pages may exist.",
       "boards": [
@@ -18,9 +18,9 @@
           "sourceKey": "Accor|official_board|careers.accor.com|Employer listings",
           "provider": "official_board",
           "url": "https://careers.accor.com/global/en/jobs?la=25.2048493&ln=Dubai+-+United+Arab+Emirates&lo=55.2707828&lr=1&options=&page=1&q=finance",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "partial",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 2,
           "error": "Public listing page only. Additional pages may exist."
         }
@@ -42,10 +42,10 @@
       "company": "AllianceBernstein",
       "careersUrl": "https://www.alliancebernstein.com/corporate/en/careers.html",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
+      "monitoringStatus": "deferred",
       "lastCheckedAt": "2026-12-27T05:56:56Z",
-      "matchingJobs": 0,
-      "error": "alliancebernsteincareers: Geography keyword search may miss UAE jobs; do not infer absence.",
+      "matchingJobs": null,
+      "error": "alliancebernsteincareers: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "alliancebernsteincareers",
@@ -53,10 +53,10 @@
           "provider": "workday",
           "url": "",
           "lastSuccessAt": "2026-12-27T05:56:56Z",
-          "status": "partial",
+          "status": "deferred",
           "checkedAt": "2026-12-27T05:56:56Z",
-          "count": 0,
-          "error": "Geography keyword search may miss UAE jobs; do not infer absence."
+          "count": null,
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -74,7 +74,7 @@
     },
     {
       "company": "Allspring Global Investments",
-      "careersUrl": "https://allspringglobal.com/about-us/careers/",
+      "careersUrl": "https://www.allspringglobal.com/corporate/careers/",
       "provider": null,
       "monitoringStatus": "not_configured",
       "lastCheckedAt": null,
@@ -85,7 +85,7 @@
     },
     {
       "company": "Amundi",
-      "careersUrl": "https://www.amundi.com/globaldistributor/About-Amundi/Careers",
+      "careersUrl": "https://about.amundi.com/our-job-board",
       "provider": null,
       "monitoringStatus": "not_configured",
       "lastCheckedAt": null,
@@ -109,10 +109,10 @@
       "company": "BlackRock",
       "careersUrl": "https://careers.blackrock.com/",
       "provider": "official_board",
-      "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "monitoringStatus": "partial_feed",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
-      "error": "Employer listings: No readable posting links. Manual verification needed.",
+      "error": "Employer listings: No readable posting links. Manual verification needed.; EMEA early careers and international programmes: Public listing page only. Additional pages may exist.",
       "boards": [
         {
           "board": "Employer listings",
@@ -121,12 +121,25 @@
           "url": "https://careers.blackrock.com/location/dubai-united-arab-emirates-jobs/45831/290557-292224/3",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
+        },
+        {
+          "board": "EMEA early careers and international programmes",
+          "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
+          "provider": "official_board",
+          "url": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
+          "status": "partial",
+          "checkedAt": "2026-12-27T21:24:21Z",
+          "count": 3,
+          "error": "Public listing page only. Additional pages may exist."
         }
       ],
-      "otherUnmonitoredBoards": []
+      "otherUnmonitoredBoards": [
+        "Campus and lateral boards may contain additional locations or pagination."
+      ]
     },
     {
       "company": "Candriam",
@@ -211,29 +224,29 @@
       "careersUrl": "https://careers.fidelityinternational.com/",
       "provider": "official_board, workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
-      "matchingJobs": null,
-      "error": "001: Rate-limit cooldown active; no new request sent; Campus: Public listing page only. Additional pages may exist.",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
+      "matchingJobs": 0,
+      "error": "001: Geography keyword search may miss UAE jobs; do not infer absence.; Campus: Public listing page only. Additional pages may exist.",
       "boards": [
         {
           "board": "001",
           "sourceKey": "Fidelity International|workday|fil.wd3.myworkdayjobs.com|001",
           "provider": "workday",
           "url": "",
-          "lastSuccessAt": null,
-          "status": "deferred",
-          "checkedAt": "2026-12-25T06:21:24Z",
-          "count": null,
-          "error": "Rate-limit cooldown active; no new request sent"
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
+          "status": "partial",
+          "checkedAt": "2026-12-27T21:24:21Z",
+          "count": 0,
+          "error": "Geography keyword search may miss UAE jobs; do not infer absence."
         },
         {
           "board": "Campus",
           "sourceKey": "Fidelity International|official_board|fidelityinternational.tal.net|Campus",
           "provider": "official_board",
           "url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/jobboard/vacancy/1/adv/",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "partial",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 0,
           "error": "Public listing page only. Additional pages may exist."
         }
@@ -309,7 +322,7 @@
     },
     {
       "company": "Lombard Odier Investment Managers",
-      "careersUrl": "https://www.lombardodier.com/careers",
+      "careersUrl": "https://am.lombardodier.com/professional/about-us/careers.html",
       "provider": null,
       "monitoringStatus": "not_configured",
       "lastCheckedAt": null,
@@ -345,10 +358,10 @@
       "company": "MFS Investment Management",
       "careersUrl": "https://www.mfs.com/en-us/individual-investor/about-mfs/careers.html",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
+      "monitoringStatus": "deferred",
       "lastCheckedAt": "2026-12-27T05:56:56Z",
-      "matchingJobs": 0,
-      "error": "MFS-Careers: Geography keyword search may miss UAE jobs; do not infer absence.",
+      "matchingJobs": null,
+      "error": "MFS-Careers: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "MFS-Careers",
@@ -356,10 +369,10 @@
           "provider": "workday",
           "url": "",
           "lastSuccessAt": "2026-12-27T05:56:56Z",
-          "status": "partial",
+          "status": "deferred",
           "checkedAt": "2026-12-27T05:56:56Z",
-          "count": 0,
-          "error": "Geography keyword search may miss UAE jobs; do not infer absence."
+          "count": null,
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -377,7 +390,7 @@
     },
     {
       "company": "Ninety One",
-      "careersUrl": "https://ninetyone.com/en/international/about-us/careers",
+      "careersUrl": "https://ninetyone.com/en/careers",
       "provider": null,
       "monitoringStatus": "not_configured",
       "lastCheckedAt": null,
@@ -411,7 +424,7 @@
     },
     {
       "company": "PIMCO",
-      "careersUrl": "https://careers.pimco.com/",
+      "careersUrl": "https://www.pimco.com/gbl/en/about-us/careers/professionals",
       "provider": null,
       "monitoringStatus": "not_configured",
       "lastCheckedAt": null,
@@ -425,7 +438,7 @@
       "careersUrl": "https://careers.pwc.com/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 7,
       "error": "Employer listings: Public listing page only. Additional pages may exist.",
       "boards": [
@@ -434,9 +447,9 @@
           "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
           "provider": "official_board",
           "url": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "partial",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 7,
           "error": "Public listing page only. Additional pages may exist."
         }
@@ -456,12 +469,12 @@
     },
     {
       "company": "Schroders",
-      "careersUrl": "https://www.schroders.com/en/global/individual/about-us/careers/",
-      "provider": "official_board",
-      "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "careersUrl": "https://www.schroders.com/en/middle-east/professional/about-us/careers/",
+      "provider": "official_board, oracle",
+      "monitoringStatus": "partial_feed",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
-      "error": "Employer listings: No readable posting links. Manual verification needed.",
+      "error": "Employer listings: No readable posting links. Manual verification needed.; Schroders-Careers: UAE keyword scan; no closure inferred. ",
       "boards": [
         {
           "board": "Employer listings",
@@ -470,9 +483,20 @@
           "url": "https://www.schroders.com/en/global/individual/about-us/careers/",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
+        },
+        {
+          "board": "Schroders-Careers",
+          "sourceKey": "Schroders|oracle|ekbq.fa.em2.oraclecloud.com|Schroders-Careers",
+          "provider": "oracle",
+          "url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Schroders-Careers",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
+          "status": "partial",
+          "checkedAt": "2026-12-27T21:24:21Z",
+          "count": 0,
+          "error": "UAE keyword scan; no closure inferred. "
         }
       ],
       "otherUnmonitoredBoards": []
@@ -525,12 +549,12 @@
     },
     {
       "company": "Vontobel Asset Management",
-      "careersUrl": "https://www.vontobel.com/en-int/about-vontobel/careers/",
+      "careersUrl": "https://www.vontobel.com/en/about-vontobel/careers/open-positions/",
       "provider": "workday",
-      "monitoringStatus": "deferred",
-      "lastCheckedAt": "2026-12-24T06:18:40Z",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
-      "error": "Vontobel_External_Career: Rate-limit cooldown active; no new request sent",
+      "error": "Vontobel_External_Career: UAE search unavailable: HTTP Error 429: Too Many Requests",
       "boards": [
         {
           "board": "Vontobel_External_Career",
@@ -538,10 +562,10 @@
           "provider": "workday",
           "url": "",
           "lastSuccessAt": null,
-          "status": "deferred",
-          "checkedAt": "2026-12-24T06:18:40Z",
+          "status": "failed",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
-          "error": "Rate-limit cooldown active; no new request sent"
+          "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
         }
       ],
       "otherUnmonitoredBoards": []
@@ -608,7 +632,7 @@
       "careersUrl": "https://careers.alvarezandmarsal.com/search/region/middle-east/jobs",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: HTTP Error 403: Forbidden",
       "boards": [
@@ -619,7 +643,7 @@
           "url": "https://careers.alvarezandmarsal.com/search/jobs/in/dubai?ns_category=uk-europe-middle-east",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "HTTP Error 403: Forbidden"
         }
@@ -698,7 +722,7 @@
       "careersUrl": "https://careers.bcg.com/global/en/locations/uae",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -709,7 +733,7 @@
           "url": "https://careers.bcg.com/global/en/locations/uae",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
@@ -743,7 +767,7 @@
       "careersUrl": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -754,7 +778,7 @@
           "url": "https://careers.ey.com/ey/search/?q=Parthenon&locationsearch=Dubai",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
@@ -765,21 +789,21 @@
       "company": "FTI Consulting",
       "careersUrl": "https://www.fticonsulting.com/careers",
       "provider": "workday",
-      "monitoringStatus": "deferred",
-      "lastCheckedAt": "2026-12-25T06:21:24Z",
-      "matchingJobs": null,
-      "error": "FTIConsultingCareers: Rate-limit cooldown active; no new request sent",
+      "monitoringStatus": "partial_feed",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
+      "matchingJobs": 1,
+      "error": "FTIConsultingCareers: Geography keyword search may miss UAE jobs; do not infer absence.",
       "boards": [
         {
           "board": "FTIConsultingCareers",
           "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
           "provider": "workday",
           "url": "",
-          "lastSuccessAt": "2026-12-25T06:21:24Z",
-          "status": "deferred",
-          "checkedAt": "2026-12-25T06:21:24Z",
-          "count": null,
-          "error": "Rate-limit cooldown active; no new request sent"
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
+          "status": "partial",
+          "checkedAt": "2026-12-27T21:24:21Z",
+          "count": 1,
+          "error": "Geography keyword search may miss UAE jobs; do not infer absence."
         }
       ],
       "otherUnmonitoredBoards": []
@@ -822,7 +846,7 @@
       "careersUrl": "https://kearney.recsolu.com/job_boards/1?locale=en",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: Unverified redirect destination",
       "boards": [
@@ -833,7 +857,7 @@
           "url": "https://kearney.recsolu.com/job_boards/1?locale=en",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "Unverified redirect destination"
         }
@@ -845,7 +869,7 @@
       "careersUrl": "https://ema-careers.kpmg.com/viewalljobs/",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -856,7 +880,7 @@
           "url": "https://ema-careers.kpmg.com/viewalljobs/",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
@@ -868,7 +892,7 @@
       "careersUrl": "https://careers.kroll.com/en/listing-page",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -879,7 +903,7 @@
           "url": "https://careers.kroll.com/en/listing-page",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
@@ -902,7 +926,7 @@
       "careersUrl": "https://www.mckinsey.com/careers/search-jobs?countries=United+Arab+Emirates",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -913,7 +937,7 @@
           "url": "https://www.mckinsey.com/careers/search-jobs?countries=United+Arab+Emirates",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
@@ -936,7 +960,7 @@
       "careersUrl": "https://www.oliverwyman.com/middle-east/careers/recruiting-events.html",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -947,7 +971,7 @@
           "url": "https://careers.marsh.com/global/en/oliver-wyman-search/",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
@@ -993,7 +1017,7 @@
       "careersUrl": "https://careers.pwc.com/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 8,
       "error": "Employer listings: Public listing page only. Additional pages may exist.",
       "boards": [
@@ -1002,9 +1026,9 @@
           "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
           "provider": "official_board",
           "url": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "partial",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 8,
           "error": "Public listing page only. Additional pages may exist."
         }
@@ -1016,7 +1040,7 @@
       "careersUrl": "https://www.rolandberger.com/en/Locations/Middle-East/Career/",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 2,
       "error": "",
       "boards": [
@@ -1025,9 +1049,9 @@
           "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
           "provider": "smartrecruiters",
           "url": "",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "ok",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 2,
           "error": ""
         }
@@ -1061,7 +1085,7 @@
       "careersUrl": "https://www.teneo.com/careers/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 3,
       "error": "",
       "boards": [
@@ -1070,9 +1094,9 @@
           "sourceKey": "Teneo|greenhouse||teneolinkedin",
           "provider": "greenhouse",
           "url": "",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "ok",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 3,
           "error": ""
         }
@@ -1158,7 +1182,7 @@
     },
     {
       "company": "Commerzbank",
-      "careersUrl": "https://www.commerzbank.com/career/",
+      "careersUrl": "https://www.commerzbank.de/group/careers/job-opportunities/",
       "provider": null,
       "monitoringStatus": "not_configured",
       "lastCheckedAt": null,
@@ -1172,7 +1196,7 @@
       "careersUrl": "https://jobs.ca-cib.com/",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -1183,7 +1207,7 @@
           "url": "https://jobs.ca-cib.com/pages/offre/listeoffre.aspx?LCID=2057&changefacet=1&facet_JobCountry=-79&mode=list",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
@@ -1240,7 +1264,7 @@
       "careersUrl": "https://www.hsbc.com/careers",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -1251,7 +1275,7 @@
           "url": "https://portal.careers.hsbc.com/careers?location=United+Arab+Emirates",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
@@ -1383,7 +1407,7 @@
     },
     {
       "company": "SMBC",
-      "careersUrl": "https://www.smbcgroup.com/careers/",
+      "careersUrl": "https://www.smbcgroup.com/emea/careers",
       "provider": null,
       "monitoringStatus": "not_configured",
       "lastCheckedAt": null,
@@ -1406,12 +1430,24 @@
     {
       "company": "Standard Bank Group",
       "careersUrl": "https://www.standardbank.com/sbg/standard-bank-group/careers",
-      "provider": null,
-      "monitoringStatus": "not_configured",
-      "lastCheckedAt": null,
-      "matchingJobs": null,
+      "provider": "smartrecruiters",
+      "monitoringStatus": "verified_feed",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
+      "matchingJobs": 1,
       "error": "",
-      "boards": [],
+      "boards": [
+        {
+          "board": "StandardBankGroup",
+          "sourceKey": "Standard Bank Group|smartrecruiters||StandardBankGroup",
+          "provider": "smartrecruiters",
+          "url": "https://jobs.smartrecruiters.com/StandardBankGroup",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
+          "status": "ok",
+          "checkedAt": "2026-12-27T21:24:21Z",
+          "count": 1,
+          "error": ""
+        }
+      ],
       "otherUnmonitoredBoards": []
     },
     {
@@ -1419,7 +1455,7 @@
       "careersUrl": "https://www.sc.com/en/global-careers/",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -1430,7 +1466,7 @@
           "url": "https://jobs.standardchartered.com/search/?q=&locationsearch=Dubai",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
@@ -1527,13 +1563,36 @@
     },
     {
       "company": "ExodusPoint Capital",
-      "careersUrl": "https://www.exoduspoint.com/careers/",
-      "provider": null,
-      "monitoringStatus": "not_configured",
+      "careersUrl": "https://job-boards.greenhouse.io/exoduspoint",
+      "provider": "greenhouse",
+      "monitoringStatus": "awaiting_first_scan",
       "lastCheckedAt": null,
       "matchingJobs": null,
       "error": "",
-      "boards": [],
+      "boards": [
+        {
+          "board": "exoduspoint",
+          "sourceKey": "ExodusPoint Capital|greenhouse||exoduspoint",
+          "provider": "greenhouse",
+          "url": "https://job-boards.greenhouse.io/exoduspoint",
+          "lastSuccessAt": null,
+          "status": "awaiting_first_scan",
+          "checkedAt": null,
+          "count": null,
+          "error": ""
+        },
+        {
+          "board": "xpcampus",
+          "sourceKey": "ExodusPoint Capital|greenhouse||xpcampus",
+          "provider": "greenhouse",
+          "url": "https://job-boards.greenhouse.io/xpcampus",
+          "lastSuccessAt": null,
+          "status": "awaiting_first_scan",
+          "checkedAt": null,
+          "count": null,
+          "error": ""
+        }
+      ],
       "otherUnmonitoredBoards": []
     },
     {
@@ -1561,12 +1620,46 @@
     {
       "company": "Marshall Wace",
       "careersUrl": "https://www.mwam.com/",
-      "provider": null,
-      "monitoringStatus": "not_configured",
-      "lastCheckedAt": null,
+      "provider": "greenhouse",
+      "monitoringStatus": "partial_feed",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "",
-      "boards": [],
+      "boards": [
+        {
+          "board": "marshallwace",
+          "sourceKey": "Marshall Wace|greenhouse||marshallwace",
+          "provider": "greenhouse",
+          "url": "https://job-boards.greenhouse.io/marshallwace",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
+          "status": "ok",
+          "checkedAt": "2026-12-27T21:24:21Z",
+          "count": 0,
+          "error": ""
+        },
+        {
+          "board": "mwinternshipprogram",
+          "sourceKey": "Marshall Wace|greenhouse||mwinternshipprogram",
+          "provider": "greenhouse",
+          "url": "https://job-boards.greenhouse.io/mwinternshipprogram",
+          "lastSuccessAt": null,
+          "status": "awaiting_first_scan",
+          "checkedAt": null,
+          "count": null,
+          "error": ""
+        },
+        {
+          "board": "mw-tech-grad",
+          "sourceKey": "Marshall Wace|greenhouse||mw-tech-grad",
+          "provider": "greenhouse",
+          "url": "https://job-boards.greenhouse.io/mw-tech-grad",
+          "lastSuccessAt": null,
+          "status": "awaiting_first_scan",
+          "checkedAt": null,
+          "count": null,
+          "error": ""
+        }
+      ],
       "otherUnmonitoredBoards": []
     },
     {
@@ -1618,7 +1711,7 @@
       "careersUrl": "https://careers.point72.com/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -1627,9 +1720,9 @@
           "sourceKey": "Point72|greenhouse||point72",
           "provider": "greenhouse",
           "url": "",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "ok",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 1,
           "error": ""
         }
@@ -1639,12 +1732,24 @@
     {
       "company": "Qube Research & Technologies",
       "careersUrl": "https://www.qube-rt.com/careers/",
-      "provider": null,
-      "monitoringStatus": "not_configured",
+      "provider": "greenhouse",
+      "monitoringStatus": "awaiting_first_scan",
       "lastCheckedAt": null,
       "matchingJobs": null,
       "error": "",
-      "boards": [],
+      "boards": [
+        {
+          "board": "quberesearchandtechnologies",
+          "sourceKey": "Qube Research & Technologies|greenhouse||quberesearchandtechnologies",
+          "provider": "greenhouse",
+          "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies",
+          "lastSuccessAt": null,
+          "status": "awaiting_first_scan",
+          "checkedAt": null,
+          "count": null,
+          "error": ""
+        }
+      ],
       "otherUnmonitoredBoards": []
     },
     {
@@ -1652,7 +1757,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/schonfeld",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-27T05:56:56Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -1661,9 +1766,9 @@
           "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld",
           "provider": "greenhouse",
           "url": "",
-          "lastSuccessAt": "2026-12-27T05:56:56Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "ok",
-          "checkedAt": "2026-12-27T05:56:56Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 0,
           "error": ""
         }
@@ -1716,21 +1821,35 @@
     },
     {
       "company": "Verition Fund Management",
-      "careersUrl": "https://www.verition.com/careers/",
-      "provider": null,
-      "monitoringStatus": "not_configured",
+      "careersUrl": "https://www.verition.com/careers",
+      "provider": "greenhouse",
+      "monitoringStatus": "awaiting_first_scan",
       "lastCheckedAt": null,
       "matchingJobs": null,
       "error": "",
-      "boards": [],
-      "otherUnmonitoredBoards": []
+      "boards": [
+        {
+          "board": "veritiongroupllcinternships",
+          "sourceKey": "Verition Fund Management|greenhouse||veritiongroupllcinternships",
+          "provider": "greenhouse",
+          "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships",
+          "lastSuccessAt": null,
+          "status": "awaiting_first_scan",
+          "checkedAt": null,
+          "count": null,
+          "error": ""
+        }
+      ],
+      "otherUnmonitoredBoards": [
+        "Experienced-hire listings on the main employer careers site are not yet integrated."
+      ]
     },
     {
       "company": "Bank of America",
       "careersUrl": "https://careers.bankofamerica.com/en-us/job-search",
       "provider": "official_board, workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "lateral-us: Rate-limit cooldown active; no new request sent; Campus: Public listing page only. Additional pages may exist.",
       "boards": [
@@ -1750,9 +1869,9 @@
           "sourceKey": "Bank of America|official_board|bankcampuscareers.tal.net|Campus",
           "provider": "official_board",
           "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/jobboard/vacancy/1/adv/",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "partial",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 1,
           "error": "Public listing page only. Additional pages may exist."
         }
@@ -1764,9 +1883,9 @@
       "careersUrl": "https://search.jobs.barclays/",
       "provider": "official_board, workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
-      "error": "External_Career_Site_Barclays: Rate-limit cooldown active; no new request sent; Employer listings: Public listing page only. Additional pages may exist.",
+      "error": "External_Career_Site_Barclays: UAE search unavailable: HTTP Error 429: Too Many Requests; Employer listings: Public listing page only. Additional pages may exist.",
       "boards": [
         {
           "board": "External_Career_Site_Barclays",
@@ -1774,19 +1893,19 @@
           "provider": "workday",
           "url": "",
           "lastSuccessAt": null,
-          "status": "deferred",
-          "checkedAt": "2026-12-25T06:21:24Z",
+          "status": "failed",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
-          "error": "Rate-limit cooldown active; no new request sent"
+          "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
         },
         {
           "board": "Employer listings",
           "sourceKey": "Barclays|official_board|search.jobs.barclays|Employer listings",
           "provider": "official_board",
           "url": "https://search.jobs.barclays/search-jobs/?alrpm=290557-292224&orgIds=13015",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "partial",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 1,
           "error": "Public listing page only. Additional pages may exist."
         }
@@ -1798,7 +1917,7 @@
       "careersUrl": "https://jobs.citi.com/",
       "provider": "official_board, workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "2: Rate-limit cooldown active; no new request sent; Employer listings: Public listing page only. Additional pages may exist.",
       "boards": [
@@ -1818,10 +1937,10 @@
           "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
           "provider": "official_board",
           "url": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "partial",
-          "checkedAt": "2026-12-27T18:05:09Z",
-          "count": 5,
+          "checkedAt": "2026-12-27T21:24:21Z",
+          "count": 4,
           "error": "Public listing page only. Additional pages may exist."
         }
       ],
@@ -1866,7 +1985,7 @@
       "careersUrl": "https://www.goldmansachs.com/careers/",
       "provider": "oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 3,
       "error": "CampusHiring: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -1875,9 +1994,9 @@
           "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
           "provider": "oracle",
           "url": "",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "partial",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 3,
           "error": "UAE keyword scan; no closure inferred. "
         }
@@ -1912,7 +2031,7 @@
       "careersUrl": "https://www.jefferies.com/careers/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 1,
       "error": "Campus: Public listing page only. Additional pages may exist.",
       "boards": [
@@ -1921,9 +2040,9 @@
           "sourceKey": "Jefferies|official_board|jefferies.tal.net|Campus",
           "provider": "official_board",
           "url": "https://jefferies.tal.net/candidate/jobboard/vacancy/2/adv/?clear=1",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "partial",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 1,
           "error": "Public listing page only. Additional pages may exist."
         }
@@ -1935,7 +2054,7 @@
       "careersUrl": "https://careers.jpmorgan.com/",
       "provider": "oracle",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "CX_1002: Oracle UAE search unavailable: HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily; CX_1001: Oracle UAE search unavailable: HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily",
       "boards": [
@@ -1946,7 +2065,7 @@
           "url": "",
           "lastSuccessAt": "2026-12-27T13:31:27Z",
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "Oracle UAE search unavailable: HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily"
         },
@@ -1957,7 +2076,7 @@
           "url": "",
           "lastSuccessAt": "2026-12-27T13:31:27Z",
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "Oracle UAE search unavailable: HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily"
         }
@@ -1969,7 +2088,7 @@
       "careersUrl": "https://www.lazard.com/careers/",
       "provider": "oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 1,
       "error": "LazardStudentCareers: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -1978,9 +2097,9 @@
           "sourceKey": "Lazard|oracle|icbpjb.fa.ocs.oraclecloud.com|LazardStudentCareers",
           "provider": "oracle",
           "url": "",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "partial",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 1,
           "error": "UAE keyword scan; no closure inferred. "
         }
@@ -2015,7 +2134,7 @@
       "careersUrl": "https://www.morganstanley.com/people-opportunities/students-graduates",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -2026,7 +2145,7 @@
           "url": "https://morganstanley.eightfold.ai/careers?filter_distance=160&filter_include_remote=1&location=Dubai%2C++United+Arab+Emirates&sort_by=distance&source=mscom&start=0",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
@@ -2083,7 +2202,7 @@
       "careersUrl": "https://www.rothschildandco.com/en/careers/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 1,
       "error": "Campus: Public listing page only. Additional pages may exist.",
       "boards": [
@@ -2092,9 +2211,9 @@
           "sourceKey": "Rothschild & Co|official_board|rothschildandco.tal.net|Campus",
           "provider": "official_board",
           "url": "https://rothschildandco.tal.net/vx/mobile-0/appcentre-1/brand-4/spa-1/candidate/jobboard/vacancy/2",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "partial",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 1,
           "error": "Public listing page only. Additional pages may exist."
         }
@@ -2181,7 +2300,7 @@
     },
     {
       "company": "Julius Baer",
-      "careersUrl": "https://www.juliusbaer.com/global/en/careers/",
+      "careersUrl": "https://www.juliusbaer.com/en/careers/",
       "provider": "workday",
       "monitoringStatus": "deferred",
       "lastCheckedAt": "2026-12-26T06:08:06Z",
@@ -2204,7 +2323,7 @@
     },
     {
       "company": "Lombard Odier",
-      "careersUrl": "https://www.lombardodier.com/careers.html",
+      "careersUrl": "https://www.lombardodier.com/home/careers.html",
       "provider": null,
       "monitoringStatus": "not_configured",
       "lastCheckedAt": null,
@@ -2218,7 +2337,7 @@
       "careersUrl": "https://www.mirabaud.com/en/careers/job-opportunities",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -2229,7 +2348,7 @@
           "url": "https://www.mirabaud.com/en/careers/job-opportunities",
           "lastSuccessAt": null,
           "status": "failed",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
@@ -2306,7 +2425,7 @@
     },
     {
       "company": "Ardian",
-      "careersUrl": "https://www.ardian.com/careers",
+      "careersUrl": "https://www.ardian.com/join-us?page=1",
       "provider": null,
       "monitoringStatus": "not_configured",
       "lastCheckedAt": null,
@@ -2329,13 +2448,27 @@
     {
       "company": "Ares Management",
       "careersUrl": "https://www.aresmgmt.com/about-ares-management/careers",
-      "provider": null,
-      "monitoringStatus": "not_configured",
+      "provider": "workday",
+      "monitoringStatus": "awaiting_first_scan",
       "lastCheckedAt": null,
       "matchingJobs": null,
       "error": "",
-      "boards": [],
-      "otherUnmonitoredBoards": []
+      "boards": [
+        {
+          "board": "External",
+          "sourceKey": "Ares Management|workday|aresmgmt.wd1.myworkdayjobs.com|External",
+          "provider": "workday",
+          "url": "https://aresmgmt.wd1.myworkdayjobs.com/en-US/External",
+          "lastSuccessAt": null,
+          "status": "awaiting_first_scan",
+          "checkedAt": null,
+          "count": null,
+          "error": ""
+        }
+      ],
+      "otherUnmonitoredBoards": [
+        "Separate regional or early-career postings may be outside the Workday search."
+      ]
     },
     {
       "company": "Bain Capital",
@@ -2429,13 +2562,25 @@
     },
     {
       "company": "EQT",
-      "careersUrl": "https://eqtgroup.com/careers",
-      "provider": null,
-      "monitoringStatus": "not_configured",
-      "lastCheckedAt": null,
-      "matchingJobs": null,
+      "careersUrl": "https://eqtgroup.com/about/careers",
+      "provider": "greenhouse",
+      "monitoringStatus": "verified_feed",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
+      "matchingJobs": 0,
       "error": "",
-      "boards": [],
+      "boards": [
+        {
+          "board": "eqtpartners",
+          "sourceKey": "EQT|greenhouse||eqtpartners",
+          "provider": "greenhouse",
+          "url": "https://job-boards.greenhouse.io/eqtpartners",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
+          "status": "ok",
+          "checkedAt": "2026-12-27T21:24:21Z",
+          "count": 0,
+          "error": ""
+        }
+      ],
       "otherUnmonitoredBoards": []
     },
     {
@@ -2466,7 +2611,7 @@
       "careersUrl": "https://www.generalatlantic.com/careers/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -2475,9 +2620,9 @@
           "sourceKey": "General Atlantic|greenhouse||generalatlantic",
           "provider": "greenhouse",
           "url": "",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "ok",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 0,
           "error": ""
         }
@@ -2646,7 +2791,7 @@
       "careersUrl": "https://www.tpg.com/careers",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-27T18:05:09Z",
+      "lastCheckedAt": "2026-12-27T21:24:21Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -2655,9 +2800,9 @@
           "sourceKey": "TPG|greenhouse||tpgcareers",
           "provider": "greenhouse",
           "url": "",
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-27T21:24:21Z",
           "status": "ok",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-27T21:24:21Z",
           "count": 0,
           "error": ""
         }
@@ -2667,12 +2812,24 @@
     {
       "company": "Warburg Pincus",
       "careersUrl": "https://warburgpincus.com/",
-      "provider": null,
-      "monitoringStatus": "not_configured",
+      "provider": "greenhouse",
+      "monitoringStatus": "awaiting_first_scan",
       "lastCheckedAt": null,
       "matchingJobs": null,
       "error": "",
-      "boards": [],
+      "boards": [
+        {
+          "board": "warburgpincusllc",
+          "sourceKey": "Warburg Pincus|greenhouse||warburgpincusllc",
+          "provider": "greenhouse",
+          "url": "https://job-boards.greenhouse.io/warburgpincusllc",
+          "lastSuccessAt": null,
+          "status": "awaiting_first_scan",
+          "checkedAt": null,
+          "count": null,
+          "error": ""
+        }
+      ],
       "otherUnmonitoredBoards": []
     },
     {
@@ -2711,7 +2868,7 @@
     },
     {
       "company": "CFA Institute",
-      "careersUrl": "https://www.cfainstitute.org/about/careers-at-cfa-institute",
+      "careersUrl": "https://www.cfainstitute.org/about/careers",
       "provider": null,
       "monitoringStatus": "not_configured",
       "lastCheckedAt": null,
@@ -2823,7 +2980,7 @@
     },
     {
       "company": "SimCorp",
-      "careersUrl": "https://www.simcorp.com/careers",
+      "careersUrl": "https://www.simcorp.com/about-us/career/open-positions",
       "provider": null,
       "monitoringStatus": "not_configured",
       "lastCheckedAt": null,

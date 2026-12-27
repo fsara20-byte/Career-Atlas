@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T18:05:09Z",
-    "lastAttemptAt": "2026-12-27T18:05:09Z",
-    "lastSuccessfulAt": "2026-12-27T18:05:09Z",
-    "scanMode": "slot2",
-    "feedsAttemptedLastRun": 35,
-    "configuredFeeds": 75,
+    "generatedAt": "2026-12-27T21:24:21Z",
+    "lastAttemptAt": "2026-12-27T21:24:21Z",
+    "lastSuccessfulAt": "2026-12-27T21:24:21Z",
+    "scanMode": "slot0",
+    "feedsAttemptedLastRun": 43,
+    "configuredFeeds": 88,
     "hostCooldowns": {
-      "capgroup.wd1.myworkdayjobs.com": 1798399917.744416,
-      "tiaa.wd1.myworkdayjobs.com": 1798399917.7723637,
-      "bah.wd1.myworkdayjobs.com": 1798399917.8034613
+      "vontobel.wd3.myworkdayjobs.com": 1798428305.6365669,
+      "fil.wd3.myworkdayjobs.com": 1798428311.4805,
+      "barclays.wd3.myworkdayjobs.com": 1798428312.036556
     },
-    "workdayCooldownUntil": 1798399917.8034613,
-    "newRolesLastRun": 0,
+    "workdayCooldownUntil": 1798428312.036556,
+    "newRolesLastRun": 3,
     "deadlineChangesLastRun": 0,
     "deadlineChangedIds": [],
     "sources": [
@@ -22,10 +22,10 @@
         "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
         "status": "partial",
         "count": 3,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "JPMorgan Chase",
@@ -33,7 +33,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "oracle",
         "error": "Oracle UAE search unavailable: HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily",
         "lastSuccessAt": "2026-12-27T13:31:27Z"
@@ -44,7 +44,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "oracle",
         "error": "Oracle UAE search unavailable: HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily",
         "lastSuccessAt": "2026-12-27T13:31:27Z"
@@ -53,30 +53,27 @@
         "company": "FTI Consulting",
         "board": "FTIConsultingCareers",
         "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
-        "status": "deferred",
-        "count": null,
-        "checkedAt": "2026-12-25T06:21:24Z",
+        "status": "partial",
+        "count": 1,
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 8,
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
-        "lastSuccessAt": "2026-12-25T06:21:24Z",
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "Fidelity International",
         "board": "001",
         "sourceKey": "Fidelity International|workday|fil.wd3.myworkdayjobs.com|001",
-        "status": "deferred",
-        "count": null,
-        "checkedAt": "2026-12-25T06:21:24Z",
+        "status": "partial",
+        "count": 0,
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "workday",
-        "error": "Rate-limit cooldown active; no new request sent",
-        "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "totalBoardPostingsScanned": 0,
+        "scanMode": "partial",
+        "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "Wellington Management",
@@ -90,9 +87,9 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-25T13:58:55Z",
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Roland Berger",
@@ -100,10 +97,10 @@
         "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 212,
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "MUFG",
@@ -115,8 +112,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "MUFG",
@@ -128,8 +125,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Point72",
@@ -137,9 +134,9 @@
         "sourceKey": "Point72|greenhouse||point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "Bank of America",
@@ -151,21 +148,19 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Barclays",
         "board": "External_Career_Site_Barclays",
         "sourceKey": "Barclays|workday|barclays.wd3.myworkdayjobs.com|External_Career_Site_Barclays",
-        "status": "deferred",
+        "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-25T06:21:24Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "workday",
-        "error": "Rate-limit cooldown active; no new request sent",
-        "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests",
+        "lastSuccessAt": null
       },
       {
         "company": "Citi",
@@ -177,8 +172,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Julius Baer",
@@ -190,8 +185,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Houlihan Lokey",
@@ -203,8 +198,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Moelis & Company",
@@ -218,9 +213,9 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-26T13:21:44Z",
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "PJT Partners",
@@ -232,8 +227,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Deutsche Bank",
@@ -245,8 +240,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Schonfeld Strategic Advisors",
@@ -254,9 +249,9 @@
         "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T05:56:56Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T05:56:56Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "Addepar",
@@ -274,9 +269,9 @@
         "sourceKey": "Teneo|greenhouse||teneolinkedin",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "Guidepoint",
@@ -302,14 +297,17 @@
         "company": "AllianceBernstein",
         "board": "alliancebernsteincareers",
         "sourceKey": "AllianceBernstein|workday|abglobal.wd1.myworkdayjobs.com|alliancebernsteincareers",
-        "status": "partial",
-        "count": 0,
+        "status": "deferred",
+        "count": null,
         "checkedAt": "2026-12-27T05:56:56Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 0,
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
-        "lastSuccessAt": "2026-12-27T05:56:56Z"
+        "lastSuccessAt": "2026-12-27T05:56:56Z",
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Capital Group",
@@ -355,14 +353,17 @@
         "company": "MFS Investment Management",
         "board": "MFS-Careers",
         "sourceKey": "MFS Investment Management|workday|mfs.wd1.myworkdayjobs.com|MFS-Careers",
-        "status": "partial",
-        "count": 0,
+        "status": "deferred",
+        "count": null,
         "checkedAt": "2026-12-27T05:56:56Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 0,
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
-        "lastSuccessAt": "2026-12-27T05:56:56Z"
+        "lastSuccessAt": "2026-12-27T05:56:56Z",
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Nuveen",
@@ -405,14 +406,12 @@
         "company": "Vontobel Asset Management",
         "board": "Vontobel_External_Career",
         "sourceKey": "Vontobel Asset Management|workday|vontobel.wd3.myworkdayjobs.com|Vontobel_External_Career",
-        "status": "deferred",
+        "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-24T06:18:40Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "workday",
-        "error": "Rate-limit cooldown active; no new request sent",
-        "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T05:56:56Z",
-        "nextEligibleAt": "2026-12-27T11:57:40.538653+00:00"
+        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests",
+        "lastSuccessAt": null
       },
       {
         "company": "Accenture Strategy",
@@ -424,8 +423,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Booz Allen Hamilton",
@@ -474,8 +473,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T05:56:56Z",
-        "nextEligibleAt": "2026-12-27T11:57:40.538653+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Bank of Singapore",
@@ -516,9 +515,9 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-26T21:52:03Z",
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Bain Capital",
@@ -530,8 +529,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Blue Owl Capital",
@@ -558,9 +557,9 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-25T06:21:24Z",
-        "lastAttemptAt": "2026-12-27T05:56:56Z",
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-27T11:57:40.538653+00:00"
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "General Atlantic",
@@ -568,9 +567,9 @@
         "sourceKey": "General Atlantic|greenhouse||generalatlantic",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "ICG",
@@ -582,8 +581,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Oaktree Capital Management",
@@ -597,9 +596,9 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-27T05:56:56Z",
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Sixth Street",
@@ -620,9 +619,9 @@
         "sourceKey": "TPG|greenhouse||tpgcareers",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "LSEG",
@@ -647,8 +646,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T18:05:09Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Rothschild & Co",
@@ -657,9 +656,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "Fidelity International",
@@ -668,9 +667,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "Bank of America",
@@ -679,9 +678,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "Jefferies",
@@ -690,9 +689,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "Citi",
@@ -700,10 +699,10 @@
         "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
         "provider": "official_board",
         "status": "partial",
-        "count": 5,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "count": 4,
+        "checkedAt": "2026-12-27T21:24:21Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "Barclays",
@@ -712,9 +711,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "HSBC",
@@ -723,7 +722,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -734,7 +733,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -745,7 +744,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "HTTP Error 403: Forbidden",
         "lastSuccessAt": null
       },
@@ -756,9 +755,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 8,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "PwC Consulting",
@@ -767,9 +766,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 7,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "EY-Parthenon",
@@ -778,7 +777,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -789,7 +788,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -800,7 +799,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -811,7 +810,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -822,7 +821,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -833,7 +832,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "Unverified redirect destination",
         "lastSuccessAt": null
       },
@@ -844,7 +843,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -855,7 +854,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -866,7 +865,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -877,7 +876,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -888,7 +887,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -899,9 +898,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 2,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       },
       {
         "company": "Schroders",
@@ -910,7 +909,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -920,15 +919,67 @@
         "sourceKey": "Lazard|oracle|icbpjb.fa.ocs.oraclecloud.com|LazardStudentCareers",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T18:05:09Z",
+        "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-27T18:05:09Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
+      },
+      {
+        "company": "EQT",
+        "board": "eqtpartners",
+        "sourceKey": "EQT|greenhouse||eqtpartners",
+        "status": "ok",
+        "count": 0,
+        "checkedAt": "2026-12-27T21:24:21Z",
+        "provider": "greenhouse",
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
+      },
+      {
+        "company": "Marshall Wace",
+        "board": "marshallwace",
+        "sourceKey": "Marshall Wace|greenhouse||marshallwace",
+        "status": "ok",
+        "count": 0,
+        "checkedAt": "2026-12-27T21:24:21Z",
+        "provider": "greenhouse",
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
+      },
+      {
+        "company": "Standard Bank Group",
+        "board": "StandardBankGroup",
+        "sourceKey": "Standard Bank Group|smartrecruiters||StandardBankGroup",
+        "status": "ok",
+        "count": 1,
+        "checkedAt": "2026-12-27T21:24:21Z",
+        "provider": "smartrecruiters",
+        "totalBoardPostings": 122,
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
+      },
+      {
+        "company": "BlackRock",
+        "board": "EMEA early careers and international programmes",
+        "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
+        "provider": "official_board",
+        "status": "partial",
+        "count": 3,
+        "checkedAt": "2026-12-27T21:24:21Z",
+        "warning": "Public listing page only. Additional pages may exist.",
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
+      },
+      {
+        "company": "Schroders",
+        "board": "Schroders-Careers",
+        "sourceKey": "Schroders|oracle|ekbq.fa.em2.oraclecloud.com|Schroders-Careers",
+        "status": "partial",
+        "count": 0,
+        "checkedAt": "2026-12-27T21:24:21Z",
+        "provider": "oracle",
+        "warning": "UAE keyword scan; no closure inferred. ",
+        "lastSuccessAt": "2026-12-27T21:24:21Z"
       }
     ],
     "note": "Only successfully completed full-board scans are comprehensive for a configured feed. Workday geographic fallback scans are partial and may miss UAE jobs. Other employer portals need separate monitoring; missing deadlines remain blank.",
-    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG. Geographic partial: Goldman Sachs, AllianceBernstein, MFS Investment Management, Rothschild & Co, Fidelity International, Bank of America, Jefferies, Citi, Barclays, PwC Deals, PwC Consulting, Accor, Lazard. Other employers: official career portals.",
-    "manualReviewAt": "2026-12-27T21:23:00Z"
+    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG, EQT, Marshall Wace, Standard Bank Group. Geographic partial: Goldman Sachs, FTI Consulting, Fidelity International, Rothschild & Co, Fidelity International, Bank of America, Jefferies, Citi, Barclays, PwC Deals, PwC Consulting, Accor, Lazard, BlackRock, Schroders. Other employers: official career portals."
   },
   "jobs": [
     {
@@ -942,9 +993,9 @@
       "source": "official_board",
       "sourceKey": "Accor|official_board|careers.accor.com|Employer listings",
       "sourceBoard": "Accor",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.accor.com/global/en/jobs?la=25.2048493&ln=Dubai+-+United+Arab+Emirates&lo=55.2707828&lr=1&options=&page=1&q=finance",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T20:07:47Z",
@@ -964,9 +1015,9 @@
       "source": "official_board",
       "sourceKey": "Accor|official_board|careers.accor.com|Employer listings",
       "sourceBoard": "Accor",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.accor.com/global/en/jobs?la=25.2048493&ln=Dubai+-+United+Arab+Emirates&lo=55.2707828&lr=1&options=&page=1&q=finance",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T20:07:47Z",
@@ -1067,8 +1118,8 @@
       },
       "description": "",
       "sourceBoard": "Bank of America",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/jobboard/vacancy/1/adv/"
     },
     {
@@ -1154,9 +1205,9 @@
       "source": "official_board",
       "sourceKey": "Barclays|official_board|search.jobs.barclays|Employer listings",
       "sourceBoard": "Barclays",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://search.jobs.barclays/search-jobs/?alrpm=290557-292224&orgIds=13015",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -1166,6 +1217,91 @@
       ],
       "detailsCheckedAt": "2026-12-27T21:23:00Z",
       "manualVerifiedAt": "2026-12-27T21:23:00Z"
+    },
+    {
+      "source": "curated",
+      "sourceBoard": "BlackRock",
+      "status": "active",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:23:00Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z",
+      "deadline": "2027-01-31",
+      "publishedAt": "2026-06-30",
+      "id": "manual-blackrock-12222",
+      "company": "BlackRock",
+      "title": "2027 Client & Product Summer Internship Programme – Abu Dhabi",
+      "url": "https://careers.blackrock.com/job/london/2027-client-and-product-summer-internship-program-emea/45831/97150826736",
+      "location": "Abu Dhabi, UAE",
+      "programme": "Summer internship",
+      "requisitionId": "12222",
+      "description": "Eight-week client business and global product solutions internship across June–August. The programme requires penultimate-year undergraduate or master’s students who will graduate in 2028; five-day video assessment deadline after application.",
+      "publicationDateSource": "Official employer posting",
+      "publicationDateSourceUrl": "https://careers.blackrock.com/job/london/2027-client-and-product-summer-internship-program-emea/45831/97150826736",
+      "deadlineSource": "Employer posting – Abu Dhabi",
+      "deadlineVerifiedAt": "2026-12-27",
+      "deadlineUrl": "https://careers.blackrock.com/job/london/2027-client-and-product-summer-internship-program-emea/45831/97150826736",
+      "criteria": {
+        "graduateFrom": "2028-01",
+        "graduateBy": "2028-12",
+        "study": "Penultimate"
+      },
+      "eligibilityFlags": [
+        "Graduation in 2028 required",
+        "Penultimate year of undergraduate or master’s degree",
+        "One programme and one region; FAQ allows up to two submissions for up to three functions within same programme",
+        "Nationality, work authorization and experience limits not specified in this listing",
+        "Student or graduation rules – check eligibility",
+        "Penultimate-year student requirement – verify degree eligibility"
+      ],
+      "note": "Older posting newly captured in tracker, not newly published. Actual application form opened on 27 December. Confirm graduation year and any prior BlackRock application. FAQ: https://careers.blackrock.com/en/candidate-faqs-emea",
+      "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831"
+    },
+    {
+      "id": "board-2e05840f4edf4b0ab7",
+      "title": "2027 Client and Product Graduate Rotational Program - EMEA Location: London, England Additional Locations: Abu Dhabi, Amsterdam, Copenhagen, Frankfurt, London, Milan, Paris, Stockholm, Zurich Team: STUDENTS AND GRADUATES",
+      "company": "BlackRock",
+      "url": "https://careers.blackrock.com/job/london/2027-client-and-product-graduate-rotational-program-emea/45831/97150826688",
+      "location": "Abu Dhabi, UAE",
+      "description": "",
+      "programme": "Graduate / full-time",
+      "source": "official_board",
+      "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
+      "sourceBoard": "BlackRock",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:24:21Z",
+      "status": "active",
+      "eligibilityFlags": [
+        "Student or graduation rules – check eligibility"
+      ]
+    },
+    {
+      "id": "board-471230def9244f36f4",
+      "title": "2027 Full-Time Analyst Program - EMEA Location: London, England Additional Locations: Abu Dhabi, Amsterdam, Belgrade, Birmingham, Brussels, Budapest, Cape Town, Copenhagen, Edinburgh, Frankfurt, London, Luxembourg, Milan, Munich, Paris, Riyadh, Stockholm Team: STUDENTS AND GRADUATES",
+      "company": "BlackRock",
+      "url": "https://careers.blackrock.com/job/london/2027-full-time-analyst-program-emea/45831/97150826656",
+      "location": "Abu Dhabi, UAE",
+      "description": "",
+      "programme": "Graduate / full-time",
+      "source": "official_board",
+      "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
+      "sourceBoard": "BlackRock",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:24:21Z",
+      "status": "active",
+      "eligibilityFlags": []
     },
     {
       "id": "workday-9281a1be9ca10abf81",
@@ -1317,9 +1453,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -1339,9 +1475,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-25",
       "firstSeenAt": "2026-12-25T13:58:55Z",
@@ -1456,9 +1592,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2172,9 +2308,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2364,9 +2500,9 @@
       "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
       "firstSeen": "2026-12-25",
       "firstSeenAt": "2026-12-25T06:21:24Z",
-      "lastSeen": "2026-12-25",
-      "lastSeenAt": "2026-12-25T06:21:24Z",
-      "detailsCheckedAt": "2026-12-25T06:21:24Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "detailsCheckedAt": "2026-12-27T21:24:21Z",
       "publicationDateSource": "",
       "publicationDateSourceUrl": "",
       "description": "  Who We Are    FTI Consulting is the leading global expert firm for organizations facing crisis and transformation. We work with many of the world’s top multinational corporations, law firms, banks and private equity firms on their most important issues to deliver impact that makes a difference. From resolving disputes, navigating crises, managing risk and optimizing performance, our teams respond rapidly to dynamic and complex situations.  At FTI Consulting, you’ll work side-by side with leaders who have shaped history, helping solve the biggest challenges making headlines today. From day one, you’ll be an integral part of a focused team where you can make a real impact. You’ll be surrounded by an open, collaborative culture that embraces diversity, recognition, professional development and, most importantly, you.  Are you ready to make your impact?    About The Role    FTI Consulting’s Aviation team provides a large spectrum of professional services to the broader Aviation industry from strategy and operational consulting to corporate finance and transaction advisory services. Typical assignments include financial restructurings; M&amp;A and partnerships, equity and debt capital raising; business planning and turnarounds; aircraft and engine transactions; fleet sourcing and financings; financial, operational, and commercial due diligence.   Our client base includes airlines, airports, leasing and aerospace corporations, boards, private equity sponsors, creditor constituencies and other stakeholders. We aim to be our clients’ most trusted advisor, bringing deep aviation expertise and a passion for the industry to deliver the greatest impact to their organizations.   Our Aviation team is more than 40 people strong and spread across the globe, with members in North America, the UK, Europe and the Middle East. We operate as a cross-border practice, serving clients worldwide and working with colleagues and clients across multiple time zones.   The EMEA &amp; APAC team is growing and within that context, we are currently seeking a talented and ambitious Associate to join our industry leading team in Dubai, with a particular focus on transactional advisory.    What You’ll Do    In your role as an Associate, you will play a central part in executing transactions and other client engagements as well as supporting origination efforts. Your days will be spent building advanced financial models and developing complex analyses and presentations that turn the numbers into clear, actionable conclusions. You will also support the senior team&#39;s business development efforts, helping shape the presentations and proposals that turn client meetings into live projects. Staying close to the latest developments and trends in the sector is equally important, and we will look to you to help bolster the thought leadership of the aviation team. You will have the opportunity to quickly interact with senior leaders and with clients on strategic transactions and projects that shape our clients’ futures.        Key responsibilities:     Perform in-depth research in the airline, aviation and aerospace industries  Perform extensive diligence on prospective and current clients and other stakeholders  Develop financial models and analyses, including business plans, valuations, scenario planning, restructuring options assessments, creditor recovery estimates, fleet modelling, cost driver analysis, and cash forecasting  Undertake recent performance and variance/bridge analysis, identifying key drivers  Communicate findings clearly and concisely through high-quality presentation materials for internal and external audiences  Craft pitch decks, client deliverables, project and management presentations, info-memos and market research as required  Support business development initiatives and sales efforts as guided by senior team members     Develop and maintain databases and analytical or research spreadsheets    Engage with clients, other advisors and internal stakeholders    Support administrative and other tasks related to projects and internal processes    Develop a broad understanding of the full suite of FTI professional offerings    Provide on-the-job training to junior team members        How You’ll Grow    We are committed to investing and supporting you in your professional development and have developed a range of programs focused on fostering leadership, growth and development opportunities. We aim to promote continuous learning and individual skills development through on-the-job learning, self-guided professional development courses and certifications. You’ll be assigned a dedicated coach to mentor, guide and support you through regular coaching sessions and serve as an advocate for your professional growth.     As you progress through your career at FTI Consulting, we offer tailored programs for critical professional milestones to ensure you are prepared and empowered to take on your next role.      What You Will Need to Succeed      Relevant experience from a Corporate, Investment Bank, Consulting or Private Equity firm     In-depth knowledge and a keen interest in the Airline, Aviation and Aerospace industry  Advanced financial modelling skills, including building three-statement models (income statement, balance sheet and cash flow)  A solid work ethic, detail orientation and a passion for excellence   Ability to work in a fast-paced, team-based environment with minimal supervision      Strong communication and interpersonal skills with confidence to interact directly with senior stakeholders    Impeccable research, quantitative and analytical skills, especially in explaining market events      Working knowledge of deal structuring and advisory principals     Proven proficiency in Microsoft Office products, especially Microsoft Excel and PowerPoint     Ability and willingness to travel and work on cross border situations    Ability to organise and track overlapping tasks and assignments, with frequent priority changes        Basic Qualifications      Educated to degree level in a numerate subject (or equivalent)      Understanding of Corporate Finance principles and methodologies  Fluency in English, with excellent written and verbal communication skills     Preferred Qualifications      ACA, ACCA, CFA, Master’s degree (or equivalent)   Additional language skills are considered an asset     #LI-PG1      FTI Consulting is an equal opportunity employer and does not discriminate on the basis of race, color, national origin, ancestry, citizenship status, protected veteran status, religion, physical or mental disability, marital status, sex, sexual orientation, gender identity or expression, age, or any other basis protected by law, ordinance, or regulation.     ",
@@ -2402,7 +2538,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "detailsCheckedAt": "2026-12-26T06:08:06Z",
       "publishedAt": "2026-11-25",
       "deadline": "",
@@ -2441,7 +2577,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "detailsCheckedAt": "2026-12-26T06:08:06Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -2478,7 +2614,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "detailsCheckedAt": "2026-12-26T06:08:06Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -2526,6 +2662,38 @@
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "note": "Official Oracle Candidate Experience posting; UAE keyword scan is partial. Check full eligibility and live status."
+    },
+    {
+      "source": "curated",
+      "sourceBoard": "Guidepoint",
+      "status": "active",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:23:00Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:23:00Z",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z",
+      "deadline": "",
+      "publishedAt": "",
+      "id": "manual-guidepoint-7694306002",
+      "company": "Guidepoint",
+      "title": "Associate, Client Service",
+      "url": "https://job-boards.greenhouse.io/guidepoint/jobs/7694306002",
+      "location": "Dubai, UAE",
+      "programme": "Full-time / other",
+      "requisitionId": "7694306002",
+      "description": "Client service role involving expert sourcing, project coordination and connecting consulting and investment research clients with relevant experts. Bachelor’s degree and previous internship, volunteering or extracurricular experience specified; legal right to work in UAE mandatory.",
+      "criteria": {
+        "work": true
+      },
+      "eligibilityFlags": [
+        "Bachelor’s degree required",
+        "Legal right to work in UAE mandatory",
+        "No graduation window, maximum experience, nationality restriction or application cap published",
+        "Start date and deadline not published"
+      ],
+      "note": "Application form accessible on 27 December; not a newly published job because posting date unavailable. Backup research services/client sourcing role, not investment banking or investment analysis.",
+      "sourceKey": ""
     },
     {
       "id": "oracle-659481b65eaba1f7eb",
@@ -2587,8 +2755,8 @@
       "sourceKey": "Jefferies|official_board|jefferies.tal.net|Campus",
       "description": "",
       "sourceBoard": "Jefferies",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://jefferies.tal.net/candidate/jobboard/vacancy/2/adv/?clear=1",
       "firstSeenAt": "2026-10-29"
     },
@@ -2621,7 +2789,7 @@
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "detailsCheckedAt": "2026-12-27T05:56:56Z",
       "publishedAt": "2026-12-14",
       "deadline": "2027-02-24",
@@ -2777,7 +2945,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -2797,9 +2965,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2821,9 +2989,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2845,9 +3013,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2867,9 +3035,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2891,9 +3059,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2915,9 +3083,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2939,9 +3107,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2951,31 +3119,6 @@
       ],
       "detailsCheckedAt": "2026-12-27T21:23:00Z",
       "manualVerifiedAt": "2026-12-27T21:23:00Z"
-    },
-    {
-      "id": "board-1a8dfadc5acf18d748",
-      "title": "Watani, Graduate Programme 2026 - UAE Nationals",
-      "company": "PwC Consulting",
-      "url": "https://careers.pwc.com/job/Dubai-Watani%2C-Graduate-Programme-2026-UAE-Nationals-Duba/1268231101/",
-      "location": "UAE",
-      "description": "",
-      "programme": "Graduate / full-time",
-      "source": "official_board",
-      "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
-      "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-25T06:21:24Z",
-      "lastSeen": "2026-12-25",
-      "boardSeenAt": "2026-12-25T06:21:24Z",
-      "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
-      "firstSeen": "2026-12-22",
-      "firstSeenAt": "2026-12-22T19:49:14Z",
-      "status": "closed",
-      "eligibilityFlags": [
-        "Student or graduation rules – check eligibility"
-      ],
-      "closedVerifiedAt": "2026-12-27T21:23:00Z",
-      "closureSourceUrl": "https://careers.pwc.com/job/Dubai-Watani%2C-Graduate-Programme-2026-UAE-Nationals-Duba/1268231101/",
-      "note": "Employer posting explicitly marked closed or filled on 27 December 2026. Archived without deleting its record."
     },
     {
       "id": "board-baedcff13fe7e774ea",
@@ -3002,6 +3145,51 @@
       "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
+      "id": "consulting-pwc-deals-summer-2027",
+      "company": "PwC Deals",
+      "title": "Deals, COOP and Summer Internship Programme 2027 – Middle East",
+      "url": "https://careers.pwc.com/job/view/1455551133/",
+      "publishedAt": "2026-12-08",
+      "location": "Dubai / Abu Dhabi / Middle East",
+      "programme": "Summer internship",
+      "description": "PwC Middle East Deals Summer Internship 2027, offered in Dubai and Abu Dhabi among other locations, six to eight weeks during June–August. Exposure to Transaction Services, Valuations, Corporate Finance, Business Restructuring, Deals Strategy & Operations and Government & Infrastructure. Applicants must be currently enrolled in an undergraduate STEM or business programme with a GPA equivalent to at least 3.0/4.0 and local work eligibility. PwC's official posting does not confirm that master's-only enrolment qualifies.",
+      "eligibilityFlags": [
+        "Undergraduate enrolment required",
+        "Entering final year of studies for the summer internship",
+        "Minimum GPA 3.0/4.0 or equivalent",
+        "Eligible to work in country of application"
+      ],
+      "note": "Employer posting updated date 8 December 2026. UAE summer intake is six to eight weeks between June and August; COOP is Riyadh and Cairo only.",
+      "source": "curated",
+      "sourceBoard": "PwC Deals",
+      "status": "active",
+      "deadline": "",
+      "deadlineSource": "",
+      "firstSeen": "2026-11-12",
+      "firstSeenAt": "2026-11-12T05:00:00+04:00",
+      "guidance": {
+        "showcase": [
+          "Demonstrate genuine analytical research and client deliverables"
+        ],
+        "workOn": [
+          "Verify degree eligibility and work authorisation directly with the employer"
+        ],
+        "method": "Employer posting screening; no guarantee of eligibility"
+      },
+      "sourceKey": "",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:23:00Z",
+      "publicationDateSource": "Official employer posting",
+      "publicationDateSourceUrl": "https://careers.pwc.com/job/view/1455551133/",
+      "criteria": {
+        "degree": "Undergraduate",
+        "study": "Penultimate",
+        "work": true
+      }
+    },
+    {
       "id": "board-0dc0f82f57422f4f19",
       "title": "Deals, Capital Projects Services - Senior Associate - Dubai (UAE Nationals)",
       "company": "PwC Deals",
@@ -3012,9 +3200,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3036,9 +3224,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3058,9 +3246,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3082,9 +3270,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3106,9 +3294,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-23",
       "firstSeenAt": "2026-12-23T19:00:00Z",
@@ -3130,9 +3318,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3154,9 +3342,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3178,9 +3366,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3190,31 +3378,6 @@
       ],
       "detailsCheckedAt": "2026-12-27T21:23:00Z",
       "manualVerifiedAt": "2026-12-27T21:23:00Z"
-    },
-    {
-      "id": "board-c064aaf16f6a0ef1ac",
-      "title": "Watani, Graduate Programme 2026 - UAE Nationals",
-      "company": "PwC Deals",
-      "url": "https://careers.pwc.com/job/Dubai-Watani%2C-Graduate-Programme-2026-UAE-Nationals-Duba/1268231101/",
-      "location": "UAE",
-      "description": "",
-      "programme": "Graduate / full-time",
-      "source": "official_board",
-      "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
-      "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-25T06:21:24Z",
-      "lastSeen": "2026-12-25",
-      "boardSeenAt": "2026-12-25T06:21:24Z",
-      "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
-      "firstSeen": "2026-12-22",
-      "firstSeenAt": "2026-12-22T19:49:14Z",
-      "status": "closed",
-      "eligibilityFlags": [
-        "Student or graduation rules – check eligibility"
-      ],
-      "closedVerifiedAt": "2026-12-27T21:23:00Z",
-      "closureSourceUrl": "https://careers.pwc.com/job/Dubai-Watani%2C-Graduate-Programme-2026-UAE-Nationals-Duba/1268231101/",
-      "note": "Employer posting explicitly marked closed or filled on 27 December 2026. Archived without deleting its record."
     },
     {
       "id": "smartrecruiters-323011abb2295aad1a",
@@ -3245,7 +3408,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "deadlineSource": ""
     },
     {
@@ -3277,7 +3440,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "deadlineSource": ""
     },
     {
@@ -3309,12 +3472,92 @@
       "description": "Dubai Global Advisory internship in the Debt Advisory and Restructuring team. Support financing transactions across industries, capital structure analysis, debt raising and recapitalisations. The team considers corporate finance experience with clear interest in debt advisory or restructuring. Demonstrate strong academics, numerical analysis, attention to detail and coordination under tight deadlines. Tools include Excel, PowerPoint, Word and research platforms such as Capital IQ, Bloomberg and FactSet. English fluency is required. Arabic and regional transaction experience are advantageous.",
       "note": "Official employer opportunity page listed and linked to application on 27 December. Exact work authorization, start day and application cap require confirmation. Previously recorded deadline retained; current direct ATS detail no longer displays date.",
       "sourceBoard": "Rothschild & Co",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
-      "boardSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:24:21Z",
       "boardUrl": "https://rothschildandco.tal.net/vx/mobile-0/appcentre-1/brand-4/spa-1/candidate/jobboard/vacancy/2",
       "firstSeenAt": "2026-12-22",
       "detailsCheckedAt": "2026-12-27T21:23:00Z",
       "descriptionSourceUrl": "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/uae-dubai-financing-solutions-restructuring-long-term-internship/"
+    },
+    {
+      "id": "smartrecruiters-993cd19b2bf2987311",
+      "company": "Standard Bank Group",
+      "title": "2027 Dubai Summer Internship, Corporate & Investment Banking",
+      "url": "https://jobs.smartrecruiters.com/StandardBankGroup/744000166597529-2027-dubai-summer-internship-corporate-investment-banking",
+      "location": "Dubai, Dubai, ae",
+      "programme": "Summer internship",
+      "eligibilityFlags": [
+        "Student or graduation rules – check eligibility"
+      ],
+      "deadline": "",
+      "publishedAt": "2026-12-11",
+      "source": "smartrecruiters",
+      "sourceBoard": "Standard Bank Group",
+      "status": "active",
+      "guidance": {
+        "showcase": [
+          "Quantify financing transactions and credit assessment experience.",
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Review credit ratios, cash-flow analysis and financing structures.",
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "note": "Public SmartRecruiters employer posting; confirm eligibility and deadline.",
+      "sourceKey": "Standard Bank Group|smartrecruiters||StandardBankGroup",
+      "detailsCheckedAt": "2026-12-27T21:24:21Z",
+      "description": " Standard Bank Group is a leading Africa-focused financial services group, and an innovative player on the global stage, that offers a variety of career-enhancing opportunities – plus the chance to work alongside some of the sector’s most talented, motivated professionals. Our clients range from individuals, to businesses of all sizes, high net worth families and large multinational corporates and institutions. We’re passionate about creating growth in Africa. Bringing true, meaningful value to our clients and the communities we serve and creating a real sense of purpose for you.   Build your career in Dubai. Be part of Africa's growth story.&#xa0;  Join Standard Bank Corporate &amp; Investment Banking for an 8-week Summer Internship in Dubai, where you will gain hands-on experience working with teams that connect international clients and capital with opportunities across Africa.&#xa0;  You will contribute to meaningful work, learn from experienced colleagues and gain exposure to the businesses and markets that shape Corporate &amp; Investment Banking. Along the way, you will build relationships across our international and African network and experience Standard Bank’s culture first-hand.&#xa0;  It’s an opportunity to start your career in one of the world’s leading international financial centres while developing a distinctly African perspective.&#xa0;  High-performing interns may be considered for future opportunities within our Graduate Programme.&#xa0;  Why Standard Bank? Why Dubai? Why Africa?&#xa0;&#xa0;  Africa is home to some of the world’s most dynamic and fast-evolving markets. From Dubai, Standard Bank connects international clients and investors with opportunities across our African footprint.&#xa0;  That creates a different kind of internship experience. You will gain exposure to the intersection of global capital and African growth, working across markets, cultures and teams while seeing how a leading African financial institution operates internationally. We are looking for people who are excited by Africa’s potential and interested in building an international career with Africa at its heart.&#xa0;  &#xa0;     Students expected to graduate in 2027, or recent graduates who meet the programme requirements&#xa0;      Strong academic performance, equivalent to a UK 2:1 or above&#xa0;      Open to candidates from all degree disciplines&#xa0;&#xa0;      Legal right to work in the UAE for the full duration of the internship&#xa0;     What you'll experience&#xa0;  During the eight weeks, you'll have opportunities to:&#xa0;    Contribute to real client and business work&#xa0;      Learn from colleagues and leaders across Corporate &amp; Investment Banking&#xa0;      Build your understanding of African and international markets&#xa0;      Develop your technical, commercial and professional skills&#xa0;      Build relationships across our Dubai and African network&#xa0;      Gain insight into potential longer-term career opportunities with Standard Bank&#xa0;    Who we're looking for&#xa0;  We're looking for people who:&#xa0;    Are curious about Africa, its markets and its future&#xa0;      Think analytically and enjoy solving complex problems&#xa0;      Take initiative and are eager to learn&#xa0;      Bring fresh perspectives and ideas&#xa0;      Work well across different cultures and teams&#xa0;      Are curious about how data, AI and technology are reshaping financial services&#xa0;      Want to build a career with an international outlook and Africa at its heart    Programme Duration:&#xa0;  7 June 2027 – 30 July 2027 ",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "deadlineSource": ""
+    },
+    {
+      "id": "manual-standard-bank-744000166597529",
+      "company": "Standard Bank Group",
+      "title": "Corporate & Investment Banking Summer Internship 2027",
+      "url": "https://jobs.smartrecruiters.com/StandardBankGroup/744000166597529-2027-dubai-summer-internship-corporate-investment-banking",
+      "location": "Dubai, UAE",
+      "programme": "Summer internship",
+      "eligibilityFlags": [
+        "2027 graduates or qualifying recent graduates – definition unconfirmed",
+        "UK 2:1 equivalent or above",
+        "Legal right to work in UAE required"
+      ],
+      "deadline": "",
+      "publishedAt": "",
+      "source": "curated",
+      "sourceBoard": "Standard Bank Group",
+      "status": "active",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-27",
+      "startDate": "2027-06-07",
+      "endDate": "2027-07-30",
+      "description": "Eight-week Corporate & Investment Banking internship connecting international clients and capital with African markets. Open to students expected to graduate in 2027 or qualifying recent graduates, all degree disciplines, UK 2:1 equivalent or above, and legal right to work in UAE for the full internship. High performers may be considered for graduate opportunities.",
+      "note": "Official employer application form accessible on 27 December. Part-time as advertised. Recent graduate definition and application cap are not published; confirm UAE work authorization.",
+      "guidance": {
+        "showcase": [
+          "Highlight credit assessment, financial analysis and client experience."
+        ],
+        "workOn": [
+          "Research African markets and cross-border financing; clarify recent graduate eligibility and UAE work authorization."
+        ],
+        "method": "Manual assessment"
+      },
+      "publicationDateSource": "",
+      "publicationDateSourceUrl": "https://www.standardbank.com/sbg/standard-bank-group/careers/apply/jobs/view-all-jobs/job-detail?jobID=744000166597529",
+      "requisitionId": "80457924A-0001",
+      "employmentType": "Part-time",
+      "sourceKey": "",
+      "criteria": {
+        "work": true
+      },
+      "lastSeenAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "greenhouse-5f1faef9820d571c90",
@@ -3349,7 +3592,7 @@
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -3389,7 +3632,7 @@
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -3431,7 +3674,7 @@
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T18:05:09Z",
+      "lastSeenAt": "2026-12-27T21:24:21Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -4337,49 +4580,54 @@
       "closureSourceUrl": "https://careers.pwc.com/job/Middle-East-Consulting%2C-COOP-and-Summer-Internship-Programme-2027-Middle-East-Midd/1455541633/"
     },
     {
-      "id": "consulting-pwc-deals-summer-2027",
-      "company": "PwC Deals",
-      "title": "Deals, COOP and Summer Internship Programme 2027 – Middle East",
-      "url": "https://careers.pwc.com/job/view/1455551133/",
-      "publishedAt": "2026-12-08",
-      "location": "Dubai / Abu Dhabi / Middle East",
-      "programme": "Summer internship",
-      "description": "PwC Middle East Deals Summer Internship 2027, offered in Dubai and Abu Dhabi among other locations, six to eight weeks during June–August. Exposure to Transaction Services, Valuations, Corporate Finance, Business Restructuring, Deals Strategy & Operations and Government & Infrastructure. Applicants must be currently enrolled in an undergraduate STEM or business programme with a GPA equivalent to at least 3.0/4.0 and local work eligibility. PwC's official posting does not confirm that master's-only enrolment qualifies.",
+      "id": "board-1a8dfadc5acf18d748",
+      "title": "Watani, Graduate Programme 2026 - UAE Nationals",
+      "company": "PwC Consulting",
+      "url": "https://careers.pwc.com/job/Dubai-Watani%2C-Graduate-Programme-2026-UAE-Nationals-Duba/1268231101/",
+      "location": "UAE",
+      "description": "",
+      "programme": "Graduate / full-time",
+      "source": "official_board",
+      "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
+      "sourceBoard": "PwC Consulting",
+      "lastSeenAt": "2026-12-25T06:21:24Z",
+      "lastSeen": "2026-12-25",
+      "boardSeenAt": "2026-12-25T06:21:24Z",
+      "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
+      "firstSeen": "2026-12-22",
+      "firstSeenAt": "2026-12-22T19:49:14Z",
+      "status": "closed",
       "eligibilityFlags": [
-        "Undergraduate enrolment required",
-        "Entering final year of studies for the summer internship",
-        "Minimum GPA 3.0/4.0 or equivalent",
-        "Eligible to work in country of application"
+        "Student or graduation rules – check eligibility"
       ],
-      "note": "Employer posting updated date 8 December 2026. UAE summer intake is six to eight weeks between June and August; COOP is Riyadh and Cairo only.",
-      "source": "curated",
+      "closedVerifiedAt": "2026-12-27T21:23:00Z",
+      "closureSourceUrl": "https://careers.pwc.com/job/Dubai-Watani%2C-Graduate-Programme-2026-UAE-Nationals-Duba/1268231101/",
+      "note": "Employer posting explicitly marked closed or filled on 27 December 2026. Archived without deleting its record."
+    },
+    {
+      "id": "board-c064aaf16f6a0ef1ac",
+      "title": "Watani, Graduate Programme 2026 - UAE Nationals",
+      "company": "PwC Deals",
+      "url": "https://careers.pwc.com/job/Dubai-Watani%2C-Graduate-Programme-2026-UAE-Nationals-Duba/1268231101/",
+      "location": "UAE",
+      "description": "",
+      "programme": "Graduate / full-time",
+      "source": "official_board",
+      "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "status": "active",
-      "deadline": "",
-      "deadlineSource": "",
-      "firstSeen": "2026-11-12",
-      "firstSeenAt": "2026-11-12T05:00:00+04:00",
-      "guidance": {
-        "showcase": [
-          "Demonstrate genuine analytical research and client deliverables"
-        ],
-        "workOn": [
-          "Verify degree eligibility and work authorisation directly with the employer"
-        ],
-        "method": "Employer posting screening; no guarantee of eligibility"
-      },
-      "sourceKey": "",
-      "detailsCheckedAt": "2026-12-27T21:23:00Z",
-      "manualVerifiedAt": "2026-12-27T21:23:00Z",
-      "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:23:00Z",
-      "publicationDateSource": "Official employer posting",
-      "publicationDateSourceUrl": "https://careers.pwc.com/job/view/1455551133/",
-      "criteria": {
-        "degree": "Undergraduate",
-        "study": "Penultimate",
-        "work": true
-      }
+      "lastSeenAt": "2026-12-25T06:21:24Z",
+      "lastSeen": "2026-12-25",
+      "boardSeenAt": "2026-12-25T06:21:24Z",
+      "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
+      "firstSeen": "2026-12-22",
+      "firstSeenAt": "2026-12-22T19:49:14Z",
+      "status": "closed",
+      "eligibilityFlags": [
+        "Student or graduation rules – check eligibility"
+      ],
+      "closedVerifiedAt": "2026-12-27T21:23:00Z",
+      "closureSourceUrl": "https://careers.pwc.com/job/Dubai-Watani%2C-Graduate-Programme-2026-UAE-Nationals-Duba/1268231101/",
+      "note": "Employer posting explicitly marked closed or filled on 27 December 2026. Archived without deleting its record."
     },
     {
       "id": "smartrecruiters-02d6f2cec04247fd28",
@@ -4513,50 +4761,6 @@
       "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld"
     },
     {
-      "id": "manual-standard-bank-744000166597529",
-      "company": "Standard Bank Group",
-      "title": "Corporate & Investment Banking Summer Internship 2027",
-      "url": "https://jobs.smartrecruiters.com/StandardBankGroup/744000166597529-2027-dubai-summer-internship-corporate-investment-banking",
-      "location": "Dubai, UAE",
-      "programme": "Summer internship",
-      "eligibilityFlags": [
-        "2027 graduates or qualifying recent graduates – definition unconfirmed",
-        "UK 2:1 equivalent or above",
-        "Legal right to work in UAE required"
-      ],
-      "deadline": "",
-      "publishedAt": "",
-      "source": "curated",
-      "sourceBoard": "Standard Bank Group",
-      "status": "active",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-27",
-      "startDate": "2027-06-07",
-      "endDate": "2027-07-30",
-      "description": "Eight-week Corporate & Investment Banking internship connecting international clients and capital with African markets. Open to students expected to graduate in 2027 or qualifying recent graduates, all degree disciplines, UK 2:1 equivalent or above, and legal right to work in UAE for the full internship. High performers may be considered for graduate opportunities.",
-      "note": "Official employer application form accessible on 27 December. Part-time as advertised. Recent graduate definition and application cap are not published; confirm UAE work authorization.",
-      "guidance": {
-        "showcase": [
-          "Highlight credit assessment, financial analysis and client experience."
-        ],
-        "workOn": [
-          "Research African markets and cross-border financing; clarify recent graduate eligibility and UAE work authorization."
-        ],
-        "method": "Manual assessment"
-      },
-      "publicationDateSource": "",
-      "publicationDateSourceUrl": "https://www.standardbank.com/sbg/standard-bank-group/careers/apply/jobs/view-all-jobs/job-detail?jobID=744000166597529",
-      "requisitionId": "80457924A-0001",
-      "employmentType": "Part-time",
-      "sourceKey": "",
-      "criteria": {
-        "work": true
-      },
-      "lastSeenAt": "2026-12-27T21:23:00Z",
-      "manualVerifiedAt": "2026-12-27T21:23:00Z",
-      "detailsCheckedAt": "2026-12-27T21:23:00Z"
-    },
-    {
       "id": "sc-treasury-intern-2027",
       "company": "Standard Chartered",
       "title": "2027 Treasury Intern, UAE",
@@ -4652,75 +4856,6 @@
       "description": "     About Us       Wellington Management  offers comprehensive investment management capabilities that span nearly all segments of the global capital markets. Our investment solutions, tailored to the unique return and risk objectives of institutional clients in more than 60 countries, draw on a robust body of proprietary research and a collaborative culture that encourages independent thought and healthy debate. As a private partnership, we believe our ownership structure fosters a long-term view that aligns our perspectives with those of our clients.           About the Role        As part of the continued growth of our business in EMEA, we are currently recruiting a Relationship Analyst to join our Business Development &amp; Relationship Management Group (the Client Group). This individual will be an integral member of the institutional team supporting the business activities with a broad range of prospects and clients in the Middle East region within this global prestigious firm and will be based in Dubai.      Relationship Analysts (RAs) provide centralised coordination of various functions to service clients across various entity types. They support the Business Development and Relationship Management objectives in their teams working with our existing client and/or consultant relationships and prospects. The core role of the RA is to ensure that client and/or consultant needs are met and to support our business development efforts, delivering service alpha across the board.      Success in this role requires the RA to have the ability to be proactive in supporting our business development activities, looking to assess and support our prospect and cross-selling opportunities.  In addition, RAs also support our existing client relationships. This requires the RA to maintain and update client CRM data, analyse opportunities for our clients and prospective clients, and oversee and coordinate the completion of information requests.  RAs will work with internal stakeholders to ensure we meet our clients’ expectations and to ensure deadlines are met. Attention to detail is critical – the ability not only to pull data from the various applications available, but also to analyse the data and understand whether that data makes sense. RAs need to have the ability to work independently, in a fast-paced and team-oriented environment, where priorities change frequently and deadlines often need to be met under significant time pressure. Finally, RAs should have a solid knowledge of investments, such that they are able to fully understand, and respond to, client enquiries and requests. The successful candidate will have the opportunity to grow within this highly regarded, exceptional Asset Management house. On-hand training and support from senior stakeholders provide the opportunity to learn from the best in the business and enable strong contributions to the firm.      Division   The Client Group is responsible for strengthening and growing our prospect, client, and consultant relationships around the world. Wellington Management serves an extremely diverse mix of institutional investors located in over 50 countries. Our clients include public funds, central banks, insurance entities, endowments, foundations, mutual fund sponsors, retirement plan sponsors — both defined benefit and defined contribution — and many other types of institutions.  We view business development and relationship management as a point of differentiation among our peers.  Our experienced professionals are typically specialized by client type and geography.   In carrying out their respective functions, they will take into consideration local nuances and channel differences to ensure a thorough understanding of the unique needs of prospects and clients by being proactive, forward-thinking, and effective communicators.      Responsibilities      Commanding a thorough knowledge of our business, coupled with the interpersonal skills to deal effectively with institutional clients and consultants, the RA will work closely with all members of the Middle East team, as well as many other functional areas of the firm, on a portfolio of assigned accounts in the ME region. He/she will conduct analysis of client portfolios, initiate investigations, respond to inquiries on a wide variety of topics, and perform other tasks as appropriate. The RA will coordinate prospect reporting, presentations, account maintenance, and ad hoc requests.       Principal responsibilities will include:     Driving the preparation of high impact presentations of standard and/or customized client and prospect presentation materials, briefing books and collateral materials as well as meeting notes if in attendance and follow ups required for external meetings,    Participating in client, consultant and prospect meetings and conference calls as appropriate.    Conducting analysis, initiating investigations and responding to internal and external ad-hoc inquiries on a wide variety of topics, including portfolio and product specific information, investment guidelines, market trends, regulation considerations and fees.    Acting as a point of contact for various groups within client organisations.    Coordinating key client communications acting as a trusted liaison between clients and internal teams.    Supporting the local Relationship and Business Development Managers in the organisation of client roadshows and client review meetings.    Capturing and maintaining client data in relevant internal systems.    Qualifying and coordinating Requests for Information (RFI’s) /Due Diligence Questionnaires (DDQ) and Requests for Proposals (RFP’s) and working with internal teams to ensure that each one receives the proper response.    Developing an understanding of the depth and breadth of Wellington Management’s investment approaches and those products most relevant to the Middle East channel.    Champion data accuracy and insight-driven reporting leveraging the DMP (Delivery Management Platform) for client reporting, updating requirements on existing accounts and creating new templates during onboarding, working in partnership with our Investec team for SMA’s.    Working with the CSO (Client Service Operations) team to provide responses on operational questions.    Working alongside our internal Funds Group as needed for fund prospecting, onboarding and servicing requirements/questions.       Qualifications   The successful candidate is likely to:    Have 2-3 years of relevant client service experience, preferably gained within the Investment Management industry. Experience of working with institutional clients and consultants would be advantageous.    Demonstrate a solid understanding of capital markets and/or investment products.    Have a clear understanding of the Middle East market.    Have a strong academic background. Ideally this will include progress towards a professional qualification (e.g. CFA/CAIA or equivalent).    Demonstrate excellent verbal and written English language skills. Other languages would be advantageous.    Be self-motivated, creative and enthusiastic.    Be a natural collaborator who can work well in a small team.    Strong interpersonal skills    Please note that we are only able to respond to successful applicants.      As a Relationship Analyst, you’ll gain:     Unparalleled exposure  to global investment strategies and institutional client needs     Hands-on experience  supporting business development and relationship management in one of the firms most dynamic financial hubs     Mentorship and collaboration  with seasoned professionals across investment, operations, and client service teams     A front-row seat  to how investment decisions are communicated, structured, and supported for world-class clients      If you’re driven, detail-oriented, and excited to grow in a fast-paced, global environment—we’d love to hear from you.        Not sure you meet 100% of our qualifications?  That’s ok. If you believe that you could excel in this role, we encourage you to apply and welcome a chance to review your background. We are dedicated to building and maintaining a diversified workforce and considering a broad array of candidates with a variety of skill, workplace experiences, and backgrounds.       As an equal opportunity employer, Wellington Management ensures that all qualified applicants will receive equal consideration for employment without regard to   r ace, color, sex, sexual orientation, gender identity, gender expression, religion, creed, national origin, age, ancestry, disability (physical or mental), medical condition, citizenship, marital status, pregnancy, veteran or military status, genetic information or any other characteristic  protected by applicable law   .  If you are a candidate with a disability, or are assisting a candidate with a disability, and require an accommodation to apply for one of our jobs, please email us at  GMWTalentOperations&#64;wellington.com   .      We believe that in person interactions inspire and energize our community and are essential to our culture. In support of this commitment, our employees work from our offices 4 days a week with flexibility to work remotely 1 day a week. We believe that this approach ultimately supports our mission to deliver investment excellence to our clients and their beneficiaries over the long term.  ",
       "deadlineSource": "",
       "sourceKey": "Wellington Management|workday|wellington.wd5.myworkdayjobs.com|External"
-    },
-    {
-      "source": "curated",
-      "sourceBoard": "BlackRock",
-      "status": "active",
-      "firstSeen": "2026-12-27",
-      "firstSeenAt": "2026-12-27T21:23:00Z",
-      "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:23:00Z",
-      "detailsCheckedAt": "2026-12-27T21:23:00Z",
-      "manualVerifiedAt": "2026-12-27T21:23:00Z",
-      "deadline": "2027-01-31",
-      "publishedAt": "2026-06-30",
-      "id": "manual-blackrock-12222",
-      "company": "BlackRock",
-      "title": "2027 Client & Product Summer Internship Programme – Abu Dhabi",
-      "url": "https://careers.blackrock.com/job/london/2027-client-and-product-summer-internship-program-emea/45831/97150826736",
-      "location": "Abu Dhabi, UAE",
-      "programme": "Summer internship",
-      "requisitionId": "12222",
-      "description": "Eight-week client business and global product solutions internship across June–August. The programme requires penultimate-year undergraduate or master’s students who will graduate in 2028; five-day video assessment deadline after application.",
-      "publicationDateSource": "Official employer posting",
-      "publicationDateSourceUrl": "https://careers.blackrock.com/job/london/2027-client-and-product-summer-internship-program-emea/45831/97150826736",
-      "deadlineSource": "Employer posting – Abu Dhabi",
-      "deadlineVerifiedAt": "2026-12-27",
-      "deadlineUrl": "https://careers.blackrock.com/job/london/2027-client-and-product-summer-internship-program-emea/45831/97150826736",
-      "criteria": {
-        "graduateFrom": "2028-01",
-        "graduateBy": "2028-12",
-        "study": "Penultimate"
-      },
-      "eligibilityFlags": [
-        "Graduation in 2028 required",
-        "Penultimate year of undergraduate or master’s degree",
-        "One programme and one region; FAQ allows up to two submissions for up to three functions within same programme",
-        "Nationality, work authorization and experience limits not specified in this listing"
-      ],
-      "note": "Older posting newly captured in tracker, not newly published. Actual application form opened on 27 December. Confirm graduation year and any prior BlackRock application. FAQ: https://careers.blackrock.com/en/candidate-faqs-emea"
-    },
-    {
-      "source": "curated",
-      "sourceBoard": "Guidepoint",
-      "status": "active",
-      "firstSeen": "2026-12-27",
-      "firstSeenAt": "2026-12-27T21:23:00Z",
-      "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:23:00Z",
-      "detailsCheckedAt": "2026-12-27T21:23:00Z",
-      "manualVerifiedAt": "2026-12-27T21:23:00Z",
-      "deadline": "",
-      "publishedAt": "",
-      "id": "manual-guidepoint-7694306002",
-      "company": "Guidepoint",
-      "title": "Associate, Client Service",
-      "url": "https://job-boards.greenhouse.io/guidepoint/jobs/7694306002",
-      "location": "Dubai, UAE",
-      "programme": "Full-time / other",
-      "requisitionId": "7694306002",
-      "description": "Client service role involving expert sourcing, project coordination and connecting consulting and investment research clients with relevant experts. Bachelor’s degree and previous internship, volunteering or extracurricular experience specified; legal right to work in UAE mandatory.",
-      "criteria": {
-        "work": true
-      },
-      "eligibilityFlags": [
-        "Bachelor’s degree required",
-        "Legal right to work in UAE mandatory",
-        "No graduation window, maximum experience, nationality restriction or application cap published",
-        "Start date and deadline not published"
-      ],
-      "note": "Application form accessible on 27 December; not a newly published job because posting date unavailable. Backup research services/client sourcing role, not investment banking or investment analysis."
     }
   ]
 }

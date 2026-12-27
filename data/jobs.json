@@ -1,19 +1,20 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T22:18:41Z",
-    "lastAttemptAt": "2026-12-27T22:18:41Z",
-    "lastSuccessfulAt": "2026-12-27T22:18:41Z",
-    "scanMode": "slot3",
-    "feedsAttemptedLastRun": 49,
-    "configuredFeeds": 127,
+    "generatedAt": "2026-12-27T22:26:20Z",
+    "lastAttemptAt": "2026-12-27T22:26:20Z",
+    "lastSuccessfulAt": "2026-12-27T22:26:20Z",
+    "scanMode": "slot0",
+    "feedsAttemptedLastRun": 60,
+    "configuredFeeds": 152,
     "hostCooldowns": {
       "vontobel.wd3.myworkdayjobs.com": 1798428305.6365669,
       "fil.wd3.myworkdayjobs.com": 1798428311.4805,
       "barclays.wd3.myworkdayjobs.com": 1798428312.036556,
-      "kearney.recsolu.com": 1798430609.213101
+      "kearney.recsolu.com": 1798430609.213101,
+      "careers.alvarezandmarsal.com": 1798431997.3845863
     },
     "workdayCooldownUntil": 1798428312.036556,
-    "newRolesLastRun": 5,
+    "newRolesLastRun": 20,
     "deadlineChangesLastRun": 0,
     "deadlineChangedIds": [],
     "sources": [
@@ -23,10 +24,10 @@
         "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
         "status": "partial",
         "count": 4,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "JPMorgan Chase",
@@ -34,7 +35,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "oracle",
         "error": "Oracle UAE search unavailable: HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily",
         "lastSuccessAt": "2026-12-27T13:31:27Z"
@@ -45,7 +46,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "oracle",
         "error": "Oracle UAE search unavailable: HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily",
         "lastSuccessAt": "2026-12-27T13:31:27Z"
@@ -62,7 +63,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-27T21:24:21Z",
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -78,7 +79,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-27T21:24:21Z",
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -94,7 +95,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-25T13:58:55Z",
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -104,10 +105,10 @@
         "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 212,
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "MUFG",
@@ -119,7 +120,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -132,7 +133,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -141,9 +142,9 @@
         "sourceKey": "Point72|greenhouse||point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Bank of America",
@@ -155,7 +156,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -168,7 +169,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -181,7 +182,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -194,7 +195,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -207,7 +208,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -222,7 +223,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-26T13:21:44Z",
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -236,7 +237,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -249,7 +250,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -258,9 +259,9 @@
         "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T22:03:05Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T22:03:05Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Addepar",
@@ -278,9 +279,9 @@
         "sourceKey": "Teneo|greenhouse||teneolinkedin",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Guidepoint",
@@ -314,7 +315,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-27T05:56:56Z",
-        "lastAttemptAt": "2026-12-27T22:03:05Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -370,7 +371,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-27T05:56:56Z",
-        "lastAttemptAt": "2026-12-27T22:03:05Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -421,7 +422,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:03:05Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -434,7 +435,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -484,7 +485,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:03:05Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -526,7 +527,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-26T21:52:03Z",
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -540,7 +541,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -568,7 +569,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-25T06:21:24Z",
-        "lastAttemptAt": "2026-12-27T22:03:05Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -578,9 +579,9 @@
         "sourceKey": "General Atlantic|greenhouse||generalatlantic",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "ICG",
@@ -592,7 +593,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -607,7 +608,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-27T05:56:56Z",
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -630,9 +631,9 @@
         "sourceKey": "TPG|greenhouse||tpgcareers",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "LSEG",
@@ -657,7 +658,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -667,9 +668,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T22:18:41Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Fidelity International",
@@ -678,9 +679,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-27T22:18:41Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Bank of America",
@@ -689,9 +690,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T22:18:41Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Jefferies",
@@ -700,9 +701,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T22:18:41Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Citi",
@@ -711,9 +712,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 4,
-        "checkedAt": "2026-12-27T22:18:41Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Barclays",
@@ -722,9 +723,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T22:18:41Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "HSBC",
@@ -733,7 +734,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -744,7 +745,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -755,7 +756,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "HTTP Error 403: Forbidden",
         "lastSuccessAt": null
       },
@@ -766,9 +767,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 8,
-        "checkedAt": "2026-12-27T22:18:41Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "PwC Consulting",
@@ -777,9 +778,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 7,
-        "checkedAt": "2026-12-27T22:18:41Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "EY-Parthenon",
@@ -788,7 +789,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -799,7 +800,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -810,7 +811,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -821,7 +822,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -832,7 +833,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -846,7 +847,7 @@
         "checkedAt": "2026-12-27T22:03:05Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "nextEligibleAt": "2026-12-28T04:03:29.213101+00:00"
       },
       {
@@ -856,7 +857,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -867,7 +868,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -878,7 +879,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -889,7 +890,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -900,7 +901,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -911,9 +912,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 2,
-        "checkedAt": "2026-12-27T22:18:41Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Schroders",
@@ -922,7 +923,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -932,10 +933,10 @@
         "sourceKey": "Lazard|oracle|icbpjb.fa.ocs.oraclecloud.com|LazardStudentCareers",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Qube Research & Technologies",
@@ -953,9 +954,9 @@
         "sourceKey": "EQT|greenhouse||eqtpartners",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T22:03:05Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T22:03:05Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Verition Fund Management",
@@ -973,9 +974,9 @@
         "sourceKey": "Marshall Wace|greenhouse||marshallwace",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T22:03:05Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T22:03:05Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Warburg Pincus",
@@ -993,10 +994,10 @@
         "sourceKey": "Standard Bank Group|smartrecruiters||StandardBankGroup",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 122,
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "BlackRock",
@@ -1005,9 +1006,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 3,
-        "checkedAt": "2026-12-27T22:18:41Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Schroders",
@@ -1015,10 +1016,10 @@
         "sourceKey": "Schroders|oracle|ekbq.fa.em2.oraclecloud.com|Schroders-Careers",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-27T22:03:05Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-27T22:03:05Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "NAMAA",
@@ -1026,9 +1027,9 @@
         "sourceKey": "NAMAA|greenhouse||namaa",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "ATOMS",
@@ -1036,9 +1037,9 @@
         "sourceKey": "ATOMS|greenhouse||cssmerge",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Careem",
@@ -1046,9 +1047,9 @@
         "sourceKey": "Careem|greenhouse||careem",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Masdar",
@@ -1067,10 +1068,10 @@
         "sourceKey": "Visa|smartrecruiters||Visa",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T22:03:05Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 0,
-        "lastSuccessAt": "2026-12-27T22:03:05Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "DAMAC",
@@ -1089,10 +1090,10 @@
         "sourceKey": "DP World|oracle|ehpv.fa.em2.oraclecloud.com|CX_1",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-27T22:03:05Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-27T22:03:05Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Wasl",
@@ -1112,9 +1113,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-27T22:03:05Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:03:05Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "Property Finder",
@@ -1134,9 +1135,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T22:03:05Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:03:05Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "DP World",
@@ -1156,7 +1157,7 @@
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00",
         "lastSuccessAt": null
@@ -1168,7 +1169,7 @@
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00",
         "lastSuccessAt": null
@@ -1180,7 +1181,7 @@
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-27T22:03:05Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00",
         "lastSuccessAt": null
@@ -1192,7 +1193,7 @@
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00",
         "lastSuccessAt": null
@@ -1216,7 +1217,7 @@
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-27T22:03:05Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00",
         "lastSuccessAt": null
@@ -1240,7 +1241,7 @@
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-27T22:18:41Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00",
         "lastSuccessAt": null
@@ -1252,7 +1253,7 @@
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-27T22:03:05Z",
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00",
         "lastSuccessAt": null
@@ -1264,9 +1265,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 7,
-        "checkedAt": "2026-12-27T22:18:41Z",
-        "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "KKR",
@@ -1274,9 +1275,9 @@
         "sourceKey": "KKR|greenhouse||stage",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       },
       {
         "company": "KKR",
@@ -1284,13 +1285,186 @@
         "sourceKey": "KKR|greenhouse||staged",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T22:18:41Z",
+        "checkedAt": "2026-12-27T22:26:20Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T22:18:41Z"
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
+      },
+      {
+        "company": "ING",
+        "board": "ICSGBLCOR",
+        "sourceKey": "ING|workday|ing.wd3.myworkdayjobs.com|ICSGBLCOR",
+        "provider": "workday",
+        "status": "deferred",
+        "count": null,
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00",
+        "lastSuccessAt": null
+      },
+      {
+        "company": "Ardian",
+        "board": "ArdianCareers",
+        "sourceKey": "Ardian|workday|ardian.wd103.myworkdayjobs.com|ArdianCareers",
+        "provider": "workday",
+        "status": "deferred",
+        "count": null,
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00",
+        "lastSuccessAt": null
+      },
+      {
+        "company": "Knight Frank",
+        "board": "KF",
+        "sourceKey": "Knight Frank|workday|knightfrank.wd103.myworkdayjobs.com|KF",
+        "provider": "workday",
+        "status": "deferred",
+        "count": null,
+        "lastAttemptAt": "2026-12-27T22:26:20Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00",
+        "lastSuccessAt": null
+      },
+      {
+        "company": "Union Bancaire Privée (UBP)",
+        "board": "CX_1",
+        "sourceKey": "Union Bancaire Privée (UBP)|oracle|iaadtu.fa.ocs.oraclecloud.eu|CX_1",
+        "status": "partial",
+        "count": 0,
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "provider": "oracle",
+        "warning": "UAE keyword scan; no closure inferred. ",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
+      },
+      {
+        "company": "Strategy&",
+        "board": "strategyandmiddleeast",
+        "sourceKey": "Strategy&|greenhouse||strategyandmiddleeast",
+        "status": "ok",
+        "count": 1,
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "provider": "greenhouse",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
+      },
+      {
+        "company": "HSBC",
+        "board": "Official Dubai listings",
+        "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
+        "provider": "official_board",
+        "status": "partial",
+        "count": 4,
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
+      },
+      {
+        "company": "HSBC",
+        "board": "Official Abu Dhabi listings",
+        "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Abu Dhabi listings",
+        "provider": "official_board",
+        "status": "partial",
+        "count": 2,
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
+      },
+      {
+        "company": "Evercore",
+        "board": "Students and Graduates",
+        "sourceKey": "Evercore|official_board|evercore.tal.net|Students and Graduates",
+        "provider": "official_board",
+        "status": "partial",
+        "count": 0,
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
+      },
+      {
+        "company": "Evercore",
+        "board": "Experienced hires",
+        "sourceKey": "Evercore|official_board|evercore.tal.net|Experienced hires",
+        "provider": "official_board",
+        "status": "partial",
+        "count": 0,
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
+      },
+      {
+        "company": "L.E.K. Consulting",
+        "board": "Middle East job board",
+        "sourceKey": "L.E.K. Consulting|official_board|lek.tal.net|Middle East job board",
+        "provider": "official_board",
+        "status": "partial",
+        "count": 0,
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
+      },
+      {
+        "company": "SMBC",
+        "board": "Dubai listings",
+        "sourceKey": "SMBC|official_board|careersemea.smbcgroup.com|Dubai listings",
+        "provider": "official_board",
+        "status": "partial",
+        "count": 1,
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
+      },
+      {
+        "company": "Fitch Ratings",
+        "board": "Dubai listings",
+        "sourceKey": "Fitch Ratings|official_board|careers.fitch.group|Dubai listings",
+        "provider": "official_board",
+        "status": "partial",
+        "count": 1,
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
+      },
+      {
+        "company": "Abu Dhabi Investment Authority",
+        "board": "adia",
+        "sourceKey": "Abu Dhabi Investment Authority|workable|www.workable.com|adia",
+        "provider": "workable",
+        "status": "ok",
+        "count": 3,
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "scanMode": "complete",
+        "totalBoardPostingsScanned": 10,
+        "warning": "",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
+      },
+      {
+        "company": "Emirates Investment Authority",
+        "board": "emirates-investment-authority",
+        "sourceKey": "Emirates Investment Authority|workable|www.workable.com|emirates-investment-authority",
+        "provider": "workable",
+        "status": "ok",
+        "count": 3,
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "scanMode": "complete",
+        "totalBoardPostingsScanned": 7,
+        "warning": "",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
+      },
+      {
+        "company": "Aldar",
+        "board": "aldar",
+        "sourceKey": "Aldar|lever|api.lever.co|aldar",
+        "provider": "lever",
+        "status": "ok",
+        "count": 5,
+        "checkedAt": "2026-12-27T22:26:20Z",
+        "scanMode": "complete",
+        "totalBoardPostingsScanned": 17,
+        "warning": "",
+        "lastSuccessAt": "2026-12-27T22:26:20Z"
       }
     ],
     "note": "Only successfully completed full-board scans are comprehensive for a configured feed. Workday geographic fallback scans are partial and may miss UAE jobs. Other employer portals need separate monitoring; missing deadlines remain blank.",
-    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG, Qube Research & Technologies, EQT, Verition Fund Management, Marshall Wace, Warburg Pincus, Standard Bank Group, NAMAA, ATOMS, Careem, Masdar, Visa, KKR, KKR. Geographic partial: Goldman Sachs, Rothschild & Co, Fidelity International, Bank of America, Jefferies, Citi, Barclays, PwC Deals, PwC Consulting, Accor, Lazard, BlackRock, Schroders, DAMAC, DP World, Wasl, Chalhoub Group, talabat, DP World, Grant Thornton. Other employers: official career portals."
+    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG, Qube Research & Technologies, EQT, Verition Fund Management, Marshall Wace, Warburg Pincus, Standard Bank Group, NAMAA, ATOMS, Careem, Masdar, Visa, KKR, KKR, Strategy&, Abu Dhabi Investment Authority, Emirates Investment Authority, Aldar. Geographic partial: Goldman Sachs, Rothschild & Co, Fidelity International, Bank of America, Jefferies, Citi, Barclays, PwC Deals, PwC Consulting, Accor, Lazard, BlackRock, Schroders, DAMAC, DP World, Wasl, Chalhoub Group, talabat, DP World, Grant Thornton, Union Bancaire Privée (UBP), HSBC, HSBC, Evercore, Evercore, L.E.K. Consulting, SMBC, Fitch Ratings. Other employers: official career portals."
   },
   "jobs": [
     {
@@ -1322,7 +1496,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1340,6 +1514,118 @@
       "mirrorPrimary": false
     },
     {
+      "id": "workable-f48e4f4282ca3bf6eb",
+      "company": "Abu Dhabi Investment Authority",
+      "title": "2027 ADIA Residency Program",
+      "url": "https://apply.workable.com/j/6989DC7A7A",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "Strategy and Planning",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [],
+      "source": "workable",
+      "sourceBoard": "Abu Dhabi Investment Authority",
+      "sourceKey": "Abu Dhabi Investment Authority|workable|www.workable.com|adia",
+      "status": "active",
+      "requisitionId": "6989DC7A7A",
+      "description": "ADIA is pleased to announce its 2027 Quantitative Residency Program, designed for exceptional PhD researchers and advanced doctoral candidates across a range of quantitative disciplines. This program provides a unique opportunity to tackle complex, real-world challenges at the intersection of: Quantitative Research Artificial Intelligence & Machine Learning Data Science Systematic Investing Participants will collaborate closely with our senior researchers, engineers, and scientific investment professionals, contributing to high-impact research in areas such as: Uncertainty modeling Robust portfolio optimization Estimation of large‑scale covariance matrices Agent‑based and agentic systems Predictive modeling in low signal‑to‑noise environments Modeling of social and economic network Requirements We are looking for intellectually curious individuals with a strong passion for solving challenging, research-driven quantitative problems. Our highly selective program is open to: PhD students in their third year or beyond Recent PhD graduates seeking research-focused industry experience Candidates from relevant disciplines, including (but not limited to): Computer Science, Artificial Intelligence, Machine Learning, Statistics, Mathematics, Physics, Data Science, Computational Finance, Engineering, and related quantitative fields. Residency durations range from 3 to 18 months and will be based at our headquarter in Abu Dhabi. Selected candidates will receive visa, relocation, accommodation support, as well as a competitive compensation and benefits package.",
+      "guidance": {
+        "showcase": [
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "publishedAt": "2026-11-12",
+      "deadline": "",
+      "note": "Official Workable public posting. Verify eligibility and deadline on the employer posting.",
+      "publicationDateSource": "Employer Workable explicit publication date",
+      "publicationDateSourceUrl": "https://apply.workable.com/j/6989DC7A7A",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": ""
+    },
+    {
+      "id": "workable-7526965f8aef95b0f3",
+      "company": "Abu Dhabi Investment Authority",
+      "title": "Quantitative Researcher & Developer - Data Science",
+      "url": "https://apply.workable.com/j/F18DA76604",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "Strategy and Planning",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [
+        "Quantitative skills may be required"
+      ],
+      "source": "workable",
+      "sourceBoard": "Abu Dhabi Investment Authority",
+      "sourceKey": "Abu Dhabi Investment Authority|workable|www.workable.com|adia",
+      "status": "active",
+      "requisitionId": "F18DA76604",
+      "description": "We want to crack the hardest challenges in systematic investing. ADIA’s Quantitative Research & Development team works in a multidisciplinary environment, where experts with deep specializations pioneer new ways to think about investing, and put these ideas into practice. This position is specifically within the Data Curation team. The team enables the research, development, and implementation of quantitative investment strategies by delivering comprehensive, clean, and actionable datasets and building robust, efficient, and scalable data solutions. Key Responsibilities · Data Ingestion & Cleansing : Develop pipelines to clean, tag and integrate new data sources. · Data Analysis : Generate descriptive statistics, uncover valuable patterns and present potential applications of datasets. · Data Infrastructure : Maintain automated systems for data collection, cleaning and retrieval. Requirements · Education : Ph.D. or Masters in a quantitative discipline or equivalent experience. · Experience : Candidates without a Ph.D. must have 3+ years of data science experience. · Technical Skills : Strong proficiency in SQL and Python, as well as proficiency in at least one other language. Cloud experience and familiarity with financial data sets are a plus. · Analytical Skills : Experience with applying analytical and statistical techniques to large real-world datasets. · Problem Solving & Communication : Ability to solve complex problems and communicate findings to technical and non-technical stakeholders. · Passion for Data : Curiosity and desire to learn new methods and technologies.",
+      "guidance": {
+        "showcase": [
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "publishedAt": "2024-12-04",
+      "deadline": "",
+      "note": "Official Workable public posting. Verify eligibility and deadline on the employer posting.",
+      "publicationDateSource": "Employer Workable explicit publication date",
+      "publicationDateSourceUrl": "https://apply.workable.com/j/F18DA76604",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": ""
+    },
+    {
+      "id": "workable-f3cdcb6ce1f17ae179",
+      "company": "Abu Dhabi Investment Authority",
+      "title": "Quantitative Researchers & Developers",
+      "url": "https://apply.workable.com/j/4CFA7E24F7",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "Strategy and Planning",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [
+        "Quantitative skills may be required"
+      ],
+      "source": "workable",
+      "sourceBoard": "Abu Dhabi Investment Authority",
+      "sourceKey": "Abu Dhabi Investment Authority|workable|www.workable.com|adia",
+      "status": "active",
+      "requisitionId": "4CFA7E24F7",
+      "description": "We want to crack the hardest challenges in systematic investing and we're recruiting across all levels of experience. We're looking for scientific minds, those with a passion for rigorous research, those with exceptional skills in technology and development, and those who approach problem solving with curiosity and persistence. Ideal candidates will thrive in a collegial and multidisciplinary environment where people with deep expertise complement each other, learn from each other and help each other grow professionally. Requirements Please highlight your education, experience and what makes you brilliant in your application. Advanced degree in science, technology, engineering, or mathematics (STEM) preferred. No investment experience required.",
+      "guidance": {
+        "showcase": [
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "publishedAt": "2021-09-29",
+      "deadline": "",
+      "note": "Official Workable public posting. Verify eligibility and deadline on the employer posting.",
+      "publicationDateSource": "Employer Workable explicit publication date",
+      "publicationDateSourceUrl": "https://apply.workable.com/j/4CFA7E24F7",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": ""
+    },
+    {
       "id": "board-86fe5ad336fb17a028",
       "title": "Cluster Financial Controller",
       "company": "Accor",
@@ -1350,9 +1636,9 @@
       "source": "official_board",
       "sourceKey": "Accor|official_board|careers.accor.com|Employer listings",
       "sourceBoard": "Accor",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.accor.com/global/en/jobs?la=25.2048493&ln=Dubai+-+United+Arab+Emirates&lo=55.2707828&lr=1&options=&page=1&q=finance",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T20:07:47Z",
@@ -1372,9 +1658,9 @@
       "source": "official_board",
       "sourceKey": "Accor|official_board|careers.accor.com|Employer listings",
       "sourceBoard": "Accor",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.accor.com/global/en/jobs?la=25.2048493&ln=Dubai+-+United+Arab+Emirates&lo=55.2707828&lr=1&options=&page=1&q=finance",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T20:07:47Z",
@@ -1448,6 +1734,199 @@
       "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
+      "id": "lever-e33dede40027ac7044",
+      "company": "Aldar",
+      "title": "Assistant Vice President – Financial Planning & Analysis",
+      "url": "https://jobs.lever.co/aldar/f5340ed5-e29b-4597-8ae9-3046ad82b2f2",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "Aldar Development",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [
+        "Senior role – check years required"
+      ],
+      "source": "lever",
+      "sourceBoard": "Aldar",
+      "sourceKey": "Aldar|lever|api.lever.co|aldar",
+      "status": "active",
+      "requisitionId": "f5340ed5-e29b-4597-8ae9-3046ad82b2f2",
+      "description": "JOB PURPOSE Executing effective financial forecasting and planning, including monitoring and tracking divisional and projects’ financial performance Quarterly performance and KPIs review Financial analysis for new business proposals Preparation of FP&A presentations and reports for the Management This role is for a UAE National ROLES AND RESPONSIBILITIES Business Planning & Forecasting Assist in the preparation, update and overall management of the 5-year Business Plan & financial projections Monitor the Business Plan and Forecast for deviations, keep the plan updated for quarterly changes, and escalate changes to the Management as necessary Support the Management in planning capital allocation by building financial models, to ensure that adequate funds are available and investments appropriately valued Prepare Management reports and presentations (funding requirements, valuations, capital allocation and surplus capital, scenario/sensitivity analysis, dividend analysis, and other financial analysis) Monthly Business Update Assist in the preparation and management of the Monthly Business Update report, in coordination with all the relevant corporate functions, teams and divisions Presentation of the results to the Management Quarterly Performance and KPI Review Preparation and development of the quarterly performance reports and KPIs for various projects and divisions, in coordination with the Financial Reporting and Development teams New Developments/Projects/JVs/Ventures Financial analysis Provide financial analysis in line with internal policies for new business proposals, focusing on valuation, funding requirements and returns Financial Policies Assist in updating, monitoring and reviewing internal financial policies RELATED YEAR OF EXPERIENCE Min of 6+ years of related experience in corporate finance/financial analysis FIELD OF EXPERIENCE Advanced corporate finance and investment analysis experience Good understanding of IFRS accounting for a real estate developer preferrable TECHNICAL AND INTERPERSONAL SKILLS Excellent Excel modeling and PowerPoint drafting skills Excellent analytical skills and attention to detail High level of professional and personal ethical standards Strong communication and interpersonal skills (verbal and written), adept at building strong relationships and teamwork Strong time management capabilities QUALIFICATION Bachelor’s degree in finance, management or economics from a reputable university Professional financial qualification is preferred e.g., CFA, MBA, CIMA, CMA, CPA, etc.",
+      "guidance": {
+        "showcase": [
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "publishedAt": "",
+      "deadline": "",
+      "note": "Official Lever public posting. Verify eligibility and deadline on the employer posting.",
+      "publicationDateSource": "",
+      "publicationDateSourceUrl": "",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": ""
+    },
+    {
+      "id": "lever-d7193cf8df417baa27",
+      "company": "Aldar",
+      "title": "Associate Director - D Sell Portfolio Management",
+      "url": "https://jobs.lever.co/aldar/2c241407-acb5-4d0c-839b-4131cae09d4e",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "Aldar Development",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [
+        "Senior role – check years required"
+      ],
+      "source": "lever",
+      "sourceBoard": "Aldar",
+      "sourceKey": "Aldar|lever|api.lever.co|aldar",
+      "status": "active",
+      "requisitionId": "2c241407-acb5-4d0c-839b-4131cae09d4e",
+      "description": "Job Purpose Lead portfolio-wide programme planning, governance and performance management across the D-Sell development portfolio. Establish and maintain integrated portfolio plans, monitor delivery performance, risks and dependencies, ensure compliance with Compass Gateway governance, and provide executive reporting that enables timely decision-making and successful delivery of Aldar's development pipeline. Job Responsibilities Portfolio Planning & Performance Develop and maintain integrated portfolio programmes across all D-Sell projects. Monitor critical milestones, dependencies, programme health, schedule performance and delivery KPIs across the portfolio. Drive planning consistency across all D-Sell Pods. Produce executive portfolio dashboards and performance reports. Identify strategic delivery risks, escalate issues and recommend mitigation actions. Governance & Portfolio Assurance Review Gateway submissions for planning completeness and programme readiness. Ensure compliance with Development Management planning standards, governance requirements and reporting obligations. Coordinate executive governance forums, portfolio reviews and reporting cycles. Provide independent oversight of portfolio planning quality and delivery readiness. Stakeholder Alignment & Continuous Improvement Coordinate planning activities across Design, Delivery, Procurement, Commercial and Finance. Facilitate cross-functional alignment on programme priorities, sequencing and critical dependencies. Drive continuous improvement of portfolio planning processes, methodologies and governance. Champion digital planning tools, AI-enabled reporting and the adoption of portfolio management best practices. Leadership & Capability Development Lead and develop the portfolio planning function and team capability. Foster a high-performance, collaborative and continuous improvement culture. Build organisational capability by embedding lessons learned and standard planning practices. Key Measures of Success 95% of portfolio reports delivered on time Portfolio schedule variance maintained within agreed tolerance 95% Gateway planning compliance Reduction in cross-project planning conflicts Executive stakeholder satisfaction Working Conditions Office-based (Abu Dhabi HQ), with periodic site visits. Experience, Skills & Qualifications Years of Experience 14+ years in programme, portfolio or project controls within real estate development or major infrastructure Minimum 6 years leading portfolio planning Technical Skills Programme management Primavera P6 / MS Project Portfolio reporting Risk management Power BI / Oracle / AI-enabled reporting tools Interpersonal Skills Strategic thinker with a highly structured approach to work Excellent communicator, capable of building and nurturing partnerships across key stakeholders to build collective spirit towards shared development objectives Qualifications Bachelor's degree in Engineering, Construction or Project Management Master's degree preferred PMP or equivalent certification preferred",
+      "guidance": {
+        "showcase": [
+          "Quantified achievements and analytical projects."
+        ],
+        "workOn": [
+          "Review employer requirements and prepare relevant examples."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "publishedAt": "",
+      "deadline": "",
+      "note": "Official Lever public posting. Verify eligibility and deadline on the employer posting.",
+      "publicationDateSource": "",
+      "publicationDateSourceUrl": "",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": ""
+    },
+    {
+      "id": "lever-f53fbf71a4c961fd21",
+      "company": "Aldar",
+      "title": "Senior Accountant - Financial Reporting",
+      "url": "https://jobs.lever.co/aldar/cde758c6-7342-4ea8-8d67-c27f297d3f1b",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "Aldar Investment",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [
+        "Senior role – check years required"
+      ],
+      "source": "lever",
+      "sourceBoard": "Aldar",
+      "sourceKey": "Aldar|lever|api.lever.co|aldar",
+      "status": "active",
+      "requisitionId": "cde758c6-7342-4ea8-8d67-c27f297d3f1b",
+      "description": "JOB PURPOSE Support the timely and accurate financial close, consolidation and reporting of multiple entities and ledgers in accordance with IFRS and Group requirements Assist in maintaining financial data and general ledger integrity, including reconciliations, financial statements and audit requirements Support the use of AI-enabled and digital finance tools to improve reporting efficiency, accuracy and financial analysis ROLES AND RESPONSIBILITIES Group Consolidation & Financial Reporting Support monthly, quarterly and annual Group consolidation and financial reporting Assist with reporting submissions, account mapping, intercompany eliminations and Group-level adjustments Prepare consolidation schedules, reconciliations and supporting documentation Coordinate with subsidiaries and finance teams for accurate, timely information Financial Close & General Ledger Support monthly, quarterly and annual close across assigned entities and ledgers Prepare journals, accruals, provisions, reclassifications and period-end adjustments Assist in reviewing trial balances and identifying accounting or reporting discrepancies Support accurate account mapping and financial reporting classifications Reconciliations & Financial Controls Prepare and review general ledger, balance sheet and intercompany reconciliations Follow up on outstanding reconciliation items and support timely resolution Assist in maintaining accurate financial records and supporting documentation Support compliance with Group policies, internal controls and reporting procedures Audit & Compliance Support internal and external audits with schedules, reconciliations, financial statements and documentation Assist in responding to audit queries and coordinating required information Support compliance with IFRS, statutory requirements and Group financial policies Financial Analysis & Management Reporting Assist in preparing variance analysis, financial analysis and management reports Support analysis of performance against budget, forecast and prior periods Prepare supporting analysis and commentary on key financial movements Assist with budget, forecast and cash-flow reporting requirements AI, Digital & Process Improvement Use approved AI-enabled, analytics and digital tools to support reconciliations, financial reporting and analysis Assist in identifying opportunities to automate repetitive finance activities Support improvements to reporting processes, controls and ERP workflows Apply appropriate validation and review to AI-generated outputs and insights RELATED YEAR OF EXPERIENCE Min of 6+ years of experience of financial accounting and management accounting experience FIELD OF EXPERIENCE Experience of accounting within real estate or related industry is preferred Experience in complex Group-wide accounting and reporting, preferably in a public company TECHNICAL AND INTERPERSONAL SKILLS Good knowledge of financial accounting, IFRS and financial reporting principles. Good understanding of general ledger, reconciliations and consolidation processes. Proficiency in ERP systems, Excel and financial reporting tools; Oracle experience preferred. Strong analytical and problem-solving skills, with accuracy and attention to detail. Working knowledge of AI-enabled and digital finance tools for analysis, reporting and process efficiency Good communication, stakeholder coordination and time-management skills. QUALIFICATION Bachelor’s degree in accounting Professional accounting qualification e.g., CPA, CIMA, CA, ACCA is preferred",
+      "guidance": {
+        "showcase": [
+          "Quantified achievements and analytical projects."
+        ],
+        "workOn": [
+          "Review employer requirements and prepare relevant examples."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "publishedAt": "",
+      "deadline": "",
+      "note": "Official Lever public posting. Verify eligibility and deadline on the employer posting.",
+      "publicationDateSource": "",
+      "publicationDateSourceUrl": "",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": ""
+    },
+    {
+      "id": "lever-9e8f3728188e056175",
+      "company": "Aldar",
+      "title": "Vice President – Portfolio Management (Industrial & Logistics)",
+      "url": "https://jobs.lever.co/aldar/9cbfb6e3-1d37-4591-8349-3bf3cd79ec65",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "Aldar Investment",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [
+        "Senior role – check years required",
+        "UAE nationality required – ineligible without UAE citizenship"
+      ],
+      "source": "lever",
+      "sourceBoard": "Aldar",
+      "sourceKey": "Aldar|lever|api.lever.co|aldar",
+      "status": "active",
+      "requisitionId": "9cbfb6e3-1d37-4591-8349-3bf3cd79ec65",
+      "description": "JOB PURPOSE Lead the Portfolio Management & Performance pillar, owning asset business plans, budgets, NOI, occupancy and capex across the I&L portfolio Provide independent portfolio intelligence and challenge of growth and operations performance to support investment and hold decisions The role is for a UAE National only. ROLES AND RESPONSIBILITIES Asset Business Plans & NOI Own asset business plans, budgets, NOI, occupancy and capex targets for all operational assets Accept assets from Investment Management at close against the handover pack and track delivery against the underwriting case Prepare the operations handover pack (leases, budget, capex, warranties) for the Operations pillar Reporting & KPIs Deliver financial reporting, the asset register, KPI dashboards and valuation insight Lead quarterly portfolio reviews and re-forecasts; prepare Investment Committee documents Independent Challenge & Insight Provide market, competitor and tenant insight to inform growth cases and Investment Management underwriting, without a parallel model Independently challenge growth and operations performance against plan Business Planning & Recycling Lead the annual business plan and budget with Group Finance Prepare hold, reposition or recycle recommendations for D4 Team Leadership Lead and develop the Portfolio Management team Related Years of Experience 10+ years of relevant professional experience Years of Experience in Managerial Positions 2+ years in managerial positions Field(s) of Experience Real estate asset and portfolio management Financial reporting, budgeting and valuation of income-generating assets Industrial & logistics or commercial real estate markets Business and Interpersonal Skills Functional: Financial Analysis; Real Estate Investments Business: Performance Measurement Behavioural: Analytical Thinking Education Qualification Bachelor’s degree in Finance, Real Estate, Economics or a related field Master’s degree preferred",
+      "guidance": {
+        "showcase": [
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "publishedAt": "",
+      "deadline": "",
+      "note": "Official Lever public posting. Verify eligibility and deadline on the employer posting.",
+      "publicationDateSource": "",
+      "publicationDateSourceUrl": "",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": ""
+    },
+    {
+      "id": "lever-31ed0c5ae2ddc1ae9d",
+      "company": "Aldar",
+      "title": "Vice President – Retail Leasing",
+      "url": "https://jobs.lever.co/aldar/829cbda0-a570-439c-96eb-ed9c070fc4b7",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "Aldar Investment",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [
+        "Senior role – check years required"
+      ],
+      "source": "lever",
+      "sourceBoard": "Aldar",
+      "sourceKey": "Aldar|lever|api.lever.co|aldar",
+      "status": "active",
+      "requisitionId": "829cbda0-a570-439c-96eb-ed9c070fc4b7",
+      "description": "JOB PURPOSE Support in retail leasing activities and budgeted income related to Aldar retail asset while achieving the retail leasing NOI targets ROLES AND RESPONSIBILITIES Provide input to the tenant mix strategy Support the Retail Asset management team in valuation assumptions related to new projects Support in deal origination and negotiation on a strategic leasing basis Assist in sourcing and securing anchor and ancillary tenants Work with the Retail Delivery Team to ensure that the shops open on time Provide monthly update reports to the Senior manager Retail Leasing Develop and implement a sourcing tenants' strategy Negotiate prices within/above range agreed with the Director - Retail Leasing Issue lease proposals to potential tenants Obtain supporting documents for the lease processes such as trade license, passport copy, Power of Attorney, Article of Association etc.…required to draft Leases/Licenses until the signing of the lease documents and paying of all monies due (rent, service charges, marketing fees, deposits, fit out deposit etc.) Track lease expiries and initiate lease renewals six months in advance Support in the execution of the leasing plan, with the goal of maximizing value creation and improving the tenant mix Prepare annual budgetary review of the asset and recommend adjustment to market conditions if required Assess leasing issues on an on-going basis and recommend strategies to mitigate risk Be proactive to identify issues that may have meaningful economic consequences and work on finding solutions Maintain a comprehensive understanding of regional retailers and their portfolios Originate and expand relationships with Middle East regional retailers Work collaboratively with the various stakeholder teams and executive management, as appropriate Initiate and oversee legal proceedings where legal action is required relating to tenancies Coordinate with Retail Delivery Team the design, graphics and fit out of retail units. Ensure CRM system meets Retail Leasing needs and liaise with IT/ERP on platform maintenance and update Assist peers in leasing activities with their projects RELATED YEARS OF EXPERIENCE Min of 10+ years of related experience in Retail Leasing YOE IN MANAGERIAL POSITION Min of 2+ years of experience in a similar managerial position heading a division / department FIELD OF EXPERIENCE Super-regional / local malls, regional malls and community retail TECHNICAL AND INTERPERSONAL SKILLS Excellent knowledge of the total gamut of the international retail brands and exceptional relationship with the decision makers of the major retail groups / brand holders / Executives in the Middle East Capable of preparing the layout and outline of the retail facility, with the purpose of maximizing the rental and asset value of the project Able to formulate tenancy mix strategy for the project whilst being cognizant of the indigenous demographics and socio-economic retail spend of the catchment Excellent business relationship with the retailers in order to gain periodic market intelligence Experienced negotiator to ensure rentals are above the target rents, to maximize the asset value An inherent team player with remarkable skills for interacting successfully at every level of hierarchy Demonstrated skills in building and maintaining strong relationships with internal and external stakeholders Excellent negotiation and persuasion skills Excellent conflict resolution/management skills Excellent communication and interpersonal skills Excellent relationship with major Middle East regional retailers Large and diverse network of clients (especially within the UAE) QUALIFICATION Bachelor’s degree in Urban Estate Management , Business Administration , ICSC or equivalent is preferred",
+      "guidance": {
+        "showcase": [
+          "Show client-facing projects and structured commercial problem solving.",
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Practice profitability, market sizing and market entry cases.",
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "publishedAt": "",
+      "deadline": "",
+      "note": "Official Lever public posting. Verify eligibility and deadline on the employer posting.",
+      "publicationDateSource": "",
+      "publicationDateSourceUrl": "",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": ""
+    },
+    {
       "id": "new-bofa-investment-banking-fulltime-2027",
       "company": "Bank of America",
       "title": "Investment Banking 2027 Full-time Analyst – Dubai",
@@ -1475,8 +1954,8 @@
       },
       "description": "",
       "sourceBoard": "Bank of America",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/jobboard/vacancy/1/adv/"
     },
     {
@@ -1562,9 +2041,9 @@
       "source": "official_board",
       "sourceKey": "Barclays|official_board|search.jobs.barclays|Employer listings",
       "sourceBoard": "Barclays",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://search.jobs.barclays/search-jobs/?alrpm=290557-292224&orgIds=13015",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -1586,9 +2065,9 @@
       "source": "official_board",
       "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
       "sourceBoard": "BlackRock",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:24:21Z",
@@ -1617,7 +2096,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:23:00Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "detailsCheckedAt": "2026-12-27T21:23:00Z",
       "manualVerifiedAt": "2026-12-27T21:23:00Z",
       "deadline": "2027-01-31",
@@ -1650,7 +2129,7 @@
       ],
       "note": "Older posting newly captured in tracker, not newly published. Actual application form opened on 27 December. Confirm graduation year and any prior BlackRock application. FAQ: https://careers.blackrock.com/en/candidate-faqs-emea",
       "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831"
     },
     {
@@ -1664,9 +2143,9 @@
       "source": "official_board",
       "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
       "sourceBoard": "BlackRock",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:24:21Z",
@@ -2096,9 +2575,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2118,9 +2597,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-25",
       "firstSeenAt": "2026-12-25T13:58:55Z",
@@ -2235,9 +2714,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2951,9 +3430,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3075,6 +3554,124 @@
       },
       "scopeExcluded": true,
       "scopeExcludeReason": "Nationality and final-year undergraduate restricted; excluded from general UAE pool."
+    },
+    {
+      "id": "workable-f43651eb966346c5d2",
+      "company": "Emirates Investment Authority",
+      "title": "Finance Systems and Process Manager",
+      "url": "https://apply.workable.com/j/DB1B40AE25",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "Finance",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [],
+      "source": "workable",
+      "sourceBoard": "Emirates Investment Authority",
+      "sourceKey": "Emirates Investment Authority|workable|www.workable.com|emirates-investment-authority",
+      "status": "active",
+      "requisitionId": "DB1B40AE25",
+      "description": "Purpose The Finance Systems and Process Manager is the Finance department’s day-to-day owner of Finance systems administration and Finance processes. Reporting to the Head of Financial Controls, the role carries two mandates: Administer the applications and market data platforms used across Investment Operations, Finance and Treasury, including Oracle Fusion, Bloomberg, LSEG Refinitiv, TMS and other systems, ensuring that access, configuration, interfaces and data are controlled, evidenced and fit for purpose. Own the documented processes that run on those systems and drive standardisation, automation and control-by-design across the three units, keeping process documentation aligned with the ICOFR framework. The role executes the systems administration and process governance mandate owned by the Head of Financial Controls and provides the technical and process backbone for the ICOFR framework. Approval of access policy, segregation-of-duties exceptions, production releases and new system scope remains with the Head of Financial Controls; this role administers, documents and improves. Strategic Responsibilities Support the effective administration and governance of Finance systems and market data platforms across Investment Operations, Finance and Treasury. Drive standardisation, automation and control-by-design across Finance systems and processes. Maintain alignment between Finance process documentation, system controls and the ICOFR framework. Support continuous improvement of Finance processes, system configuration, interfaces and data quality. Act as the primary day-to-day coordination point between Finance users, IT and system vendors on Finance systems and process matters. Core Responsibilities 1. Finance Systems Administration Act as business administrator for the Finance department’s core applications and market data platforms, including Oracle Fusion (ERP – GL, AP, AR, fixed assets and cash management), Bloomberg, LSEG Refinitiv (Eikon / Workspace), Preqin and other investment accounting, treasury and reporting systems. Manage the full user lifecycle, including provisioning, role changes, licence allocation and de-provisioning, in line with the Delegation of Authority and segregation-of-duties matrix and with approval from the Head of Financial Controls. Run quarterly user-access and licence recertification across Finance systems, produce supporting evidence for ICOFR and audit purposes, and follow up on removals and exceptions to closure. Maintain the Finance systems inventory, including system owners, licences, renewal dates, interfaces and data feeds, and manage vendor relationships and service levels on a day-to-day basis. Act as first-line contact for Finance users on system issues; log, prioritise and escalate incidents to IT or vendors and track resolution. 1. Configuration & Change Management Administer approved Finance system configuration, including chart of accounts, cost centres, approval hierarchies and workflows, reporting templates, data feeds and interface mappings. Manage the Finance change calendar, assess the control and process impact of requested changes, coordinate user acceptance testing with the affected unit, obtain sign-off from the Head of Financial Controls, and coordinate production release with IT. Coordinate system upgrades, patches and new module rollouts on behalf of Finance, including regression testing and post-implementation review. Lead or support Finance system implementation and enhancement projects, including new modules, integrations and reporting tools, as the Finance workstream lead. 2. Process Documentation & Design Own and maintain the Finance process documentation library, including process narratives, flowcharts, SOPs and work instructions for key processes across Investment Operations, Finance and Treasury, with clear control points and owners. Keep documentation aligned with the ICOFR risk and control matrices and update process narratives whenever processes, systems or controls change. Map end-to-end processes, including trade to settlement, record to report, procure to pay, treasury and cash management, valuation and NAV, to identify gaps, redundancies and manual intervention points. 3. Process Improvement & Automation Identify and deliver process improvements and automation opportunities, including elimination of manual journals and spreadsheets, automated reconciliations, workflow approvals, report automation and straight-through processing across interfaces. Embed control-by-design in redesigned processes and new system functionality, in line with standards set by the Head of Financial Controls. Track and report benefits realised, including cycle time, error rates and manual effort, to the Head of Financial Controls . 1. Data Integrity & Interfaces Monitor and reconcile data flows between systems, including market data to investment accounting, investment accounting to Oracle Fusion GL, and treasury to GL, and investigate and resolve breaks with the relevant unit. Administer Finance master-data governance requirements for counterparties, securities, legal entities and the chart of accounts, and control the approved creation and amendment process. Support the Head of Financial Controls in monitoring key control indicators sourced from systems, including manual journals, late postings, reconciliation breaks and access exceptions. 2. ICOFR & Audit Support Own and maintain the Finance-side evidence for applicable IT general controls, including access management, change management and Finance-operated system controls, and coordinate with IT for infrastructure-level and IT-operated evidence. Perform or support walkthroughs and control testing assigned by the Head of Financial Controls, particularly for automated and system-dependent controls. Prepare system-related evidence and responses for Internal Audit, external audit and ICOFR testing, routed through the Head of Financial Controls. Support remediation of system- and process-related audit findings and track them to closure. 3. Training & User Support Develop and deliver system and process training for Finance staff. Maintain user guides and quick-reference materials. Act as super-user for Finance systems and promote consistent use across Investment Operations, Finance and Treasury. Requirements Education & Qualifications Degree in Accounting, Finance, Information Systems or a related field. Professional qualification such as CPA, ACCA, CA, CISA or CIMA preferred. Experience Requirements 8+ years of experience in finance systems, finance transformation or financial process management, ideally within an asset manager, sovereign wealth fund or financial institution. Hands-on administration experience with Oracle Fusion Cloud ERP (Financials), including security roles, workflows, configuration and reporting through OTBI, BI Publisher or SmartView. Working knowledge of market data and investment platforms, including Bloomberg, LSEG Refinitiv and Preqin, and investment accounting / portfolio systems and their interfaces. Experience in process mapping and documentation using Visio or equivalent. Understanding of ICOFR / SOX, IT general controls and segregation-of-duties principles. Experience supporting system implementations or upgrades as a Finance workstream lead. Technical Expertise / Skills / Knowledge Strong knowledge of Finance systems administration and financial process management. Strong working knowledge of Oracle Fusion Cloud ERP Financials and associated reporting tools. Working knowledge of market data, investment accounting and treasury platforms. Strong Excel and data skills; SQL, Power BI or Power Automate an advantage. Understanding of data governance, IT general controls and segregation-of-duties principles. Strong process mapping, documentation and continuous-improvement capability. Ability to translate Finance-user requirements into system configuration, processes and controls. Strong problem-solving, organisation and change-management skills. Clear communication, training and stakeholder-management capability. Ability to manage multiple system changes, vendors and deadlines concurrently .",
+      "guidance": {
+        "showcase": [
+          "Quantify financing transactions and credit assessment experience.",
+          "Show client-facing projects and structured commercial problem solving.",
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Review credit ratios, cash-flow analysis and financing structures.",
+          "Practice profitability, market sizing and market entry cases.",
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "publishedAt": "2026-12-15",
+      "deadline": "",
+      "note": "Official Workable public posting. Verify eligibility and deadline on the employer posting.",
+      "publicationDateSource": "Employer Workable explicit publication date",
+      "publicationDateSourceUrl": "https://apply.workable.com/j/DB1B40AE25",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": ""
+    },
+    {
+      "id": "workable-7eec9393b7a005a811",
+      "company": "Emirates Investment Authority",
+      "title": "M&A Manager",
+      "url": "https://apply.workable.com/j/3F582B34EB",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "Strategic Assets",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [],
+      "source": "workable",
+      "sourceBoard": "Emirates Investment Authority",
+      "sourceKey": "Emirates Investment Authority|workable|www.workable.com|emirates-investment-authority",
+      "status": "active",
+      "requisitionId": "3F582B34EB",
+      "description": "The M&A Manager assists the M&A Director within the strategic assets team by leading M&A deal executions across various sectors in line with the strategy of the EIA. Responsibilities and duties Manage the execution of M&A transactions Work alongside the various industry / sector teams within strategic assets to formulate the investment thesis, and to conduct preliminary assessment (strategic, financial and legal) of a potential strategic opportunity to reach a “go/no-go” decision Build financial models and conduct financial and valuation analysis in relation to a specific M&A targets (including sensitivity and scenario analysis) Work alongside the sector teams to develop a framework for synergy assessment Prepare internal presentations / IC (Investment Committee)memos in relation to presenting specific opportunities and to seek investment approval Responsible for leading all aspects of M&A transaction execution, including liaising with internal risk, legaland finance Execute negotiation with target and its shareholders Provide reporting to CSAO(Chief Strategic Assets Officer) and Investment Committee members on transaction progress Liaise with sector team on sector specific transaction concerns Engage and oversee the workstreams of various advisors appointed in relation to M&A transactions Lead & manage the commercial due diligence advisors to scrutinize business of target and sector Coordinate with banking advisors to oversee overall transaction execution, as well as be involved in transaction negotiations, transaction structuring, and valuation assessment (with sensitivities) Coordinate with financial advisors to oversee financial due diligence Provide input to sector teams on deal pipeline and market opportunities. Build / maintain network of financial advisors / dealmakers / PE players / SWFs(Private Equity and Sovereign Wealth Funds) Inform sector teams of relevant potential upcoming deals that could be of interest to EIA Requirements Bachelors Degree (Finance, Business or Economics preferred) Masters degree in preferred. MBA from a top school is highly recommended Relevant professional certificates an advantage. 10 years’ experience in deal making experience either from Investment Banking M&A or Private Equity background Strong financial modelling and valuation skills Strong presentation skills – preparation of internal presentations, investment proposals Regional experience – Preference to have track-record of deal execution in the region, though strong international experience is sufficient Experience of and able to influence management teams and boards of directors and government / private sector stakeholders Has managed M&A transactions in the Middle East or internationally - Investment Banking M&A or Private Equity Sector specific expertise is not required,athough expertise within EIA’s current verticals viewed attractively (e.g., TMT, Technology, Media and telecommunications, energy & power, logistics and transportation, healthcare, education and financial services)",
+      "guidance": {
+        "showcase": [
+          "Quantify financing transactions and credit assessment experience.",
+          "Show client-facing projects and structured commercial problem solving.",
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Review credit ratios, cash-flow analysis and financing structures.",
+          "Practice profitability, market sizing and market entry cases.",
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "publishedAt": "2026-10-30",
+      "deadline": "",
+      "note": "Official Workable public posting. Verify eligibility and deadline on the employer posting.",
+      "publicationDateSource": "Employer Workable explicit publication date",
+      "publicationDateSourceUrl": "https://apply.workable.com/j/3F582B34EB",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": ""
+    },
+    {
+      "id": "workable-c43d368cd7b436fc67",
+      "company": "Emirates Investment Authority",
+      "title": "Operational Excellence Manager",
+      "url": "https://apply.workable.com/j/2F44761867",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "department": "Strategic Assets",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [],
+      "source": "workable",
+      "sourceBoard": "Emirates Investment Authority",
+      "sourceKey": "Emirates Investment Authority|workable|www.workable.com|emirates-investment-authority",
+      "status": "active",
+      "requisitionId": "2F44761867",
+      "description": "Purpose The Manager – Operational Excellence will support the Strategic Assets Department in implementing high-impact initiatives that drive value creation across EIA’s portfolio companies. The role focuses on identifying and implementing business synergies, operational efficiency initiatives, and supporting performance tracking and governance across the portfolio. Core Responsibilities 1. Cross-Sector Value Realization • Development and implementation of value realization frameworks focused on operational excellence, cost optimization, digital transformation, governance, and related initiatives. • Conduct analysis to identify operational synergies and performance improvement opportunities across portfolio companies. • Prepare reports and dashboards summarizing value creation initiatives and monitoring progress. • Coordinate workshops and working groups with portfolio companies to exchange business best practices and drive collaborative initiatives. 2. Portfolio Governance • Support the implementation and monitoring of the Strategic Assets governance framework across portfolio companies. • Support onboarding of new assets, ensuring alignment with EIA’s governance and reporting standards. • Track compliance with governance and policy requirements, highlighting areas for improvement. • Coordinate the development and updating of governance documentation, templates, and reporting standards. 3. Leadership Development & Talent Management • Support Board evaluation exercises, succession planning, and leadership development initiatives. • Coordinate talent mapping and capability-building programs in collaboration with portfolio company HR teams. • Maintain records, trackers, and dashboards related to leadership development and governance activities. 4. Performance Tracking & Reporting • Develop and maintain performance dashboards and management reports for review by senior leadership. • Collect and analyse performance data from portfolio companies to identify trends, gaps, and emerging issues. • Prepare materials for Management Committees and Board meetings. • Coordinate with IT and Digital teams to ensure system enhancements, data accuracy, and reporting integrity. 5. High-Impact Department-Level Initiatives • Lead department-wide initiatives related to operational efficiency, governance improvement, or strategic transformation. • Plan, monitor, and report on key initiatives and projects, ensuring adherence to timelines and objectives. • Provide analytical, coordination, and execution support for ad-hoc assignments and special projects as directed by the Head of operational Excellence. Requirements Qualifications & Experience Education • Bachelor’s degree in Economics, Finance, Business Administration, Strategy, or a related discipline. • Advanced degree (MBA or equivalent) from a globally recognized institution is highly desirable. Experience • Minimum 10+ years of progressive experience in value creation, strategy, investment management, or corporate development. • Experience ideally gained within investment funds, sovereign wealth funds, portfolio companies, or top-tier consulting firms. • Proven ability to lead and influence cross-sector initiatives and deliver measurable outcomes. Technical & Functional Skills • Strong analytical and project management capabilities. • Proficiency in preparing performance reports, dashboards, and executive presentations. • Familiarity with governance frameworks, performance tracking methodologies, and ESG standards. • Solid understanding of digital tools and data-driven decision-making. Behavioural Competencies • Strong interpersonal, communication, and stakeholder management skills. • Highly organized, detail-oriented, and proactive in managing multiple priorities. • Collaborative and team-oriented, with the ability to work across organizational and portfolio boundaries. • Demonstrates integrity, accountability, and discretion when handling confidential information. Critical Success Factors • Consistent delivery of high-quality analysis, reporting, and insights. • Effective collaboration with internal stakeholders and portfolio company leadership teams. • Proactive identification of opportunities for operational and performance improvement. • Strong follow-through on initiatives, governance actions, and execution commitments.",
+      "guidance": {
+        "showcase": [
+          "Show client-facing projects and structured commercial problem solving.",
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Practice profitability, market sizing and market entry cases.",
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "publishedAt": "2026-12-15",
+      "deadline": "",
+      "note": "Official Workable public posting. Verify eligibility and deadline on the employer posting.",
+      "publicationDateSource": "Employer Workable explicit publication date",
+      "publicationDateSourceUrl": "https://apply.workable.com/j/2F44761867",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": ""
     },
     {
       "id": "workday-0c644a08fe63cda801",
@@ -3236,6 +3833,28 @@
       "deadlineChangedAt": ""
     },
     {
+      "id": "board-d426cc32ce8cd063bc",
+      "title": "Senior Director - Governments & Public Finance, GCC - Dubai",
+      "company": "Fitch Ratings",
+      "url": "https://careers.fitch.group/job/Dubai-Senior-Director-Governments-&-Public-Finance%2C-GCC-Dubai-Duba/1264948901/",
+      "location": "Dubai, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "Fitch Ratings|official_board|careers.fitch.group|Dubai listings",
+      "sourceBoard": "Fitch Ratings",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
+      "boardUrl": "https://careers.fitch.group/search/?q=&locationsearch=Dubai",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "status": "active",
+      "eligibilityFlags": [
+        "Senior role – check years required"
+      ]
+    },
+    {
       "id": "oracle-3584861af29cafbefc",
       "company": "Goldman Sachs",
       "title": "2027 | EMEA | Dubai | Asset Management, Client Solutions Group - Third Party Wealth | Seasonal/Off-Cycle",
@@ -3262,7 +3881,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "detailsCheckedAt": "2026-12-27T21:40:40Z",
       "publishedAt": "2026-09-07",
       "deadline": "",
@@ -3299,7 +3918,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "detailsCheckedAt": "2026-12-26T06:08:06Z",
       "publishedAt": "2026-11-25",
       "deadline": "",
@@ -3338,7 +3957,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "detailsCheckedAt": "2026-12-26T06:08:06Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -3375,7 +3994,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "detailsCheckedAt": "2026-12-26T06:08:06Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -3435,9 +4054,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -3455,9 +4074,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -3477,9 +4096,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -3499,9 +4118,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -3521,9 +4140,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -3543,9 +4162,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -3565,9 +4184,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -3607,6 +4226,132 @@
       ],
       "note": "Application form accessible on 27 December; not a newly published job because posting date unavailable. Backup research services/client sourcing role, not investment banking or investment analysis.",
       "sourceKey": ""
+    },
+    {
+      "id": "board-f5e330ffe922e6bc75",
+      "title": "Associate Relationship Manager - International Middle Market - Corporate Banking",
+      "company": "HSBC",
+      "url": "https://apply.careers.hsbc.com/job/Abu-Dhabi-Associate-Relationship-Manager-International-Middle-Market-Corporate-Banking-Abu/1380994057/",
+      "location": "Abu Dhabi, UAE",
+      "description": "",
+      "programme": "Internship",
+      "source": "official_board",
+      "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Abu Dhabi listings",
+      "sourceBoard": "HSBC",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
+      "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Abu+Dhabi&q=",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "id": "board-8610b3b9ca4c7af493",
+      "title": "Investment Banking - Graduate",
+      "company": "HSBC",
+      "url": "https://apply.careers.hsbc.com/emergingtalent/job/Dubai-Investment-Banking-Graduate-Duba/1377484757/",
+      "location": "Dubai, UAE",
+      "description": "",
+      "programme": "Graduate / full-time",
+      "source": "official_board",
+      "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
+      "sourceBoard": "HSBC",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
+      "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "status": "active",
+      "eligibilityFlags": [
+        "Student or graduation rules – check eligibility"
+      ]
+    },
+    {
+      "id": "board-82c02f4d9f6f66e119",
+      "title": "Programme Manager - International Wealth & Private Banking",
+      "company": "HSBC",
+      "url": "https://apply.careers.hsbc.com/job/Dubai-Programme-Manager-International-Wealth-&-Private-Banking-Duba/1380564857/",
+      "location": "Dubai, UAE",
+      "description": "",
+      "programme": "Internship",
+      "source": "official_board",
+      "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
+      "sourceBoard": "HSBC",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
+      "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "id": "board-5216001cfcb582a999",
+      "title": "Relationship Management - Corporate and Institutional Banking - Graduate",
+      "company": "HSBC",
+      "url": "https://apply.careers.hsbc.com/emergingtalent/job/Dubai-Relationship-Management-Corporate-and-Institutional-Banking-Graduate-Duba/1377484357/",
+      "location": "Dubai, UAE",
+      "description": "",
+      "programme": "Graduate / full-time",
+      "source": "official_board",
+      "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
+      "sourceBoard": "HSBC",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
+      "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "status": "active",
+      "eligibilityFlags": [
+        "Student or graduation rules – check eligibility"
+      ]
+    },
+    {
+      "id": "board-0d12e57c849574bc3d",
+      "title": "Relationship Manager - Portfolio Coverage - Corporate Banking ( UAE National Role )",
+      "company": "HSBC",
+      "url": "https://apply.careers.hsbc.com/job/Dubai-Relationship-Manager-Portfolio-Coverage-Corporate-Banking-%28-UAE-National-Role-%29-Duba/1380448857/",
+      "location": "UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
+      "sourceBoard": "HSBC",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
+      "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "id": "board-40f1d184d4f5a5e7ed",
+      "title": "Senior Relationship Manager - Corporate Banking",
+      "company": "HSBC",
+      "url": "https://apply.careers.hsbc.com/job/Abu-Dhabi-Senior-Relationship-Manager-Corporate-Banking-Abu/1381025057/",
+      "location": "Abu Dhabi, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Abu Dhabi listings",
+      "sourceBoard": "HSBC",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
+      "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Abu+Dhabi&q=",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "status": "active",
+      "eligibilityFlags": [
+        "Senior role – check years required"
+      ]
     },
     {
       "id": "oracle-659481b65eaba1f7eb",
@@ -3668,8 +4413,8 @@
       "sourceKey": "Jefferies|official_board|jefferies.tal.net|Campus",
       "description": "",
       "sourceBoard": "Jefferies",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://jefferies.tal.net/candidate/jobboard/vacancy/2/adv/?clear=1",
       "firstSeenAt": "2026-10-29"
     },
@@ -3702,7 +4447,7 @@
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "detailsCheckedAt": "2026-12-27T05:56:56Z",
       "publishedAt": "2026-12-14",
       "deadline": "2027-02-24",
@@ -3937,7 +4682,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:37:00Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -3988,7 +4733,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -4008,9 +4753,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4032,9 +4777,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4056,9 +4801,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4078,9 +4823,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4102,9 +4847,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4126,9 +4871,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4150,9 +4895,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4243,9 +4988,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4267,9 +5012,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4289,9 +5034,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4313,9 +5058,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4337,9 +5082,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-23",
       "firstSeenAt": "2026-12-23T19:00:00Z",
@@ -4361,9 +5106,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4385,9 +5130,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4409,9 +5154,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4529,7 +5274,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "deadlineSource": ""
     },
     {
@@ -4561,7 +5306,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "deadlineSource": ""
     },
     {
@@ -4593,12 +5338,34 @@
       "description": "Dubai Global Advisory internship in the Debt Advisory and Restructuring team. Support financing transactions across industries, capital structure analysis, debt raising and recapitalisations. The team considers corporate finance experience with clear interest in debt advisory or restructuring. Demonstrate strong academics, numerical analysis, attention to detail and coordination under tight deadlines. Tools include Excel, PowerPoint, Word and research platforms such as Capital IQ, Bloomberg and FactSet. English fluency is required. Arabic and regional transaction experience are advantageous.",
       "note": "Official employer opportunity page listed and linked to application on 27 December. Exact work authorization, start day and application cap require confirmation. Previously recorded deadline retained; current direct ATS detail no longer displays date.",
       "sourceBoard": "Rothschild & Co",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
-      "boardSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://rothschildandco.tal.net/vx/mobile-0/appcentre-1/brand-4/spa-1/candidate/jobboard/vacancy/2",
       "firstSeenAt": "2026-12-22",
       "detailsCheckedAt": "2026-12-27T21:23:00Z",
       "descriptionSourceUrl": "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/uae-dubai-financing-solutions-restructuring-long-term-internship/"
+    },
+    {
+      "id": "board-b7e3770251631b7b92",
+      "title": "Advisory - Assistant Vice President",
+      "company": "SMBC",
+      "url": "https://careersemea.smbcgroup.com/job/Dubai-Advisory-Assistant-Vice-President-PO-Box-506/1466409133/",
+      "location": "Dubai, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "SMBC|official_board|careersemea.smbcgroup.com|Dubai listings",
+      "sourceBoard": "SMBC",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
+      "boardUrl": "https://careersemea.smbcgroup.com/search/?q=&locationsearch=Dubai",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "status": "active",
+      "eligibilityFlags": [
+        "Senior role – check years required"
+      ]
     },
     {
       "id": "smartrecruiters-993cd19b2bf2987311",
@@ -4633,7 +5400,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "deadlineSource": ""
     },
     {
@@ -4681,6 +5448,44 @@
       "detailsCheckedAt": "2026-12-27T21:23:00Z"
     },
     {
+      "id": "greenhouse-87500923052a7bc2ef",
+      "company": "Strategy&",
+      "title": "Behavioral and Data Analyst",
+      "url": "https://www.strategyand.pwc.com/m1/en/careers.html?gh_jid=4350242101",
+      "location": "United Arab Emirates",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [],
+      "deadline": "",
+      "publishedAt": "",
+      "updatedAt": "2026-11-13",
+      "source": "greenhouse",
+      "sourceBoard": "Strategy&",
+      "status": "active",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Strategy&amp;amp; is a global strategy consulting business uniquely positioned to help deliver your best future: one that is built on differentiation from the inside out and tailored exactly to you. As part of PwC, every day we’re building the winning systems that are at the heart of growth. We combine our powerful foresight with this tangible know-how, technology, and scale to help you create a better, more transformative strategy from day one.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;As the only at-scale strategy business that’s part of a global professional services network, we embed our strategy capabilities with frontline teams across PwC to show you where you need to go, the choices you’ll need to make to get there, and how to get it right.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;The result is an authentic strategy process powerful enough to capture possibility, while pragmatic enough to ensure effective delivery. It’s the strategy that gets an organization through the changes of today and drives results that redefine tomorrow. It’s the strategy that turns vision into reality. It’s strategy, made real.&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;The Ideation Center is the think tank arm of Strategy that focuses on thought leadership and growth of a number of distinct functional capabilities, such as behavioral economics, evidence generation, foresight, and innovation as a service. Within this context, the Ideation Center is growing its behavioral science capacity to work on the application of behavioral insights into a variety of policy areas and for a number of projects and programs. We are looking for a Behavioral and Data Analyst who will support in implementing evidence-based research.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Primary duties and responsibilities&lt;/strong&gt;&lt;br&gt;- Apply mixed analytical and statistical methods, including quantitative, qualitative, and computational&amp;nbsp;methods, to various projects and programs as needed&lt;br&gt;- Develop appropriate research questions, design research protocols, and conceptualize methodologies, such&amp;nbsp;as data collection plans, analysis plans, and data interpretation&lt;br&gt;- Design research and evaluation protocols (e.g., experiment research design for Randomized Control Trials&amp;nbsp;(RCTs), sample size, randomization, power calculation)&lt;br&gt;- Support in designing, validating, and deploying surveys that improve understanding of beliefs, attitudes,&amp;nbsp;and behaviors&lt;br&gt;- Identify relevant data sources and sets to mine, and collect large structured and unstructured data sets and&amp;nbsp;variables&lt;br&gt;- Design qualitative research protocols (e.g., conduct interviews, focus groups, or observations related to&amp;nbsp;behavioral topics) and report on findings&lt;br&gt;- Devise and utilize algorithms and models to mine big data stores, perform data and error analysis to&amp;nbsp;improve models, and clean and validate data for uniformity and accuracy&lt;br&gt;- Implement predictive, statistical, and econometric modeling and analyses&lt;br&gt;- Code and analyze data and perform quantitative statistical data analyses&lt;br&gt;- Synthesize research findings and conclusions based on qualitative and quantitative research&lt;br&gt;- Develop data visualizations, experimenting with various technologies and tools for creating data-driven&amp;nbsp;insights&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Knowledge, skills, and abilities&lt;/strong&gt;&lt;br&gt;Qualifications:&lt;br&gt;- Master’s degree in economics, data science, behavioral science, psychology, social sciences, statistics, or any&amp;nbsp;related field&lt;br&gt;- 4+ years relevant experience with evidence of research in psychology and/or cognitive science, survey&amp;nbsp;design and analysis and other human data collection approaches, RCTs or experimental methods, and/or&amp;nbsp;quantitative and qualitative analysis&lt;br&gt;- Experience using standard software packages to analyze and visualize quantitative data (e.g. SPSS, R, Stata,Tableau)&lt;br&gt;- Experience in advanced statistical techniques and concepts (regression, properties of distributions,&amp;nbsp;statistical tests and proper usage, etc.) and their applications&lt;br&gt;- Experience in implementing various data visualization techniques&lt;br&gt;- Experience working with unstructured data, data mining, and testing&lt;br&gt;- Experience collecting original human subjects’ data in experimental and field settings&lt;br&gt;- Ability to effectively communicate research findings&lt;br&gt;- Demonstrated experience in scientific and technical writing&lt;/p&gt;\n&lt;p&gt;Skills:&lt;br&gt;- Excellent data analysis skills&lt;br&gt;- Excellent quantitative and analytical research skills&lt;br&gt;- Excellent written and verbal communication skills&lt;br&gt;- Fluency in English is a must, and competency in Arabic is strongly preferred&lt;/p&gt;",
+      "guidance": {
+        "showcase": [
+          "Show client-facing projects and structured commercial problem solving.",
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Practice profitability, market sizing and market entry cases.",
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "note": "Employer-published Greenhouse posting; API updated_at is not necessarily the original posting date. Check requirements and deadline on the employer page.",
+      "sourceKey": "Strategy&|greenhouse||strategyandmiddleeast",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T22:26:20Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
+      "previousDeadline": "",
+      "deadlineChangedAt": "",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": "",
+      "relistedAt": ""
+    },
+    {
       "id": "greenhouse-5f1faef9820d571c90",
       "company": "Teneo",
       "title": "Management Consulting, Director",
@@ -4713,7 +5518,7 @@
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -4753,7 +5558,7 @@
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -4795,7 +5600,7 @@
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T22:18:41Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -4907,9 +5712,9 @@
       "source": "official_board",
       "sourceKey": "talabat|official_board|careers.deliveryhero.com|UAE public listings",
       "sourceBoard": "talabat",
-      "lastSeenAt": "2026-12-27T22:03:05Z",
+      "lastSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T22:03:05Z",
+      "boardSeenAt": "2026-12-27T22:26:20Z",
       "boardUrl": "https://careers.deliveryhero.com/talabat-jobs",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",

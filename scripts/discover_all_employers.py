@@ -139,9 +139,9 @@ def robot_policy(url):
     with LOCK:cached=ROBOTS.get(host)
     if cached is not None:return cached
     try:
-        body,_,redirect,truncated=raw_fetch(robot_url,limit=200000)
+        body,ctype,redirect,truncated=raw_fetch(robot_url,limit=200000)
         # Do not silently treat off-domain or redirected robots as permission.
-        if redirect or truncated:raise Blocked('robots_unavailable','Robots rules redirected or incomplete')
+        if redirect or truncated or 'html' in ctype:raise Blocked('robots_unavailable','Robots rules redirected, incomplete or not plain text')
         parser=RobotFileParser();parser.set_url(robot_url);parser.parse(body.decode('utf-8','replace').splitlines())
         policy=parser
     except HTTPError as exc:
@@ -155,9 +155,9 @@ def robot_policy(url):
 
 def fetch(url,origin,accept_json=False):
     """Validate and check rules at every hop; no bypass or credentialed access."""
-    current=norm(url)
+    current=norm(url);prior=current
     for _ in range(MAX_REDIRECTS+1):
-        if not current or not linked_allowed(current,url,origin):raise Blocked('untrusted_redirect','Redirect left official employer/ATS allowlist')
+        if not current or not linked_allowed(current,prior,origin):raise Blocked('untrusted_redirect','Redirect left official employer/ATS allowlist')
         policy=robot_policy(current)
         if policy is not True and not policy.can_fetch(AGENT,current):raise Blocked('robots_blocked','Robots disallows this path')
         delay=0.8 if policy is True else max(.8,float(policy.crawl_delay(AGENT) or policy.crawl_delay('*') or 0))
@@ -166,7 +166,7 @@ def fetch(url,origin,accept_json=False):
             if rate and rate.requests:delay=max(delay,rate.seconds/rate.requests)
         if delay>10:raise Blocked('budget_deferred','Robots crawl-delay exceeds bounded scan budget')
         body,ctype,redirect,truncated=raw_fetch(current,delay=delay)
-        if redirect:current=norm(redirect,current);continue
+        if redirect:prior=current;current=norm(redirect,current);continue
         if accept_json:
             if 'json' not in ctype:raise ValueError('Expected JSON response')
         elif 'html' not in ctype:raise ValueError('Expected HTML response')
@@ -293,6 +293,14 @@ def check(c,previous=None,configured=None):
             routes.setdefault(u,{'url':u,'provider':platform(u) or 'official_page','evidence':reason,'foundOn':found_on})
     add_route(start,'configured_careers_url',start)
     failures=[];fingerprints=[];provider_evidence=0;structured_evidence=0
+    configured_tenants={(f.get('provider'),str(f.get('board','')).lower()) for f in configured}
+    def add_feed(api,found_on,next_items):
+        # The main collector handles exact configured tenant endpoints. Discovery
+        # still records the official route but does not duplicate that API call.
+        integrated=tenant(api) in configured_tenants
+        add_route(api,'configured_provider_feed' if integrated else 'public_provider_feed',found_on)
+        if not integrated and api not in queued:
+            queued.add(api);next_items.append((api,'provider_feed'))
     while queue and r['pagesAttempted']<MAX_PAGES and len(jobs)<MAX_JOBS:
         target,reason=queue.pop(0)
         if target in seen:continue
@@ -319,16 +327,14 @@ def check(c,previous=None,configured=None):
                 next_items=[]
                 feed=public_feed(final)
                 if feed:
-                    _,api=feed;add_route(api,'public_provider_feed',final)
-                    if api not in queued:queued.add(api);next_items.append((api,'provider_feed'))
+                    _,api=feed;add_feed(api,final,next_items)
                 for dest,kind in discovered:
                     add_route(dest,kind,final)
                     # Do not crawl individual posting detail pages here.
                     if kind=='structured_link' or re.search(r'(?i)/(?:job|jobs|posting|position)/[0-9a-f-]{6,}(?:/|$)',urlparse(dest).path):continue
                     feed=public_feed(dest)
                     if feed:
-                        _,api=feed;add_route(api,'public_provider_feed',dest)
-                        if api not in queued:queued.add(api);next_items.append((api,'provider_feed'))
+                        _,api=feed;add_feed(api,dest,next_items)
                     if dest not in queued:queued.add(dest);next_items.append((dest,kind))
                 # Prefer public provider feeds, then actual boards/pagination; never unlimited follow.
                 queue.extend(sorted(next_items,key=lambda x:{'provider_feed':0,'linked_ats':1,'pagination':2}.get(x[1],3))[:max(0,MAX_QUEUE-len(queue))])
@@ -365,7 +371,7 @@ def check(c,previous=None,configured=None):
         r['previousCandidateCount']=len(previous['jobs'])
     r['retryRecommended']=r['status'] in TRANSIENT or bool(failures) or bool(queue) or r['status'] in ('routes_identified_unverified','page_reachable_no_verified_feed','invalid_official_url')
     if r['retryRecommended']:
-        delay=24 if r['status'] in ('robots_blocked','robots_unavailable','rate_limited') else 6
+        delay=24 if any(x['status'] in ('robots_blocked','robots_unavailable','rate_limited') for x in failures) else 6
         r['nextRetryAt']=(datetime.now(timezone.utc)+timedelta(hours=delay)).replace(microsecond=0).isoformat()
     if configured:r['configuredProviders']=sorted({f['provider'] for f in configured})
     return r

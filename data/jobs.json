@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T21:24:21Z",
-    "lastAttemptAt": "2026-12-27T21:24:21Z",
-    "lastSuccessfulAt": "2026-12-27T21:24:21Z",
+    "generatedAt": "2026-12-27T21:40:40Z",
+    "lastAttemptAt": "2026-12-27T21:40:40Z",
+    "lastSuccessfulAt": "2026-12-27T21:40:40Z",
     "scanMode": "slot0",
-    "feedsAttemptedLastRun": 43,
-    "configuredFeeds": 88,
+    "feedsAttemptedLastRun": 46,
+    "configuredFeeds": 109,
     "hostCooldowns": {
       "vontobel.wd3.myworkdayjobs.com": 1798428305.6365669,
       "fil.wd3.myworkdayjobs.com": 1798428311.4805,
       "barclays.wd3.myworkdayjobs.com": 1798428312.036556
     },
     "workdayCooldownUntil": 1798428312.036556,
-    "newRolesLastRun": 3,
+    "newRolesLastRun": 15,
     "deadlineChangesLastRun": 0,
     "deadlineChangedIds": [],
     "sources": [
@@ -21,11 +21,11 @@
         "board": "CampusHiring",
         "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
         "status": "partial",
-        "count": 3,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "count": 4,
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "JPMorgan Chase",
@@ -33,7 +33,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "oracle",
         "error": "Oracle UAE search unavailable: HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily",
         "lastSuccessAt": "2026-12-27T13:31:27Z"
@@ -44,7 +44,7 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "oracle",
         "error": "Oracle UAE search unavailable: HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily; HTTP Error 302: Moved Temporarily",
         "lastSuccessAt": "2026-12-27T13:31:27Z"
@@ -53,27 +53,33 @@
         "company": "FTI Consulting",
         "board": "FTIConsultingCareers",
         "sourceKey": "FTI Consulting|workday|fticonsulting.wd108.myworkdayjobs.com|FTIConsultingCareers",
-        "status": "partial",
-        "count": 1,
+        "status": "deferred",
+        "count": null,
         "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 8,
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Fidelity International",
         "board": "001",
         "sourceKey": "Fidelity International|workday|fil.wd3.myworkdayjobs.com|001",
-        "status": "partial",
-        "count": 0,
+        "status": "deferred",
+        "count": null,
         "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 0,
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Wellington Management",
@@ -87,7 +93,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-25T13:58:55Z",
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -97,10 +103,10 @@
         "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 212,
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "MUFG",
@@ -112,7 +118,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -125,7 +131,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -134,9 +140,9 @@
         "sourceKey": "Point72|greenhouse||point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "Bank of America",
@@ -148,19 +154,21 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Barclays",
         "board": "External_Career_Site_Barclays",
         "sourceKey": "Barclays|workday|barclays.wd3.myworkdayjobs.com|External_Career_Site_Barclays",
-        "status": "failed",
+        "status": "deferred",
         "count": null,
         "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "workday",
-        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests",
-        "lastSuccessAt": null
+        "error": "Rate-limit cooldown active; no new request sent",
+        "lastSuccessAt": null,
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Citi",
@@ -172,7 +180,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -185,7 +193,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -198,7 +206,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -213,7 +221,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-26T13:21:44Z",
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -227,7 +235,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -240,7 +248,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -249,9 +257,9 @@
         "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "Addepar",
@@ -269,9 +277,9 @@
         "sourceKey": "Teneo|greenhouse||teneolinkedin",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "Guidepoint",
@@ -305,7 +313,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-27T05:56:56Z",
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -361,7 +369,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-27T05:56:56Z",
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -406,12 +414,14 @@
         "company": "Vontobel Asset Management",
         "board": "Vontobel_External_Career",
         "sourceKey": "Vontobel Asset Management|workday|vontobel.wd3.myworkdayjobs.com|Vontobel_External_Career",
-        "status": "failed",
+        "status": "deferred",
         "count": null,
         "checkedAt": "2026-12-27T21:24:21Z",
         "provider": "workday",
-        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests",
-        "lastSuccessAt": null
+        "error": "Rate-limit cooldown active; no new request sent",
+        "lastSuccessAt": null,
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
+        "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
         "company": "Accenture Strategy",
@@ -423,7 +433,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -473,7 +483,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -515,7 +525,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-26T21:52:03Z",
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -529,7 +539,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -557,7 +567,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-25T06:21:24Z",
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -567,9 +577,9 @@
         "sourceKey": "General Atlantic|greenhouse||generalatlantic",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "ICG",
@@ -581,7 +591,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -596,7 +606,7 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-27T05:56:56Z",
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
@@ -619,9 +629,9 @@
         "sourceKey": "TPG|greenhouse||tpgcareers",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "LSEG",
@@ -646,7 +656,7 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T21:24:21Z",
+        "lastAttemptAt": "2026-12-27T21:40:40Z",
         "nextEligibleAt": "2026-12-28T03:25:12.036556+00:00"
       },
       {
@@ -656,9 +666,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "Fidelity International",
@@ -667,9 +677,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "Bank of America",
@@ -678,9 +688,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "Jefferies",
@@ -689,9 +699,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "Citi",
@@ -700,9 +710,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 4,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "Barclays",
@@ -711,9 +721,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "HSBC",
@@ -722,7 +732,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -733,7 +743,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -744,7 +754,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "HTTP Error 403: Forbidden",
         "lastSuccessAt": null
       },
@@ -755,9 +765,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 8,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "PwC Consulting",
@@ -766,9 +776,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 7,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "EY-Parthenon",
@@ -777,7 +787,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -788,7 +798,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -799,7 +809,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -810,7 +820,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -821,7 +831,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -832,7 +842,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "Unverified redirect destination",
         "lastSuccessAt": null
       },
@@ -843,7 +853,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -854,7 +864,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -865,7 +875,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -876,7 +886,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -887,7 +897,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -898,9 +908,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 2,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "Schroders",
@@ -909,7 +919,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -919,10 +929,10 @@
         "sourceKey": "Lazard|oracle|icbpjb.fa.ocs.oraclecloud.com|LazardStudentCareers",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "EQT",
@@ -930,9 +940,9 @@
         "sourceKey": "EQT|greenhouse||eqtpartners",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "Marshall Wace",
@@ -940,9 +950,9 @@
         "sourceKey": "Marshall Wace|greenhouse||marshallwace",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "Standard Bank Group",
@@ -950,10 +960,10 @@
         "sourceKey": "Standard Bank Group|smartrecruiters||StandardBankGroup",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 122,
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "BlackRock",
@@ -962,9 +972,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 3,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "warning": "Public listing page only. Additional pages may exist.",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       },
       {
         "company": "Schroders",
@@ -972,16 +982,126 @@
         "sourceKey": "Schroders|oracle|ekbq.fa.em2.oraclecloud.com|Schroders-Careers",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-27T21:24:21Z",
+        "checkedAt": "2026-12-27T21:40:40Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-27T21:24:21Z"
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
+      },
+      {
+        "company": "NAMAA",
+        "board": "namaa",
+        "sourceKey": "NAMAA|greenhouse||namaa",
+        "status": "ok",
+        "count": 1,
+        "checkedAt": "2026-12-27T21:40:40Z",
+        "provider": "greenhouse",
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
+      },
+      {
+        "company": "ATOMS",
+        "board": "cssmerge",
+        "sourceKey": "ATOMS|greenhouse||cssmerge",
+        "status": "ok",
+        "count": 1,
+        "checkedAt": "2026-12-27T21:40:40Z",
+        "provider": "greenhouse",
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
+      },
+      {
+        "company": "Careem",
+        "board": "careem",
+        "sourceKey": "Careem|greenhouse||careem",
+        "status": "ok",
+        "count": 0,
+        "checkedAt": "2026-12-27T21:40:40Z",
+        "provider": "greenhouse",
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
+      },
+      {
+        "company": "Visa",
+        "board": "Visa",
+        "sourceKey": "Visa|smartrecruiters||Visa",
+        "status": "ok",
+        "count": 0,
+        "checkedAt": "2026-12-27T21:40:40Z",
+        "provider": "smartrecruiters",
+        "totalBoardPostings": 0,
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
+      },
+      {
+        "company": "DP World",
+        "board": "CX_1",
+        "sourceKey": "DP World|oracle|ehpv.fa.em2.oraclecloud.com|CX_1",
+        "status": "partial",
+        "count": 1,
+        "checkedAt": "2026-12-27T21:40:40Z",
+        "provider": "oracle",
+        "warning": "UAE keyword scan; no closure inferred. ",
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
+      },
+      {
+        "company": "Chalhoub Group",
+        "board": "UAE public listings",
+        "sourceKey": "Chalhoub Group|official_board|careers.chalhoubgroup.com|UAE public listings",
+        "provider": "official_board",
+        "status": "partial",
+        "count": 9,
+        "checkedAt": "2026-12-27T21:40:40Z",
+        "warning": "Public listing page only. Additional pages may exist.",
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
+      },
+      {
+        "company": "talabat",
+        "board": "UAE public listings",
+        "sourceKey": "talabat|official_board|careers.deliveryhero.com|UAE public listings",
+        "provider": "official_board",
+        "status": "partial",
+        "count": 3,
+        "checkedAt": "2026-12-27T21:40:40Z",
+        "warning": "Public listing page only. Additional pages may exist.",
+        "lastSuccessAt": "2026-12-27T21:40:40Z"
       }
     ],
     "note": "Only successfully completed full-board scans are comprehensive for a configured feed. Workday geographic fallback scans are partial and may miss UAE jobs. Other employer portals need separate monitoring; missing deadlines remain blank.",
-    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG, EQT, Marshall Wace, Standard Bank Group. Geographic partial: Goldman Sachs, FTI Consulting, Fidelity International, Rothschild & Co, Fidelity International, Bank of America, Jefferies, Citi, Barclays, PwC Deals, PwC Consulting, Accor, Lazard, BlackRock, Schroders. Other employers: official career portals."
+    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG, EQT, Marshall Wace, Standard Bank Group, NAMAA, ATOMS, Careem, Visa. Geographic partial: Goldman Sachs, Rothschild & Co, Fidelity International, Bank of America, Jefferies, Citi, Barclays, PwC Deals, PwC Consulting, Accor, Lazard, BlackRock, Schroders, DP World, Chalhoub Group, talabat. Other employers: official career portals."
   },
   "jobs": [
+    {
+      "id": "greenhouse-7ccd7bc4af414b66fd",
+      "company": "ATOMS",
+      "title": "Real Estate Analyst",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8999776002",
+      "location": "Dubai, UAE",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [],
+      "deadline": "",
+      "publishedAt": "",
+      "updatedAt": "2026-12-24",
+      "source": "greenhouse",
+      "sourceBoard": "ATOMS",
+      "status": "active",
+      "description": "&lt;p&gt;&lt;strong&gt;Who we are&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Namaa, we build and operate tech-enabled urban infrastructure that gives consumers fast, reliable access to meals, groceries, and everyday essentials.&lt;/p&gt;\n&lt;p&gt;Traditional retail models, built around brick-and-mortar locations, often struggle to compete in today’s digital-first landscape. Challenges such as cost efficiency per square foot, logistics-optimized locations, and seamless technology integration have made it clear that a new approach is needed.&lt;/p&gt;\n&lt;p&gt;We believe the future of foodservice and commerce lies in purpose-built infrastructure designed for speed, accuracy, and scalability. That’s why Namaa was established—to power the next generation of digital food and quick commerce ecosystems across the Middle East.&lt;/p&gt;\n&lt;p&gt;Our ecosystem is driven by a portfolio of specialized business units, including &lt;strong&gt;KitchenPark&lt;/strong&gt;, &lt;strong&gt;CloudRetail&lt;/strong&gt;, and &lt;strong&gt;Profood Properties&lt;/strong&gt;, each playing a key role in enabling brands to grow and thrive in an increasingly on-demand world.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are seeking a highly motivated and detail-oriented Junior Analyst in our Real Estate division to support our team in sourcing new properties across the UAE, evaluating investment opportunities, and providing strategic insights. The ideal candidate will have a strong background in market analysis (ideally commercial real estate), financial modelling, or mechanical/facility/civil/construction engineering.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Source new properties, landlords, and local authority areas&lt;/li&gt;\n&lt;li&gt;Negotiate with owners and/or landlords&lt;/li&gt;\n&lt;li&gt;Conduct comprehensive market research and analysis to identify real estate trends, opportunities, and risks.&lt;/li&gt;\n&lt;li&gt;Prepare detailed financial models, forecasts, and feasibility studies for potential investments and developments.&lt;/li&gt;\n&lt;li&gt;Assist in the preparation of investment memorandums, presentations, and reports for stakeholders.&lt;/li&gt;\n&lt;li&gt;Monitor and analyze key economic indicators, regulatory changes, and market dynamics impacting the real estate sector in the UAE&lt;/li&gt;\n&lt;li&gt;Collaborate with cross-functional teams, including finance, legal, and development, to support decision-making processes.&lt;/li&gt;\n&lt;li&gt;Maintain and update real estate databases, ensuring data accuracy and integrity.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What we&#39;re looking for&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor’s degree in Real Estate, Architecture, or Engineering&lt;/li&gt;\n&lt;li&gt;Strong proficiency in financial modelling, Excel, and data analysis tools.&lt;/li&gt;\n&lt;li&gt;Excellent analytical and quantitative skills with attention to detail.&lt;/li&gt;\n&lt;li&gt;An understanding of the commercial real estate market in the UAE&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Strong written and verbal communication skills in English and Arabic (essential), with the ability to present complex information clearly and concisely.&lt;/li&gt;\n&lt;li&gt;Ability to work independently and as part of a team in a fast-paced environment.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Preferred qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Curiosity - an insatiable appetite to understand customers’ challenges; a lifelong learner, coachable&lt;/li&gt;\n&lt;li&gt;Hustler - bold, hard-working and an inner drive to hit targets&lt;/li&gt;\n&lt;li&gt;Adaptability - you’re highly flexible and responsive to changing external conditions&lt;/li&gt;\n&lt;li&gt;Communicator - creative, innovative, strategic&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Why join us&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Demand for online food delivery is growing really fast! In the last 5 years, just in the US, the overall market has expanded 10X from $10B to $100B, and could expand to $500bn- $1T by 2030.&lt;/li&gt;\n&lt;li&gt;Changing the restaurant industry: You’ll be part of a team that helps restaurants succeed in online food delivery.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Collaborative environment: You will receive support and guidance from experienced colleagues and managers, helping you to learn, grow and achieve your goals, and you’ll work closely with other teams to ensure our customer’s success.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What else you need to know&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;This role is based in our Dubai office location. As a company driven by innovation and continuous change, close collaboration is essential. We’re constantly reimagining our industry, creating new products, and refining our processes, and we do our best work together. That’s why all of our office-based teams work onsite, five days a week.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Ready to join us as we serve those who serve others?&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;#LI-Onsite&lt;/em&gt;&lt;/p&gt;",
+      "guidance": {
+        "showcase": [
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "note": "Employer-published Greenhouse posting; API updated_at is not necessarily the original posting date. Check requirements and deadline on the employer page.",
+      "sourceKey": "ATOMS|greenhouse||cssmerge",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "previousDeadline": "",
+      "deadlineChangedAt": "",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": "",
+      "relistedAt": ""
+    },
     {
       "id": "board-86fe5ad336fb17a028",
       "title": "Cluster Financial Controller",
@@ -993,9 +1113,9 @@
       "source": "official_board",
       "sourceKey": "Accor|official_board|careers.accor.com|Employer listings",
       "sourceBoard": "Accor",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.accor.com/global/en/jobs?la=25.2048493&ln=Dubai+-+United+Arab+Emirates&lo=55.2707828&lr=1&options=&page=1&q=finance",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T20:07:47Z",
@@ -1015,9 +1135,9 @@
       "source": "official_board",
       "sourceKey": "Accor|official_board|careers.accor.com|Employer listings",
       "sourceBoard": "Accor",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.accor.com/global/en/jobs?la=25.2048493&ln=Dubai+-+United+Arab+Emirates&lo=55.2707828&lr=1&options=&page=1&q=finance",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T20:07:47Z",
@@ -1118,8 +1238,8 @@
       },
       "description": "",
       "sourceBoard": "Bank of America",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/jobboard/vacancy/1/adv/"
     },
     {
@@ -1205,9 +1325,9 @@
       "source": "official_board",
       "sourceKey": "Barclays|official_board|search.jobs.barclays|Employer listings",
       "sourceBoard": "Barclays",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://search.jobs.barclays/search-jobs/?alrpm=290557-292224&orgIds=13015",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -1219,13 +1339,48 @@
       "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
+      "id": "board-2e05840f4edf4b0ab7",
+      "title": "2027 Client & Product Graduate Rotational Program – Abu Dhabi",
+      "company": "BlackRock",
+      "url": "https://careers.blackrock.com/job/london/2027-client-and-product-graduate-rotational-program-emea/45831/97150826688",
+      "location": "Abu Dhabi, UAE",
+      "description": "",
+      "programme": "Graduate / full-time",
+      "source": "official_board",
+      "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
+      "sourceBoard": "BlackRock",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:24:21Z",
+      "status": "active",
+      "eligibilityFlags": [
+        "Student or graduation rules – check eligibility",
+        "Graduate from undergraduate or master’s degree by July 2027; confirm recency",
+        "One programme and one region; no more than two submissions for up to three functions; confirm original application status"
+      ],
+      "criteria": {
+        "graduateBy": "2027-07",
+        "checkDegree": true
+      },
+      "deadline": "2027-01-31",
+      "deadlineSource": "Employer Abu Dhabi posting",
+      "deadlineVerifiedAt": "2026-12-27",
+      "deadlineUrl": "https://careers.blackrock.com/job/london/2027-client-and-product-graduate-rotational-program-emea/45831/97150826688",
+      "publishedAt": "2026-06-30",
+      "publicationDateSource": "Official employer posting",
+      "publicationDateSourceUrl": "https://careers.blackrock.com/job/london/2027-client-and-product-graduate-rotational-program-emea/45831/97150826688"
+    },
+    {
       "source": "curated",
       "sourceBoard": "BlackRock",
       "status": "active",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:23:00Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "detailsCheckedAt": "2026-12-27T21:23:00Z",
       "manualVerifiedAt": "2026-12-27T21:23:00Z",
       "deadline": "2027-01-31",
@@ -1258,43 +1413,8 @@
       ],
       "note": "Older posting newly captured in tracker, not newly published. Actual application form opened on 27 December. Confirm graduation year and any prior BlackRock application. FAQ: https://careers.blackrock.com/en/candidate-faqs-emea",
       "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831"
-    },
-    {
-      "id": "board-2e05840f4edf4b0ab7",
-      "title": "2027 Client & Product Graduate Rotational Program – Abu Dhabi",
-      "company": "BlackRock",
-      "url": "https://careers.blackrock.com/job/london/2027-client-and-product-graduate-rotational-program-emea/45831/97150826688",
-      "location": "Abu Dhabi, UAE",
-      "description": "",
-      "programme": "Graduate / full-time",
-      "source": "official_board",
-      "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
-      "sourceBoard": "BlackRock",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
-      "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
-      "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
-      "firstSeen": "2026-12-27",
-      "firstSeenAt": "2026-12-27T21:24:21Z",
-      "status": "active",
-      "eligibilityFlags": [
-        "Student or graduation rules – check eligibility",
-        "Graduate from undergraduate or master’s degree by July 2027; confirm recency",
-        "One programme and one region; no more than two submissions for up to three functions; confirm original application status"
-      ],
-      "criteria": {
-        "graduateBy": "2027-07",
-        "checkDegree": true
-      },
-      "deadline": "2027-01-31",
-      "deadlineSource": "Employer Abu Dhabi posting",
-      "deadlineVerifiedAt": "2026-12-27",
-      "deadlineUrl": "https://careers.blackrock.com/job/london/2027-client-and-product-graduate-rotational-program-emea/45831/97150826688",
-      "publishedAt": "2026-06-30",
-      "publicationDateSource": "Official employer posting",
-      "publicationDateSourceUrl": "https://careers.blackrock.com/job/london/2027-client-and-product-graduate-rotational-program-emea/45831/97150826688"
     },
     {
       "id": "board-471230def9244f36f4",
@@ -1307,9 +1427,9 @@
       "source": "official_board",
       "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
       "sourceBoard": "BlackRock",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:24:21Z",
@@ -1329,6 +1449,247 @@
       "publishedAt": "2026-06-30",
       "publicationDateSource": "Official employer posting",
       "publicationDateSourceUrl": "https://careers.blackrock.com/job/london/2027-full-time-analyst-program-emea/45831/97150826656"
+    },
+    {
+      "source": "curated",
+      "sourceBoard": "Chalhoub Group",
+      "status": "active",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:37:00Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:37:00Z",
+      "detailsCheckedAt": "2026-12-27T21:37:00Z",
+      "manualVerifiedAt": "2026-12-27T21:37:00Z",
+      "deadline": "",
+      "publishedAt": "",
+      "id": "manual-chalhoub-8749497",
+      "company": "Chalhoub Group",
+      "title": "Analyst – FP&A (6-month temporary contract)",
+      "url": "https://careers.chalhoubgroup.com/jobs/8749497-analyst-fp-a-6-month-temporary-contract",
+      "location": "Dubai, UAE",
+      "programme": "Full-time / other",
+      "requisitionId": "8749497",
+      "duration": "6 months",
+      "description": "Accounting-focused FP&A temporary assignment, reporting, budget variance analysis and P&L reviews.",
+      "criteria": {
+        "minYears": 5
+      },
+      "eligibilityFlags": [
+        "At least five years of hands-on accounting experience",
+        "Bachelor’s degree in Accounting or Finance; ACCA highly preferred",
+        "Employer requires assessments and interviews completed independently without generative AI"
+      ],
+      "note": "Official application open, but the required experience is senior to typical analyst roles.",
+      "sourceKey": ""
+    },
+    {
+      "id": "board-f63641903a596f4ed5",
+      "title": "Associate - Merchandise Planning SUPPLY CHAIN & LOGISTICS · Dubai",
+      "company": "Chalhoub Group",
+      "url": "https://careers.chalhoubgroup.com/jobs/8911464-associate-merchandise-planning",
+      "location": "Dubai, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "Chalhoub Group|official_board|careers.chalhoubgroup.com|UAE public listings",
+      "sourceBoard": "Chalhoub Group",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.chalhoubgroup.com/jobs?country=United+Arab+Emirates",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "id": "board-0ca3dc04b4bcbb54b4",
+      "title": "Associate - Omni - Channel Operations E-COMMERCE · Dubai · On-site",
+      "company": "Chalhoub Group",
+      "url": "https://careers.chalhoubgroup.com/jobs/8861920-associate-omni-channel-operations",
+      "location": "Dubai, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "Chalhoub Group|official_board|careers.chalhoubgroup.com|UAE public listings",
+      "sourceBoard": "Chalhoub Group",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.chalhoubgroup.com/jobs?country=United+Arab+Emirates",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "id": "board-b68d6b0d97a9c37925",
+      "title": "Associate Social Media & Content (Tanagra) - Em... CREATIVE · Dubai",
+      "company": "Chalhoub Group",
+      "url": "https://careers.chalhoubgroup.com/jobs/8900921-associate-social-media-content-tanagra-emiratization",
+      "location": "Dubai, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "Chalhoub Group|official_board|careers.chalhoubgroup.com|UAE public listings",
+      "sourceBoard": "Chalhoub Group",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.chalhoubgroup.com/jobs?country=United+Arab+Emirates",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "source": "curated",
+      "sourceBoard": "Chalhoub Group",
+      "status": "active",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:37:00Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:37:00Z",
+      "detailsCheckedAt": "2026-12-27T21:37:00Z",
+      "manualVerifiedAt": "2026-12-27T21:37:00Z",
+      "deadline": "",
+      "publishedAt": "",
+      "id": "manual-chalhoub-8798679",
+      "company": "Chalhoub Group",
+      "title": "Associate – Finance",
+      "url": "https://careers.chalhoubgroup.com/jobs/8798679-associate-finance",
+      "location": "Dubai, UAE",
+      "programme": "Full-time / other",
+      "requisitionId": "8798679",
+      "description": "Finance reporting, analysis, account reviews, coordination with finance teams. Bachelor’s degree in Accounting, Finance or related field; approximately two years in finance, audit, accounting or FP&A; retail experience preferred.",
+      "eligibilityFlags": [
+        "Around two years of relevant finance, accounting, audit or FP&A experience",
+        "Relevant bachelor’s degree; retail experience preferred",
+        "Start date, deadline, work authorization and application cap not stated",
+        "Employer requires independent assessments and interviews without generative AI"
+      ],
+      "note": "Direct application control visible 27 December. Approximate experience requirement, not a guaranteed match; publication date unknown.",
+      "sourceKey": ""
+    },
+    {
+      "id": "board-fc596ae46c713e995b",
+      "title": "Beauty Consultant - Faces, Mall of the Emirates... RETAIL & DISTRIBUTION · Dubai",
+      "company": "Chalhoub Group",
+      "url": "https://careers.chalhoubgroup.com/jobs/8870928-beauty-consultant-faces-mall-of-the-emirates-emiratisation",
+      "location": "Dubai, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "Chalhoub Group|official_board|careers.chalhoubgroup.com|UAE public listings",
+      "sourceBoard": "Chalhoub Group",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.chalhoubgroup.com/jobs?country=United+Arab+Emirates",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "id": "board-78a116dddf6c8dde16",
+      "title": "Fashion Consultant - Tory Burch, Galleria Mall ... RETAIL & DISTRIBUTION · Abu Dhabi · On-site",
+      "company": "Chalhoub Group",
+      "url": "https://careers.chalhoubgroup.com/jobs/8888211-fashion-consultant-tory-burch-galleria-mall-emiratisation",
+      "location": "Abu Dhabi, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "Chalhoub Group|official_board|careers.chalhoubgroup.com|UAE public listings",
+      "sourceBoard": "Chalhoub Group",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.chalhoubgroup.com/jobs?country=United+Arab+Emirates",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "id": "board-f92a42d88f5349c6d8",
+      "title": "Fashion Consultant - Tryano, Yas Mall RETAIL & DISTRIBUTION · Abu Dhabi",
+      "company": "Chalhoub Group",
+      "url": "https://careers.chalhoubgroup.com/jobs/8887729-fashion-consultant-tryano-yas-mall",
+      "location": "Abu Dhabi, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "Chalhoub Group|official_board|careers.chalhoubgroup.com|UAE public listings",
+      "sourceBoard": "Chalhoub Group",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.chalhoubgroup.com/jobs?country=United+Arab+Emirates",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "id": "board-49933183f6920acafc",
+      "title": "HR Consultant (6-Month Contract) PEOPLE & CULTURE · Dubai",
+      "company": "Chalhoub Group",
+      "url": "https://careers.chalhoubgroup.com/jobs/8888853-hr-consultant-6-month-contract",
+      "location": "Dubai, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "Chalhoub Group|official_board|careers.chalhoubgroup.com|UAE public listings",
+      "sourceBoard": "Chalhoub Group",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.chalhoubgroup.com/jobs?country=United+Arab+Emirates",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "id": "board-5e6bbc74375d52f185",
+      "title": "Part-Time Fashion Consultant - Swarovski, Mirdi... RETAIL & DISTRIBUTION · Dubai · On-site",
+      "company": "Chalhoub Group",
+      "url": "https://careers.chalhoubgroup.com/jobs/8849174-part-time-fashion-consultant-swarovski-mirdif-city-center-emiratisation",
+      "location": "Dubai, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "Chalhoub Group|official_board|careers.chalhoubgroup.com|UAE public listings",
+      "sourceBoard": "Chalhoub Group",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.chalhoubgroup.com/jobs?country=United+Arab+Emirates",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "id": "board-778834ec03d0c82b2c",
+      "title": "Part-Time Fashion Consultant, Lacoste - Dubai M... RETAIL & DISTRIBUTION · Dubai · On-site",
+      "company": "Chalhoub Group",
+      "url": "https://careers.chalhoubgroup.com/jobs/8864673-part-time-fashion-consultant-lacoste-dubai-mall-emiratisation",
+      "location": "Dubai, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "Chalhoub Group|official_board|careers.chalhoubgroup.com|UAE public listings",
+      "sourceBoard": "Chalhoub Group",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.chalhoubgroup.com/jobs?country=United+Arab+Emirates",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "status": "active",
+      "eligibilityFlags": []
     },
     {
       "id": "workday-9281a1be9ca10abf81",
@@ -1480,9 +1841,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -1502,9 +1863,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-25",
       "firstSeenAt": "2026-12-25T13:58:55Z",
@@ -1619,9 +1980,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2335,9 +2696,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2378,6 +2739,43 @@
       "description": " The Audit Manager is responsible for delivering audit assurance activities with primary coverage of Risk, while also participating in Citibank UAE cross-discipline audits.      Responsibilities:     Participate and lead the Citibank UAE audits including drafting audit reports, presenting issues to the business, and discussing practical and sustainable solutions.  Participate in the annual audit planning process to ensure alignment with business risks, regulatory requirements, and emerging risks.  Monitor regulatory developments to ensure audit coverage addresses applicable regulatory requirements.  Conduct audit and regulatory issue validations, risk assessments, business monitoring and governance committee reports.  Apply professional judgement in evaluating risks and forming audit conclusions, escalate significant risks accordingly.  Adhere to Internal Audit standards, policies, and regulatory requirements while providing timely and effective audit assurance; ensure established timelines and budgets are met.  Contribute to continuous improvement of audit assurance processes, including development of data analytics and usage of AI tools to enhance audit efficiency and coverage.  Develop and maintain effective relationships with stakeholders to ensure strong understanding of the business.  Act as trusted advisor to stakeholders by providing independent challenge and risk-based insights.       Qualifications:     6 – 10 years of experience in a related role  Solid understanding of Risk Management practices, and the related regulatory environment  Related certifications (CPA, ACA, CFA, CIA, CISA, ACAMS or similar) preferred  Proven ability to execute concurrently on a portfolio of high quality deliverables according to strict timetables  Demonstrated ability to implement continuous improvement and innovation in audit tools and techniques  Consistently demonstrates clear and concise written and verbal communication  Demonstrated ability to remain unbiased in a diverse working environment  Effective project management skills and negotiation skills       Education:     Bachelor’s degree/University degree or equivalent experience  Master’s degree preferred                     ------------------------------------------------------               Job Family Group:   Internal Audit             ------------------------------------------------------               Job Family:  Audit         ------------------------------------------------------           Time Type:  Full time   ------------------------------------------------------     Most Relevant Skills   Controls Assessment, Data Analysis, Industry Knowledge, Issue Management, Laws and Regulations, Risk Management Lifecycle, Root Cause Analysis. ------------------------------------------------------   Other Relevant Skills   For complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------    Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law.             If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review     Accessibility at Citi  .      View Citi’s   EEO Policy Statement   and the   Know Your Rights   poster.   ",
       "deadlineSource": "",
       "sourceKey": "Citi|workday|citi.wd5.myworkdayjobs.com|2"
+    },
+    {
+      "id": "oracle-fe0f6a9d27fafcab21",
+      "company": "DP World",
+      "title": "Omani Internship Program 2027",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28765",
+      "source": "oracle",
+      "sourceBoard": "DP World",
+      "sourceKey": "DP World|oracle|ehpv.fa.em2.oraclecloud.com|CX_1",
+      "status": "active",
+      "programme": "Internship",
+      "eligibilityFlags": [
+        "Final-year requirement – verify graduation date"
+      ],
+      "description": "&nbsp;      About the programme   DP World, one of the world's leading providers of ports, logistics and supply chain solutions, is offering Omani final-year bachelor's students a four-week internship at its offices in Jebel Ali, Dubai. Each intern will be placed in a DP World department related to their major, gaining hands-on experience in a global work environment that strengthens their readiness for the Omani job market.   Who can apply  Omani final-year bachelor's students in the following majors: • Accounting and Finance • International Business • E-Marketing • E-Business Management • Global Supply Chain Management and Logistics • Management Information Systems • Mechanical Engineering • Human Resources Management   Programme details  • Duration: four weeks&nbsp;  • Location: DP World offices, Jebel Ali, Dubai (interns will need to stay in Dubai for the duration of the internship) • Timing: Final dates to be confirmed &nbsp;   How to apply  Complete the online application form. Shortlisted applicants will be invited to a short interview.",
+      "guidance": {
+        "showcase": [
+          "Quantified achievements and analytical projects."
+        ],
+        "workOn": [
+          "Review employer requirements and prepare relevant examples."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "detailsCheckedAt": "2026-12-27T21:40:40Z",
+      "publishedAt": "2026-12-08",
+      "deadline": "2027-12-31",
+      "publicationDateSource": "Employer Oracle posting date",
+      "publicationDateSourceUrl": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28765",
+      "deadlineSource": "Employer Oracle structured deadline",
+      "deadlineVerifiedAt": "2026-12-27",
+      "note": "Official Oracle Candidate Experience posting; UAE keyword scan is partial. Check full eligibility and live status."
     },
     {
       "id": "workday-0c644a08fe63cda801",
@@ -2539,6 +2937,43 @@
       "deadlineChangedAt": ""
     },
     {
+      "id": "oracle-3584861af29cafbefc",
+      "company": "Goldman Sachs",
+      "title": "2027 | EMEA | Dubai | Asset Management, Client Solutions Group - Third Party Wealth | Seasonal/Off-Cycle",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/183943",
+      "source": "oracle",
+      "sourceBoard": "Goldman Sachs",
+      "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
+      "status": "active",
+      "programme": "Off-cycle internship",
+      "eligibilityFlags": [
+        "Student or graduation rules – check eligibility"
+      ],
+      "description": " ",
+      "guidance": {
+        "showcase": [
+          "Quantified achievements and analytical projects."
+        ],
+        "workOn": [
+          "Review employer requirements and prepare relevant examples."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "detailsCheckedAt": "2026-12-27T21:40:40Z",
+      "publishedAt": "2026-09-07",
+      "deadline": "",
+      "publicationDateSource": "Employer Oracle posting date",
+      "publicationDateSourceUrl": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/183943",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": "",
+      "note": "Official Oracle Candidate Experience posting; UAE keyword scan is partial. Check full eligibility and live status."
+    },
+    {
       "id": "oracle-d510b8c2604d2f12ff",
       "company": "Goldman Sachs",
       "title": "2027 | EMEA | Dubai | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship",
@@ -2565,7 +3000,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "detailsCheckedAt": "2026-12-26T06:08:06Z",
       "publishedAt": "2026-11-25",
       "deadline": "",
@@ -2604,7 +3039,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "detailsCheckedAt": "2026-12-26T06:08:06Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -2641,7 +3076,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "detailsCheckedAt": "2026-12-26T06:08:06Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -2782,8 +3217,8 @@
       "sourceKey": "Jefferies|official_board|jefferies.tal.net|Campus",
       "description": "",
       "sourceBoard": "Jefferies",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://jefferies.tal.net/candidate/jobboard/vacancy/2/adv/?clear=1",
       "firstSeenAt": "2026-10-29"
     },
@@ -2816,7 +3251,7 @@
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "detailsCheckedAt": "2026-12-27T05:56:56Z",
       "publishedAt": "2026-12-14",
       "deadline": "2027-02-24",
@@ -2942,6 +3377,59 @@
       "sourceKey": "MUFG|workday|mufgub.wd3.myworkdayjobs.com|MUFG-Careers"
     },
     {
+      "id": "manual-namaa-8999775002",
+      "company": "NAMAA",
+      "title": "Real Estate Analyst",
+      "url": "https://job-boards.greenhouse.io/namaa/jobs/8999775002",
+      "location": "Dubai, UAE",
+      "programme": "Full-time / other",
+      "eligibilityFlags": [
+        "Bachelor’s degree specifically in Real Estate, Architecture or Engineering",
+        "English and Arabic essential",
+        "UAE commercial real estate knowledge and modelling proficiency required",
+        "Form asks about current work authorization and sponsorship; policy not stated",
+        "No publication date, closing date, start date, experience minimum or application cap stated"
+      ],
+      "deadline": "",
+      "publishedAt": "",
+      "updatedAt": "2026-12-24",
+      "source": "greenhouse",
+      "sourceBoard": "NAMAA",
+      "status": "active",
+      "description": "&lt;p&gt;&lt;strong&gt;Who we are&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Namaa, we build and operate tech-enabled urban infrastructure that gives consumers fast, reliable access to meals, groceries, and everyday essentials.&lt;/p&gt;\n&lt;p&gt;Traditional retail models, built around brick-and-mortar locations, often struggle to compete in today’s digital-first landscape. Challenges such as cost efficiency per square foot, logistics-optimized locations, and seamless technology integration have made it clear that a new approach is needed.&lt;/p&gt;\n&lt;p&gt;We believe the future of foodservice and commerce lies in purpose-built infrastructure designed for speed, accuracy, and scalability. That’s why Namaa was established—to power the next generation of digital food and quick commerce ecosystems across the Middle East.&lt;/p&gt;\n&lt;p&gt;Our ecosystem is driven by a portfolio of specialized business units, including &lt;strong&gt;KitchenPark&lt;/strong&gt;, &lt;strong&gt;CloudRetail&lt;/strong&gt;, and &lt;strong&gt;Profood Properties&lt;/strong&gt;, each playing a key role in enabling brands to grow and thrive in an increasingly on-demand world.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are seeking a highly motivated and detail-oriented Junior Analyst in our Real Estate division to support our team in sourcing new properties across the UAE, evaluating investment opportunities, and providing strategic insights. The ideal candidate will have a strong background in market analysis (ideally commercial real estate), financial modelling, or mechanical/facility/civil/construction engineering.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Source new properties, landlords, and local authority areas&lt;/li&gt;\n&lt;li&gt;Negotiate with owners and/or landlords&lt;/li&gt;\n&lt;li&gt;Conduct comprehensive market research and analysis to identify real estate trends, opportunities, and risks.&lt;/li&gt;\n&lt;li&gt;Prepare detailed financial models, forecasts, and feasibility studies for potential investments and developments.&lt;/li&gt;\n&lt;li&gt;Assist in the preparation of investment memorandums, presentations, and reports for stakeholders.&lt;/li&gt;\n&lt;li&gt;Monitor and analyze key economic indicators, regulatory changes, and market dynamics impacting the real estate sector in the UAE&lt;/li&gt;\n&lt;li&gt;Collaborate with cross-functional teams, including finance, legal, and development, to support decision-making processes.&lt;/li&gt;\n&lt;li&gt;Maintain and update real estate databases, ensuring data accuracy and integrity.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What we&#39;re looking for&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor’s degree in Real Estate, Architecture, or Engineering&lt;/li&gt;\n&lt;li&gt;Strong proficiency in financial modelling, Excel, and data analysis tools.&lt;/li&gt;\n&lt;li&gt;Excellent analytical and quantitative skills with attention to detail.&lt;/li&gt;\n&lt;li&gt;An understanding of the commercial real estate market in the UAE&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Strong written and verbal communication skills in English and Arabic (essential), with the ability to present complex information clearly and concisely.&lt;/li&gt;\n&lt;li&gt;Ability to work independently and as part of a team in a fast-paced environment.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Preferred qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Curiosity - an insatiable appetite to understand customers’ challenges; a lifelong learner, coachable&lt;/li&gt;\n&lt;li&gt;Hustler - bold, hard-working and an inner drive to hit targets&lt;/li&gt;\n&lt;li&gt;Adaptability - you’re highly flexible and responsive to changing external conditions&lt;/li&gt;\n&lt;li&gt;Communicator - creative, innovative, strategic&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Why join us&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Demand for online food delivery is growing really fast! In the last 5 years, just in the US, the overall market has expanded 10X from $10B to $100B, and could expand to $500bn- $1T by 2030.&lt;/li&gt;\n&lt;li&gt;Changing the restaurant industry: You’ll be part of a team that helps restaurants succeed in online food delivery.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Collaborative environment: You will receive support and guidance from experienced colleagues and managers, helping you to learn, grow and achieve your goals, and you’ll work closely with other teams to ensure our customer’s success.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What else you need to know&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;This role is based in our Dubai office location. As a company driven by innovation and continuous change, close collaboration is essential. We’re constantly reimagining our industry, creating new products, and refining our processes, and we do our best work together. That’s why all of our office-based teams work onsite, five days a week.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Ready to join us as we serve those who serve others?&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;#LI-Onsite&lt;/em&gt;&lt;/p&gt;",
+      "guidance": {
+        "showcase": [
+          "Highlight financial analysis, valuation projects and transaction exposure."
+        ],
+        "workOn": [
+          "Practice three-statement models, DCF and comparable valuations."
+        ],
+        "method": "Keyword matching, not AI assessment"
+      },
+      "note": "Employer-published Greenhouse posting; API updated_at is not necessarily the original posting date. Check requirements and deadline on the employer page.",
+      "sourceKey": "NAMAA|greenhouse||namaa",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:37:00Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "previousDeadline": "",
+      "deadlineChangedAt": "",
+      "deadlineSource": "",
+      "deadlineVerifiedAt": "",
+      "relistedAt": "",
+      "criteria": {
+        "degreeFields": [
+          "Real estate",
+          "Architecture",
+          "Engineering"
+        ],
+        "work": true
+      },
+      "detailsCheckedAt": "2026-12-27T21:37:00Z",
+      "requisitionId": "8999775002",
+      "manualVerifiedAt": "2026-12-27T21:37:00Z"
+    },
+    {
       "id": "greenhouse-c474ce288f4e870082",
       "company": "Point72",
       "title": "Cubist Portfolio Manager",
@@ -2972,7 +3460,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -2992,9 +3480,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3016,9 +3504,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3040,9 +3528,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3062,9 +3550,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3086,9 +3574,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3110,9 +3598,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3134,9 +3622,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3227,9 +3715,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3251,9 +3739,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3273,9 +3761,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3297,9 +3785,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3321,9 +3809,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-23",
       "firstSeenAt": "2026-12-23T19:00:00Z",
@@ -3345,9 +3833,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3369,9 +3857,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3393,9 +3881,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-27",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3435,7 +3923,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "deadlineSource": ""
     },
     {
@@ -3467,7 +3955,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "deadlineSource": ""
     },
     {
@@ -3499,8 +3987,8 @@
       "description": "Dubai Global Advisory internship in the Debt Advisory and Restructuring team. Support financing transactions across industries, capital structure analysis, debt raising and recapitalisations. The team considers corporate finance experience with clear interest in debt advisory or restructuring. Demonstrate strong academics, numerical analysis, attention to detail and coordination under tight deadlines. Tools include Excel, PowerPoint, Word and research platforms such as Capital IQ, Bloomberg and FactSet. English fluency is required. Arabic and regional transaction experience are advantageous.",
       "note": "Official employer opportunity page listed and linked to application on 27 December. Exact work authorization, start day and application cap require confirmation. Previously recorded deadline retained; current direct ATS detail no longer displays date.",
       "sourceBoard": "Rothschild & Co",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
-      "boardSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
       "boardUrl": "https://rothschildandco.tal.net/vx/mobile-0/appcentre-1/brand-4/spa-1/candidate/jobboard/vacancy/2",
       "firstSeenAt": "2026-12-22",
       "detailsCheckedAt": "2026-12-27T21:23:00Z",
@@ -3539,7 +4027,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "deadlineSource": ""
     },
     {
@@ -3619,7 +4107,7 @@
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -3659,7 +4147,7 @@
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -3701,7 +4189,7 @@
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
       "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:24:21Z",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -3745,6 +4233,100 @@
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "relistedAt": ""
+    },
+    {
+      "source": "curated",
+      "sourceBoard": "Wasl",
+      "status": "active",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:37:00Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:37:00Z",
+      "detailsCheckedAt": "2026-12-27T21:37:00Z",
+      "manualVerifiedAt": "2026-12-27T21:37:00Z",
+      "deadline": "",
+      "publishedAt": "2026-12-15",
+      "id": "manual-wasl-733721522",
+      "company": "Wasl",
+      "title": "Financial Analyst – Real Estate",
+      "url": "https://careers.wasl.ae/Wasl/job/Dubai-Financial-Analyst/733721522",
+      "location": "Dubai, UAE",
+      "programme": "Full-time / other",
+      "requisitionId": "733721522",
+      "publicationDateSource": "Official employer posting",
+      "publicationDateSourceUrl": "https://careers.wasl.ae/Wasl/job/Dubai-Financial-Analyst/733721522",
+      "description": "Real estate integrated financial models, project valuations, feasibility, cash flows, investment appraisal, budgets and forecasts.",
+      "criteria": {
+        "minYears": 4
+      },
+      "eligibilityFlags": [
+        "At least 4 years of financial modelling, corporate finance, investment analysis or FP&A experience; including at least 2 years in real estate",
+        "Bachelor’s degree in Finance, Accounting, Economics or related field",
+        "Expert Excel required",
+        "No deadline, start date or cap published"
+      ],
+      "note": "Official page open on 27 December; experience threshold makes this a more experienced vacancy.",
+      "sourceKey": ""
+    },
+    {
+      "id": "board-29a1649b2be517c646",
+      "title": "associate core people operations 6 months maternity cover in dubai uae jid 12182",
+      "company": "talabat",
+      "url": "https://careers.deliveryhero.com/job/associate-core-people-operations-6-months-maternity-cover-in-dubai-uae-jid-12182",
+      "location": "dubai, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "talabat|official_board|careers.deliveryhero.com|UAE public listings",
+      "sourceBoard": "talabat",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.deliveryhero.com/talabat-jobs",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "id": "board-868cbbe8788e7d23ca",
+      "title": "product manager talabat pro acquisition in dubai uae jid 12146",
+      "company": "talabat",
+      "url": "https://careers.deliveryhero.com/job/product-manager-talabat-pro-acquisition-in-dubai-uae-jid-12146",
+      "location": "dubai, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "talabat|official_board|careers.deliveryhero.com|UAE public listings",
+      "sourceBoard": "talabat",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.deliveryhero.com/talabat-jobs",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "status": "active",
+      "eligibilityFlags": []
+    },
+    {
+      "id": "board-6cbf0554fcbb53bf4b",
+      "title": "research operations associate in dubai uae jid 12145",
+      "company": "talabat",
+      "url": "https://careers.deliveryhero.com/job/research-operations-associate-in-dubai-uae-jid-12145",
+      "location": "dubai, UAE",
+      "description": "",
+      "programme": "Full-time / other",
+      "source": "official_board",
+      "sourceKey": "talabat|official_board|careers.deliveryhero.com|UAE public listings",
+      "sourceBoard": "talabat",
+      "lastSeenAt": "2026-12-27T21:40:40Z",
+      "lastSeen": "2026-12-27",
+      "boardSeenAt": "2026-12-27T21:40:40Z",
+      "boardUrl": "https://careers.deliveryhero.com/talabat-jobs",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:40:40Z",
+      "status": "active",
+      "eligibilityFlags": []
     },
     {
       "id": "accor-ref5862w",
@@ -4883,135 +5465,6 @@
       "description": "     About Us       Wellington Management  offers comprehensive investment management capabilities that span nearly all segments of the global capital markets. Our investment solutions, tailored to the unique return and risk objectives of institutional clients in more than 60 countries, draw on a robust body of proprietary research and a collaborative culture that encourages independent thought and healthy debate. As a private partnership, we believe our ownership structure fosters a long-term view that aligns our perspectives with those of our clients.           About the Role        As part of the continued growth of our business in EMEA, we are currently recruiting a Relationship Analyst to join our Business Development &amp; Relationship Management Group (the Client Group). This individual will be an integral member of the institutional team supporting the business activities with a broad range of prospects and clients in the Middle East region within this global prestigious firm and will be based in Dubai.      Relationship Analysts (RAs) provide centralised coordination of various functions to service clients across various entity types. They support the Business Development and Relationship Management objectives in their teams working with our existing client and/or consultant relationships and prospects. The core role of the RA is to ensure that client and/or consultant needs are met and to support our business development efforts, delivering service alpha across the board.      Success in this role requires the RA to have the ability to be proactive in supporting our business development activities, looking to assess and support our prospect and cross-selling opportunities.  In addition, RAs also support our existing client relationships. This requires the RA to maintain and update client CRM data, analyse opportunities for our clients and prospective clients, and oversee and coordinate the completion of information requests.  RAs will work with internal stakeholders to ensure we meet our clients’ expectations and to ensure deadlines are met. Attention to detail is critical – the ability not only to pull data from the various applications available, but also to analyse the data and understand whether that data makes sense. RAs need to have the ability to work independently, in a fast-paced and team-oriented environment, where priorities change frequently and deadlines often need to be met under significant time pressure. Finally, RAs should have a solid knowledge of investments, such that they are able to fully understand, and respond to, client enquiries and requests. The successful candidate will have the opportunity to grow within this highly regarded, exceptional Asset Management house. On-hand training and support from senior stakeholders provide the opportunity to learn from the best in the business and enable strong contributions to the firm.      Division   The Client Group is responsible for strengthening and growing our prospect, client, and consultant relationships around the world. Wellington Management serves an extremely diverse mix of institutional investors located in over 50 countries. Our clients include public funds, central banks, insurance entities, endowments, foundations, mutual fund sponsors, retirement plan sponsors — both defined benefit and defined contribution — and many other types of institutions.  We view business development and relationship management as a point of differentiation among our peers.  Our experienced professionals are typically specialized by client type and geography.   In carrying out their respective functions, they will take into consideration local nuances and channel differences to ensure a thorough understanding of the unique needs of prospects and clients by being proactive, forward-thinking, and effective communicators.      Responsibilities      Commanding a thorough knowledge of our business, coupled with the interpersonal skills to deal effectively with institutional clients and consultants, the RA will work closely with all members of the Middle East team, as well as many other functional areas of the firm, on a portfolio of assigned accounts in the ME region. He/she will conduct analysis of client portfolios, initiate investigations, respond to inquiries on a wide variety of topics, and perform other tasks as appropriate. The RA will coordinate prospect reporting, presentations, account maintenance, and ad hoc requests.       Principal responsibilities will include:     Driving the preparation of high impact presentations of standard and/or customized client and prospect presentation materials, briefing books and collateral materials as well as meeting notes if in attendance and follow ups required for external meetings,    Participating in client, consultant and prospect meetings and conference calls as appropriate.    Conducting analysis, initiating investigations and responding to internal and external ad-hoc inquiries on a wide variety of topics, including portfolio and product specific information, investment guidelines, market trends, regulation considerations and fees.    Acting as a point of contact for various groups within client organisations.    Coordinating key client communications acting as a trusted liaison between clients and internal teams.    Supporting the local Relationship and Business Development Managers in the organisation of client roadshows and client review meetings.    Capturing and maintaining client data in relevant internal systems.    Qualifying and coordinating Requests for Information (RFI’s) /Due Diligence Questionnaires (DDQ) and Requests for Proposals (RFP’s) and working with internal teams to ensure that each one receives the proper response.    Developing an understanding of the depth and breadth of Wellington Management’s investment approaches and those products most relevant to the Middle East channel.    Champion data accuracy and insight-driven reporting leveraging the DMP (Delivery Management Platform) for client reporting, updating requirements on existing accounts and creating new templates during onboarding, working in partnership with our Investec team for SMA’s.    Working with the CSO (Client Service Operations) team to provide responses on operational questions.    Working alongside our internal Funds Group as needed for fund prospecting, onboarding and servicing requirements/questions.       Qualifications   The successful candidate is likely to:    Have 2-3 years of relevant client service experience, preferably gained within the Investment Management industry. Experience of working with institutional clients and consultants would be advantageous.    Demonstrate a solid understanding of capital markets and/or investment products.    Have a clear understanding of the Middle East market.    Have a strong academic background. Ideally this will include progress towards a professional qualification (e.g. CFA/CAIA or equivalent).    Demonstrate excellent verbal and written English language skills. Other languages would be advantageous.    Be self-motivated, creative and enthusiastic.    Be a natural collaborator who can work well in a small team.    Strong interpersonal skills    Please note that we are only able to respond to successful applicants.      As a Relationship Analyst, you’ll gain:     Unparalleled exposure  to global investment strategies and institutional client needs     Hands-on experience  supporting business development and relationship management in one of the firms most dynamic financial hubs     Mentorship and collaboration  with seasoned professionals across investment, operations, and client service teams     A front-row seat  to how investment decisions are communicated, structured, and supported for world-class clients      If you’re driven, detail-oriented, and excited to grow in a fast-paced, global environment—we’d love to hear from you.        Not sure you meet 100% of our qualifications?  That’s ok. If you believe that you could excel in this role, we encourage you to apply and welcome a chance to review your background. We are dedicated to building and maintaining a diversified workforce and considering a broad array of candidates with a variety of skill, workplace experiences, and backgrounds.       As an equal opportunity employer, Wellington Management ensures that all qualified applicants will receive equal consideration for employment without regard to   r ace, color, sex, sexual orientation, gender identity, gender expression, religion, creed, national origin, age, ancestry, disability (physical or mental), medical condition, citizenship, marital status, pregnancy, veteran or military status, genetic information or any other characteristic  protected by applicable law   .  If you are a candidate with a disability, or are assisting a candidate with a disability, and require an accommodation to apply for one of our jobs, please email us at  GMWTalentOperations&#64;wellington.com   .      We believe that in person interactions inspire and energize our community and are essential to our culture. In support of this commitment, our employees work from our offices 4 days a week with flexibility to work remotely 1 day a week. We believe that this approach ultimately supports our mission to deliver investment excellence to our clients and their beneficiaries over the long term.  ",
       "deadlineSource": "",
       "sourceKey": "Wellington Management|workday|wellington.wd5.myworkdayjobs.com|External"
-    },
-    {
-      "source": "curated",
-      "sourceBoard": "NAMAA",
-      "status": "active",
-      "firstSeen": "2026-12-27",
-      "firstSeenAt": "2026-12-27T21:37:00Z",
-      "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:37:00Z",
-      "detailsCheckedAt": "2026-12-27T21:37:00Z",
-      "manualVerifiedAt": "2026-12-27T21:37:00Z",
-      "deadline": "",
-      "publishedAt": "",
-      "id": "manual-namaa-8999775002",
-      "company": "NAMAA",
-      "title": "Real Estate Analyst",
-      "url": "https://job-boards.greenhouse.io/namaa/jobs/8999775002",
-      "location": "Dubai, UAE",
-      "programme": "Full-time / other",
-      "requisitionId": "8999775002",
-      "description": "Junior real estate acquisitions and development analyst: property sourcing, landlord negotiations, commercial market research, financial models, forecasts, feasibility studies and investment memoranda. Work on site five days per week. English and Arabic essential.",
-      "criteria": {
-        "degreeFields": [
-          "Real estate",
-          "Architecture",
-          "Engineering"
-        ],
-        "work": true
-      },
-      "eligibilityFlags": [
-        "Bachelor’s degree specifically in Real Estate, Architecture or Engineering",
-        "English and Arabic essential",
-        "UAE commercial real estate knowledge and modelling proficiency required",
-        "Form asks about current work authorization and sponsorship; policy not stated",
-        "No publication date, closing date, start date, experience minimum or application cap stated"
-      ],
-      "note": "Employer board marks New and official application was accessible 27 December. The degree-field requirement is specific; not an unrestricted finance degree role. Publication date unknown."
-    },
-    {
-      "source": "curated",
-      "sourceBoard": "Wasl",
-      "status": "active",
-      "firstSeen": "2026-12-27",
-      "firstSeenAt": "2026-12-27T21:37:00Z",
-      "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:37:00Z",
-      "detailsCheckedAt": "2026-12-27T21:37:00Z",
-      "manualVerifiedAt": "2026-12-27T21:37:00Z",
-      "deadline": "",
-      "publishedAt": "2026-12-15",
-      "id": "manual-wasl-733721522",
-      "company": "Wasl",
-      "title": "Financial Analyst – Real Estate",
-      "url": "https://careers.wasl.ae/Wasl/job/Dubai-Financial-Analyst/733721522",
-      "location": "Dubai, UAE",
-      "programme": "Full-time / other",
-      "requisitionId": "733721522",
-      "publicationDateSource": "Official employer posting",
-      "publicationDateSourceUrl": "https://careers.wasl.ae/Wasl/job/Dubai-Financial-Analyst/733721522",
-      "description": "Real estate integrated financial models, project valuations, feasibility, cash flows, investment appraisal, budgets and forecasts.",
-      "criteria": {
-        "minYears": 4
-      },
-      "eligibilityFlags": [
-        "At least 4 years of financial modelling, corporate finance, investment analysis or FP&A experience; including at least 2 years in real estate",
-        "Bachelor’s degree in Finance, Accounting, Economics or related field",
-        "Expert Excel required",
-        "No deadline, start date or cap published"
-      ],
-      "note": "Official page open on 27 December; experience threshold makes this a more experienced vacancy."
-    },
-    {
-      "source": "curated",
-      "sourceBoard": "Chalhoub Group",
-      "status": "active",
-      "firstSeen": "2026-12-27",
-      "firstSeenAt": "2026-12-27T21:37:00Z",
-      "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:37:00Z",
-      "detailsCheckedAt": "2026-12-27T21:37:00Z",
-      "manualVerifiedAt": "2026-12-27T21:37:00Z",
-      "deadline": "",
-      "publishedAt": "",
-      "id": "manual-chalhoub-8798679",
-      "company": "Chalhoub Group",
-      "title": "Associate – Finance",
-      "url": "https://careers.chalhoubgroup.com/jobs/8798679-associate-finance",
-      "location": "Dubai, UAE",
-      "programme": "Full-time / other",
-      "requisitionId": "8798679",
-      "description": "Finance reporting, analysis, account reviews, coordination with finance teams. Bachelor’s degree in Accounting, Finance or related field; approximately two years in finance, audit, accounting or FP&A; retail experience preferred.",
-      "eligibilityFlags": [
-        "Around two years of relevant finance, accounting, audit or FP&A experience",
-        "Relevant bachelor’s degree; retail experience preferred",
-        "Start date, deadline, work authorization and application cap not stated",
-        "Employer requires independent assessments and interviews without generative AI"
-      ],
-      "note": "Direct application control visible 27 December. Approximate experience requirement, not a guaranteed match; publication date unknown."
-    },
-    {
-      "source": "curated",
-      "sourceBoard": "Chalhoub Group",
-      "status": "active",
-      "firstSeen": "2026-12-27",
-      "firstSeenAt": "2026-12-27T21:37:00Z",
-      "lastSeen": "2026-12-27",
-      "lastSeenAt": "2026-12-27T21:37:00Z",
-      "detailsCheckedAt": "2026-12-27T21:37:00Z",
-      "manualVerifiedAt": "2026-12-27T21:37:00Z",
-      "deadline": "",
-      "publishedAt": "",
-      "id": "manual-chalhoub-8749497",
-      "company": "Chalhoub Group",
-      "title": "Analyst – FP&A (6-month temporary contract)",
-      "url": "https://careers.chalhoubgroup.com/jobs/8749497-analyst-fp-a-6-month-temporary-contract",
-      "location": "Dubai, UAE",
-      "programme": "Full-time / other",
-      "requisitionId": "8749497",
-      "duration": "6 months",
-      "description": "Accounting-focused FP&A temporary assignment, reporting, budget variance analysis and P&L reviews.",
-      "criteria": {
-        "minYears": 5
-      },
-      "eligibilityFlags": [
-        "At least five years of hands-on accounting experience",
-        "Bachelor’s degree in Accounting or Finance; ACCA highly preferred",
-        "Employer requires assessments and interviews completed independently without generative AI"
-      ],
-      "note": "Official application open, but the required experience is senior to typical analyst roles."
     }
   ]
 }

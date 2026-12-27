@@ -1355,6 +1355,14 @@
       "host": "iaayey.fa.ocs.oraclecloud26.com",
       "priority": "normal",
       "url": "https://iaayey.fa.ocs.oraclecloud26.com/hcmUI/CandidateExperience/en/sites/CX_1"
+    },
+    {
+      "company": "Al-Futtaim",
+      "provider": "official_board",
+      "board": "Dubai public listings",
+      "host": "www.afuturewithus.com",
+      "url": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai",
+      "priority": "normal"
     }
   ],
   "location_keywords": [

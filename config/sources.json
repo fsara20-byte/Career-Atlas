@@ -653,6 +653,104 @@
       "provider": "oracle",
       "priority": "high",
       "host": "icbpjb.fa.ocs.oraclecloud.com"
+    },
+    {
+      "company": "Qube Research & Technologies",
+      "provider": "greenhouse",
+      "board": "quberesearchandtechnologies",
+      "priority": "normal",
+      "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies"
+    },
+    {
+      "company": "EQT",
+      "provider": "greenhouse",
+      "board": "eqtpartners",
+      "priority": "normal",
+      "url": "https://job-boards.greenhouse.io/eqtpartners"
+    },
+    {
+      "company": "ExodusPoint Capital",
+      "provider": "greenhouse",
+      "board": "exoduspoint",
+      "priority": "normal",
+      "url": "https://job-boards.greenhouse.io/exoduspoint"
+    },
+    {
+      "company": "ExodusPoint Capital",
+      "provider": "greenhouse",
+      "board": "xpcampus",
+      "priority": "normal",
+      "url": "https://job-boards.greenhouse.io/xpcampus"
+    },
+    {
+      "company": "Verition Fund Management",
+      "provider": "greenhouse",
+      "board": "veritiongroupllcinternships",
+      "priority": "normal",
+      "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships"
+    },
+    {
+      "company": "Marshall Wace",
+      "provider": "greenhouse",
+      "board": "marshallwace",
+      "priority": "normal",
+      "url": "https://job-boards.greenhouse.io/marshallwace"
+    },
+    {
+      "company": "Marshall Wace",
+      "provider": "greenhouse",
+      "board": "mwinternshipprogram",
+      "priority": "normal",
+      "url": "https://job-boards.greenhouse.io/mwinternshipprogram"
+    },
+    {
+      "company": "Marshall Wace",
+      "provider": "greenhouse",
+      "board": "mw-tech-grad",
+      "priority": "normal",
+      "url": "https://job-boards.greenhouse.io/mw-tech-grad"
+    },
+    {
+      "company": "Warburg Pincus",
+      "provider": "greenhouse",
+      "board": "warburgpincusllc",
+      "priority": "normal",
+      "url": "https://job-boards.greenhouse.io/warburgpincusllc"
+    },
+    {
+      "company": "Standard Bank Group",
+      "provider": "smartrecruiters",
+      "board": "StandardBankGroup",
+      "priority": "high",
+      "url": "https://jobs.smartrecruiters.com/StandardBankGroup"
+    },
+    {
+      "company": "BlackRock",
+      "provider": "official_board",
+      "board": "EMEA early careers and international programmes",
+      "priority": "high",
+      "url": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
+      "host": "careers.blackrock.com"
+    },
+    {
+      "company": "Schroders",
+      "provider": "oracle",
+      "board": "Schroders-Careers",
+      "site": "Schroders-Careers",
+      "host": "ekbq.fa.em2.oraclecloud.com",
+      "priority": "normal",
+      "url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Schroders-Careers"
+    },
+    {
+      "company": "Ares Management",
+      "provider": "workday",
+      "board": "External",
+      "site": "External",
+      "tenant": "aresmgmt",
+      "host": "aresmgmt.wd1.myworkdayjobs.com",
+      "priority": "normal",
+      "prefer_geographic": true,
+      "url": "https://aresmgmt.wd1.myworkdayjobs.com/en-US/External"
     }
   ],
   "location_keywords": [
@@ -666,7 +764,17 @@
   "exclude_senior_title_regex": "(?i)\\b(managing director|senior vice president|executive director|head of|chief [a-z]+ officer)\\b",
   "rules_note": "Sales-only commercial roles are excluded by default; investment sales, institutional sales, markets sales/trading, and selected junior client-service roles are retained. A listed employer may use multiple recruitment platforms. Filters apply to titles and locations; eligibility must be verified against the official posting.",
   "include_finance_sales_title_regex": "(?i)(?:sales\\s*[,/&-]?\\s*trading|sales\\s+and\\s+trading|(?:institutional|investment|asset management|fund|MEA)\\s+sales|sales.{0,40}(?:intern|analyst)|(?:client service|investor relations).{0,40}(?:intern|analyst|associate))",
-  "additional_unmonitored_boards": {},
+  "additional_unmonitored_boards": {
+    "Verition Fund Management": [
+      "Experienced-hire listings on the main employer careers site are not yet integrated."
+    ],
+    "Ares Management": [
+      "Separate regional or early-career postings may be outside the Workday search."
+    ],
+    "BlackRock": [
+      "Campus and lateral boards may contain additional locations or pagination."
+    ]
+  },
   "official_discovery_pages": {
     "Goldman Sachs": [
       "https://higher.gs.com/"

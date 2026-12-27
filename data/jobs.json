@@ -927,7 +927,8 @@
       }
     ],
     "note": "Only successfully completed full-board scans are comprehensive for a configured feed. Workday geographic fallback scans are partial and may miss UAE jobs. Other employer portals need separate monitoring; missing deadlines remain blank.",
-    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG. Geographic partial: Goldman Sachs, AllianceBernstein, MFS Investment Management, Rothschild & Co, Fidelity International, Bank of America, Jefferies, Citi, Barclays, PwC Deals, PwC Consulting, Accor, Lazard. Other employers: official career portals."
+    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG. Geographic partial: Goldman Sachs, AllianceBernstein, MFS Investment Management, Rothschild & Co, Fidelity International, Bank of America, Jefferies, Citi, Barclays, PwC Deals, PwC Consulting, Accor, Lazard. Other employers: official career portals.",
+    "manualReviewAt": "2026-12-27T21:23:00Z"
   },
   "jobs": [
     {
@@ -948,7 +949,9 @@
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T20:07:47Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-65d5bb9ae6625c2e20",
@@ -970,7 +973,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-d4ac61d8a115c0576e",
@@ -1030,7 +1035,9 @@
       "deadlineChangedAt": "",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
-      "relistedAt": ""
+      "relistedAt": "",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "new-bofa-investment-banking-fulltime-2027",
@@ -1156,7 +1163,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Student or graduation rules – check eligibility"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "workday-9281a1be9ca10abf81",
@@ -1315,7 +1324,9 @@
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-8ac7ec339843705173",
@@ -1323,7 +1334,7 @@
       "company": "Citi",
       "url": "https://jobs.citi.com/job/dubai/corporate-banking-analyst-c11-dubai/287/105038711616",
       "location": "DUBAI, UAE",
-      "description": "",
+      "description": "Full-time Corporate Banking Analyst programme. Financial statement analysis, cash flow modelling, credit and capital markets analysis, client finance solutions and transaction structuring. Mid-July start with six to eight weeks of training in London.",
       "programme": "Full-time / other",
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
@@ -1335,7 +1346,26 @@
       "firstSeen": "2026-12-25",
       "firstSeenAt": "2026-12-25T13:58:55Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [
+        "Final-year university student or graduate; confirm which degree counts",
+        "Undergraduate GPA at least 3.0/4.0 or equivalent",
+        "English fluency required",
+        "No graduation recency, nationality restriction or maximum experience stated in posting",
+        "Rolling recruitment; exact closing date not published",
+        "Application cap and overlap with requisition 261008789 not confirmed"
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z",
+      "requisitionId": "261008784",
+      "publishedAt": "2026-12-25",
+      "publicationDateSource": "Official employer posting",
+      "publicationDateSourceUrl": "https://jobs.citi.com/job/dubai/corporate-banking-analyst-c11-dubai/287/105038711616",
+      "startDate": "2027-07",
+      "deadline": "",
+      "criteria": {
+        "checkDegree": true
+      },
+      "note": "Different requisition from the November posting, but closely overlapping programme. Do not assume a separate cohort or submit twice without checking Citi’s rules."
     },
     {
       "id": "new-citi-corporate-banking-analyst-2027",
@@ -1346,7 +1376,10 @@
       "programme": "Full-time / other",
       "eligibilityFlags": [
         "Final-year university student or graduate; ongoing master's may affect eligibility.",
-        "Programme description references a 2025 start despite 2027 title; confirm with recruiter."
+        "Programme description references a 2025 start despite 2027 title; confirm with recruiter.",
+        "Final-year university student or graduate",
+        "Official listing title 2027 conflicts with body referencing mid-July 2025",
+        "Overlap with C11 requisition 261008784; confirm application restrictions"
       ],
       "deadline": "",
       "publishedAt": "2026-11-23",
@@ -1364,14 +1397,15 @@
         ],
         "method": "Keyword matching, not AI assessment"
       },
-      "note": "Employer Workday listing; confirm location, eligibility and deadline on the official posting.",
+      "note": "Official posting dated 23 November 2026. The job description has a contradictory 2025 start date (title 2027) and states Dubai training; confirm timing and duplicate-application rules.",
       "firstSeen": "2026-11-24",
       "firstSeenAt": "2026-11-24T08:00:00Z",
       "lastSeen": "2026-11-24",
       "lastSeenAt": "2026-11-24T01:32:46Z",
       "description": "      You&#39;re the brains behind our work          You&#39;re ready to bring your knowledge from the classroom to the boardroom and Citi wants to help you get there. Whether it&#39;s honing your skills or building your network, we know that success can&#39;t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.         Citi is looking for full-time Analysts to join the Corporate Banking team in Dubai. Corporate Bankers are relationship-focused finance professionals responsible for understanding the wide range of complex financial issues facing our clients around the world. As a Corporate Banker, you will drive the client dialogue on capital structure, liability management, liquidity and funding strategies, risk management and investment solutions.         Unique to Citi, Corporate Bankers are also responsible for deciding where to invest the firm&#39;s capital and executing on those investments. Corporate Bankers work in partnership with various Citi groups across the firm including Risk Management, Investment Banking and the Capital Markets Origination. If none of these terms make sense right now, that&#39;s ok! As a Corporate Banking Analyst, you will join a training program in Dubai, where you will receive an in-depth education on a variety of these topics to learn the fundamentals of the Analyst role and introduce you to Citi&#39;s culture. So whatever your degree is in we will give you the training you need to excel.          We provide you with the knowledge and skills you need to succeed          We’re committed to teaching you the ropes. The Analyst Program starts in mid-July 2025 and begins with a six to eight week in-depth training program. You will then be placed with a Corporate Banking team to work with for the duration of the Program. By the third year of the program; Analysts will have the opportunity to take advantage of internal mobility opportunities.          Your time here will look something like this…          Conduct accounting and financial statement analysis, cash flow modelling and capital markets analysis.        Complete fundamental risk and credit analysis.        Liaise with product partners.        Assist in the presentation and development of new ideas to clients.        Structure deals.           We want to hear from you if...          You are in your final year of university or graduated.        Strong academics.        Interest in business.        You are fluent in English (another European language desirable).           Who we think will be a great fit...          A dedication to learning and a true passion for the business are vital. As industries all over the globe continue to restructure and grow, we are hiring professionals who have a global perspective on the future of banking and want to make an impact on the corporate level. We value diversity and so do you.          We&#39;ll also be looking for the following:          Commitment to personal growth and career development, a strong desire to learn and success in team environments.        Knowledge of the global or domestic business landscape is a plus, but not required        Strong communication, planning and organizational skills.        Desire to develop a deep understanding of the financial industry.        Unquestioned commitment to integrity and ethical decision-making.          We will recruit on a rolling basis and therefore encourage you to apply as soon as possible. Successful candidates will be offered a competitive salary.                 ------------------------------------------------------               Job Family Group:   Institutional Banking             ------------------------------------------------------               Job Family:  Corporate Banking         ------------------------------------------------------           Time Type:  Full time   ------------------------------------------------------     Most Relevant Skills   Please see the requirements listed above. ------------------------------------------------------   Other Relevant Skills   For complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------    Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law.             If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review     Accessibility at Citi  .      View Citi’s   EEO Policy Statement   and the   Know Your Rights   poster.   ",
       "deadlineSource": "",
-      "sourceKey": "Citi|workday|citi.wd5.myworkdayjobs.com|2"
+      "sourceKey": "Citi|workday|citi.wd5.myworkdayjobs.com|2",
+      "requisitionId": "261008789"
     },
     {
       "id": "workday-0a0404f250a3825902",
@@ -1380,7 +1414,11 @@
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Dubai-United-Arab-Emirates/Corporate-Banking-Full-Time-Analyst--Dubai--UAE-2027_261008789-1",
       "location": "Dubai United Arab Emirates",
       "programme": "Full-time / other",
-      "eligibilityFlags": [],
+      "eligibilityFlags": [
+        "Final-year university student or graduate",
+        "Official listing title 2027 conflicts with body referencing mid-July 2025",
+        "Overlap with C11 requisition 261008784; confirm application restrictions"
+      ],
       "deadline": "",
       "publishedAt": "",
       "source": "workday",
@@ -1397,14 +1435,15 @@
         ],
         "method": "Keyword matching, not AI assessment"
       },
-      "note": "Employer Workday listing; confirm location, eligibility and deadline on the official posting.",
+      "note": "Official posting dated 23 November 2026. The job description has a contradictory 2025 start date (title 2027) and states Dubai training; confirm timing and duplicate-application rules.",
       "firstSeen": "2026-11-24",
       "firstSeenAt": "2026-11-24T01:41:38Z",
       "lastSeen": "2026-12-01",
       "lastSeenAt": "2026-12-01T22:40:34Z",
       "description": "      You&#39;re the brains behind our work          You&#39;re ready to bring your knowledge from the classroom to the boardroom and Citi wants to help you get there. Whether it&#39;s honing your skills or building your network, we know that success can&#39;t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.         Citi is looking for full-time Analysts to join the Corporate Banking team in Dubai. Corporate Bankers are relationship-focused finance professionals responsible for understanding the wide range of complex financial issues facing our clients around the world. As a Corporate Banker, you will drive the client dialogue on capital structure, liability management, liquidity and funding strategies, risk management and investment solutions.         Unique to Citi, Corporate Bankers are also responsible for deciding where to invest the firm&#39;s capital and executing on those investments. Corporate Bankers work in partnership with various Citi groups across the firm including Risk Management, Investment Banking and the Capital Markets Origination. If none of these terms make sense right now, that&#39;s ok! As a Corporate Banking Analyst, you will join a training program in Dubai, where you will receive an in-depth education on a variety of these topics to learn the fundamentals of the Analyst role and introduce you to Citi&#39;s culture. So whatever your degree is in we will give you the training you need to excel.          We provide you with the knowledge and skills you need to succeed          We’re committed to teaching you the ropes. The Analyst Program starts in mid-July 2025 and begins with a six to eight week in-depth training program. You will then be placed with a Corporate Banking team to work with for the duration of the Program. By the third year of the program; Analysts will have the opportunity to take advantage of internal mobility opportunities.          Your time here will look something like this…          Conduct accounting and financial statement analysis, cash flow modelling and capital markets analysis.        Complete fundamental risk and credit analysis.        Liaise with product partners.        Assist in the presentation and development of new ideas to clients.        Structure deals.           We want to hear from you if...          You are in your final year of university or graduated.        Strong academics.        Interest in business.        You are fluent in English (another European language desirable).           Who we think will be a great fit...          A dedication to learning and a true passion for the business are vital. As industries all over the globe continue to restructure and grow, we are hiring professionals who have a global perspective on the future of banking and want to make an impact on the corporate level. We value diversity and so do you.          We&#39;ll also be looking for the following:          Commitment to personal growth and career development, a strong desire to learn and success in team environments.        Knowledge of the global or domestic business landscape is a plus, but not required        Strong communication, planning and organizational skills.        Desire to develop a deep understanding of the financial industry.        Unquestioned commitment to integrity and ethical decision-making.          We will recruit on a rolling basis and therefore encourage you to apply as soon as possible. Successful candidates will be offered a competitive salary.                 ------------------------------------------------------               Job Family Group:   Institutional Banking             ------------------------------------------------------               Job Family:  Corporate Banking         ------------------------------------------------------           Time Type:  Full time   ------------------------------------------------------     Most Relevant Skills   Please see the requirements listed above. ------------------------------------------------------   Other Relevant Skills   For complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------    Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law.             If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review     Accessibility at Citi  .      View Citi’s   EEO Policy Statement   and the   Know Your Rights   poster.   ",
       "deadlineSource": "",
-      "sourceKey": "Citi|workday|citi.wd5.myworkdayjobs.com|2"
+      "sourceKey": "Citi|workday|citi.wd5.myworkdayjobs.com|2",
+      "requisitionId": "261008789"
     },
     {
       "id": "board-c5433cd69919336e97",
@@ -1424,7 +1463,15 @@
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [
+        "Final-year university student or graduate",
+        "Official listing title 2027 conflicts with body referencing mid-July 2025",
+        "Overlap with C11 requisition 261008784; confirm application restrictions"
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z",
+      "requisitionId": "261008789",
+      "note": "Official posting dated 23 November 2026. The job description has a contradictory 2025 start date (title 2027) and states Dubai training; confirm timing and duplicate-application rules."
     },
     {
       "id": "citi-corporate-banking-summer-2027",
@@ -2007,7 +2054,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "workday-bd15cbbafa5d7c9bc1",
@@ -2130,7 +2179,9 @@
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "workday-4a31d81eba3cef8ca9",
@@ -2731,7 +2782,9 @@
       "deadlineChangedAt": "",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
-      "relistedAt": ""
+      "relistedAt": "",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-11e685133fdb874f12",
@@ -2753,7 +2806,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-7ac3c5e5c850883a8d",
@@ -2775,7 +2830,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-c651d0cc938476027c",
@@ -2795,7 +2852,9 @@
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-00f20eb04fe2cc0d93",
@@ -2817,7 +2876,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-5a25fcdc084dd7fff3",
@@ -2839,7 +2900,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-949673ab5c0d828414",
@@ -2861,7 +2924,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-fcda24408ca9d34cf3",
@@ -2883,7 +2948,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-1a8dfadc5acf18d748",
@@ -2902,10 +2969,13 @@
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
-      "status": "active",
+      "status": "closed",
       "eligibilityFlags": [
         "Student or graduation rules – check eligibility"
-      ]
+      ],
+      "closedVerifiedAt": "2026-12-27T21:23:00Z",
+      "closureSourceUrl": "https://careers.pwc.com/job/Dubai-Watani%2C-Graduate-Programme-2026-UAE-Nationals-Duba/1268231101/",
+      "note": "Employer posting explicitly marked closed or filled on 27 December 2026. Archived without deleting its record."
     },
     {
       "id": "board-baedcff13fe7e774ea",
@@ -2927,7 +2997,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-0dc0f82f57422f4f19",
@@ -2949,7 +3021,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-cdb4f2e887259b5527",
@@ -2969,7 +3043,9 @@
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-6a658eb61571416762",
@@ -2991,7 +3067,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-947ecbe561976aa94a",
@@ -3013,7 +3091,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-d613615c7669fdfb0a",
@@ -3035,7 +3115,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-9bbf8e841cd03b7672",
@@ -3057,7 +3139,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-859fde488ec77ff441",
@@ -3079,7 +3163,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-8f5cef3062179879b0",
@@ -3101,7 +3187,9 @@
       "status": "active",
       "eligibilityFlags": [
         "Senior role – check years required"
-      ]
+      ],
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "board-c064aaf16f6a0ef1ac",
@@ -3120,10 +3208,13 @@
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
-      "status": "active",
+      "status": "closed",
       "eligibilityFlags": [
         "Student or graduation rules – check eligibility"
-      ]
+      ],
+      "closedVerifiedAt": "2026-12-27T21:23:00Z",
+      "closureSourceUrl": "https://careers.pwc.com/job/Dubai-Watani%2C-Graduate-Programme-2026-UAE-Nationals-Duba/1268231101/",
+      "note": "Employer posting explicitly marked closed or filled on 27 December 2026. Archived without deleting its record."
     },
     {
       "id": "smartrecruiters-323011abb2295aad1a",
@@ -3216,12 +3307,14 @@
         "The listing specifies no graduation window."
       ],
       "description": "Dubai Global Advisory internship in the Debt Advisory and Restructuring team. Support financing transactions across industries, capital structure analysis, debt raising and recapitalisations. The team considers corporate finance experience with clear interest in debt advisory or restructuring. Demonstrate strong academics, numerical analysis, attention to detail and coordination under tight deadlines. Tools include Excel, PowerPoint, Word and research platforms such as Capital IQ, Bloomberg and FactSet. English fluency is required. Arabic and regional transaction experience are advantageous.",
-      "note": "Global Advisory · Employer opportunity 1064. Exact start day and work authorisation terms require confirmation.",
+      "note": "Official employer opportunity page listed and linked to application on 27 December. Exact work authorization, start day and application cap require confirmation. Previously recorded deadline retained; current direct ATS detail no longer displays date.",
       "sourceBoard": "Rothschild & Co",
       "lastSeenAt": "2026-12-27T18:05:09Z",
       "boardSeenAt": "2026-12-27T18:05:09Z",
       "boardUrl": "https://rothschildandco.tal.net/vx/mobile-0/appcentre-1/brand-4/spa-1/candidate/jobboard/vacancy/2",
-      "firstSeenAt": "2026-12-22"
+      "firstSeenAt": "2026-12-22",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "descriptionSourceUrl": "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/uae-dubai-financing-solutions-restructuring-long-term-internship/"
     },
     {
       "id": "greenhouse-5f1faef9820d571c90",
@@ -3261,7 +3354,9 @@
       "deadlineChangedAt": "",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
-      "relistedAt": ""
+      "relistedAt": "",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "greenhouse-c5b7fd9f68547fa814",
@@ -3299,7 +3394,9 @@
       "deadlineChangedAt": "",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
-      "relistedAt": ""
+      "relistedAt": "",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "greenhouse-da72a4c5838312df82",
@@ -3339,7 +3436,9 @@
       "deadlineChangedAt": "",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
-      "relistedAt": ""
+      "relistedAt": "",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "greenhouse-c3f1b2ea071a2d7ab2",
@@ -3579,10 +3678,10 @@
         "Talent-pool expression of interest, not a confirmed live internship start",
         "Technology / Data & AI track, not conventional strategy consulting"
       ],
-      "note": "Official Capgemini role dated 4 November 2026. Employer brand is Capgemini Insights & Data; shown under existing Capgemini Invent employer group as adjacent digital consulting only, not claimed to be an Invent strategy vacancy.",
+      "note": "Employer posting explicitly marked closed or filled on 27 December 2026. Archived without deleting its record.",
       "source": "curated",
       "sourceBoard": "Capgemini Invent",
-      "status": "verify_on_employer_site",
+      "status": "closed",
       "deadline": "",
       "deadlineSource": "",
       "firstSeen": "2026-11-12",
@@ -3596,7 +3695,9 @@
         ],
         "method": "Employer posting screening; no guarantee of eligibility"
       },
-      "sourceKey": ""
+      "sourceKey": "",
+      "closedVerifiedAt": "2026-12-27T21:23:00Z",
+      "closureSourceUrl": "https://careers.capgemini.com/job/Dubai-Internship-Program-20262027-Capgemini-I%26D/1444749633/"
     },
     {
       "id": "citi-corporate-banking-placement-2027",
@@ -3862,9 +3963,9 @@
       "eligibilityFlags": [
         "Originally listed earlier in 2026; verify that application remains open"
       ],
-      "note": "Official Grant Thornton UAE vacancy page. Rechecked 12 November 2026; employer page remains indexed, but no verified current posting date or application deadline.",
+      "note": "Employer posting explicitly marked closed or filled on 27 December 2026. Archived without deleting its record.",
       "source": "curated",
-      "status": "verify_on_employer_site",
+      "status": "closed",
       "sourceBoard": "Grant Thornton",
       "deadline": "",
       "publishedAt": "",
@@ -3880,7 +3981,9 @@
         ],
         "method": "Direct employer page screening"
       },
-      "sourceKey": ""
+      "sourceKey": "",
+      "closedVerifiedAt": "2026-12-27T21:23:00Z",
+      "closureSourceUrl": "https://careers.grantthornton.ae/en/uae/jobs/associate-consultant-forensics-1100017835/"
     },
     {
       "id": "workday-6f19033f3eb1117423",
@@ -3995,7 +4098,9 @@
         ],
         "method": "Employer posting screening; no guarantee of eligibility"
       },
-      "sourceKey": ""
+      "sourceKey": "",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "new-lazard-ma-analyst-abu-dhabi-2026",
@@ -4210,10 +4315,10 @@
         "Undergraduate enrolment required by posting; current master's-only study may not qualify",
         "Country work authorisation required"
       ],
-      "note": "Official PwC posting dated 9 November 2026. Stored under PwC Deals employer entry because Career Atlas does not yet have a separate PwC Consulting entry; actual employer division is Consulting.",
+      "note": "Employer posting explicitly marked closed or filled on 27 December 2026. Archived without deleting its record.",
       "source": "curated",
       "sourceBoard": "PwC Deals",
-      "status": "verify_on_employer_site",
+      "status": "closed",
       "deadline": "",
       "deadlineSource": "",
       "firstSeen": "2026-11-12",
@@ -4227,25 +4332,29 @@
         ],
         "method": "Employer posting screening; no guarantee of eligibility"
       },
-      "sourceKey": ""
+      "sourceKey": "",
+      "closedVerifiedAt": "2026-12-27T21:23:00Z",
+      "closureSourceUrl": "https://careers.pwc.com/job/Middle-East-Consulting%2C-COOP-and-Summer-Internship-Programme-2027-Middle-East-Midd/1455541633/"
     },
     {
       "id": "consulting-pwc-deals-summer-2027",
       "company": "PwC Deals",
       "title": "Deals, COOP and Summer Internship Programme 2027 – Middle East",
-      "url": "https://careers.pwc.com/job/Middle-East-Deals%2C-COOP-and-Summer-Internship-Programme-2027-Middle-East-Midd/1455551133/",
-      "publishedAt": "2026-11-09",
+      "url": "https://careers.pwc.com/job/view/1455551133/",
+      "publishedAt": "2026-12-08",
       "location": "Dubai / Abu Dhabi / Middle East",
       "programme": "Summer internship",
       "description": "PwC Middle East Deals Summer Internship 2027, offered in Dubai and Abu Dhabi among other locations, six to eight weeks during June–August. Exposure to Transaction Services, Valuations, Corporate Finance, Business Restructuring, Deals Strategy & Operations and Government & Infrastructure. Applicants must be currently enrolled in an undergraduate STEM or business programme with a GPA equivalent to at least 3.0/4.0 and local work eligibility. PwC's official posting does not confirm that master's-only enrolment qualifies.",
       "eligibilityFlags": [
-        "Undergraduate enrolment required by posting; current master's-only study may not qualify",
-        "Country work authorisation required"
+        "Undergraduate enrolment required",
+        "Entering final year of studies for the summer internship",
+        "Minimum GPA 3.0/4.0 or equivalent",
+        "Eligible to work in country of application"
       ],
-      "note": "Official PwC posting dated 9 November 2026. Location includes UAE summer intake, although the listing groups several Middle East countries. Confirm applicant eligibility and deadline.",
+      "note": "Employer posting updated date 8 December 2026. UAE summer intake is six to eight weeks between June and August; COOP is Riyadh and Cairo only.",
       "source": "curated",
       "sourceBoard": "PwC Deals",
-      "status": "verify_on_employer_site",
+      "status": "active",
       "deadline": "",
       "deadlineSource": "",
       "firstSeen": "2026-11-12",
@@ -4259,7 +4368,18 @@
         ],
         "method": "Employer posting screening; no guarantee of eligibility"
       },
-      "sourceKey": ""
+      "sourceKey": "",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:23:00Z",
+      "publicationDateSource": "Official employer posting",
+      "publicationDateSourceUrl": "https://careers.pwc.com/job/view/1455551133/",
+      "criteria": {
+        "degree": "Undergraduate",
+        "study": "Penultimate",
+        "work": true
+      }
     },
     {
       "id": "smartrecruiters-02d6f2cec04247fd28",
@@ -4294,7 +4414,9 @@
       "lastSeen": "2026-11-24",
       "lastSeenAt": "2026-11-24T01:32:46Z",
       "deadlineSource": "",
-      "sourceKey": "Roland Berger|smartrecruiters||RolandBerger"
+      "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "smartrecruiters-c0c2302d46a8553f4c",
@@ -4327,7 +4449,9 @@
       "lastSeen": "2026-11-24",
       "lastSeenAt": "2026-11-24T01:32:46Z",
       "deadlineSource": "",
-      "sourceKey": "Roland Berger|smartrecruiters||RolandBerger"
+      "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "seed-f842c244905132",
@@ -4392,7 +4516,7 @@
       "id": "manual-standard-bank-744000166597529",
       "company": "Standard Bank Group",
       "title": "Corporate & Investment Banking Summer Internship 2027",
-      "url": "https://www.standardbank.com/sbg/standard-bank-group/careers/apply/jobs/view-all-jobs/job-detail?jobID=744000166597529",
+      "url": "https://jobs.smartrecruiters.com/StandardBankGroup/744000166597529-2027-dubai-summer-internship-corporate-investment-banking",
       "location": "Dubai, UAE",
       "programme": "Summer internship",
       "eligibilityFlags": [
@@ -4404,13 +4528,13 @@
       "publishedAt": "",
       "source": "curated",
       "sourceBoard": "Standard Bank Group",
-      "status": "verify_on_employer_site",
+      "status": "active",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-27",
       "startDate": "2027-06-07",
       "endDate": "2027-07-30",
       "description": "Eight-week Corporate & Investment Banking internship connecting international clients and capital with African markets. Open to students expected to graduate in 2027 or qualifying recent graduates, all degree disciplines, UK 2:1 equivalent or above, and legal right to work in UAE for the full internship. High performers may be considered for graduate opportunities.",
-      "note": "Part-time. Confirm degree timing, work rights and placement with the employer. The posting date format was ambiguous.",
+      "note": "Official employer application form accessible on 27 December. Part-time as advertised. Recent graduate definition and application cap are not published; confirm UAE work authorization.",
       "guidance": {
         "showcase": [
           "Highlight credit assessment, financial analysis and client experience."
@@ -4427,7 +4551,10 @@
       "sourceKey": "",
       "criteria": {
         "work": true
-      }
+      },
+      "lastSeenAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z"
     },
     {
       "id": "sc-treasury-intern-2027",
@@ -4525,6 +4652,75 @@
       "description": "     About Us       Wellington Management  offers comprehensive investment management capabilities that span nearly all segments of the global capital markets. Our investment solutions, tailored to the unique return and risk objectives of institutional clients in more than 60 countries, draw on a robust body of proprietary research and a collaborative culture that encourages independent thought and healthy debate. As a private partnership, we believe our ownership structure fosters a long-term view that aligns our perspectives with those of our clients.           About the Role        As part of the continued growth of our business in EMEA, we are currently recruiting a Relationship Analyst to join our Business Development &amp; Relationship Management Group (the Client Group). This individual will be an integral member of the institutional team supporting the business activities with a broad range of prospects and clients in the Middle East region within this global prestigious firm and will be based in Dubai.      Relationship Analysts (RAs) provide centralised coordination of various functions to service clients across various entity types. They support the Business Development and Relationship Management objectives in their teams working with our existing client and/or consultant relationships and prospects. The core role of the RA is to ensure that client and/or consultant needs are met and to support our business development efforts, delivering service alpha across the board.      Success in this role requires the RA to have the ability to be proactive in supporting our business development activities, looking to assess and support our prospect and cross-selling opportunities.  In addition, RAs also support our existing client relationships. This requires the RA to maintain and update client CRM data, analyse opportunities for our clients and prospective clients, and oversee and coordinate the completion of information requests.  RAs will work with internal stakeholders to ensure we meet our clients’ expectations and to ensure deadlines are met. Attention to detail is critical – the ability not only to pull data from the various applications available, but also to analyse the data and understand whether that data makes sense. RAs need to have the ability to work independently, in a fast-paced and team-oriented environment, where priorities change frequently and deadlines often need to be met under significant time pressure. Finally, RAs should have a solid knowledge of investments, such that they are able to fully understand, and respond to, client enquiries and requests. The successful candidate will have the opportunity to grow within this highly regarded, exceptional Asset Management house. On-hand training and support from senior stakeholders provide the opportunity to learn from the best in the business and enable strong contributions to the firm.      Division   The Client Group is responsible for strengthening and growing our prospect, client, and consultant relationships around the world. Wellington Management serves an extremely diverse mix of institutional investors located in over 50 countries. Our clients include public funds, central banks, insurance entities, endowments, foundations, mutual fund sponsors, retirement plan sponsors — both defined benefit and defined contribution — and many other types of institutions.  We view business development and relationship management as a point of differentiation among our peers.  Our experienced professionals are typically specialized by client type and geography.   In carrying out their respective functions, they will take into consideration local nuances and channel differences to ensure a thorough understanding of the unique needs of prospects and clients by being proactive, forward-thinking, and effective communicators.      Responsibilities      Commanding a thorough knowledge of our business, coupled with the interpersonal skills to deal effectively with institutional clients and consultants, the RA will work closely with all members of the Middle East team, as well as many other functional areas of the firm, on a portfolio of assigned accounts in the ME region. He/she will conduct analysis of client portfolios, initiate investigations, respond to inquiries on a wide variety of topics, and perform other tasks as appropriate. The RA will coordinate prospect reporting, presentations, account maintenance, and ad hoc requests.       Principal responsibilities will include:     Driving the preparation of high impact presentations of standard and/or customized client and prospect presentation materials, briefing books and collateral materials as well as meeting notes if in attendance and follow ups required for external meetings,    Participating in client, consultant and prospect meetings and conference calls as appropriate.    Conducting analysis, initiating investigations and responding to internal and external ad-hoc inquiries on a wide variety of topics, including portfolio and product specific information, investment guidelines, market trends, regulation considerations and fees.    Acting as a point of contact for various groups within client organisations.    Coordinating key client communications acting as a trusted liaison between clients and internal teams.    Supporting the local Relationship and Business Development Managers in the organisation of client roadshows and client review meetings.    Capturing and maintaining client data in relevant internal systems.    Qualifying and coordinating Requests for Information (RFI’s) /Due Diligence Questionnaires (DDQ) and Requests for Proposals (RFP’s) and working with internal teams to ensure that each one receives the proper response.    Developing an understanding of the depth and breadth of Wellington Management’s investment approaches and those products most relevant to the Middle East channel.    Champion data accuracy and insight-driven reporting leveraging the DMP (Delivery Management Platform) for client reporting, updating requirements on existing accounts and creating new templates during onboarding, working in partnership with our Investec team for SMA’s.    Working with the CSO (Client Service Operations) team to provide responses on operational questions.    Working alongside our internal Funds Group as needed for fund prospecting, onboarding and servicing requirements/questions.       Qualifications   The successful candidate is likely to:    Have 2-3 years of relevant client service experience, preferably gained within the Investment Management industry. Experience of working with institutional clients and consultants would be advantageous.    Demonstrate a solid understanding of capital markets and/or investment products.    Have a clear understanding of the Middle East market.    Have a strong academic background. Ideally this will include progress towards a professional qualification (e.g. CFA/CAIA or equivalent).    Demonstrate excellent verbal and written English language skills. Other languages would be advantageous.    Be self-motivated, creative and enthusiastic.    Be a natural collaborator who can work well in a small team.    Strong interpersonal skills    Please note that we are only able to respond to successful applicants.      As a Relationship Analyst, you’ll gain:     Unparalleled exposure  to global investment strategies and institutional client needs     Hands-on experience  supporting business development and relationship management in one of the firms most dynamic financial hubs     Mentorship and collaboration  with seasoned professionals across investment, operations, and client service teams     A front-row seat  to how investment decisions are communicated, structured, and supported for world-class clients      If you’re driven, detail-oriented, and excited to grow in a fast-paced, global environment—we’d love to hear from you.        Not sure you meet 100% of our qualifications?  That’s ok. If you believe that you could excel in this role, we encourage you to apply and welcome a chance to review your background. We are dedicated to building and maintaining a diversified workforce and considering a broad array of candidates with a variety of skill, workplace experiences, and backgrounds.       As an equal opportunity employer, Wellington Management ensures that all qualified applicants will receive equal consideration for employment without regard to   r ace, color, sex, sexual orientation, gender identity, gender expression, religion, creed, national origin, age, ancestry, disability (physical or mental), medical condition, citizenship, marital status, pregnancy, veteran or military status, genetic information or any other characteristic  protected by applicable law   .  If you are a candidate with a disability, or are assisting a candidate with a disability, and require an accommodation to apply for one of our jobs, please email us at  GMWTalentOperations&#64;wellington.com   .      We believe that in person interactions inspire and energize our community and are essential to our culture. In support of this commitment, our employees work from our offices 4 days a week with flexibility to work remotely 1 day a week. We believe that this approach ultimately supports our mission to deliver investment excellence to our clients and their beneficiaries over the long term.  ",
       "deadlineSource": "",
       "sourceKey": "Wellington Management|workday|wellington.wd5.myworkdayjobs.com|External"
+    },
+    {
+      "source": "curated",
+      "sourceBoard": "BlackRock",
+      "status": "active",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:23:00Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:23:00Z",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z",
+      "deadline": "2027-01-31",
+      "publishedAt": "2026-06-30",
+      "id": "manual-blackrock-12222",
+      "company": "BlackRock",
+      "title": "2027 Client & Product Summer Internship Programme – Abu Dhabi",
+      "url": "https://careers.blackrock.com/job/london/2027-client-and-product-summer-internship-program-emea/45831/97150826736",
+      "location": "Abu Dhabi, UAE",
+      "programme": "Summer internship",
+      "requisitionId": "12222",
+      "description": "Eight-week client business and global product solutions internship across June–August. The programme requires penultimate-year undergraduate or master’s students who will graduate in 2028; five-day video assessment deadline after application.",
+      "publicationDateSource": "Official employer posting",
+      "publicationDateSourceUrl": "https://careers.blackrock.com/job/london/2027-client-and-product-summer-internship-program-emea/45831/97150826736",
+      "deadlineSource": "Employer posting – Abu Dhabi",
+      "deadlineVerifiedAt": "2026-12-27",
+      "deadlineUrl": "https://careers.blackrock.com/job/london/2027-client-and-product-summer-internship-program-emea/45831/97150826736",
+      "criteria": {
+        "graduateFrom": "2028-01",
+        "graduateBy": "2028-12",
+        "study": "Penultimate"
+      },
+      "eligibilityFlags": [
+        "Graduation in 2028 required",
+        "Penultimate year of undergraduate or master’s degree",
+        "One programme and one region; FAQ allows up to two submissions for up to three functions within same programme",
+        "Nationality, work authorization and experience limits not specified in this listing"
+      ],
+      "note": "Older posting newly captured in tracker, not newly published. Actual application form opened on 27 December. Confirm graduation year and any prior BlackRock application. FAQ: https://careers.blackrock.com/en/candidate-faqs-emea"
+    },
+    {
+      "source": "curated",
+      "sourceBoard": "Guidepoint",
+      "status": "active",
+      "firstSeen": "2026-12-27",
+      "firstSeenAt": "2026-12-27T21:23:00Z",
+      "lastSeen": "2026-12-27",
+      "lastSeenAt": "2026-12-27T21:23:00Z",
+      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "manualVerifiedAt": "2026-12-27T21:23:00Z",
+      "deadline": "",
+      "publishedAt": "",
+      "id": "manual-guidepoint-7694306002",
+      "company": "Guidepoint",
+      "title": "Associate, Client Service",
+      "url": "https://job-boards.greenhouse.io/guidepoint/jobs/7694306002",
+      "location": "Dubai, UAE",
+      "programme": "Full-time / other",
+      "requisitionId": "7694306002",
+      "description": "Client service role involving expert sourcing, project coordination and connecting consulting and investment research clients with relevant experts. Bachelor’s degree and previous internship, volunteering or extracurricular experience specified; legal right to work in UAE mandatory.",
+      "criteria": {
+        "work": true
+      },
+      "eligibilityFlags": [
+        "Bachelor’s degree required",
+        "Legal right to work in UAE mandatory",
+        "No graduation window, maximum experience, nationality restriction or application cap published",
+        "Start date and deadline not published"
+      ],
+      "note": "Application form accessible on 27 December; not a newly published job because posting date unavailable. Backup research services/client sourcing role, not investment banking or investment analysis."
     }
   ]
 }

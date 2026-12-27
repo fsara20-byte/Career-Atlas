@@ -683,8 +683,11 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
     for j in existing.values():
         if j.get("boardSeenAt")==NOW:j["status"]="active"
         old=next((x for x in doc.get('jobs',[]) if x.get('id')==j.get('id')), {})
-        for k in ('startDate','endDate','boardUrl','boardSeenAt','deadlineUrl','mirrorKey','directoryOnly','reviewRequired','criteria','publicationDateSource','publicationDateSourceUrl','deadlineVerifiedAt','previousDeadline','deadlineChangedAt','detailsCheckedAt','legacyIndex','descriptionSourceUrl'):
+        for k in ('startDate','endDate','boardUrl','boardSeenAt','deadlineUrl','mirrorKey','directoryOnly','reviewRequired','criteria','publicationDateSource','publicationDateSourceUrl','deadlineVerifiedAt','previousDeadline','deadlineChangedAt','detailsCheckedAt','legacyIndex','descriptionSourceUrl','requisitionId','manualVerifiedAt','closedVerifiedAt','closureSourceUrl'):
             if k not in j and k in old:j[k]=old[k]
+        # A listing-page link alone does not override a direct employer closure notice.
+        if j.get('closedVerifiedAt') and not (j.get('manualVerifiedAt','')>j['closedVerifiedAt']):
+            j['status']='closed'
     meta={'generatedAt':NOW,'lastAttemptAt':NOW,
           'lastSuccessfulAt':NOW if good else previous.get('lastSuccessfulAt'),
           'scanMode':scan_mode,'feedsAttemptedLastRun':attempted,'configuredFeeds':len(cfg['feeds']),

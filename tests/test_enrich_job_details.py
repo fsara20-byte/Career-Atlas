@@ -34,6 +34,12 @@ class ParserTests(unittest.TestCase):
         ret=jd.extract_html(raw,JOB,TODAY,JOB['url'])
         self.assertEqual(ret['fields']['publishedAt']['value'],'2026-12-12')
         self.assertEqual(ret['fields']['deadline']['value'],'2027-01-31')
+    def test_weekday_prefixed_employer_date_and_form_wrapped_detail(self):
+        raw='<h1>'+JOB['title']+'</h1><form><div>Opening Date: Mon Nov 16, 2026</div><div>Closing Date: Sun Jan 31, 2027</div>'+DESCRIPTION+'<p>'+'This is a genuine full description. '*12+'</p></form>'
+        ret=jd.extract_html(raw,JOB,TODAY,JOB['url'])
+        self.assertEqual(ret['fields']['deadline']['value'],'2027-01-31')
+        # Application opening is not necessarily original publication.
+        self.assertEqual(ret['fields']['publishedAt']['status'],'not_disclosed')
     def test_no_inferred_relative_dates_or_time_metadata(self):
         ret=jd.extract_html(html(extra='<meta property="article:published_time" content="2026-12-01"><p>Posted 3 days ago</p><p>Applications reviewed on a rolling basis</p>'),JOB,TODAY,JOB['url'])
         self.assertEqual(ret['fields']['publishedAt']['status'],'not_disclosed')

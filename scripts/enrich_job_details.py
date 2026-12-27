@@ -239,7 +239,7 @@ class PoliteFetcher:
 
 class Document(HTMLParser):
     BLOCKS={'h1','h2','h3','h4','p','li','div','section','article','main','tr','td','br','dt','dd'}
-    SKIP={'style','noscript','nav','header','footer','aside','form','svg','template'}
+    SKIP={'style','noscript','nav','header','footer','aside','svg','template'}
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.lines=[]; self.buf=[]; self.h1=[]; self.in_h1=False
@@ -319,7 +319,7 @@ def date_text(lines,kind):
         combined=s
         if re.fullmatch(label+r'\s*[:–-]?',s,re.I) and i+1<len(lines):
             combined=s+' '+clean(lines[i+1])
-        matches=re.finditer(rf'(?:^|\b){label}\s*[:–-]?\s*({DATE_EXPR})(?=$|\b)',combined,re.I)
+        matches=re.finditer(rf'(?:^|\b){label}\s*[:–-]?\s*(?:(?:Mon(?:day)?|Tue(?:sday)?|Wed(?:nesday)?|Thu(?:rsday)?|Fri(?:day)?|Sat(?:urday)?|Sun(?:day)?),?\s+)?({DATE_EXPR})(?=$|\b)',combined,re.I)
         for m in matches: candidates.append((m[1],m[0]))
     return candidates
 

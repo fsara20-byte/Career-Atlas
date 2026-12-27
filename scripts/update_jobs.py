@@ -526,7 +526,7 @@ def ats_normalize(raw,source):
         if isinstance(sections,list):
             description+=' '+' '.join(ats_text(x.get('text'))+' '+ats_text(x.get('content')) for x in sections if isinstance(x,dict))
     else:
-        if raw.get('state') and str(raw['state']).lower() not in ('published','open','active'):return None
+        if raw.get('job_state') and str(raw['job_state']).lower() not in ('published','open','active'):return None
         title=ats_text(raw.get('title'));ident=str(raw.get('shortcode') or raw.get('id') or '')
         location=ats_location([raw.get('location'),raw.get('locations') or [],{'city':raw.get('city'),'state':raw.get('state'),'country':raw.get('country')}])
         department=ats_text(raw.get('department'))

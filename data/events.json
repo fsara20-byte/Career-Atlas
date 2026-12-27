@@ -1,16 +1,22 @@
 {
   "meta": {
-    "lastReviewedAt": "2026-11-23",
+    "lastReviewedAt": "2026-12-28",
     "coverage": [
       "Hong Kong",
       "UAE",
       "France",
       "Netherlands",
-      "Singapore"
+      "Singapore",
+      "Europe",
+      "Spain",
+      "Denmark",
+      "Sweden",
+      "Norway",
+      "Finland"
     ],
     "ownerNote": "Public, manually verified event leads; not an automatic official event feed. Live application availability must be checked at official source. Future-cycle watch entries are not open applications.",
     "sourcePolicy": "Check actual registration pages, not calendar date alone. 'Open' means official organizer still advertises registration route, NOT that seats are guaranteed. Conflicting schedules must be marked 'check'.",
-    "lastSourceAudit": "2026-11-23: Checked 100WF main/legacy calendars and Middle East, Paris, Hong Kong, Singapore chapters; exact Hong Kong Dec 16 RSVP confirms members and one-time guest registration; Nasdaq Dec 3 exact RSVP inaccessible (status check); Paris Dec 8 waitlist. Female x Finance and FSR calendars, CCI France UAE deadline checked. Broader employer audit partial.",
+    "lastSourceAudit": "2026-12-28: Archived past events and passed deadlines; verified selected 2027 Europe and Singapore official sources. Current application access has varying certainty; see each record's checkedAt and status. Other historical/watch records retain earlier review dates; not a full source re-audit.",
     "organizersMonitored": [
       "100 Women in Finance",
       "Female x Finance",
@@ -20,7 +26,18 @@
       "Oliver Wyman",
       "Jane Street",
       "BlackRock",
-      "GIC"
+      "GIC",
+      "McKinsey",
+      "Nordea",
+      "Accuracy",
+      "SMU APECS",
+      "ITFA",
+      "ESCP",
+      "ESSEC",
+      "HEC Paris",
+      "AIMA",
+      "ALFI",
+      "IPEM"
     ]
   },
   "events": [
@@ -32,18 +49,25 @@
       "regions": [
         "UAE",
         "France",
-        "Netherlands"
+        "Netherlands",
+        "Europe"
       ],
       "location": "EMEA programme · Dubai, Abu Dhabi, Paris, Amsterdam offices",
       "eventDate": null,
       "deadline": "2026-11-22",
-      "status": "open",
+      "status": "closed",
       "priority": "P1",
       "fit": "Excellent",
       "eligibility": "Bachelor's and master's students graduating in 2027 or 2028 and studying in Europe or the Middle East.",
       "restriction": "none",
-      "notes": "CV, university transcript, short motivation answer and digital assessment. Select preferred Bain office.",
-      "url": "https://www.consultancy.nl/events/12512/bain-company/2026-emea-lead-to-inspire-masterclass-for-college-or-university-students-applications"
+      "notes": "2027 edition application deadline passed 22 November 2026. Historical eligibility: bachelor's/master's students graduating 2027 or 2028 in Europe or Middle East.",
+      "url": "https://www.bain.com/careers/work-with-us/internships-programs/masterclass/",
+      "closedReason": "Application deadline passed",
+      "archived": true,
+      "kind": "Programme",
+      "eligibilityStatus": "Criteria stated",
+      "checkedAt": "2026-11-23",
+      "city": "EMEA programme"
     },
     {
       "id": "bcg-inside-paris-2026",
@@ -51,19 +75,26 @@
       "name": "BCG Inside — Paris",
       "type": "Networking + case exposure",
       "regions": [
-        "France"
+        "France",
+        "Europe"
       ],
       "location": "Paris, France",
       "eventDate": "2026-11-30",
       "deadline": "2026-11-25",
-      "status": "open",
+      "status": "closed",
       "priority": "P1",
       "fit": "Strong",
       "eligibility": "University students across cohorts; registration with CV is selective. Paris attendance required; French-language event.",
       "restriction": "travel",
       "notes": "30 November 2026, 19:00 at Hôtel InterContinental Paris Le Grand. Upload CV by 25 November. Separate Everest team challenge registration closed 2 November. Invitation selective; on-site, no general international travel funding stated.",
       "url": "https://careers.bcg.com/global/en/locations/france/bcg-inside",
-      "lastReviewedAt": "2026-11-05"
+      "lastReviewedAt": "2026-11-05",
+      "closedReason": "Application deadline passed",
+      "archived": true,
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-05",
+      "city": "Paris"
     },
     {
       "id": "women-finance-launchme-2027",
@@ -75,19 +106,24 @@
         "France",
         "Netherlands",
         "Hong Kong",
-        "Singapore"
+        "Singapore",
+        "Europe"
       ],
       "location": "Global · virtual",
       "eventDate": null,
       "deadline": null,
-      "status": "open",
+      "status": "check",
       "priority": "P1",
       "fit": "Excellent",
       "eligibility": "Open to postgraduate students or professionals with 0–5 years of experience who join 100 Women in Finance.",
-      "restriction": "none",
-      "notes": "Applications open each September; 2027 mentorship generally runs January–June. Apply through the membership/Qooper portal; not a recruiting placement programme.",
+      "restriction": "verify",
+      "notes": "Cohort normally runs January–June; applications historically open September. No current open application confirmed; verify via membership portal.",
       "url": "https://100women.org/launchme/",
-      "theme": "Women in Finance"
+      "theme": "Women in Finance",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Virtual"
     },
     {
       "id": "jane-street-hk-insight-2027",
@@ -100,14 +136,20 @@
       "location": "Hong Kong",
       "eventDate": "2027-01-03",
       "deadline": "2026-11-08",
-      "status": "open",
+      "status": "closed",
       "priority": "P3",
       "fit": "Good subject fit, likely ineligible",
       "eligibility": "Hong Kong INSIGHT application asks about enrollment in an Asia-Pacific programme. Confirm campus eligibility. Confirm with Jane Street recruiter.",
       "restriction": "likely-ineligible",
       "notes": "3–10 January 2027. Employer asks applicants to select nearest program. Do not misclassify as eligible solely based on parent university in Australia. Official page confirms Jane Street covers travel, housing and meals; overseas APAC-campus requirement needs direct confirmation.",
       "url": "https://www.janestreet.com/join-jane-street/programs-and-events/insight/",
-      "lastReviewedAt": "2026-11-05"
+      "lastReviewedAt": "2026-11-05",
+      "closedReason": "Application deadline passed",
+      "archived": true,
+      "kind": "Programme",
+      "eligibilityStatus": "Restricted",
+      "checkedAt": "2026-11-05",
+      "city": "Hong Kong"
     },
     {
       "id": "jane-street-sp-virtual-2026",
@@ -119,18 +161,25 @@
         "France",
         "Netherlands",
         "Hong Kong",
-        "Singapore"
+        "Singapore",
+        "Europe"
       ],
       "location": "Virtual · hosted from London",
       "eventDate": "2026-11-23",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P1",
       "fit": "Excellent",
       "eligibility": "The event listing describes a virtual information session about Strategy & Product internships; no explicit regional enrollment condition is listed there.",
       "restriction": "verify",
       "notes": "23 November 2026 at 17:30 GMT. Confirm registration and whether overseas attendees may join.",
-      "url": "https://www.janestreet.com/join-jane-street/programs-and-events/"
+      "url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Virtual"
     },
     {
       "id": "jane-street-streetology-virtual-2026",
@@ -142,19 +191,26 @@
         "France",
         "Netherlands",
         "Hong Kong",
-        "Singapore"
+        "Singapore",
+        "Europe"
       ],
       "location": "Virtual",
       "eventDate": "2026-11-17",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P2",
       "fit": "Strong",
       "eligibility": "Virtual employer event; confirm registration or target-student conditions from the event page.",
       "restriction": "verify",
       "notes": "17 November 2026, 18:00–19:30 US Eastern (ET), not GMT. Official virtual recruiting and offer-timeline session; verify registration link.",
       "url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
-      "lastReviewedAt": "2026-11-05"
+      "lastReviewedAt": "2026-11-05",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-05",
+      "city": "Virtual"
     },
     {
       "id": "strategy-middle-east-fellowship",
@@ -174,7 +230,11 @@
       "restriction": "verify",
       "notes": "Workshops, consultant networking, Dubai visit and first-round interview; official website says applications currently closed.",
       "url": "https://www.strategyand.pwc.com/m1/en/careers/women-fellowship.html",
-      "theme": "Women in Finance"
+      "theme": "Women in Finance",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Virtual"
     },
     {
       "id": "oliver-wyman-mentorship-me-2027",
@@ -193,7 +253,11 @@
       "eligibility": "Previous edition targeted penultimate- and final-year students seeking internships or full-time roles in the Middle East.",
       "restriction": "verify",
       "notes": "Previous deadline 22 September 2026; next cycle not announced. Offers mentor pairing, workshops and interview preparation.",
-      "url": "https://www.oliverwyman.com/careers/recruiting-events/international-mentorship-program/middle-east.html"
+      "url": "https://www.oliverwyman.com/careers/recruiting-events/international-mentorship-program/middle-east.html",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Virtual"
     },
     {
       "id": "bcg-aspire-2027",
@@ -203,9 +267,11 @@
       "regions": [
         "UAE",
         "France",
-        "Netherlands"
+        "Spain",
+        "Netherlands",
+        "Europe"
       ],
-      "location": "Barcelona event · apply through participating country office",
+      "location": "Barcelona, Spain · apply via country office",
       "eventDate": null,
       "deadline": null,
       "status": "watch",
@@ -213,9 +279,17 @@
       "fit": "Excellent",
       "eligibility": "Undergraduate and master's students accepted; country applications differ. Middle East and France have participated before. Netherlands office historically required Dutch.",
       "restriction": "verify",
-      "notes": "French university page anticipates May 2027 workshop; official global page still displays 2026 details. Check 2027 office applications before treating any deadline as confirmed.",
+      "notes": "Official French campus page anticipates May 2027 in Barcelona; global programme page still shows 2026 details. Middle East application route existed in 2026, not yet reopened for 2027.",
       "url": "https://careers.bcg.com/global/en/featured-events/aspire-womens-workshop",
-      "theme": "Women in Finance"
+      "theme": "Women in Finance",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-12-28",
+      "dateLabel": "May 2027 (month only)",
+      "eventMonth": "2027-05",
+      "travelCost": "Prior cycle: travel and accommodation covered; no participation fee. 2027 terms pending.",
+      "secondaryUrl": "https://careers.bcg.com/global/en/on-campus/mines-paristech",
+      "city": "Barcelona"
     },
     {
       "id": "bcg-women-paris-2027",
@@ -223,7 +297,8 @@
       "name": "BCG Women — Paris",
       "type": "Networking + workshops",
       "regions": [
-        "France"
+        "France",
+        "Europe"
       ],
       "location": "Paris, France",
       "eventDate": null,
@@ -235,7 +310,11 @@
       "restriction": "verify",
       "notes": "BCG university calendar lists March 2027; registration expected ~6 weeks before. Confirm if external Dubai-based students can register.",
       "url": "https://careers.bcg.com/global/en/on-campus/emlyon",
-      "theme": "Women in Finance"
+      "theme": "Women in Finance",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Paris"
     },
     {
       "id": "blackrock-insight-sg-2027",
@@ -255,7 +334,11 @@
       "restriction": "verify",
       "notes": "Official site still shows 20–21 May 2026 and 19 April 2026 deadline. 2027 not announced. Historical Insight Experience application opening month is January, per BlackRock APAC FAQ.",
       "url": "https://careers.blackrock.com/students-and-graduates-apac-insight-experience",
-      "lastReviewedAt": "2026-11-05"
+      "lastReviewedAt": "2026-11-05",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-05",
+      "city": "Singapore"
     },
     {
       "id": "blackrock-insight-hk-2027",
@@ -275,7 +358,11 @@
       "restriction": "verify",
       "notes": "Official site still shows 10–11 June 2026 and 10 May 2026 deadline. 2027 not announced. Historical Insight Experience application opening month is January, per BlackRock APAC FAQ.",
       "url": "https://careers.blackrock.com/students-and-graduates-apac-insight-experience",
-      "lastReviewedAt": "2026-11-05"
+      "lastReviewedAt": "2026-11-05",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-05",
+      "city": "Hong Kong"
     },
     {
       "id": "blackrock-learning-series-apac-2027",
@@ -296,7 +383,11 @@
       "eligibility": "Open to bachelor's and master's students across academic backgrounds; confirm 2027 overseas attendance.",
       "restriction": "verify",
       "notes": "2026 virtual sessions ran March–April; 2027 not announced. Attending 2 sessions improved Insight Experience priority in 2026.",
-      "url": "https://careers.blackrock.com/students-and-graduates-apac-insight-learning-series"
+      "url": "https://careers.blackrock.com/students-and-graduates-apac-insight-learning-series",
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Virtual"
     },
     {
       "id": "gic-inspires-2027",
@@ -314,10 +405,17 @@
       "fit": "Excellent if graduating Dec 2027–Jul 2028",
       "eligibility": "Female bachelor's/master's students graduating December 2027–July 2028; all degrees accepted. Check whether Dubai campus enrollment is allowed.",
       "restriction": "verify",
-      "notes": "Official programme confirms December 2027–July 2028 graduation window and 3 mentorship sessions March–May. No deadline published; overseas student participation not explicit.",
+      "notes": "Official page confirms 3 mentorship sessions March–May and Dec 2027–Jul 2028 graduation window. No live application deadline or international campus access documented.",
       "url": "https://gic.careers/programmes/gic-inspires-women-mentorship-programme/",
       "lastReviewedAt": "2026-11-05",
-      "theme": "Women in Finance"
+      "theme": "Women in Finance",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-12-28",
+      "dateLabel": "March–May (year not explicitly stated)",
+      "eventMonth": "2027-03",
+      "travelCost": "Not published",
+      "city": "Singapore"
     },
     {
       "id": "bcg-amsterdam-grow-2026-27",
@@ -325,7 +423,8 @@
       "name": "Grow with BCG — Women's Mentorship",
       "type": "Mentorship",
       "regions": [
-        "Netherlands"
+        "Netherlands",
+        "Europe"
       ],
       "location": "Amsterdam, Netherlands",
       "eventDate": "2026-12-08",
@@ -337,7 +436,12 @@
       "restriction": "verify",
       "notes": "Official Dutch page lists programme running 8 Dec 2026–10 Jun 2027 with registration link.",
       "url": "https://careers.bcg.com/global/en/locations/the-netherlands",
-      "theme": "Women in Finance"
+      "theme": "Women in Finance",
+      "eventEndDate": "2027-06-10",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Amsterdam"
     },
     {
       "id": "bcg-amsterdam-diversity-2027",
@@ -345,7 +449,8 @@
       "name": "Diversity@BCG Networking Event",
       "type": "Networking",
       "regions": [
-        "Netherlands"
+        "Netherlands",
+        "Europe"
       ],
       "location": "Amsterdam, Netherlands",
       "eventDate": "2027-02-11",
@@ -356,7 +461,11 @@
       "eligibility": "Entry and overseas-student conditions not specified on summary page; verify before travel.",
       "restriction": "verify",
       "notes": "11 February 2027, 17:00–21:00. Amsterdam office.",
-      "url": "https://careers.bcg.com/global/en/locations/the-netherlands"
+      "url": "https://careers.bcg.com/global/en/locations/the-netherlands",
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Amsterdam"
     },
     {
       "id": "bcg-amsterdam-growth-2027",
@@ -364,7 +473,8 @@
       "name": "Women@BCG — Growth Driven",
       "type": "Networking",
       "regions": [
-        "Netherlands"
+        "Netherlands",
+        "Europe"
       ],
       "location": "Amsterdam, Netherlands",
       "eventDate": "2027-05-27",
@@ -376,7 +486,11 @@
       "restriction": "verify",
       "notes": "27 May 2027, 17:30–21:00; Amsterdam office.",
       "url": "https://careers.bcg.com/global/en/locations/the-netherlands",
-      "theme": "Women in Finance"
+      "theme": "Women in Finance",
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Amsterdam"
     },
     {
       "id": "imc-women-trading-amsterdam",
@@ -384,7 +498,8 @@
       "name": "Women in Trading & Technology",
       "type": "Trading insight",
       "regions": [
-        "Netherlands"
+        "Netherlands",
+        "Europe"
       ],
       "location": "Amsterdam, Netherlands",
       "eventDate": null,
@@ -396,7 +511,11 @@
       "restriction": "verify",
       "notes": "Two-day event; IMC says costs are covered. No verified 2027 dates.",
       "url": "https://www.imc.com/eu/careers/students-graduates/programs/womens-talent",
-      "theme": "Women in Finance"
+      "theme": "Women in Finance",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Amsterdam"
     },
     {
       "id": "jane-street-preview-hk",
@@ -415,7 +534,11 @@
       "eligibility": "Programme overview explicitly mentions master's students; confirm Hong Kong offering and Asia-Pacific enrollment restrictions.",
       "restriction": "verify",
       "notes": "A watchlist entry only, not a confirmed Hong Kong event.",
-      "url": "https://www.janestreet.com/join-jane-street/programs-and-events/"
+      "url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Hong Kong"
     },
     {
       "id": "jane-street-see-hk",
@@ -434,7 +557,11 @@
       "eligibility": "See program page for enrollment and graduation criteria; no 2027 Hong Kong session confirmed.",
       "restriction": "verify",
       "notes": "Watchlist only, not confirmed 2027 Hong Kong registration.",
-      "url": "https://www.janestreet.com/join-jane-street/programs-and-events/"
+      "url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Hong Kong"
     },
     {
       "id": "jane-street-women-sp-2026",
@@ -444,12 +571,13 @@
       "regions": [
         "UAE",
         "France",
-        "Netherlands"
+        "Netherlands",
+        "Europe"
       ],
       "location": "London / DSQ · attendance format not explicit",
       "eventDate": "2026-11-10",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P2",
       "fit": "Relevant for Strategy & Product internship, not 2027 INSIGHT",
       "eligibility": "Official event says upcoming SP INSIGHT is mainly for 2029 graduates; also covers SP internship for 2028 graduates. Confirm if the event admits international/remote attendees.",
@@ -457,7 +585,13 @@
       "notes": "10 November 2026, 18:00–20:00 GMT. New near-term listing from official Jane Street event directory. This is not evidence of eligibility for the 2029-graduate INSIGHT cohort. The official event focuses on 2029 SP INSIGHT and also covers 2028 SP internship.",
       "url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
       "lastReviewedAt": "2026-11-05",
-      "theme": "Women in Finance"
+      "theme": "Women in Finance",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-05",
+      "city": "London / DSQ"
     },
     {
       "id": "jane-street-get-to-know-sales-trading-2026",
@@ -469,19 +603,26 @@
         "France",
         "Netherlands",
         "Hong Kong",
-        "Singapore"
+        "Singapore",
+        "Europe"
       ],
       "location": "Virtual",
       "eventDate": "2026-11-11",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P2",
       "fit": "Strong capital markets and institutional client relevance",
       "eligibility": "Student-oriented sales and trading internship information session; no specific graduation or APAC enrollment criteria on public event summary. Confirm registration and time-zone access.",
       "restriction": "verify",
       "notes": "11 November 2026, 17:30–18:30 GMT. Employer-hosted virtual event.",
       "url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
-      "lastReviewedAt": "2026-11-05"
+      "lastReviewedAt": "2026-11-05",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-05",
+      "city": "Virtual"
     },
     {
       "id": "jane-street-get-to-know-sales-trading-us-2026",
@@ -493,19 +634,26 @@
         "France",
         "Netherlands",
         "Hong Kong",
-        "Singapore"
+        "Singapore",
+        "Europe"
       ],
       "location": "Virtual",
       "eventDate": "2026-11-12",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P2",
       "fit": "Strong capital markets relevance",
       "eligibility": "Official listing says virtual session for students interested in sales & trading internship; no region/graduation eligibility stated in event excerpt.",
       "restriction": "verify",
       "notes": "12 November 2026, 18:00–19:30 US Eastern (ET). Confirm whether duplicate of Nov 11 London-focused session.",
       "url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
-      "lastReviewedAt": "2026-11-05"
+      "lastReviewedAt": "2026-11-05",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-05",
+      "city": "Virtual"
     },
     {
       "id": "goldman-apac-academy-sg-2027",
@@ -524,7 +672,11 @@
       "eligibility": "The 2026 edition targeted penultimate-year bachelor's and master's students graduating August 2027–July 2028; check whether the next cycle accepts overseas campuses.",
       "restriction": "verify",
       "notes": "2026 event covered Investment Banking, Asset Management, Private Wealth, and FICC/Equities; selected students could be fast-tracked for internships. The 2027 program is not announced. Prior event was hosted/advertised through NUS.",
-      "url": "https://www.nus.edu.sg/cfg/events/details/9ffe6e698235aabf65393efe1cf4e2f2"
+      "url": "https://www.nus.edu.sg/cfg/events/details/9ffe6e698235aabf65393efe1cf4e2f2",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Singapore office"
     },
     {
       "id": "jpm-morning-morgan-hk-sg-2027",
@@ -544,7 +696,11 @@
       "eligibility": "The 2026 edition targeted all academic disciplines, graduating Dec 2027–Jun 2028. Overseas-university and 2027 event eligibility need confirmation.",
       "restriction": "verify",
       "notes": "2026 events were 14 April (Hong Kong) and 20 April (Singapore); previous deadline 13 April. 2027 dates not announced; student registration was advertised through NUS.",
-      "url": "https://nus.edu.sg/cfg/events/details/9b4ea296d51c639f5db96206d61523d4"
+      "url": "https://nus.edu.sg/cfg/events/details/9b4ea296d51c639f5db96206d61523d4",
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Hong Kong and Singapore offices"
     },
     {
       "id": "nomura-women-markets-sg-2027",
@@ -564,7 +720,11 @@
       "restriction": "verify",
       "notes": "Meeting sales, trading, structuring and research teams. 2026 event was 11 August; next edition unannounced. University-hosted registration may be restricted to institution students.",
       "url": "https://www.nus.edu.sg/cfg/events/details/81d7cb7506cbda1fba0b7894dd8a67d1",
-      "theme": "Women in Finance"
+      "theme": "Women in Finance",
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Nomura Singapore office"
     },
     {
       "id": "hsbc-women-finance-sg-2027",
@@ -584,7 +744,11 @@
       "restriction": "verify",
       "notes": "2026 event was 26 March (deadline 19 March). Event covered investment banking with team panels; 2027 date and registration not announced.",
       "url": "https://www.nus.edu.sg/cfg/events/details/4003eedb63ef77982eda683710d817b7",
-      "theme": "Women in Finance"
+      "theme": "Women in Finance",
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "HSBC Singapore office"
     },
     {
       "id": "100wf-dubai-career-identity-2026",
@@ -598,14 +762,20 @@
       "location": "Dubai · Morgan Lewis, One Za'abeel",
       "eventDate": "2026-11-10",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P2",
       "fit": "Good for local industry networking; leadership topic rather than technical finance",
       "eligibility": "100WF members and non-members within its guest policy; RSVP required and space limited. Confirm guest admission before attending.",
       "restriction": "verify",
       "notes": "Official registration page currently permits member RSVP and subject-to-space guest registration; no walk-ins. No guarantee of remaining capacity. | Nov 8: official RSVP page explicitly accepts members and one-time non-member guests subject to space; no walk-ins.",
       "url": "https://app.100women.org/pages/event.php?e=4536",
-      "lastReviewedAt": "2026-11-08"
+      "lastReviewedAt": "2026-11-08",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-08",
+      "city": "Dubai"
     },
     {
       "id": "100wf-abu-dhabi-trade-capital-2026",
@@ -626,10 +796,15 @@
       "restriction": "verify",
       "notes": "As of 6 Nov 2026, official 100WF page explicitly states 'This event is now closed for RSVPs'. No public waitlist offered and no walk-ins. Private tour 17:45–20:00 with 17:30 registration. Could contact 100WF Middle East committee to ask about cancellations, but no allocation guaranteed.",
       "url": "https://app.100women.org/pages/event.php?e=4559",
-      "closedReason": "RSVP closed",
+      "closedReason": "Event date passed",
       "rsvpStatus": "Closed — organizer no longer accepting RSVPs",
       "lastVerifiedAt": "2026-11-06",
-      "lastReviewedAt": "2026-11-07"
+      "lastReviewedAt": "2026-11-07",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-07",
+      "city": "Abu Dhabi"
     },
     {
       "id": "100wf-paris-early-careers-2026",
@@ -638,19 +813,26 @@
       "type": "Early-career finance networking",
       "theme": "Women in Finance",
       "regions": [
-        "France"
+        "France",
+        "Europe"
       ],
       "location": "Paris · 11 Rue du Faubourg Saint-Honoré",
       "eventDate": "2026-11-12",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P1",
       "fit": "Excellent for early-career banking/investment networking; prior work experience fits 0–10 years",
       "eligibility": "Designed for 100WF members with up to 10 years of professional experience. Guest admission may be possible subject to space and organizer policy. In-person presence required.",
       "restriction": "verify",
       "notes": "Event listed in 100WF calendar; exact live RSVP page could not be verified on 7 November. Do not assume registration remains open. | Nov 8: exact live RSVP URL and event page could not be fetched; registration not verified; do not label open. Live 100WF registration page verified 2026-11-10: member RSVP open; guest access subject to space and 100WF guest policy. No confirmed admission without registration.",
       "url": "https://app.100women.org/pages/event.php?e=4568",
-      "lastReviewedAt": "2026-11-10"
+      "lastReviewedAt": "2026-11-10",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-10",
+      "city": "Paris"
     },
     {
       "id": "100wf-hongkong-ai-finance-2026",
@@ -664,15 +846,20 @@
       "location": "Hong Kong · Three Exchange Square",
       "eventDate": "2026-11-10",
       "deadline": null,
-      "status": "waitlist",
+      "status": "closed",
       "priority": "P2",
       "fit": "Strong topic and speakers from JPMorgan Asset Management, HSBC and Endowus",
       "eligibility": "FULLY BOOKED; organizer is taking a waitlist. 100WF membership/guest terms apply; requires in-person attendance.",
       "restriction": "verify",
       "notes": "Official live registration page explicitly says fully booked and running a WAITLIST. No confirmed attendance; members and guest registration subject to policy.",
       "url": "https://app.100women.org/pages/event_registration.php?e=4528",
-      "closedReason": "Fully booked; waitlist only",
-      "lastReviewedAt": "2026-11-08"
+      "closedReason": "Event date passed",
+      "lastReviewedAt": "2026-11-08",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-08",
+      "city": "Hong Kong"
     },
     {
       "id": "100wf-hongkong-point72-2026",
@@ -686,14 +873,20 @@
       "location": "Hong Kong · Point72, The Henderson",
       "eventDate": "2026-11-17",
       "deadline": null,
-      "status": "waitlist",
+      "status": "closed",
       "priority": "P2",
       "fit": "Strong networking access to Point72; programme topic is resilience, not investing",
       "eligibility": "100WF member/guest policies apply; event fully booked, waitlist requests only; no walk-ins.",
       "restriction": "verify",
       "notes": "17 Nov 2026 at 18:00 registration, 18:30 start; Point72 Asset Management host with networking reception. | Nov 8: exact live RSVP URL and event page could not be fetched; registration not verified; do not label open. | Nov 17: official event page explicitly says fully booked and WAITLIST; no confirmed admission.",
       "url": "https://app.100women.org/pages/event.php?e=4544",
-      "lastReviewedAt": "2026-11-17"
+      "lastReviewedAt": "2026-11-17",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-17",
+      "city": "Hong Kong"
     },
     {
       "id": "100wf-hongkong-gala-2026",
@@ -707,13 +900,19 @@
       "location": "Hong Kong · Cloud 39, The Henderson",
       "eventDate": "2026-11-19",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P3",
       "fit": "High-profile finance networking but paid gala, likely limited value versus cost of travel",
       "eligibility": "Tickets/tables available subject to pricing and capacity; not a student discovery program. Confirm ticket cost with organiser.",
       "restriction": "verify",
       "notes": "19 Nov 2026, 18:30 cocktail reception and 19:30 dinner. Black tie; sponsor and ticket-based event.",
-      "url": "https://fundraisers.100women.org/hong-kong-gala/"
+      "url": "https://fundraisers.100women.org/hong-kong-gala/",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Hong Kong"
     },
     {
       "id": "100wf-ai-agents-webinar-2026",
@@ -726,7 +925,8 @@
         "France",
         "Netherlands",
         "Hong Kong",
-        "Singapore"
+        "Singapore",
+        "Europe"
       ],
       "location": "Virtual · global (Nasdaq-hosted)",
       "eventDate": "2026-11-16",
@@ -739,7 +939,12 @@
       "notes": "9 Nov 2026; 13:00 London / 21:00 Hong Kong-Singapore / 17:00 Dubai. Nasdaq-sponsored webinar; registration required. The calendar search briefly indexed Nov 16, but the event's own detail page confirms 9 Nov. | Nov 8: exact live RSVP URL and event page could not be fetched; registration not verified; do not label open. Live 100WF registration page verified 2026-11-10: member RSVP open; guest access subject to space and 100WF guest policy. No confirmed admission without registration. | Nov 17: official live event page gives Nov 16 date and states 'This event is now closed for RSVPs'; corrected erroneous Nov 9 date and status.",
       "url": "https://app.100women.org/pages/event.php?e=4550&inc=A&kw=&loc=0&p=3&yr=2026",
       "lastReviewedAt": "2026-11-17",
-      "closedReason": "RSVP closed"
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-17",
+      "city": "Virtual"
     },
     {
       "id": "100wf-singapore-eq-2026",
@@ -753,13 +958,19 @@
       "location": "Singapore · 1 Raffles Place",
       "eventDate": "2026-11-05",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P3",
       "fit": "Relevant to investment judgement, but the event occurs today in Singapore and requires travel",
       "eligibility": "RSVP required, subject to space; in-person only. Same-day Singapore event, not practical from Dubai without travel already arranged.",
       "restriction": "verify",
       "notes": "5 Nov 2026 at 18:00 local Singapore registration, 18:30 workshop then networking. Hosted by St James's Place.",
-      "url": "https://app.100women.org/pages/event.php?e=4543"
+      "url": "https://app.100women.org/pages/event.php?e=4543",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Singapore"
     },
     {
       "id": "femalexfinance-kpmg-amsterdam-dec2026",
@@ -768,19 +979,26 @@
       "type": "M&A / valuation / strategy networking",
       "theme": "Women in Finance",
       "regions": [
-        "Netherlands"
+        "Netherlands",
+        "Europe"
       ],
       "location": "Amsterdam · VESSEL, Revaleiland 500",
       "eventDate": "2026-12-02",
       "deadline": "2026-11-16",
-      "status": "open",
+      "status": "closed",
       "priority": "P1",
       "fit": "Excellent for transaction services, M&A advisory, valuation and strategy consulting",
       "eligibility": "Open application with host approval; 30 seats. Organizer does not explicitly exclude international applicants; in-person attendance required.",
       "restriction": "verify",
       "notes": "Official Female x Finance event page confirms registration closes 16 November 2026, 30 places, host approval required. Attendance not guaranteed. | Nov 8: official Luma says host approval required; registration closes Nov 16, 2026; no attendance guaranteed.",
       "url": "https://luma.com/femalex-vuve",
-      "lastReviewedAt": "2026-11-08"
+      "lastReviewedAt": "2026-11-08",
+      "closedReason": "Application deadline passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-08",
+      "city": "Amsterdam"
     },
     {
       "id": "femalexfinance-academy-amsterdam-2026",
@@ -789,7 +1007,8 @@
       "type": "M&A case + valuation academy",
       "theme": "Women in Finance",
       "regions": [
-        "Netherlands"
+        "Netherlands",
+        "Europe"
       ],
       "location": "Amsterdam · Female x Finance office, Damrak 89",
       "eventDate": "2026-11-11",
@@ -800,7 +1019,13 @@
       "eligibility": "Dutch-speaking candidates with prior internship experience; the 2026 registration is closed. Do not assume that being based at a Dubai university qualifies.",
       "restriction": "likely-ineligible",
       "notes": "Two-day event 11/18 November 2026 with Rabobank and Emendo Capital. Track organizer's 2027 editions; do not apply to the closed cycle.",
-      "url": "https://luma.com/femalex-x550"
+      "url": "https://luma.com/femalex-x550",
+      "closedReason": "Application deadline passed",
+      "archived": true,
+      "kind": "Programme",
+      "eligibilityStatus": "Restricted",
+      "checkedAt": "2026-11-23",
+      "city": "Amsterdam"
     },
     {
       "id": "femalexfinance-ailab-amsterdam-2026",
@@ -809,18 +1034,25 @@
       "type": "Paid professional training",
       "theme": "Women in Finance",
       "regions": [
-        "Netherlands"
+        "Netherlands",
+        "Europe"
       ],
       "location": "Amsterdam",
       "eventDate": "2026-11-27",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P3",
       "fit": "Skills workshop rather than recruiting; low priority given €1,815 ticket",
       "eligibility": "Finance and consulting professionals; event is ticketed at €1,815, not a free insight programme.",
       "restriction": "verify",
       "notes": "27 Nov 2026; one-day AI training. Avoid treating this as an employer recruitment or insight day.",
-      "url": "https://luma.com/femalexfinance"
+      "url": "https://luma.com/femalexfinance",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Amsterdam"
     },
     {
       "id": "fsr-women-consultancy-days-amsterdam-2027",
@@ -829,7 +1061,8 @@
       "type": "Strategy consulting workshops",
       "theme": "Women in Finance",
       "regions": [
-        "Netherlands"
+        "Netherlands",
+        "Europe"
       ],
       "location": "Amsterdam · two-day event with hotel",
       "eventDate": "2027-01-21",
@@ -840,7 +1073,11 @@
       "eligibility": "Women in final bachelor year or master's, any discipline; FLUENCY IN DUTCH REQUIRED.",
       "restriction": "likely-ineligible",
       "notes": "21–22 Jan 2027; McKinsey, Bain, BCG, Roland Berger, OC&C and Simon-Kucher. Deadline 10 Jan 2027 at 23:59; CV and transcript.",
-      "url": "https://fsr.nl/events/fsr-x-faector-women-consultancy-days-2027"
+      "url": "https://fsr.nl/events/fsr-x-faector-women-consultancy-days-2027",
+      "kind": "Programme",
+      "eligibilityStatus": "Restricted",
+      "checkedAt": "2026-11-23",
+      "city": "Amsterdam"
     },
     {
       "id": "100wf-fundwomen-2027-watch",
@@ -853,7 +1090,8 @@
         "France",
         "Netherlands",
         "Hong Kong",
-        "Singapore"
+        "Singapore",
+        "Europe"
       ],
       "location": "Global · virtual and in-person events",
       "eventDate": null,
@@ -864,7 +1102,11 @@
       "eligibility": "Event-specific RSVP and membership/guest conditions. No confirmed upcoming event currently on organizer's FundWomen page.",
       "restriction": "verify",
       "notes": "Watch for new FundWomen Spotlight and portfolio/institutional allocator sessions. Do not present as an open 2027 application.",
-      "url": "https://100women.org/initiatives/fundwomen/"
+      "url": "https://100women.org/initiatives/fundwomen/",
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Virtual"
     },
     {
       "id": "jane-street-london-insight-2027",
@@ -875,18 +1117,24 @@
       "regions": [
         "UAE",
         "France",
-        "Netherlands"
+        "Netherlands",
+        "Europe"
       ],
       "location": "London, United Kingdom · closest EMEA programme",
-      "eventDate": "2027-04-05",
-      "deadline": "2027-01-03",
-      "status": "open",
-      "priority": "P1",
+      "eventDate": null,
+      "deadline": null,
+      "status": "watch",
+      "priority": "P3",
       "fit": "Excellent subject fit for finance master's and financing background; graduation/year eligibility needs verification",
       "eligibility": "For self-identifying women, transgender or gender-expansive students. Jane Street says apply only to location nearest you; London is EMEA option for Dubai. Verify exact degree/graduation eligibility before applying.",
       "restriction": "verify",
-      "notes": "5–10 April 2027, deadline 3 January 2027 at 23:59 GMT. Strategy & Product includes treasury, funding, financing, operations and regulatory projects. Travel, housing and meals covered by Jane Street. Confirm eligibility for a current Dubai-based master's student.",
-      "url": "https://www.janestreet.com/join-jane-street/programs-and-events/insight/"
+      "notes": "Official INSIGHT programme overview currently offers interest notifications only; prior date and deadline no longer advertised. Travel, housing and meals covered. Apply only to closest location. No London travel priority.",
+      "url": "https://www.janestreet.com/join-jane-street/programs-and-events/insight/",
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-12-28",
+      "dateLabel": "Next session not announced",
+      "city": "London"
     },
     {
       "id": "bloomberg-invest-dubai-nov2026",
@@ -899,13 +1147,19 @@
       "location": "Dubai · One&Only Royal Mirage",
       "eventDate": "2026-11-12",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P1",
       "fit": "Strong; PIMCO, Investcorp and family-office exposure",
       "eligibility": "Request-to-attend process; organizer selects delegates; not a student recruitment program.",
       "restriction": "verify",
       "notes": "Nov 12 2026, 08:15–14:00. Featured speakers include senior representatives of PIMCO and Investcorp Capital. Attendance not guaranteed; check approval before making arrangements.",
-      "url": "https://events.bloomberglive.com/event/InvestDubai/summary"
+      "url": "https://events.bloomberglive.com/event/InvestDubai/summary",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Dubai"
     },
     {
       "id": "gcc-treasury-dubai-nov2026",
@@ -918,13 +1172,19 @@
       "location": "Dubai · Kempinski The Boulevard",
       "eventDate": "2026-11-19",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P1",
       "fit": "Strong for structured finance, capital markets and regional bank networking",
       "eligibility": "Open paid registration with USD 950 non-member fee and USD 500 eligible financial markets association member rate (organizer page). No student discount verified.",
       "restriction": "verify",
       "notes": "19–20 Nov 2026. Investment, treasury, derivatives and regional financial markets; audience skews senior. Fee may outweigh networking value; confirm budget.",
-      "url": "https://www.gccfmt.com/"
+      "url": "https://www.gccfmt.com/",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Dubai"
     },
     {
       "id": "fx-structured-dubai-nov2026",
@@ -937,13 +1197,19 @@
       "location": "Dubai · 6th GCC FMT Conference",
       "eventDate": "2026-11-18",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P2",
       "fit": "Relevant derivatives and markets skills, less directly aligned with M&A",
       "eligibility": "Standalone registration advertised USD 600, or USD 200 as add-on for registered conference delegates.",
       "restriction": "none",
       "notes": "18 Nov 2026, 09:00–15:00. FX structured products, options, risk reversals, vol smiles, risk management. No special academic rate confirmed.",
-      "url": "https://www.gccfmt.com/"
+      "url": "https://www.gccfmt.com/",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Programme",
+      "eligibilityStatus": "Criteria stated",
+      "checkedAt": "2026-11-23",
+      "city": "Dubai"
     },
     {
       "id": "difc-fundamentals-nov2026",
@@ -956,13 +1222,19 @@
       "location": "Dubai · DIFC Academy",
       "eventDate": "2026-11-23",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P2",
       "fit": "Relevant to fund operations and investment-industry transition; expensive",
       "eligibility": "Professional training open to people entering the funds industry. Official price AED 12,000. Date listings CONFLICT: individual page says Nov 23–25, landing page Nov 24–26. Confirm directly before payment.",
       "restriction": "verify",
       "notes": "3 days; fund structures, regulation, NAV, pricing and reporting. No direct internship/recruitment pathway; dates need reconfirmation with academy@difc.ae.",
-      "url": "https://www.academy.difc.ae/school-of-finance/know-fundamentals"
+      "url": "https://www.academy.difc.ae/school-of-finance/know-fundamentals",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Dubai"
     },
     {
       "id": "difc-georgetown-ma-nov2026",
@@ -975,13 +1247,19 @@
       "location": "Dubai · DIFC Academy",
       "eventDate": "2026-11-25",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P3",
       "fit": "Excellent subject fit, low cost-efficiency for a master's student",
       "eligibility": "Executive program for corporate leaders and finance professionals, fee AED 21,484.12 (USD 5,850) before advertised early-bird discount. Program states dates subject to confirmation.",
       "restriction": "verify",
       "notes": "25–27 Nov 2026. M&A deal cycle, valuation, deal structuring and negotiation; not student-targeted and costly.",
-      "url": "https://academy.difc.ae/school-of-finance/executive-programme-mergers-acquisitions-m"
+      "url": "https://academy.difc.ae/school-of-finance/executive-programme-mergers-acquisitions-m",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Dubai"
     },
     {
       "id": "mena-investment-congress-dubai-nov2026",
@@ -994,13 +1272,19 @@
       "location": "Dubai · Ritz-Carlton JBR",
       "eventDate": "2026-11-24",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P1",
       "fit": "Excellent thematic fit: investment, private markets, capital allocation",
       "eligibility": "Organizer event site offers ticket registration, but CFA Society Emirates calendar labels its event ON HOLD. Do not assume registration works; confirm with organizer.",
       "restriction": "verify",
       "notes": "24 Nov 2026 conference agenda includes CIO allocation and private equity/private credit panels; external event directory mentions 23–24 Nov but main conference on 24th. Status conflicting.",
-      "url": "https://mea-finance.com/menainvestmentcongress/2026/"
+      "url": "https://mea-finance.com/menainvestmentcongress/2026/",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Dubai"
     },
     {
       "id": "baft-mena-forum-dubai-jan2027",
@@ -1019,7 +1303,11 @@
       "eligibility": "Conference registration advertised; pricing and attendance rules vary. No student-targeted intake specified.",
       "restriction": "verify",
       "notes": "26–27 Jan 2027, capital flows, banking partnerships and trade finance in MENA. Professional event, not job insight program.",
-      "url": "https://baft.org/event/2027-mena-forum/"
+      "url": "https://baft.org/event/2027-mena-forum/",
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Dubai"
     },
     {
       "id": "sff-pay-it-forward-sg-nov2026",
@@ -1032,13 +1320,19 @@
       "location": "Singapore EXPO · Hall 3 PIF Lounge",
       "eventDate": "2026-11-18",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P1",
       "fit": "Excellent for fintech/finance/strategy networking; in-person travel needed",
       "eligibility": "Register for festival pass, indicate mentorship interest and obtain acceptance for a 15-minute mentor meeting. Trade Visitor and Academic passes listed as complimentary with access to session, subject to pass rules.",
       "restriction": "verify",
       "notes": "18–20 Nov 2026, 12:30–16:30. A dedicated Business Finance & Strategy mentor track is available. Mentor matching is selective; pass alone does not guarantee a mentor.",
-      "url": "https://www.fintechfestival.sg/pay-it-forward"
+      "url": "https://www.fintechfestival.sg/pay-it-forward",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Singapore EXPO"
     },
     {
       "id": "cfasgs-damodaran-valuation-nov2026",
@@ -1052,13 +1346,19 @@
       "location": "Singapore · hybrid/online participation listed",
       "eventDate": "2026-11-12",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P1",
       "fit": "Excellent for IB, valuation, M&A and equity research",
       "eligibility": "Society advertises open registration for hybrid learning, with fees. Check live pricing, online access and final seat availability.",
       "restriction": "verify",
       "notes": "12–13 Nov 2026, 09:00–17:00 Singapore time. Damodaran teaches fundamental valuation framework. Online attendance from Dubai may be possible; confirm during registration.",
-      "url": "https://cfasocietysingapore.org/"
+      "url": "https://cfasocietysingapore.org/",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Singapore"
     },
     {
       "id": "cfasgs-digital-assets-nov2026",
@@ -1071,13 +1371,19 @@
       "location": "Singapore",
       "eventDate": "2026-11-26",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P2",
       "fit": "Strong for fintech/market infrastructure/alternative investments",
       "eligibility": "Society lists public registration; check fee and eligibility on linked form.",
       "restriction": "verify",
       "notes": "26 Nov 2026, 09:30–12:30 Singapore time. Investment strategy, tokenization and market infrastructure with Caladan and Marketnode.",
-      "url": "https://cfasocietysingapore.org/"
+      "url": "https://cfasocietysingapore.org/",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Singapore"
     },
     {
       "id": "cfasgs-sustainability-nov2026",
@@ -1090,13 +1396,19 @@
       "location": "Singapore · CFA Society office",
       "eventDate": "2026-11-17",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P3",
       "fit": "Moderate: sustainable finance and credit risk, not direct IB recruiting",
       "eligibility": "Public course registration advertised; confirm cost and seat availability.",
       "restriction": "verify",
       "notes": "17–18 Nov 2026, 09:00–18:00. ESG risk, sustainable financing and client discussions.",
-      "url": "https://cfasocietysingapore.org/"
+      "url": "https://cfasocietysingapore.org/",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-23",
+      "city": "Singapore"
     },
     {
       "id": "cwim-global-virtual-summit-nov2026",
@@ -1109,18 +1421,25 @@
         "Singapore",
         "Hong Kong",
         "France",
-        "Netherlands"
+        "Netherlands",
+        "Europe"
       ],
       "location": "Virtual · cohosted by CFA Society Singapore and others",
       "eventDate": "2026-11-19",
       "deadline": null,
-      "status": "open",
+      "status": "closed",
       "priority": "P1",
       "fit": "Strong investment and women's leadership networking; complimentary virtual",
       "eligibility": "Public Zoom registration offered to join live or receive replay; not limited to Singapore residents.",
       "restriction": "none",
       "notes": "19 Nov 2026, 12:00–16:30 ET (21:00–01:30 next day Dubai; 01:00–05:30 next day Singapore). Complimentary; cohosted by CFA Societies Singapore, New York, Mexico and Switzerland.",
-      "url": "https://www.collaborativewim.org/"
+      "url": "https://www.collaborativewim.org/",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Criteria stated",
+      "checkedAt": "2026-11-23",
+      "city": "Virtual"
     },
     {
       "id": "100wf-paris-wine-alternative-investment-2026",
@@ -1129,19 +1448,26 @@
       "type": "Education + networking",
       "theme": "Women in Finance",
       "regions": [
-        "France"
+        "France",
+        "Europe"
       ],
       "location": "J.P. Morgan, 14 Place Vendôme, Paris, France",
       "eventDate": "2026-12-08",
       "deadline": null,
-      "status": "waitlist",
+      "status": "closed",
       "priority": "P2",
       "fit": "Good",
       "eligibility": "100WF event is fully booked; waitlist registration only, subject to confirmation. No French-campus enrollment rule stated.",
       "restriction": "Waitlist only; Paris attendance required; no travel support confirmed",
       "notes": "5:30 PM registration, 6:00 PM start Paris time. Official current event page explicitly says fully booked and running a WAITLIST; no walk-ins. Earlier open status superseded 2026-11-20.",
       "url": "https://app.100women.org/pages/event.php?e=4573&inc=A&kw=&loc=0&p=1&yr=2026",
-      "lastReviewedAt": "2026-11-27"
+      "lastReviewedAt": "2026-11-27",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-27",
+      "city": "J.P. Morgan"
     },
     {
       "id": "100wf-nasdaq-ai-governance-dec2026",
@@ -1154,19 +1480,26 @@
         "France",
         "Netherlands",
         "Hong Kong",
-        "Singapore"
+        "Singapore",
+        "Europe"
       ],
       "location": "Online webinar · 3:30 PM Dubai time",
       "eventDate": "2026-12-03",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P2",
       "fit": "Good",
       "eligibility": "Official live RSVP page on 2026-11-21 confirms registration open for 100WF members; non-members may attend one event as a guest subject to space and 100WF guest policy. Guest registration action not visible on public page; member login available.",
       "restriction": "Member RSVP confirmed open; guest participation subject to space and guest policy; no travel needed",
       "notes": "Nasdaq-sponsored virtual AI governance webinar on 3 Dec, 3:30 PM Dubai time. Live event_registration.php?e=4571 explicitly says RSVP open on 2026-11-21. Member login required to complete registration; non-member guest route not visibly actionable. Live RSVP URL inaccessible on 2026-11-23; current status requires re-verification, despite 2026-11-21 confirmed open. Live RSVP still inaccessible on 2026-11-27.",
       "url": "https://app.100women.org/pages/event_registration.php?e=4571",
-      "lastReviewedAt": "2026-11-27"
+      "lastReviewedAt": "2026-11-27",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-27",
+      "city": "Virtual"
     },
     {
       "id": "cci-uae-inter-businesswomen-forum-2026",
@@ -1180,14 +1513,20 @@
       "location": "UAE · exact event venue not confirmed on official page",
       "eventDate": "2026-11-24",
       "deadline": "2026-11-23",
-      "status": "open",
+      "status": "closed",
       "priority": "P2",
       "fit": "Good",
       "eligibility": "Official organizer says free event open to male and female participants; limited places. No UAE nationality, local university or member-only restriction stated.",
       "restriction": "Venue and admission confirmation to verify; travel support not stated",
       "notes": "Registration deadline 23 Nov 2026 at 3 PM Dubai time. Program includes private equity governance, sovereign portfolio strategy, capital resilience and finance networking. Registration form on organizer page. Reviewed 2026-11-18.",
       "url": "https://www.ccifranceuae.com/en/events/upcoming-events/e/event/4th-uae-inter-businesswomen-councils-forum.html",
-      "lastReviewedAt": "2026-11-18"
+      "lastReviewedAt": "2026-11-18",
+      "closedReason": "Application deadline passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-18",
+      "city": "UAE"
     },
     {
       "id": "fsr-morgan-stanley-amplifyme-markets-2026",
@@ -1199,19 +1538,26 @@
         "France",
         "Netherlands",
         "Hong Kong",
-        "Singapore"
+        "Singapore",
+        "Europe"
       ],
       "location": "Online via Zoom; optional Erasmus University Rotterdam attendance",
       "eventDate": "2026-12-04",
       "deadline": null,
-      "status": "check",
+      "status": "closed",
       "priority": "P1",
       "fit": "Strong",
       "eligibility": "Organizer explicitly welcomes Dutch and non-Dutch students and offers online attendance. No explicit university enrollment or residence restriction on public event page; external student participation via booking portal not independently verified.",
       "restriction": "verify",
       "notes": "Friday 4 December 2026, 11:00–13:00 CET (14:00–16:00 Dubai). Free two-hour markets simulation in partnership with Morgan Stanley. Potential AmplifyME training and recruitment fast-track for top performers, not guaranteed. FSR page advertises registration, but external AmplifyME booking form could not be loaded. No travel required for online participation.",
       "url": "https://fsr.nl/events/fsr-x-morgan-stanley-x-amplifyme-trading-simulation-2026",
-      "lastReviewedAt": "2026-11-19"
+      "lastReviewedAt": "2026-11-19",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Programme",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-11-19",
+      "city": "Virtual"
     },
     {
       "id": "100wf-hongkong-early-mid-career-holiday-2026",
@@ -1225,14 +1571,20 @@
       "location": "Ami Woodear, Shop 302, 18 Chater Road, Central, Hong Kong",
       "eventDate": "2026-12-16",
       "deadline": null,
-      "status": "waitlist",
+      "status": "closed",
       "priority": "P3",
       "fit": "Moderate",
       "eligibility": "100WF members may RSVP; one-time nonmember guest registration explicitly offered subject to space. No Hong Kong university enrollment requirement stated.",
       "restriction": "travel",
       "notes": "Official current event detail confirms fully booked, waitlist only; no walk-ins. Self-funded food and drinks; no travel support advertised.",
       "url": "https://app.100women.org/pages/event_registration.php?e=4581",
-      "lastReviewedAt": "2026-12-15"
+      "lastReviewedAt": "2026-12-15",
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-12-15",
+      "city": "Ami Woodear"
     },
     {
       "id": "100wf-abu-dhabi-leaders-lounge-dec2026",
@@ -1254,7 +1606,12 @@
       "notes": "6–8 PM GST during Abu Dhabi Finance Week. Hosted by Maysaffron, Morgan Lewis and Standard Chartered. Exact live RSVP page confirms member and guest registration; no published deadline.",
       "url": "https://app.100women.org/pages/event_registration.php?e=4591",
       "lastReviewedAt": "2026-12-10",
-      "closedReason": "Event date passed"
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-12-10",
+      "city": "Eclipse Lounge"
     },
     {
       "id": "100wf-4575",
@@ -1277,7 +1634,12 @@
       "notes": "Event date passed (11 December 2026).",
       "url": "https://app.100women.org/pages/event_registration.php?e=4575",
       "lastReviewedAt": "2026-12-15",
-      "closedReason": "Event concluded"
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-12-15",
+      "city": "Virtual"
     },
     {
       "id": "100wf-4589",
@@ -1300,7 +1662,557 @@
       "notes": "Event date passed (11 December 2026).",
       "url": "https://app.100women.org/pages/event_registration.php?e=4589",
       "lastReviewedAt": "2026-12-15",
-      "closedReason": "Event concluded"
+      "closedReason": "Event date passed",
+      "archived": true,
+      "kind": "Networking & events",
+      "eligibilityStatus": "Confirm access",
+      "checkedAt": "2026-12-15",
+      "city": "Virtual"
+    },
+    {
+      "id": "mckinsey-ngwl-europe-2027",
+      "firm": "McKinsey & Company",
+      "name": "Next Generation Women Leaders Europe",
+      "type": "Consulting immersion",
+      "regions": [
+        "France",
+        "Europe"
+      ],
+      "location": "France",
+      "eventDate": "2027-04-15",
+      "eventEndDate": "2027-04-17",
+      "deadline": "2027-02-22",
+      "status": "open",
+      "priority": "P1",
+      "kind": "Programme",
+      "fit": "Strong",
+      "eligibility": "Women based in Europe or with strong regional ties; bachelor's/master's/PhD/MBA graduating by 2028 or professionals with up to eight years of experience. Local-language fluency required.",
+      "eligibilityStatus": "Criteria stated",
+      "restriction": "none",
+      "notes": "Competitive selection; up to three offices/practices based on geographic or industry ties. Submit English CV and school/university transcripts.",
+      "url": "https://www.mckinsey.com/next-generation-women-leaders",
+      "travelCost": "Travel, meals and accommodation covered",
+      "checkedAt": "2026-12-28",
+      "theme": "Women in Finance",
+      "city": "France"
+    },
+    {
+      "id": "paris-itfa-natixis-2027",
+      "firm": "ITFA / Natixis CIB",
+      "name": "Trade Finance Conference & Networking Cocktail",
+      "type": "Transaction banking networking",
+      "regions": [
+        "France",
+        "Europe"
+      ],
+      "location": "Paris, France · BPCE East Tower",
+      "eventDate": "2027-01-28",
+      "eventEndDate": null,
+      "deadline": null,
+      "status": "check",
+      "priority": "P1",
+      "kind": "Networking & events",
+      "fit": "Strong",
+      "eligibility": "For trade finance community and industry professionals; external/student admission not stated.",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
+      "notes": "16:30 local time, 7 promenade Germaine Sablon. Save-the-date only; registration details and agenda pending.",
+      "url": "https://itfa.org/itfa-serc-and-natixis-event-paris/",
+      "travelCost": "Fee not published",
+      "checkedAt": "2026-12-28",
+      "city": "Paris"
+    },
+    {
+      "id": "escp-paris-open-day-2027",
+      "firm": "ESCP Business School",
+      "name": "Paris Open Day — MSc & Master's admissions",
+      "type": "University admissions",
+      "regions": [
+        "France",
+        "Europe"
+      ],
+      "location": "Paris Champerret, France",
+      "eventDate": "2027-01-30",
+      "eventEndDate": null,
+      "deadline": null,
+      "status": "open",
+      "priority": "P1",
+      "kind": "Networking & events",
+      "fit": "Strong",
+      "eligibility": "Open to current undergraduate and master's students and working professionals.",
+      "eligibilityStatus": "Criteria stated",
+      "restriction": "none",
+      "notes": "12:00–18:30; official registration available. Ask programme admissions and current MSc Finance students about curriculum, recruiting and application requirements.",
+      "url": "https://escp.eu/events/journee-portes-ouvertes-formation-initiale",
+      "travelCost": "Fee not published",
+      "checkedAt": "2026-12-28",
+      "city": "Paris Champerret"
+    },
+    {
+      "id": "essec-paris-open-day-2027",
+      "firm": "ESSEC Business School",
+      "name": "Cergy Open Day — Master in Finance",
+      "type": "University admissions",
+      "regions": [
+        "France",
+        "Europe"
+      ],
+      "location": "Cergy, France",
+      "eventDate": "2027-01-30",
+      "eventEndDate": null,
+      "deadline": null,
+      "status": "open",
+      "priority": "P1",
+      "kind": "Networking & events",
+      "fit": "Strong",
+      "eligibility": "Prospective students; event listed directly on ESSEC Master in Finance programme page.",
+      "eligibilityStatus": "Criteria stated",
+      "restriction": "none",
+      "notes": "09:00–17:00 local. Consider an early slot and afternoon ESCP if travel time permits. Cergy and Singapore campuses offer MiF.",
+      "url": "https://www.essec.edu/en/program/master-in-finance/?tab=events",
+      "travelCost": "Fee not published",
+      "checkedAt": "2026-12-28",
+      "city": "Cergy"
+    },
+    {
+      "id": "hec-mif-webinar-2027",
+      "firm": "HEC Paris",
+      "name": "Master in International Finance webinar",
+      "type": "Admissions Q&A",
+      "regions": [
+        "France",
+        "Europe",
+        "UAE"
+      ],
+      "location": "Virtual",
+      "eventDate": "2027-01-27",
+      "eventEndDate": null,
+      "deadline": null,
+      "status": "open",
+      "priority": "P1",
+      "kind": "Networking & events",
+      "fit": "Strong",
+      "eligibility": "Public prospective student Q&A.",
+      "eligibilityStatus": "Criteria stated",
+      "restriction": "none",
+      "notes": "14:00 Paris / 17:00 Dubai. Registration official. In-person master's visit must be separately arranged.",
+      "url": "https://www.hec.edu/en/master-s-programs/meet-us/webinar-master-international-finance",
+      "travelCost": "Virtual; no travel",
+      "checkedAt": "2026-12-28",
+      "city": "Virtual"
+    },
+    {
+      "id": "banque-france-climate-2027",
+      "firm": "Banque de France / ESSEC / CEPR",
+      "name": "Macroeconomics of Climate & Environmental Change",
+      "type": "Research conference",
+      "regions": [
+        "France",
+        "Europe"
+      ],
+      "location": "Paris, France",
+      "eventDate": "2027-02-03",
+      "eventEndDate": "2027-02-04",
+      "deadline": "2027-01-20",
+      "status": "open",
+      "priority": "P2",
+      "kind": "Networking & events",
+      "fit": "Relevant to sustainable finance",
+      "eligibility": "Research and policy-focused audience; public registration link; confirm seat.",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
+      "notes": "In-person English-language conference at Banque de France headquarters; starts 09:30 Feb 3, ends 17:00 Feb 4.",
+      "url": "https://www.banque-france.fr/fr/evenements/la-macroeconomie-du-changement-climatique-et-environnemental",
+      "travelCost": "Fee not published",
+      "checkedAt": "2026-12-28",
+      "city": "Paris"
+    },
+    {
+      "id": "sciences-po-climate-nature-2027",
+      "firm": "Sciences Po",
+      "name": "Paris Climate & Nature Week",
+      "type": "Public finance & policy forum",
+      "regions": [
+        "France",
+        "Europe"
+      ],
+      "location": "Paris, France",
+      "eventDate": "2027-02-04",
+      "eventEndDate": "2027-02-06",
+      "deadline": null,
+      "status": "open",
+      "priority": "P2",
+      "kind": "Networking & events",
+      "fit": "Relevant to investing and strategy",
+      "eligibility": "Open to all, registration mandatory; some sessions require separate booking.",
+      "eligibilityStatus": "Criteria stated",
+      "restriction": "none",
+      "notes": "Free day pass via organizer, seating subject to capacity; finance/SME investment panels available. Check programme for exact sessions.",
+      "url": "https://parisclimateandnatureweek.com/en/registration",
+      "travelCost": "Free entry; self-funded travel",
+      "checkedAt": "2026-12-28",
+      "city": "Paris"
+    },
+    {
+      "id": "ipem-wealth-cannes-2027",
+      "firm": "IPEM",
+      "name": "IPEM Wealth — private markets",
+      "type": "Private capital conference",
+      "regions": [
+        "France",
+        "Europe"
+      ],
+      "location": "Cannes, France",
+      "eventDate": "2027-02-02",
+      "eventEndDate": "2027-02-04",
+      "deadline": null,
+      "status": "check",
+      "priority": "P3",
+      "kind": "Networking & events",
+      "fit": "Industry relevance, limited student access",
+      "eligibility": "Professional categories only; allocators validated for complimentary pass. Student pass not published.",
+      "eligibilityStatus": "Restricted",
+      "restriction": "likely-ineligible",
+      "notes": "Confirmed event; only attend if suitable sponsored/approved access secured. Rates advertised for eligible professional attendees, not general student tickets.",
+      "url": "https://www.ipem-market.com/ipem-wealth/visitors/",
+      "travelCost": "€1,600–€3,300 late-bird professional passes; rates rise after Jan 8",
+      "checkedAt": "2026-12-28",
+      "city": "Cannes"
+    },
+    {
+      "id": "alfi-lpea-cannes-2027",
+      "firm": "ALFI / LPEA",
+      "name": "Luxembourg Private Equity Networking Cocktail",
+      "type": "PE networking",
+      "regions": [
+        "France",
+        "Europe"
+      ],
+      "location": "Cannes, France",
+      "eventDate": null,
+      "eventEndDate": null,
+      "deadline": null,
+      "status": "check",
+      "priority": "P2",
+      "kind": "Networking & events",
+      "fit": "Strong",
+      "eligibility": "Public/free per ALFI calendar; LPEA intended industry audience. Confirm student and non-IPEM access.",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
+      "notes": "ALFI calendar states Feb 3, LPEA details Feb 4; conflicting dates. Do not book before organizers confirm.",
+      "url": "https://www.alfi.lu/events/",
+      "travelCost": "Free per organizer calendar",
+      "checkedAt": "2026-12-28",
+      "dateLabel": "3 or 4 February 2027 — conflicting",
+      "eventMonth": "2027-02",
+      "secondaryUrl": "https://lpea.lu/events/luxembourg-private-equity-networking-cocktail-in-cannes-2/",
+      "city": "Cannes"
+    },
+    {
+      "id": "nordea-wfip-denmark-2027",
+      "firm": "Nordea",
+      "name": "Women's Finance Insight Programme — Denmark",
+      "type": "Banking insight workshops",
+      "regions": [
+        "Denmark",
+        "Europe"
+      ],
+      "location": "Copenhagen, Denmark",
+      "eventDate": "2027-02-02",
+      "eventEndDate": "2027-03-18",
+      "deadline": "2026-12-20",
+      "status": "closed",
+      "priority": "P2",
+      "kind": "Programme",
+      "fit": "Strong subject fit",
+      "eligibility": "Bachelor's and master's students; five sessions; local-language and international participation not stated.",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
+      "notes": "Application deadline passed. Sessions Feb 2, 9, 23; Mar 9,18.",
+      "url": "https://www.nordea.com/en/careers/nordea-womens-finance-insight-programme-lci",
+      "travelCost": "Costs not published",
+      "checkedAt": "2026-12-28",
+      "closedReason": "Application deadline passed",
+      "archived": true,
+      "theme": "Women in Finance",
+      "city": "Copenhagen"
+    },
+    {
+      "id": "nordea-wfip-sweden-2027",
+      "firm": "Nordea",
+      "name": "Women's Finance Insight Programme — Sweden",
+      "type": "Banking insight workshops",
+      "regions": [
+        "Sweden",
+        "Europe"
+      ],
+      "location": "Stockholm, Sweden",
+      "eventDate": null,
+      "eventEndDate": null,
+      "deadline": "2027-03-14",
+      "status": "watch",
+      "priority": "P2",
+      "kind": "Programme",
+      "fit": "Strong subject fit",
+      "eligibility": "Bachelor's/master's students. Local-language, remote participation, residence and funding not specified; verify country requirements.",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
+      "notes": "Applications announced for 1–14 March 2027. Five sessions: April–May. Submit CV, transcript and motivation letter.",
+      "url": "https://www.nordea.com/en/careers/nordea-womens-finance-insight-programme-lci",
+      "travelCost": "Costs not published",
+      "checkedAt": "2026-12-28",
+      "dateLabel": "April–May",
+      "applicationOpenDate": "2027-03-01",
+      "eventMonth": "2027-04",
+      "theme": "Women in Finance",
+      "city": "Stockholm"
+    },
+    {
+      "id": "nordea-wfip-finland-2027",
+      "firm": "Nordea",
+      "name": "Women's Finance Insight Programme — Finland",
+      "type": "Banking insight workshops",
+      "regions": [
+        "Finland",
+        "Europe"
+      ],
+      "location": "Helsinki, Finland",
+      "eventDate": null,
+      "eventEndDate": null,
+      "deadline": "2027-03-14",
+      "status": "watch",
+      "priority": "P2",
+      "kind": "Programme",
+      "fit": "Strong subject fit",
+      "eligibility": "Bachelor's/master's students. Local-language, remote participation, residence and funding not specified; verify country requirements.",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
+      "notes": "Applications announced for 1–14 March 2027. Five sessions: May–June. Submit CV, transcript and motivation letter.",
+      "url": "https://www.nordea.com/en/careers/nordea-womens-finance-insight-programme-lci",
+      "travelCost": "Costs not published",
+      "checkedAt": "2026-12-28",
+      "dateLabel": "May–June",
+      "applicationOpenDate": "2027-03-01",
+      "eventMonth": "2027-05",
+      "theme": "Women in Finance",
+      "city": "Helsinki"
+    },
+    {
+      "id": "nordea-wfip-norway-2027",
+      "firm": "Nordea",
+      "name": "Women's Finance Insight Programme — Norway",
+      "type": "Banking insight workshops",
+      "regions": [
+        "Norway",
+        "Europe"
+      ],
+      "location": "Oslo / Teams, Norway",
+      "eventDate": null,
+      "eventEndDate": null,
+      "deadline": "2027-03-14",
+      "status": "watch",
+      "priority": "P2",
+      "kind": "Programme",
+      "fit": "Strong subject fit",
+      "eligibility": "Bachelor's/master's students. Local-language, remote participation, residence and funding not specified; verify country requirements.",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
+      "notes": "Applications announced for 1–14 March 2027. Five sessions: 2027 dates pending. Submit CV, transcript and motivation letter.",
+      "url": "https://www.nordea.com/en/careers/nordea-womens-finance-insight-programme-lci",
+      "travelCost": "Costs not published",
+      "checkedAt": "2026-12-28",
+      "dateLabel": "2027 dates pending",
+      "applicationOpenDate": "2027-03-01",
+      "eventMonth": null,
+      "theme": "Women in Finance",
+      "city": "Oslo / Teams"
+    },
+    {
+      "id": "accuracy-business-cup-2027",
+      "firm": "Accuracy",
+      "name": "Accuracy Business Cup",
+      "type": "Financial / strategy case competition",
+      "regions": [
+        "France",
+        "Singapore",
+        "Netherlands",
+        "Europe"
+      ],
+      "location": "Participating countries · final Paris",
+      "eventDate": null,
+      "eventEndDate": null,
+      "deadline": null,
+      "status": "check",
+      "priority": "P1",
+      "kind": "Programme",
+      "fit": "Strong",
+      "eligibility": "Bachelor's/master's students with ≤2 years cumulative experience; team of three; all represent one participating country and attend national final. UAE not listed.",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
+      "notes": "Official FAQ says 2027 applications open, but timeline still shows 2025 and application page contains contradictory messages. Confirm chosen country and live deadline. National rounds late Jan–Feb; semi-final virtual March; final in Paris early April.",
+      "url": "https://www.accuracy.com/accuracy-business-cup/",
+      "travelCost": "No fee; final travel/accommodation paid",
+      "checkedAt": "2026-12-28",
+      "dateLabel": "Jan–Apr 2027 (exact dates pending)",
+      "eventMonth": "2027-01",
+      "secondaryUrl": "https://www.accuracy.com/accuracy-business-cup/applications/",
+      "city": "Participating countries"
+    },
+    {
+      "id": "smu-pecc-2027",
+      "firm": "Asia Private Equity Club @ SMU",
+      "name": "Private Equity Case Competition — 2027 watch",
+      "type": "PE modelling case competition",
+      "regions": [
+        "Singapore"
+      ],
+      "location": "Singapore",
+      "eventDate": null,
+      "eventEndDate": null,
+      "deadline": null,
+      "status": "watch",
+      "priority": "P1",
+      "kind": "Programme",
+      "fit": "Strong",
+      "eligibility": "Annual PECC explicitly open to undergraduate and graduate students from universities worldwide. 2027 team requirements and format pending.",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
+      "notes": "Pitch and model a mock LBO or growth investment on a real company. No 2027 dates/deadline published on official page; not an open competition yet.",
+      "url": "https://iie.smu.edu.sg/student-clubs/apecs",
+      "travelCost": "Not published",
+      "checkedAt": "2026-12-28",
+      "city": "Singapore"
+    },
+    {
+      "id": "aima-sg-annual-forum-2027",
+      "firm": "AIMA",
+      "name": "Singapore Annual Forum",
+      "type": "Alternatives & investing conference",
+      "regions": [
+        "Singapore"
+      ],
+      "location": "Singapore",
+      "eventDate": "2027-04-07",
+      "eventEndDate": null,
+      "deadline": null,
+      "status": "check",
+      "priority": "P2",
+      "kind": "Networking & events",
+      "fit": "Strong industry fit",
+      "eligibility": "Alternative investment professionals; student eligibility and fee pending.",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
+      "notes": "Official save-the-date confirmed; no verified 2027 registration route or student access yet.",
+      "url": "https://www.aima.org/events/aima-conferences-information/aima-singapore-forum.html",
+      "travelCost": "Not published",
+      "checkedAt": "2026-12-28",
+      "city": "Singapore"
+    },
+    {
+      "id": "women-pe-summit-apac-2027",
+      "firm": "With Intelligence",
+      "name": "Women's Private Equity Summit APAC",
+      "type": "Private equity conference",
+      "regions": [
+        "Singapore"
+      ],
+      "location": "Capella, Singapore",
+      "eventDate": "2027-04-19",
+      "eventEndDate": "2027-04-21",
+      "deadline": null,
+      "status": "check",
+      "priority": "P3",
+      "kind": "Networking & events",
+      "fit": "Relevant but senior audience",
+      "eligibility": "Curated LP/GP community of senior women in private markets; student access not advertised.",
+      "eligibilityStatus": "Restricted",
+      "restriction": "likely-ineligible",
+      "notes": "Professional-level event; prioritize only if discounted/student/volunteer admission confirmed.",
+      "url": "https://events.withintelligence.com/womensprivateequitysummitapac",
+      "travelCost": "Student rate not published",
+      "checkedAt": "2026-12-28",
+      "theme": "Women in Finance",
+      "city": "Capella"
+    },
+    {
+      "id": "amplifyme-accelerator-2027",
+      "firm": "AmplifyME",
+      "name": "Free Finance Accelerator — M&A or Markets",
+      "type": "Virtual banking simulation",
+      "regions": [
+        "UAE",
+        "France",
+        "Singapore",
+        "Europe"
+      ],
+      "location": "Online globally",
+      "eventDate": null,
+      "eventEndDate": null,
+      "deadline": null,
+      "status": "open",
+      "priority": "P2",
+      "kind": "Programme",
+      "fit": "Strong",
+      "eligibility": "Open to learners; no enrollment-country limitation stated.",
+      "eligibilityStatus": "Criteria stated",
+      "restriction": "none",
+      "notes": "Weekly live simulations. M&A, Markets and Quant. Strong results may support future employer referrals; no guarantee.",
+      "url": "https://amplifyme.com/for-learners/finance-accelerator-free-experience",
+      "travelCost": "Free online",
+      "checkedAt": "2026-12-28",
+      "dateLabel": "Weekly sessions",
+      "city": "Virtual"
+    },
+    {
+      "id": "alphasights-asia-case-competition-2027",
+      "firm": "AlphaSights",
+      "name": "Asia Case Competition 2027",
+      "type": "Commercial strategy case competition",
+      "kind": "Programme",
+      "regions": [
+        "Hong Kong",
+        "Singapore",
+        "UAE"
+      ],
+      "location": "Hong Kong · final",
+      "city": "Hong Kong",
+      "eventDate": "2027-06-02",
+      "deadline": "2027-03-01",
+      "status": "open",
+      "priority": "P1",
+      "fit": "Strong",
+      "eligibility": "Four full-time bachelor’s/master’s students globally; application form asks for Korean name, clarify if applicable.",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
+      "notes": "Official current application form; confirm country/participation details before committing finalist travel.",
+      "url": "https://www.alphasights.com/job/alphasights-asia-case-competition-2027/",
+      "travelCost": "Not verified",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "dogfinance-paris-apr-2027",
+      "firm": "Dogfinance",
+      "name": "Finance recruitment & networking event",
+      "type": "Finance career networking",
+      "kind": "Networking & events",
+      "regions": [
+        "France",
+        "Europe"
+      ],
+      "location": "Paris, France",
+      "city": "Paris",
+      "eventDate": "2027-04-22",
+      "deadline": null,
+      "status": "check",
+      "priority": "P2",
+      "fit": "Strong",
+      "eligibility": "Check registration, intended participants and capacity on organiser page.",
+      "eligibilityStatus": "Confirm access",
+      "restriction": "verify",
+      "notes": "Official organiser event page confirms date; do not assume sector-specific employers or interview access.",
+      "url": "https://dogfinance.com/events/3966",
+      "travelCost": "Not published",
+      "checkedAt": "2026-12-28"
     }
   ]
 }

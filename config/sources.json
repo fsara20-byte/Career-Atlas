@@ -1122,6 +1122,239 @@
       "priority": "high",
       "fast_priority": true,
       "url": "https://www.kkr.com/careers/student-careers/student-career-opportunities"
+    },
+    {
+      "company": "abrdn",
+      "provider": "workday",
+      "host": "abrdn.wd3.myworkdayjobs.com",
+      "tenant": "abrdn",
+      "site": "abrdn",
+      "board": "abrdn",
+      "priority": "normal",
+      "prefer_geographic": true,
+      "url": "https://abrdn.wd3.myworkdayjobs.com/en-US/abrdn"
+    },
+    {
+      "company": "ING",
+      "provider": "workday",
+      "host": "ing.wd3.myworkdayjobs.com",
+      "tenant": "ing",
+      "site": "ICSGBLCOR",
+      "board": "ICSGBLCOR",
+      "priority": "normal",
+      "prefer_geographic": true,
+      "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR"
+    },
+    {
+      "company": "FactSet",
+      "provider": "workday",
+      "host": "factset.wd108.myworkdayjobs.com",
+      "tenant": "factset",
+      "site": "FactSetCareers",
+      "board": "FactSetCareers",
+      "priority": "normal",
+      "prefer_geographic": true,
+      "url": "https://factset.wd108.myworkdayjobs.com/en-US/FactSetCareers"
+    },
+    {
+      "company": "Morningstar",
+      "provider": "workday",
+      "host": "morningstar.wd5.myworkdayjobs.com",
+      "tenant": "morningstar",
+      "site": "morningstar",
+      "board": "morningstar",
+      "priority": "normal",
+      "prefer_geographic": true,
+      "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar"
+    },
+    {
+      "company": "SimCorp",
+      "provider": "workday",
+      "host": "simcorp.wd3.myworkdayjobs.com",
+      "tenant": "simcorp",
+      "site": "SimCorp_Jobs",
+      "board": "SimCorp_Jobs",
+      "priority": "normal",
+      "prefer_geographic": true,
+      "url": "https://simcorp.wd3.myworkdayjobs.com/en-US/SimCorp_Jobs"
+    },
+    {
+      "company": "Ardian",
+      "provider": "workday",
+      "host": "ardian.wd103.myworkdayjobs.com",
+      "tenant": "ardian",
+      "site": "ArdianCareers",
+      "board": "ArdianCareers",
+      "priority": "high",
+      "prefer_geographic": true,
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers"
+    },
+    {
+      "company": "Knight Frank",
+      "provider": "workday",
+      "host": "knightfrank.wd103.myworkdayjobs.com",
+      "tenant": "knightfrank",
+      "site": "KF",
+      "board": "KF",
+      "priority": "normal",
+      "prefer_geographic": true,
+      "url": "https://knightfrank.wd103.myworkdayjobs.com/en-US/KF"
+    },
+    {
+      "company": "Bank of New York Mellon",
+      "provider": "oracle",
+      "host": "eofe.fa.us2.oraclecloud.com",
+      "site": "BNY-Careers",
+      "board": "BNY-Careers",
+      "priority": "normal",
+      "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers"
+    },
+    {
+      "company": "Edmond de Rothschild",
+      "provider": "oracle",
+      "host": "evht.fa.ocs.oraclecloud.eu",
+      "site": "CX_2001",
+      "board": "CX_2001",
+      "priority": "normal",
+      "url": "https://evht.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_2001"
+    },
+    {
+      "company": "Edmond de Rothschild",
+      "provider": "oracle",
+      "host": "evht.fa.ocs.oraclecloud.eu",
+      "site": "CX_7001",
+      "board": "CX_7001",
+      "priority": "normal",
+      "url": "https://evht.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_7001"
+    },
+    {
+      "company": "Union Bancaire Privée (UBP)",
+      "provider": "oracle",
+      "host": "iaadtu.fa.ocs.oraclecloud.eu",
+      "site": "CX_1",
+      "board": "CX_1",
+      "priority": "normal",
+      "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1"
+    },
+    {
+      "company": "Strategy&",
+      "provider": "greenhouse",
+      "board": "strategyandmiddleeast",
+      "priority": "high",
+      "fast_priority": true,
+      "url": "https://www.strategyand.pwc.com/m1/en/careers.html"
+    },
+    {
+      "company": "HSBC",
+      "provider": "official_board",
+      "url": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
+      "host": "apply.careers.hsbc.com",
+      "board": "Official Dubai listings",
+      "priority": "high",
+      "city": "Dubai",
+      "fast_priority": true
+    },
+    {
+      "company": "HSBC",
+      "provider": "official_board",
+      "url": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Abu+Dhabi&q=",
+      "host": "apply.careers.hsbc.com",
+      "board": "Official Abu Dhabi listings",
+      "priority": "high",
+      "city": "Abu Dhabi",
+      "fast_priority": true
+    },
+    {
+      "company": "Evercore",
+      "provider": "official_board",
+      "url": "https://evercore.tal.net/candidate/jobboard/vacancy/2",
+      "host": "evercore.tal.net",
+      "board": "Students and Graduates",
+      "priority": "high",
+      "fast_priority": true
+    },
+    {
+      "company": "Evercore",
+      "provider": "official_board",
+      "url": "https://evercore.tal.net/candidate/jobboard/vacancy/3",
+      "host": "evercore.tal.net",
+      "board": "Experienced hires",
+      "priority": "high",
+      "fast_priority": true
+    },
+    {
+      "company": "L.E.K. Consulting",
+      "provider": "official_board",
+      "url": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-middle_east/brand-2/spa-1/candidate/jobboard/vacancy/11/adv/",
+      "host": "lek.tal.net",
+      "board": "Middle East job board",
+      "priority": "high",
+      "fast_priority": true
+    },
+    {
+      "company": "SMBC",
+      "provider": "official_board",
+      "url": "https://careersemea.smbcgroup.com/search/?q=&locationsearch=Dubai",
+      "host": "careersemea.smbcgroup.com",
+      "board": "Dubai listings",
+      "priority": "high",
+      "city": "Dubai",
+      "fast_priority": true
+    },
+    {
+      "company": "Fitch Ratings",
+      "provider": "official_board",
+      "url": "https://careers.fitch.group/search/?q=&locationsearch=Dubai",
+      "host": "careers.fitch.group",
+      "board": "Dubai listings",
+      "priority": "high",
+      "city": "Dubai",
+      "fast_priority": true
+    },
+    {
+      "company": "Abu Dhabi Investment Authority",
+      "provider": "workable",
+      "board": "adia",
+      "host": "www.workable.com",
+      "url": "https://apply.workable.com/adia/",
+      "priority": "high",
+      "fast_priority": true
+    },
+    {
+      "company": "Emirates Investment Authority",
+      "provider": "workable",
+      "board": "emirates-investment-authority",
+      "host": "www.workable.com",
+      "url": "https://apply.workable.com/emirates-investment-authority/",
+      "priority": "high",
+      "fast_priority": true
+    },
+    {
+      "company": "Aldar",
+      "provider": "lever",
+      "board": "aldar",
+      "host": "api.lever.co",
+      "url": "https://jobs.lever.co/aldar",
+      "priority": "high",
+      "fast_priority": true
+    },
+    {
+      "company": "Americana Restaurants",
+      "provider": "oracle",
+      "board": "CX_3002",
+      "site": "CX_3002",
+      "host": "fa-eucb-saasfaprod1.fa.ocs.oraclecloud.com",
+      "priority": "normal",
+      "url": "https://fa-eucb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002"
+    },
+    {
+      "company": "e&",
+      "provider": "oracle",
+      "board": "CX_1",
+      "site": "CX_1",
+      "host": "iaayey.fa.ocs.oraclecloud26.com",
+      "priority": "normal",
+      "url": "https://iaayey.fa.ocs.oraclecloud26.com/hcmUI/CandidateExperience/en/sites/CX_1"
     }
   ],
   "location_keywords": [

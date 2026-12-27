@@ -26,8 +26,8 @@
         },
         "deadline": {
           "pending": 56,
-          "unavailable": 21,
-          "verified": 7,
+          "unavailable": 23,
+          "verified": 5,
           "not_disclosed": 37
         },
         "description": {
@@ -1900,13 +1900,11 @@
             "verifiedAt": "2026-12-27T22:51:38Z"
           },
           "deadline": {
-            "status": "verified",
-            "value": "2126-11-04",
-            "evidence": "JobPosting.validThrough: 2126-11-04T09:48:11+00:00",
+            "status": "unavailable",
             "sourceUrl": "https://careers.accor.com/global/en/job/cluster-financial-controller-in-novotel-bur-dubai-dubai-united-arab-emirates-jid-116347",
-            "lastAttemptStatus": "verified",
-            "lastAttemptAt": "2026-12-27T22:51:38Z",
-            "verifiedAt": "2026-12-27T22:51:38Z"
+            "evidence": "Implausible placeholder deadline rejected: JobPosting.validThrough: 2126-11-04T09:48:11+00:00",
+            "lastAttemptAt": "2026-12-27T22:56:00Z",
+            "lastAttemptStatus": "unavailable"
           },
           "description": {
             "status": "verified",
@@ -1939,10 +1937,10 @@
       "publishedAt": "2026-11-04",
       "publicationDateSource": "Employer JD: JobPosting.datePosted: 2026-11-04T09:48:11+00:00",
       "publicationDateSourceUrl": "https://careers.accor.com/global/en/job/cluster-financial-controller-in-novotel-bur-dubai-dubai-united-arab-emirates-jid-116347",
-      "deadline": "2126-11-04",
-      "deadlineSource": "Employer JD: JobPosting.validThrough: 2126-11-04T09:48:11+00:00",
-      "deadlineUrl": "https://careers.accor.com/global/en/job/cluster-financial-controller-in-novotel-bur-dubai-dubai-united-arab-emirates-jid-116347",
-      "deadlineVerifiedAt": "2026-12-27",
+      "deadline": "",
+      "deadlineSource": "",
+      "deadlineUrl": "",
+      "deadlineVerifiedAt": "",
       "descriptionSourceUrl": "https://careers.accor.com/global/en/job/cluster-financial-controller-in-novotel-bur-dubai-dubai-united-arab-emirates-jid-116347",
       "criteria": {}
     },
@@ -1982,13 +1980,11 @@
             "verifiedAt": "2026-12-27T22:51:38Z"
           },
           "deadline": {
-            "status": "verified",
-            "value": "2126-10-22",
-            "evidence": "JobPosting.validThrough: 2126-10-22T10:07:42+00:00",
+            "status": "unavailable",
             "sourceUrl": "https://careers.accor.com/global/en/job/director-of-finance-aemea-new-hotel-openings-raffles-and-fairmont-in-dubai-united-arab-emirates-jid-114639",
-            "lastAttemptStatus": "verified",
-            "lastAttemptAt": "2026-12-27T22:51:38Z",
-            "verifiedAt": "2026-12-27T22:51:38Z"
+            "evidence": "Implausible placeholder deadline rejected: JobPosting.validThrough: 2126-10-22T10:07:42+00:00",
+            "lastAttemptAt": "2026-12-27T22:56:00Z",
+            "lastAttemptStatus": "unavailable"
           },
           "description": {
             "status": "verified",
@@ -2021,10 +2017,10 @@
       "publishedAt": "2026-10-22",
       "publicationDateSource": "Employer JD: JobPosting.datePosted: 2026-10-22T10:07:42+00:00",
       "publicationDateSourceUrl": "https://careers.accor.com/global/en/job/director-of-finance-aemea-new-hotel-openings-raffles-and-fairmont-in-dubai-united-arab-emirates-jid-114639",
-      "deadline": "2126-10-22",
-      "deadlineSource": "Employer JD: JobPosting.validThrough: 2126-10-22T10:07:42+00:00",
-      "deadlineUrl": "https://careers.accor.com/global/en/job/director-of-finance-aemea-new-hotel-openings-raffles-and-fairmont-in-dubai-united-arab-emirates-jid-114639",
-      "deadlineVerifiedAt": "2026-12-27",
+      "deadline": "",
+      "deadlineSource": "",
+      "deadlineUrl": "",
+      "deadlineVerifiedAt": "",
       "descriptionSourceUrl": "https://careers.accor.com/global/en/job/director-of-finance-aemea-new-hotel-openings-raffles-and-fairmont-in-dubai-united-arab-emirates-jid-114639",
       "criteria": {}
     },

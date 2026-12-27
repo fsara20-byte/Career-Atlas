@@ -232,12 +232,14 @@ function vacancy(j,home=false){
  const x=app(j),t=tag(track(j),'blue')+(x.applied?tag('Applied','good'):gradeTag(j))+(due(j)&&recent(j.deadlineChangedAt)?tag('Deadline updated','warn'):'')+(j.scopeExcluded?tag('Out of scope','warn'):archived(j)?tag('Archived','warn'):!live(j)?tag('Recheck','warn'):fresh(j)?tag('New to Atlas','good'):'');
  return `<div class="op ${home?'home':'full'}">${identity(j,t,home)}${home?'':`<div class="location">${clean(shortPlace(j))}<small>${intake(j)}</small></div><div class="dateText">${posted(j)?when(posted(j),true):'Unknown'}<small title="${clean(j.firstSeenAt||j.firstSeen||'')}">Detected ${clean(foundAt(j))}</small></div>`}<div class="dateText">${deadlineText(j)}</div><div class="actions">${saveBtn(j)}${btn('role','Review',j.id,'act')}</div></div>`
 }
-let page='dashboard',tab='Top picks',q='',filters={},limit=40;
+let page='dashboard',tab='For you',q='',filters={},limit=40;
 const chips=(arr,chosen,act='tab',cls='chips')=>`<div class="${cls}">${arr.map(t=>btn(act,clean(t),t,t===chosen?'selected':'')).join('')}</div>`;
 const select=(id,title,arr)=>`<select aria-label="${clean(title)}" data-filter="${id}">${opts([['',title],...arr],filters[id]||'')}</select>`;
 const metric=(a,b,i,c,id)=>btn('go',`<span class="statLabel">${clean(a)}</span><span class="tile ${c}">${icon(i,21)}</span><strong>${b}</strong>`,id,'stat');
 const match=(...s)=>s.join(' ').toLowerCase().includes(q.toLowerCase().trim());
-const views={'Top picks':interesting,'New this week':j=>interesting(j)&&fresh(j),'All new detections':j=>current(j)&&fresh(j)&&!app(j).hidden,'Spring 2027':j=>interesting(j)&&spring(j),'Summer 2027':j=>interesting(j)&&summer(j),Saved:j=>app(j).saved,'All roles':j=>current(j)&&!isOnly(j)&&!app(j).hidden,'Nationals only':j=>current(j)&&isOnly(j),'Deadline changes':j=>!!due(j)&&recent(j.deadlineChangedAt)&&!isOnly(j)&&!app(j).hidden,'Closing soon':j=>interesting(j)&&due(j)&&diff(due(j))<=30,Archived:j=>archived(j)||app(j).hidden};
+const views={'For you':interesting,New:j=>interesting(j)&&fresh(j),'Summer 2027':j=>interesting(j)&&summer(j),'Closing soon':j=>interesting(j)&&due(j)&&diff(due(j))>=0&&diff(due(j))<=30,Saved:j=>app(j).saved};
+const browseViews={'All current roles':j=>current(j)&&!isOnly(j)&&!app(j).hidden,'All recent detections':j=>current(j)&&fresh(j)&&!app(j).hidden,'Spring 2027':j=>interesting(j)&&spring(j),'National-restricted roles':j=>current(j)&&isOnly(j),'Recent deadline changes':j=>current(j)&&!!due(j)&&recent(j.deadlineChangedAt)&&!isOnly(j)&&!app(j).hidden,'Archived and hidden':j=>archived(j)||app(j).hidden};
+const primaryTabs=Object.keys(views);
 const statusLabels={verified_feed:'Verified feed',partial_feed:'Partial feed',deferred:'Deferred',failed:'Failed',not_configured:'Manual only',stale:'Stale',awaiting_first_scan:'Awaiting first check'};
 const stats=()=>Object.entries(statusLabels).map(([k,n],i)=>[k,n,coverage.rows.filter(r=>r.monitoringStatus===k).length,['#15735b','#649cd2','#edb25e','#d97f77','#dde4eb','#b9a4d0','#b4c7cf'][i]]).filter(r=>r[2]);
 function monitor(){
@@ -249,8 +251,8 @@ function tasks(){
  for(let j of jobs){
   let x=app(j);
   if(x.applied&&!closed(x.stage)){
-   for(let [d,t] of [[x.followdate,'Follow up'],[x.deadline,'Assessment due'],[x.interviewDate,'Interview']])if(d&&Number.isFinite(diff(d))&&(t==='Follow up'||diff(d)>=0))arr.push([d,j.company,t,'role',j.id])
-  }else if(!x.applied&&due(j)&&(interesting(j)||x.saved)&&diff(due(j))>=0)arr.push([due(j),j.company,'Apply by · '+track(j),'role',j.id])
+   for(let [d,t] of [[x.followdate,'Follow up'],[x.deadline,'Assessment due'],[x.interviewDate,'Interview']])if(d&&Number.isFinite(diff(d)))arr.push([d,j.company,t+' · '+j.title,'role',j.id])
+  }else if(!x.applied&&due(j)&&(interesting(j)||x.saved)&&diff(due(j))>=0)arr.push([due(j),j.company,'Apply by · '+j.title,'role',j.id])
  }
  for(let c of companies){let x=state(fkey(c));if(x.next)arr.push([x.next,c.name,'Check employer board','firm',c.id])}
  for(let x of saved.contacts)if(x.next)arr.push([x.next,x.name,'Reconnect · '+x.company,'contact',x.id]);
@@ -259,17 +261,31 @@ function tasks(){
 function timeline(arr){
  return `<div class="timeline">${arr.map(([d,n,t,a,id])=>btn(a,`<span class="cal"><small>${when(d).split(' ')[1]}</small>${Number(d.slice(8,10))}</span><span><strong>${clean(n)}</strong><small>${clean(t)}${diff(d)<1?' · '+left(d):''}</small></span>`,id,'plain')).join('')||empty('Nothing due','Add follow-ups to your applications.')}</div>`
 }
+function nextActions(){
+ const rows=activeApps().map(j=>{
+  const x=app(j),stage=x.stage||'Applied',scheduled=/invited|scheduled/i.test(stage),prepping=test(stage)||interview(stage);
+  if(scheduled&&prepping)return {j,label:x.action||('Prepare · '+stage),action:'prepare',order:0};
+  if(x.action)return {j,label:x.action,action:'edit',order:1};
+  if(x.followdate&&diff(x.followdate)<=7)return {j,label:'Review follow-up',action:'edit',order:2};
+  if(!x.followdate&&!x.interviewDate&&!x.deadline&&/applied|screening|completed|awaiting/i.test(stage))return {j,label:'Review status and set a follow-up',action:'edit',order:3};
+  return null
+ }).filter(Boolean).sort((a,b)=>a.order-b.order||diff(app(a.j).interviewDate||app(a.j).deadline||app(a.j).followdate)-diff(app(b.j).interviewDate||app(b.j).deadline||app(b.j).followdate));
+ return rows.slice(0,4).map(({j,label,action})=>`<div class="line separate"><div>${btn(action,clean(j.company)+' · '+clean(label),j.id,'titleBtn')}<small>${clean(j.title)} · ${clean(app(j).stage||'Applied')}</small></div>${btn(action,icon('right',16),j.id,'icon','Open next action')}</div>`).join('')||empty('No application actions','Log an application to surface your next steps.',addBtn())
+}
 function dashboard(){
- let list=jobs.filter(views[tab]).sort(rank),todo=tasks();
+ let list=jobs.filter(views[tab]||interesting).sort(rank),todo=tasks(),dueSoon=todo.filter(([d])=>diff(d)<=7),focus=dueSoon.length?dueSoon:todo;
  return heading('Today',new Date(today()+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Dubai'})+'  ·  Dubai & Abu Dhabi',addBtn())+
- `<div class="metrics">${metric('New this week',jobs.filter(views['New this week']).length,'layers','','New this week')}${metric('Saved roles',jobs.filter(views.Saved).length,'bookmark','blue','Saved')}${metric('Active applications',activeApps().length,'brief','indigo','Active')}${metric('Due in 7 days',todo.filter(([d])=>diff(d)<7&&diff(d)>=0).length,'calendar','amber','Agenda')}</div>
- <div class="grid"><section class="panel">${section('Priority roles',btn('go','View all '+icon('right',14),tab,'plain textlink'))}${chips(Object.keys(views).slice(0,5),tab,'tab','tabs')}${list.slice(0,7).map(j=>vacancy(j,true)).join('')||empty('No matches here','Start with the employer directory for boards that need a manual check.') }<div class="quick">Sorted by recent board evidence and role fit. Detected time is separate from employer publication date. <a class="textlink" href="role-discovery.html">Role-first search & coverage</a></div></section><aside class="stack"><section class="panel">${section('Up next',btn('agenda','Calendar '+icon('right',13),'','plain textlink'))}${timeline(todo.slice(0,4))}</section>${monitor()}</aside></div>`
+ `<div class="metrics">${metric('New roles',jobs.filter(views.New).length,'layers','','New')}${metric('Summer 2027',jobs.filter(views['Summer 2027']).length,'bookmark','blue','Summer 2027')}${metric('Active applications',activeApps().length,'brief','indigo','Active')}${metric('Due or overdue',dueSoon.length,'calendar','amber','Agenda')}</div>
+ <div class="grid"><div class="stack"><section class="panel">${section('Priority roles',btn('go','View all '+icon('right',14),tab,'plain textlink'))}${chips(primaryTabs,tab,'tab','tabs')}${list.slice(0,7).map(j=>vacancy(j,true)).join('')||empty('No matches here','Try Opportunities or check employers that need a manual scan.')}<div class="quick">Ranked by role fit and recent board evidence. Publication and detection are separate. <a class="textlink" href="role-discovery.html">Discovery & coverage</a></div></section><section class="panel">${section('Application next actions',btn('go','Applications '+icon('right',14),'Active','plain textlink'))}${nextActions()}<div class="quick">Your local application records determine these suggestions. No dates or stages are assumed.</div></section></div><aside class="stack"><section class="panel">${section(dueSoon.length?'Due or overdue · next 7 days':'Coming up',btn('agenda','Calendar '+icon('right',13),'','plain textlink'))}${timeline(focus.slice(0,5))}</section><section class="panel pad"><h2>Programmes & networking</h2><p class="space">Insight weeks, selective workshops, case competitions and networking dates.</p><a class="btn" href="events.html">Browse programmes ${icon('right',14)}</a></section>${monitor()}</aside></div>`
 }
 function openings(){
- let list=jobs.filter(views[tab]).filter(j=>match(j.title,j.company,track(j),j.location,j.requisitionId)&&(!filters.track||track(j)===filters.track)&&(!filters.type||intake(j)===filters.type)&&(!filters.grade||grade(j)===filters.grade)&&(!filters.city||shortPlace(j).includes(filters.city)));
- let sort={'Publication date':(a,b)=>compare(posted(a),posted(b)),'First detected':(a,b)=>compare(a.firstSeenAt,b.firstSeenAt),'Deadline':(a,b)=>diff(due(a))-diff(due(b)),'CV match':(a,b)=>(CareerCV.score(b).score??-1)-(CareerCV.score(a).score??-1)};
- list.sort(sort[filters.order]||rank);
- return heading('Opportunities','Review eligibility and live status on the employer’s application page.',addBtn())+`<section class="panel"><div class="filters">${search('Role, employer or reference',q)}${select('track','All disciplines',[...new Set(jobs.map(track))].sort())}${select('type','All programmes',[...new Set(jobs.map(intake))])}${select('city','All cities',['Dubai','Abu Dhabi'])}${select('grade','Eligibility',['Eligible','Possible','Ineligible','Unverified'])}${select('order','Best match',Object.keys(sort))}</div><div class="filterBar">${chips(Object.keys(views),tab)}${btn('reset',list.length+' roles · Reset','','plain textlink')}</div><div class="colheads"><span>Company & role</span><span>Location</span><span>Published</span><span>Deadline</span><span>Actions</span></div>${list.slice(0,limit).map(j=>vacancy(j)).join('')||empty('No matching roles','Try another filter or check the employer directory.')}${more(list)}</section>`
+ const scope=browseViews[filters.scope],view=scope||views[tab]||interesting;
+ let list=jobs.filter(view).filter(j=>match(j.title,j.company,track(j),j.location,j.requisitionId)&&(!filters.track||track(j)===filters.track)&&(!filters.type||intake(j)===filters.type)&&(!filters.grade||grade(j)===filters.grade)&&(!filters.city||shortPlace(j).includes(filters.city)));
+ let sort={'Publication date':(a,b)=>compare(posted(a),posted(b))||compare(a.firstSeenAt||a.firstSeen,b.firstSeenAt||b.firstSeen),'First detected':(a,b)=>compare(a.firstSeenAt||a.firstSeen,b.firstSeenAt||b.firstSeen),'Deadline':(a,b)=>diff(due(a))-diff(due(b))||rank(a,b),'CV match':(a,b)=>(CareerCV.score(b).score??-1)-(CareerCV.score(a).score??-1)};
+ const defaultSort=scope||tab==='New'?'Publication date':tab==='Closing soon'?'Deadline':'Recommended';
+ list.sort(sort[filters.order||defaultSort]||rank);
+ const expanded=filters.moreOpen||filters.scope||filters.type||filters.grade||filters.city;
+ return heading('Opportunities','Official postings, role fit and deadlines. Confirm eligibility before applying.',addBtn())+`<section class="panel"><div class="filterBar" style="padding-top:16px">${chips(primaryTabs,scope?'':tab)}${btn('reset',list.length+' roles · Reset','','plain textlink')}</div><div class="filters" style="padding-top:0">${search('Role, employer or reference',q)}${select('track','All disciplines',[...new Set(jobs.map(track))].sort())}${select('order','Sort · '+defaultSort,['Recommended',...Object.keys(sort)].filter(v=>v!==defaultSort))}</div><div class="filterBar"><details id="extraFilters" style="width:100%" ${expanded?'open':''}><summary>More filters${filters.scope?' · '+clean(filters.scope):''}</summary><div class="filters" style="padding:0">${select('scope','Browse other roles',Object.keys(browseViews))}${select('type','All programmes',[...new Set(jobs.map(intake))])}${select('city','All cities',['Dubai','Abu Dhabi'])}${select('grade','Eligibility',['Eligible','Possible','Ineligible','Unverified'])}</div></details></div><div class="colheads"><span>Company & role</span><span>Location</span><span>Published / detected</span><span>Deadline</span><span>Actions</span></div>${list.slice(0,limit).map(j=>vacancy(j)).join('')||empty('No matching roles','Try another filter or check the employer directory.')}${more(list)}</section>`
 }
 function more(list){return list.length>limit?`<div class="quick">${btn('more',`Show more · ${list.length-limit} remaining`)}</div>`:''}
 
@@ -377,7 +393,7 @@ function company(c){
  <form data-form="company" data-id="${clean(c.id)}" class="formgrid">${fld('check','Last manual check',x.check,'date')}${fld('next','Next check',x.next,'date')}${fld('notes','Private notes',x.notes,'area',true)}<button>Save notes</button></form>`)
 }
 function healthPanel(){
- show('Feed coverage',`<p>Latest run ${when(meta.lastAttemptAt,true)} · ${meta.feedsAttemptedLastRun??'—'} of ${meta.configuredFeeds} sources attempted. Counts show the last recorded result for each employer. A successful feed can still omit programmes.</p>${monitor()}<section><h3>How to read these results</h3><p>Overdue means there has been no successful board check in 24 hours, including companies that require manual review. Partial checks cover selected boards, pages or keywords. Deferred feeds wait for their turn or a rate limit to clear. Failed feeds returned no usable result. Open an employer to see each source and check it directly.</p><p class="space">Top picks favour recent board evidence and deal or strategy work. Nationality-restricted roles have a separate filter. “Possible” means there are requirements to check. “Eligible” requires your confirmation.</p></section>`)
+ show('Feed coverage',`<p>Latest run ${when(meta.lastAttemptAt,true)} · ${meta.feedsAttemptedLastRun??'—'} of ${meta.configuredFeeds} sources attempted. Counts show the last recorded result for each employer. A successful feed can still omit programmes.</p>${monitor()}<section><h3>How to read these results</h3><p>Overdue means there has been no successful board check in 24 hours, including companies that require manual review. Partial checks cover selected boards, pages or keywords. Deferred feeds wait for their turn or a rate limit to clear. Failed feeds returned no usable result. Open an employer to see each source and check it directly.</p><p class="space">For you favours recent board evidence and deal or strategy work. Nationality-restricted and archived roles are accessible under More filters. “Possible” means there are requirements to check. “Eligible” requires your confirmation.</p></section>`)
 }
 
 
@@ -461,11 +477,11 @@ function merge(){
 }
 
 
-const pages={dashboard:['Today',dashboard,'Top picks'],openings:['Opportunities',openings,'Top picks'],applications:['Applications',applications,'All'],companies:['Companies',directory,'All firms'],network:['Networking',contacts,''],prep:['Prep',prep,'Banking'],notes:['Profile',settings,'']};
+const pages={dashboard:['Today',dashboard,'For you'],openings:['Opportunities',openings,'For you'],applications:['Applications',applications,'All'],companies:['Companies',directory,'All firms'],network:['Networking',contacts,''],prep:['Prep',prep,'Banking'],notes:['Profile',settings,'']};
 function render(){
  const nav=$('nav');
  let pos=nav.scrollLeft;
- nav.innerHTML=Object.keys(pages).filter(k=>k!=='notes').map(k=>`<a href="#${k}" ${page===k?'class="active" aria-current="page"':''}>${pages[k][0]}</a>`).join('')+'<a href="events.html">Events</a>';
+ nav.innerHTML=Object.keys(pages).filter(k=>k!=='notes').map(k=>`<a href="#${k}" ${page===k?'class="active" aria-current="page"':''}>${pages[k][0]}</a>`).join('')+'<a href="events.html">Programmes</a>';
  nav.scrollLeft=pos;
  $('settings').classList.toggle('active',page==='notes');
  root.innerHTML=pages[page][1]();
@@ -498,7 +514,7 @@ document.addEventListener('click',ev=>{
  switch(act){
  case 'close':hide();break;
  case 'go':if(id==='Agenda')show('Calendar',timeline(tasks()));else if(['Active','Interviews','Assessments','Offers'].includes(id))go('applications',id);else go('openings',id);break;
- case 'tab':tab=id;limit=40;render();break;
+ case 'tab':tab=id;if(page==='openings'){delete filters.scope;delete filters.order}limit=40;render();break;
  case 'reset':route(page);break;
  case 'more':limit+=50;render();break;
  case 'agenda':show('Calendar',timeline(tasks()));break;
@@ -529,13 +545,13 @@ document.addEventListener('click',ev=>{
 });
 document.addEventListener('input',e=>{
  const t=e.target;
- if(t.id==='find'){let pos=t.selectionStart;q=t.value;limit=40;render();$('find').focus({preventScroll:true});$('find').setSelectionRange(pos,pos)}
+ if(t.id==='find'){let pos=t.selectionStart;if(page==='openings')filters.moreOpen=!!$('extraFilters')?.open;q=t.value;limit=40;render();$('find').focus({preventScroll:true});$('find').setSelectionRange(pos,pos)}
  if(t.id==='globalFind')$('results').innerHTML=searchResults(t.value)
 });
 document.addEventListener('change',e=>{
  const el=e.target,d=el.dataset;
  if(d.changeTier){const c=firmById(d.changeTier);edit(fkey(c)).tier=el.value;if(persist()){const n=firmClass(c)[1];expandedTiers.add(n);if(filters.tier)filters.tier=String(n);render();toast('Saved in Tier '+n+'.')}}
- if(d.filter){filters[d.filter]=el.value;limit=40;render()}
+ if(d.filter){if(page==='openings'){filters.moreOpen=!!$('extraFilters')?.open;if(d.filter==='scope')delete filters.order}filters[d.filter]=el.value;limit=40;render()}
  if(d.stage){const x=edit('job:'+d.stage);setStage(x,el.value);commit('Stage updated.')}
  if(d.prep){
  const f=el.form,x=saved.prep[d.prep]||={};x[el.name]=el.checked;persist();

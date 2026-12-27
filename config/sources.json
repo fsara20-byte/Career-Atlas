@@ -939,6 +939,173 @@
       "url": "https://www.dpworld.com/en/careers/vacancies?country=AE&q=Dubai",
       "board": "Direct UAE listings",
       "priority": "normal"
+    },
+    {
+      "company": "Bank of America",
+      "provider": "workday",
+      "host": "ghr.wd1.myworkdayjobs.com",
+      "tenant": "ghr",
+      "site": "lateral-emea",
+      "board": "lateral-emea",
+      "prefer_geographic": true,
+      "priority": "high",
+      "url": "https://ghr.wd1.myworkdayjobs.com/en-US/lateral-emea"
+    },
+    {
+      "company": "BlackRock",
+      "provider": "workday",
+      "host": "blackrock.wd1.myworkdayjobs.com",
+      "tenant": "blackrock",
+      "site": "BlackRock_Professional",
+      "board": "BlackRock_Professional",
+      "prefer_geographic": true,
+      "priority": "high",
+      "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional"
+    },
+    {
+      "company": "Blackstone",
+      "provider": "workday",
+      "host": "blackstone.wd1.myworkdayjobs.com",
+      "tenant": "blackstone",
+      "site": "Blackstone_Careers",
+      "board": "Blackstone_Careers",
+      "prefer_geographic": true,
+      "priority": "normal",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers"
+    },
+    {
+      "company": "Carlyle",
+      "provider": "workday",
+      "host": "carlyle.wd1.myworkdayjobs.com",
+      "tenant": "carlyle",
+      "site": "Carlyle",
+      "board": "Carlyle",
+      "prefer_geographic": true,
+      "priority": "normal",
+      "url": "https://carlyle.wd1.myworkdayjobs.com/en-US/Carlyle"
+    },
+    {
+      "company": "Brookfield",
+      "provider": "workday",
+      "host": "brookfield.wd5.myworkdayjobs.com",
+      "tenant": "brookfield",
+      "site": "brookfield",
+      "board": "brookfield",
+      "prefer_geographic": true,
+      "priority": "normal",
+      "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield"
+    },
+    {
+      "company": "Brevan Howard",
+      "provider": "workday",
+      "host": "brevanhoward.wd3.myworkdayjobs.com",
+      "tenant": "brevanhoward",
+      "site": "BH_ExternalCareers",
+      "board": "BH_ExternalCareers",
+      "prefer_geographic": true,
+      "priority": "high",
+      "url": "https://brevanhoward.wd3.myworkdayjobs.com/en-US/BH_ExternalCareers"
+    },
+    {
+      "company": "Millennium Management",
+      "provider": "workday",
+      "host": "mlp.wd5.myworkdayjobs.com",
+      "tenant": "mlp",
+      "site": "mlpcareers",
+      "board": "mlpcareers",
+      "prefer_geographic": true,
+      "priority": "normal",
+      "url": "https://mlp.wd5.myworkdayjobs.com/en-US/mlpcareers"
+    },
+    {
+      "company": "Franklin Templeton",
+      "provider": "workday",
+      "host": "franklintempleton.wd5.myworkdayjobs.com",
+      "tenant": "franklintempleton",
+      "site": "Primary-External-1",
+      "board": "Primary-External-1",
+      "prefer_geographic": true,
+      "priority": "normal",
+      "url": "https://franklintempleton.wd5.myworkdayjobs.com/en-US/Primary-External-1"
+    },
+    {
+      "company": "Neuberger Berman",
+      "provider": "workday",
+      "host": "nb.wd1.myworkdayjobs.com",
+      "tenant": "nb",
+      "site": "nbcareers",
+      "board": "nbcareers",
+      "prefer_geographic": true,
+      "priority": "normal",
+      "url": "https://nb.wd1.myworkdayjobs.com/en-US/nbcareers"
+    },
+    {
+      "company": "Invesco",
+      "provider": "workday",
+      "host": "invesco.wd1.myworkdayjobs.com",
+      "tenant": "invesco",
+      "site": "IVZ",
+      "board": "IVZ",
+      "prefer_geographic": true,
+      "priority": "normal",
+      "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ"
+    },
+    {
+      "company": "Lombard Odier",
+      "provider": "workday",
+      "host": "lombardodier.wd3.myworkdayjobs.com",
+      "tenant": "lombardodier",
+      "site": "Lombard_Odier_Careers",
+      "board": "Lombard_Odier_Careers",
+      "prefer_geographic": true,
+      "priority": "normal",
+      "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers"
+    },
+    {
+      "company": "RBC Capital Markets",
+      "provider": "workday",
+      "host": "rbc.wd3.myworkdayjobs.com",
+      "tenant": "rbc",
+      "site": "RBCEARLYTALENT1",
+      "board": "RBCEARLYTALENT1",
+      "prefer_geographic": true,
+      "priority": "high",
+      "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1"
+    },
+    {
+      "company": "Robeco",
+      "provider": "workday",
+      "host": "robeco.wd3.myworkdayjobs.com",
+      "tenant": "robeco",
+      "site": "robecoexternalcareers",
+      "board": "robecoexternalcareers",
+      "prefer_geographic": true,
+      "priority": "normal",
+      "url": "https://robeco.wd3.myworkdayjobs.com/en-US/robecoexternalcareers"
+    },
+    {
+      "company": "Man Group",
+      "provider": "greenhouse",
+      "board": "mangroup",
+      "priority": "normal",
+      "url": "https://job-boards.greenhouse.io/mangroup"
+    },
+    {
+      "company": "Colliers",
+      "provider": "smartrecruiters",
+      "board": "ColliersInternationalEMEA",
+      "priority": "normal",
+      "url": "https://jobs.smartrecruiters.com/ColliersInternationalEMEA"
+    },
+    {
+      "company": "Grant Thornton",
+      "provider": "official_board",
+      "board": "UAE public listings",
+      "priority": "high",
+      "url": "https://careers.grantthornton.ae/",
+      "host": "careers.grantthornton.ae",
+      "city": "United Arab Emirates",
+      "fast_priority": true
     }
   ],
   "location_keywords": [
@@ -970,6 +1137,18 @@
     ],
     "NAMAA": [
       "Parent group ATOMS has a separate public career board captured under ATOMS."
+    ],
+    "Blackstone": [
+      "Separate employer campus board may publish additional student vacancies."
+    ],
+    "RBC Capital Markets": [
+      "Early-talent Workday board does not encompass experienced-hire postings."
+    ],
+    "Colliers": [
+      "This EMEA board may not include all UAE country-specific opportunities."
+    ],
+    "Lombard Odier": [
+      "Separate investment-management affiliate careers may publish additional jobs."
     ]
   },
   "official_discovery_pages": {

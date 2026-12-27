@@ -10,6 +10,9 @@ on:
       - 'scripts/discover_all_employers.py'
       - 'scripts/audit_coverage.py'
       - 'scripts/official_boards.py'
+      - 'scripts/enrich_job_details.py'
+      - 'tests/test_enrich_job_details.py'
+      - '.github/workflows/update-jobs.yml'
   schedule:
     # Lightweight public-board checks every five minutes; broader scans remain staggered.
     - cron: '3/5 * * * *'
@@ -65,6 +68,15 @@ jobs:
           esac
       - name: Pull official job postings
         run: python scripts/update_jobs.py
+      - name: Verify actual official job descriptions and dates
+        if: env.ATLAS_SCAN_MODE != 'fast'
+        shell: bash
+        run: |
+          if [[ "$ATLAS_SCAN_MODE" == "slot0" || "$ATLAS_SCAN_MODE" == "all" ]]; then
+            ATLAS_JD_LIMIT=80 python scripts/enrich_job_details.py
+          else
+            ATLAS_JD_LIMIT=28 python scripts/enrich_job_details.py
+          fi
       - name: Decide whether fast scan changed publishable evidence
         id: changes
         shell: bash

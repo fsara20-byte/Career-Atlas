@@ -67,12 +67,16 @@ def selected_feeds(feeds, mode='all'):
     if mode.startswith('slot') and mode[-1:] in ('0','1','2','3'):
         return priority+normal[int(mode[-1])::4]
     if mode=='priority': return priority
-    if mode=='fast': return [f for f in feeds if f.get('fast_priority') and f.get('provider') in ('greenhouse','smartrecruiters','ashby','official_board')]
+    if mode=='fast': return [f for f in feeds if f.get('fast_priority') and f.get('provider') in ('greenhouse','smartrecruiters','ashby','official_board','lever','workable')]
     raise ValueError('Unknown scan mode: '+mode)
 
 
+def source_host(source):
+    # ATS account APIs share hosts; cooldowns must also cover default-host configs.
+    return source.get('host') or {'lever':'api.lever.co','workable':'www.workable.com'}.get(source['provider'],'')
+
 def source_key(source):
-    return '|'.join([source['company'],source['provider'],source.get('host',''),source['board']])
+    return '|'.join([source['company'],source['provider'],source_host(source),source['board']])
 
 def legacy_source_key(job, feeds):
     """Assign old IDs to a known board without guessing for multi-board employers."""
@@ -97,7 +101,7 @@ def request_json(req, timeout, retries=1):
                 return json.load(res)
         except HTTPError as exc:
             header=exc.headers.get('Retry-After') if exc.headers else None
-            if exc.code==429:
+            if exc.code in (403,429):
                 note_throttle(host,header)
                 raise
             if exc.code not in (502,503,504) or attempt==retries:raise
@@ -253,14 +257,14 @@ def fetch_workday(source, page_fetcher=None):
                 successful+=1
             except (ValueError,OSError) as exc:
                 errors.append(str(exc)[:90])
-                if isinstance(exc,DeferredFeed) or isinstance(exc,HTTPError) and exc.code==429:break
+                if isinstance(exc,DeferredFeed) or isinstance(exc,HTTPError) and exc.code in (403,429):break
         if not successful:raise OSError('UAE search unavailable: '+'; '.join(errors))
         return list(scoped.values()),base,'partial'
 
     try:
         return page_through(''),base,'complete'
     except (ValueError, OSError) as original_error:
-        if isinstance(original_error,HTTPError) and original_error.code==429: raise
+        if isinstance(original_error,HTTPError) and original_error.code in (403,429): raise
         # Workday's public CXS search can return a smaller geography-relevant
         # subset even for worldwide boards with many thousands of jobs.
         # These keyword searches cannot guarantee every UAE listing is found.
@@ -411,6 +415,203 @@ def workday_normalize(raw,company,base):
             'status':'active','guidance':cv_guidance(title),
             'note':'Employer Workday listing; confirm location, eligibility and deadline on the official posting.'}
 
+# Public, employer-published ATS endpoints:
+# https://github.com/lever/postings-api#Get-a-list-of-job-postings
+# https://help.workable.com/hc/en-us/articles/115012771647-Using-the-Workable-API-to-create-a-careers-page
+# No credentials, POST, protected ATS access or inferred publication dates.
+ATS_PAGE_SIZE = 100
+ATS_MAX_PAGES = 20
+
+def ats_throttle(exc, host):
+    if isinstance(exc,HTTPError) and exc.code in (403,429):
+        note_throttle(host,exc.headers.get('Retry-After') if exc.headers else None)
+
+def fetch_lever(source, fetcher=fetch_json):
+    """Unfiltered published job list with bounded documented skip/limit pagination."""
+    host=source_host(source)
+    if host not in ('api.lever.co','api.eu.lever.co'):
+        raise ValueError('Unverified Lever API host')
+    base='https://'+host+'/v0/postings/'+quote(source['board'],safe='')
+    records=[]; ids=set(); warnings=[]
+    for page in range(ATS_MAX_PAGES):
+        try:
+            batch=fetcher(base+'?'+urlencode({'mode':'json','skip':page*ATS_PAGE_SIZE,'limit':ATS_PAGE_SIZE}))
+            if not isinstance(batch,list):raise ValueError('Lever response missing postings array')
+        except Exception as exc:
+            ats_throttle(exc,host)
+            if not records:raise
+            return records,'partial',['Lever pagination interrupted: '+str(exc)[:100]]
+        repeated=False
+        for raw in batch:
+            ident=str(raw.get('id') or '') if isinstance(raw,dict) else ''
+            if not ident:
+                warnings.append('A Lever row lacked a posting ID');continue
+            if ident in ids:
+                repeated=True;continue
+            records.append(raw);ids.add(ident)
+        if repeated:
+            return records,'partial',warnings+['Lever repeated a posting between pages; coverage could be incomplete']
+        if len(batch)<ATS_PAGE_SIZE:
+            return records,'partial' if warnings else 'complete',warnings
+    return records,'partial',warnings+['Lever board exceeded the pagination budget']
+
+def fetch_workable(source, fetcher=fetch_json):
+    """Documented public list of published jobs. Never use the authenticated SPI API."""
+    host=source_host(source)
+    if host!='www.workable.com':raise ValueError('Unverified Workable API host')
+    url='https://'+host+'/api/accounts/'+quote(source['board'],safe='')+'?details=true'
+    try:data=fetcher(url)
+    except Exception as exc:
+        ats_throttle(exc,host);raise
+    if not isinstance(data,dict) or not isinstance(data.get('jobs'),list):
+        raise ValueError('Workable response missing published jobs array')
+    records=data['jobs']
+    # The public account endpoint normally returns the entire published list
+    # (no documented continuation). If a response advertises more records,
+    # retain observed postings but do not infer missing listings closed.
+    paging=data.get('paging') or data.get('pagination') or {}
+    if not isinstance(paging,dict):paging={}
+    counters=[data.get('total'),data.get('total_count'),data.get('totalCount'),paging.get('total'),paging.get('total_count')]
+    excessive=False
+    for n in counters:
+        try:
+            if n is not None and int(n)>len(records):excessive=True
+        except (ValueError,TypeError):excessive=True
+    incomplete=excessive or any(data.get(k) or paging.get(k) for k in ('next','nextPage','next_page','hasMore','has_more'))
+    return records,'partial' if incomplete else 'complete',['Workable lists additional pages; coverage is incomplete'] if incomplete else []
+
+def ats_text(raw):
+    return ' '.join(official_boards.text(raw).split())
+
+def ats_location(value):
+    if isinstance(value,str):return value
+    if isinstance(value,list):return ', '.join(dict.fromkeys(p.strip() for x in value for p in ats_location(x).split(',') if p.strip()))
+    if isinstance(value,dict):
+        values=[str(value.get(k) or '') for k in ('city','region','state','state_code','country','country_name','country_code','countryCode','name','location')]
+        if any(v.upper()=='AE' for v in values):values=[v for v in values if v.upper()!='AE']+['United Arab Emirates']
+        return ', '.join(dict.fromkeys(x for x in values if x))
+    return ''
+
+def ats_posting_url(raw,source):
+    provider=source['provider']
+    candidates=(raw.get('hostedUrl'),raw.get('applyUrl')) if provider=='lever' else (raw.get('url'),raw.get('shortlink'),raw.get('application_url'),raw.get('applicationUrl'))
+    allowed_hosts=set(source.get('allowedHosts') or [])
+    for url in candidates:
+        if not isinstance(url,str):continue
+        try:
+            parsed=urlparse(url)
+            host=parsed.hostname or ''
+            if parsed.scheme!='https' or parsed.username or parsed.password or parsed.port:continue
+        except ValueError:continue
+        allowed=host in ('jobs.lever.co','jobs.eu.lever.co') if provider=='lever' else host=='workable.com' or host.endswith('.workable.com')
+        if not (allowed or host in allowed_hosts):continue
+        if not parsed.path.strip('/'):continue
+        if provider=='lever' and allowed and unquote(parsed.path.split('/')[1]).lower()!=source['board'].lower():continue
+        return url
+    return ''
+
+def ats_normalize(raw,source):
+    """Convert only stable public job IDs and complete HTTPS posting links."""
+    if not isinstance(raw,dict):return None
+    provider,company=source['provider'],source['company']
+    if provider=='lever':
+        title=ats_text(raw.get('text')); ident=str(raw.get('id') or '')
+        categories=raw.get('categories') or {}
+        if not isinstance(categories,dict):categories={}
+        location=ats_location([categories.get('location'),categories.get('allLocations') or [],raw.get('location'),{'country_code':raw.get('country')}])
+        department=ats_text(categories.get('department') or categories.get('team'))
+        label=ats_text(categories.get('commitment'))
+        description=ats_text(raw.get('descriptionPlain') or raw.get('description'))+' '+ats_text(raw.get('additionalPlain') or raw.get('additional'))
+        sections=raw.get('lists') or []
+        if isinstance(sections,list):
+            description+=' '+' '.join(ats_text(x.get('text'))+' '+ats_text(x.get('content')) for x in sections if isinstance(x,dict))
+    else:
+        if raw.get('state') and str(raw['state']).lower() not in ('published','open','active'):return None
+        title=ats_text(raw.get('title'));ident=str(raw.get('shortcode') or raw.get('id') or '')
+        location=ats_location([raw.get('location'),raw.get('locations') or [],{'city':raw.get('city'),'state':raw.get('state'),'country':raw.get('country')}])
+        department=ats_text(raw.get('department'))
+        label=ats_text(raw.get('employment_type') or raw.get('employmentType'))
+        description=' '.join(ats_text(raw.get(k)) for k in ('description','requirements','benefits') if raw.get(k))
+    url=ats_posting_url(raw,source)
+    if not ident or not title or not url:return None
+    # createdAt/created_at are requisition creation, NOT reliable publication.
+    # Likewise updated dates and relative labels are never treated as publication.
+    published=exact_posting_date(raw.get('datePosted'),raw.get('date_posted'),raw.get('publishedAt'),raw.get('published_at'),raw.get('published_on'),raw.get('published'))
+    deadline=exact_iso_day(raw.get('applicationDeadline'),raw.get('application_deadline'),raw.get('validThrough'),raw.get('valid_through'))
+    description=description.strip()[:12000]
+    return {'id':provider+'-'+hashlib.sha256((source_key(source)+'|'+ident).encode()).hexdigest()[:18],
+           'company':company,'title':title,'url':url,'location':location,'department':department,
+           'programme':programme_from_title(title,label),'eligibilityFlags':flags_from_title(title,location,description),
+           'source':provider,'sourceBoard':company,'sourceKey':source_key(source),'status':'active',
+           'requisitionId':ident,'description':description,'guidance':cv_guidance(title,description),
+           'publishedAt':published,'deadline':deadline,
+           'note':'Official '+provider.title()+' public posting. Verify eligibility and deadline on the employer posting.'}
+
+def ats_url_key(url,provider):
+    p=urlparse(str(url or ''))
+    if provider=='workable' and (p.hostname or '').endswith('.workable.com'):
+        m=re.search(r'/j/([A-Za-z0-9]+)(?:/|$)',p.path,re.I)
+        if m:return 'workable|'+m[1].upper()
+    return official_boards.clean_url(str(url or '')).rstrip('/').split('?')[0]
+
+def merge_public_ats(records,scope,warnings,source,source_cfg,existing):
+    provider,company,key=source['provider'],source['company'],source_key(source)
+    available=set();seen=set();new=[];changed=[];count=0
+    for raw in records:
+        item=ats_normalize(raw,source)
+        if not item:
+            scope='partial';warnings.append('At least one public record lacked stable ID, title or allowed posting URL')
+            continue
+        ident=item['requisitionId']
+        if ident in seen:
+            scope='partial';warnings.append('Duplicate ATS posting ID');continue
+        seen.add(ident)
+        # Preserve a previously-curated or partial-board record ID and local
+        # application linkage. Never coalesce different employers or ATS boards.
+        canonical=ats_url_key(item['url'],provider)
+        seed=next((j for j in existing.values() if j.get('company')==company and
+                  (j.get('sourceKey')==key or (j.get('source') in ('curated','official_board','icims') and j.get('sourceKey')!=key))
+                  and (ats_url_key(j.get('url'),provider)==canonical or
+                   (j.get('sourceKey')==key and j.get('requisitionId')==ident))),None)
+        if seed:item['id']=seed['id']
+        available.add(item['id'])
+        # Presence in the official list does not become absence when a title
+        # or locality falls outside the configured user-focused shortlist.
+        if not relevant(item,source_cfg):
+            old=existing.get(item['id'])
+            if old and old.get('sourceKey')==key and old.get('source')==provider:
+                old.update(scopeExcluded=True,scopeExcludeReason='Current public ATS posting is outside the target geography or role scope')
+            continue
+        count+=1
+        old=existing.get(item['id'],{})
+        x={**old,**item}
+        if old.get('scopeExcludeReason')=='Current public ATS posting is outside the target geography or role scope':
+            x['scopeExcluded']=False;x['scopeExcludeReason']=''
+        x['description']=item['description'] or old.get('description','')
+        x['guidance']=cv_guidance(x['title'],x['description'])
+        x['eligibilityFlags']=list(dict.fromkeys(old.get('eligibilityFlags',[])+item['eligibilityFlags']))
+        x['publishedAt']=item['publishedAt'] or old.get('publishedAt','')
+        x['publicationDateSource']='Employer '+provider.title()+' explicit publication date' if item['publishedAt'] else old.get('publicationDateSource','')
+        x['publicationDateSourceUrl']=item['url'] if item['publishedAt'] else old.get('publicationDateSourceUrl','')
+        x['firstSeen']=old.get('firstSeen') or (old.get('firstSeenAt') or NOW)[:10]
+        x['firstSeenAt']=old.get('firstSeenAt') or old.get('firstSeen') or NOW
+        x['lastSeen']=TODAY; x['lastSeenAt']=NOW
+        x['deadline']=item['deadline'] or old.get('deadline','')
+        x['deadlineSource']='Employer '+provider.title()+' structured deadline' if item['deadline'] else old.get('deadlineSource','')
+        x['deadlineVerifiedAt']=TODAY if item['deadline'] else old.get('deadlineVerifiedAt','')
+        if old and item['deadline'] and item['deadline']!=old.get('deadline',''):
+            x['previousDeadline']=old.get('deadline','');x['deadlineChangedAt']=NOW;changed.append(item['id'])
+        if old.get('status')=='not_in_latest_feed':x['relistedAt']=NOW
+        if not old:new.append(item['id'])
+        existing[item['id']]=x
+    # Only an unfiltered complete, validated feed may mark a tracked ATS
+    # posting absent. An incomplete or failed scan never infers closure.
+    if scope=='complete':
+        for ident,j in existing.items():
+            if j.get('source')==provider and j.get('sourceKey')==key and ident not in available:
+                j['status']='not_in_latest_feed'
+    return count,new,changed,scope,list(dict.fromkeys(warnings))
+ 
 def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
     global WORKDAY_COOLDOWN_UNTIL
     HOST_COOLDOWNS.clear();HOST_LAST_REQUEST.clear();WORKDAY_THROTTLED_HOSTS.clear();WORKDAY_COOLDOWN_UNTIL=0.0
@@ -437,23 +638,37 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
         provider=source['provider']
         source_cfg={**cfg,'include_title_regex':cfg['role_first_title_regex']} if company in cfg.get('role_first_companies',[]) and cfg.get('role_first_title_regex') else cfg
         key_for_board=source_key(source)
-        host=source.get('host','')
+        host=source_host(source)
         if host and active_cooldown(host)>time.time():
             old_health=previous_health.get(key_for_board,{})
             outcomes.append({**old_health,'company':company,'board':board,'sourceKey':key_for_board,'provider':provider,'status':'deferred','count':None,'lastAttemptAt':NOW,'error':'Rate-limit cooldown active; no new request sent','nextEligibleAt':datetime.fromtimestamp(active_cooldown(host),timezone.utc).isoformat()})
             continue
-        if provider=='official_board':
+        if provider in ('official_board','icims'):
             try:
                 pause=1.5-(time.monotonic()-HOST_LAST_REQUEST.get(host,0))
                 if pause>0:time.sleep(pause)
                 HOST_LAST_REQUEST[host]=time.monotonic()
                 rows=official_boards.collect(source,lambda title,loc:relevant({'title':title,'location':loc},source_cfg))
                 new,changed=official_boards.merge(rows,source,existing,NOW,key_for_board,flags_from_title,programme_from_title)
+                if provider=='icims':
+                    for ident in new:existing[ident]['source']='icims'
                 num_added+=len(new); num_changed+=len(changed); changed_ids+=changed
-                outcomes.append(dict(company=company,board=board,sourceKey=key_for_board,provider=provider,status='partial',count=len(rows),checkedAt=NOW,warning='Public listing page only. Additional pages may exist.'))
+                outcomes.append(dict(company=company,board=board,sourceKey=key_for_board,provider=provider,status='partial',count=len(rows),checkedAt=NOW,warning='Public listing page only. Additional pages may exist; no closure inferred.'))
             except Exception as exc:
-                if isinstance(exc,HTTPError) and exc.code==429:note_throttle(host,exc.headers.get('Retry-After') if exc.headers else None)
+                ats_throttle(exc,host)
                 outcomes.append(dict(company=company,board=board,sourceKey=key_for_board,provider=provider,status='failed',count=None,checkedAt=NOW,error=str(exc)[:150]))
+            continue
+        if provider in ('lever','workable'):
+            try:
+                records,scope,warnings=(fetch_lever if provider=='lever' else fetch_workable)(source,fetcher)
+                count,new,changed,scope,warnings=merge_public_ats(records,scope,warnings,source,source_cfg,existing)
+                num_added+=len(new);num_changed+=len(changed);changed_ids+=changed
+                outcomes.append(dict(company=company,board=board,sourceKey=key_for_board,provider=provider,
+                    status='ok' if scope=='complete' else 'partial',count=count,checkedAt=NOW,
+                    scanMode=scope,totalBoardPostingsScanned=len(records),warning='; '.join(warnings)[:200]))
+            except Exception as exc:
+                ats_throttle(exc,host)
+                outcomes.append(dict(company=company,board=board,sourceKey=key_for_board,provider=provider,status='failed',count=None,checkedAt=NOW,error=str(exc)[:160]))
             continue
         if provider=='oracle':
             try:

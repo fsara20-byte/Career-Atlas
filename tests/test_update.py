@@ -271,3 +271,132 @@ class RoleFirstScopeTests(unittest.TestCase):
         self.assertTrue(update_jobs.relevant({'title':'Associate Finance','location':'Dubai'},cfg))
         self.assertFalse(update_jobs.relevant({'title':'Beauty Consultant','location':'Dubai'},cfg))
         self.assertFalse(update_jobs.relevant({'title':'HR Consultant','location':'Dubai'},cfg))
+
+
+class NewPublicATSTests(unittest.TestCase):
+    LEVER={'company':'Example Lever','provider':'lever','board':'example'}
+    WORKABLE={'company':'Example Workable','provider':'workable','board':'example'}
+
+    @staticmethod
+    def lever(id='abc',title='Investment Analyst',loc='Dubai',**extra):
+        return {'id':id,'text':title,'hostedUrl':'https://jobs.lever.co/example/'+id,
+                'categories':{'location':loc,'allLocations':[loc],'commitment':'Intern'},
+                'createdAt':1798340000000,'descriptionPlain':'Public job description',**extra}
+
+    @staticmethod
+    def workable(id='ABC123',title='Investment Analyst',loc=None,**extra):
+        return {'shortcode':id,'title':title,'url':'https://apply.workable.com/example/j/'+id+'/',
+                'location':loc if loc is not None else {'city':'Dubai','country_code':'AE'},
+                'created_at':'2026-01-01T00:00:00Z', 'description':'<p>Public description</p>',**extra}
+
+    def fixture(self,d,feeds,seeds=None):
+        root=pathlib.Path(d);a=root/'j.json';b=root/'c.json'
+        a.write_text(json.dumps({'meta':{},'jobs':seeds or []}))
+        b.write_text(json.dumps({'feeds':feeds,'location_keywords':['dubai','united arab emirates','abu dhabi','uae'],
+                                 'include_title_regex':r'(?i)\banalyst\b'}))
+        return a,b
+
+    def test_lever_paginates_and_never_infers_publication_from_created_at(self):
+        from unittest.mock import patch
+        from urllib.parse import urlparse,parse_qs
+        calls=[]
+        first=[self.lever('a',categories={'location':'London','allLocations':['London','Dubai'],'team':'Finance'}),
+               self.lever('b',loc='London')]
+        second=[self.lever('c',datePosted='2026-01-01T12:00:00Z',validThrough='2027-12-01')]
+        def fetch(url):
+            query=parse_qs(urlparse(url).query);calls.append(query)
+            return first if query['skip']==['0'] else second
+        with tempfile.TemporaryDirectory() as d, patch.object(update_jobs,'ATS_PAGE_SIZE',2):
+            a,b=self.fixture(d,[self.LEVER])
+            result=update_jobs.update(a,b,fetch)
+        self.assertEqual([q['skip'] for q in calls],[['0'],['2']])
+        self.assertEqual(len(result['jobs']),2)
+        self.assertEqual(result['meta']['sources'][0]['status'],'ok')
+        jobs={j['requisitionId']:j for j in result['jobs']}
+        self.assertEqual(jobs['a']['publishedAt'],'')
+        self.assertIn('Dubai',jobs['a']['location'])
+        self.assertEqual(jobs['c']['publishedAt'],'2026-01-01')
+        self.assertIn('publication',jobs['c']['publicationDateSource'])
+        self.assertEqual(jobs['c']['deadline'],'2027-12-01')
+
+    def test_lever_partial_repeat_no_absence_and_complete_removes(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as d:
+            a,b=self.fixture(d,[self.LEVER])
+            update_jobs.update(a,b,lambda url:[self.lever('a'),self.lever('b')])
+            with patch.object(update_jobs,'ATS_PAGE_SIZE',1):
+                result=update_jobs.update(a,b,lambda url:[self.lever('a')])
+            self.assertEqual(result['meta']['sources'][0]['status'],'partial')
+            self.assertTrue(all(j['status']=='active' for j in result['jobs']))
+            result=update_jobs.update(a,b,lambda url:[self.lever('a')])
+            self.assertEqual(result['meta']['sources'][0]['status'],'ok')
+            self.assertEqual({j['requisitionId']:j['status'] for j in result['jobs']},{'a':'active','b':'not_in_latest_feed'})
+
+    def test_workable_complete_public_list_geo_date_and_seed(self):
+        seed={'id':'seed','company':'Example Workable','source':'curated','title':'Investment Analyst',
+              'url':'https://apply.workable.com/j/ABC123/','firstSeen':'2026-01-02','publishedAt':'2026-01-01','publicationDateSource':'Official employer posting'}
+        with tempfile.TemporaryDirectory() as d:
+            a,b=self.fixture(d,[self.WORKABLE],[seed])
+            result=update_jobs.update(a,b,lambda url:{'jobs':[self.workable(),
+                self.workable('ABC124',loc={'city':'Abu Dhabi'},published_on='2026-01-03'),
+                self.workable('ABC125',loc={'city':'London','country_code':'GB'})]})
+        self.assertEqual(len(result['jobs']),2)
+        self.assertEqual(result['meta']['sources'][0]['status'],'ok')
+        jobs={j['requisitionId']:j for j in result['jobs']}
+        self.assertEqual(jobs['ABC123']['id'],'seed')
+        self.assertEqual(jobs['ABC123']['firstSeenAt'],'2026-01-02')
+        self.assertEqual(jobs['ABC123']['publishedAt'],'2026-01-01')
+        self.assertEqual(jobs['ABC124']['publishedAt'],'2026-01-03')
+
+    def test_workable_explicit_pagination_and_bad_schema_do_not_close(self):
+        with tempfile.TemporaryDirectory() as d:
+            a,b=self.fixture(d,[self.WORKABLE])
+            update_jobs.update(a,b,lambda u:{'jobs':[self.workable('ABC'),self.workable('DEF')]})
+            doc=update_jobs.update(a,b,lambda u:{'jobs':[self.workable('ABC')],'total_count':2,'next':'/unverified'})
+            self.assertEqual(doc['meta']['sources'][0]['status'],'partial')
+            self.assertTrue(all(j['status']=='active' for j in doc['jobs']))
+            doc=update_jobs.update(a,b,lambda u:{'message':'Blocked'})
+            self.assertEqual(doc['meta']['sources'][0]['status'],'failed')
+            self.assertTrue(all(j['status']=='active' for j in doc['jobs']))
+
+    def test_403_429_defer_same_api_host_without_retry(self):
+        from urllib.error import HTTPError
+        for status in (403,429):
+            with tempfile.TemporaryDirectory() as d:
+                feeds=[self.WORKABLE,{**self.WORKABLE,'company':'Other','board':'other'}]
+                a,b=self.fixture(d,feeds);calls=[]
+                def fetch(url):
+                    calls.append(url);raise HTTPError(url,status,'Unavailable',{},None)
+                result=update_jobs.update(a,b,fetch)
+                self.assertEqual(len(calls),1)
+                self.assertEqual([x['status'] for x in result['meta']['sources']],['failed','deferred'])
+                self.assertIn('www.workable.com',result['meta']['hostCooldowns'])
+
+    def test_unverified_url_and_undocumented_dates(self):
+        item=update_jobs.ats_normalize(self.workable(published_at='Posted 2 days ago'),self.WORKABLE)
+        self.assertEqual(item['publishedAt'],'')
+        self.assertIsNone(update_jobs.ats_normalize(self.workable(url='https://evil.example/job',state='draft'),self.WORKABLE))
+        self.assertIsNone(update_jobs.ats_normalize(self.lever(hostedUrl='https://jobs.lever.co/wrong-company/abc'),self.LEVER))
+        self.assertIsNone(update_jobs.ats_normalize(self.lever(hostedUrl='https://jobs.lever.co:xyz/example/abc'),self.LEVER))
+
+    def test_icims_partial_and_no_closure(self):
+        from unittest.mock import patch
+        source={'company':'Example iCIMS','provider':'icims','board':'UAE listings','host':'careers-example.icims.com','url':'https://careers-example.icims.com/jobs/search'}
+        public={'url':'https://careers-example.icims.com/jobs/123/finance-analyst/job','title':'Finance Analyst','location':'Dubai',
+                'description':'','publishedAt':'2026-01-01','deadline':''}
+        with tempfile.TemporaryDirectory() as d:
+            a,b=self.fixture(d,[source])
+            with patch.object(update_jobs.official_boards,'collect',return_value=[public]):
+                result=update_jobs.update(a,b)
+            self.assertEqual(result['meta']['sources'][0]['status'],'partial')
+            self.assertEqual(result['jobs'][0]['source'],'icims')
+            with patch.object(update_jobs.official_boards,'collect',return_value=[]):
+                result=update_jobs.update(a,b)
+            self.assertEqual(result['jobs'][0]['status'],'active')
+
+    def test_fast_provider_allowlist_and_default_host_key(self):
+        feeds=[{**self.LEVER,'fast_priority':True},{**self.WORKABLE,'fast_priority':True},
+               {'company':'i','provider':'icims','fast_priority':True},self.WORKABLE]
+        self.assertEqual(update_jobs.selected_feeds(feeds,'fast'),feeds[:2])
+        self.assertIn('api.lever.co',update_jobs.source_key(self.LEVER))
+        self.assertIn('www.workable.com',update_jobs.source_key(self.WORKABLE))

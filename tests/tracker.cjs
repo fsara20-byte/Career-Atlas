@@ -13,6 +13,8 @@ assert.equal(run("track({title:'KYC Operations Analyst'})"),'Operations & risk')
 assert.equal(run("track({title:'Real Estate Analyst'})"),'Real estate & development');
 assert.equal(run("track({title:'Financial Analyst'})"),'Corporate finance');
 assert.equal(run("track({title:'Investment Analyst'})"),'Investing & research');
+assert.equal(run("canonical({company:'NAMAA',title:'Real Estate Analyst',mirrorKey:'shared:namaa'})"),run("canonical({company:'ATOMS',title:'Real Estate Analyst',mirrorKey:'shared:namaa'})"));
+assert.equal(run("current({title:'Beauty Consultant',scopeExcluded:true,status:'active'})"),false);
 assert.equal(run("(()=>{let old=saved.profile;saved.profile={bachelorField:'Business administration'};let r=evaluate({id:'test-namaa',title:'Real Estate Analyst',criteria:{degreeFields:['Real estate','Architecture','Engineering']},status:'active'}).result;saved.profile=old;return r})()"),'Ineligible');
 assert.equal(run("track({title:'Asset Management - Sales Analyst'})"),'AM distribution');
 assert.equal(run("track({title:'Sales, Trading and Structuring Off Cycle Internship'})"),'Markets');

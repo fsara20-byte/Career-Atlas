@@ -1073,7 +1073,10 @@
       "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8999776002",
       "location": "Dubai, UAE",
       "programme": "Full-time / other",
-      "eligibilityFlags": [],
+      "eligibilityFlags": [
+        "Bachelor’s degree specifically in Real Estate, Architecture or Engineering",
+        "Same vacancy cross-posted on group and subsidiary career boards"
+      ],
       "deadline": "",
       "publishedAt": "",
       "updatedAt": "2026-12-24",
@@ -1090,7 +1093,7 @@
         ],
         "method": "Keyword matching, not AI assessment"
       },
-      "note": "Employer-published Greenhouse posting; API updated_at is not necessarily the original posting date. Check requirements and deadline on the employer page.",
+      "note": "Public group-board mirror of the NAMAA Real Estate Analyst listing; application routed through the verified NAMAA page.",
       "sourceKey": "ATOMS|greenhouse||cssmerge",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
@@ -1100,7 +1103,17 @@
       "deadlineChangedAt": "",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
-      "relistedAt": ""
+      "relistedAt": "",
+      "mirrorKey": "shared:namaa-real-estate-analyst-8999775002",
+      "mirrorPrimary": false,
+      "criteria": {
+        "degreeFields": [
+          "Real estate",
+          "Architecture",
+          "Engineering"
+        ],
+        "work": true
+      }
     },
     {
       "id": "board-86fe5ad336fb17a028",
@@ -1500,7 +1513,9 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Outside target analytical finance, investment or strategy disciplines; not a closed vacancy."
     },
     {
       "id": "board-0ca3dc04b4bcbb54b4",
@@ -1520,7 +1535,9 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Outside target analytical finance, investment or strategy disciplines."
     },
     {
       "id": "board-b68d6b0d97a9c37925",
@@ -1540,7 +1557,9 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Outside target analytical finance, investment or strategy disciplines; not a closed vacancy."
     },
     {
       "source": "curated",
@@ -1589,7 +1608,9 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Outside target analytical finance, investment or strategy disciplines; not a closed vacancy."
     },
     {
       "id": "board-78a116dddf6c8dde16",
@@ -1609,7 +1630,9 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Outside target analytical finance, investment or strategy disciplines; not a closed vacancy."
     },
     {
       "id": "board-f92a42d88f5349c6d8",
@@ -1629,7 +1652,9 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Outside target analytical finance, investment or strategy disciplines; not a closed vacancy."
     },
     {
       "id": "board-49933183f6920acafc",
@@ -1649,7 +1674,9 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Outside target analytical finance, investment or strategy disciplines; not a closed vacancy."
     },
     {
       "id": "board-5e6bbc74375d52f185",
@@ -1669,7 +1696,9 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Outside target analytical finance, investment or strategy disciplines; not a closed vacancy."
     },
     {
       "id": "board-778834ec03d0c82b2c",
@@ -1689,7 +1718,9 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Outside target analytical finance, investment or strategy disciplines; not a closed vacancy."
     },
     {
       "id": "workday-9281a1be9ca10abf81",
@@ -2752,7 +2783,10 @@
       "status": "active",
       "programme": "Internship",
       "eligibilityFlags": [
-        "Final-year requirement – verify graduation date"
+        "Final-year requirement – verify graduation date",
+        "Omani nationality required by official description",
+        "Final-year undergraduate degree",
+        "Four-week placement; exact start dates to be confirmed"
       ],
       "description": "&nbsp;      About the programme   DP World, one of the world's leading providers of ports, logistics and supply chain solutions, is offering Omani final-year bachelor's students a four-week internship at its offices in Jebel Ali, Dubai. Each intern will be placed in a DP World department related to their major, gaining hands-on experience in a global work environment that strengthens their readiness for the Omani job market.   Who can apply  Omani final-year bachelor's students in the following majors: • Accounting and Finance • International Business • E-Marketing • E-Business Management • Global Supply Chain Management and Logistics • Management Information Systems • Mechanical Engineering • Human Resources Management   Programme details  • Duration: four weeks&nbsp;  • Location: DP World offices, Jebel Ali, Dubai (interns will need to stay in Dubai for the duration of the internship) • Timing: Final dates to be confirmed &nbsp;   How to apply  Complete the online application form. Shortlisted applicants will be invited to a short interview.",
       "guidance": {
@@ -2775,7 +2809,13 @@
       "publicationDateSourceUrl": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28765",
       "deadlineSource": "Employer Oracle structured deadline",
       "deadlineVerifiedAt": "2026-12-27",
-      "note": "Official Oracle Candidate Experience posting; UAE keyword scan is partial. Check full eligibility and live status."
+      "note": "Official Oracle Candidate Experience posting; UAE keyword scan is partial. Check full eligibility and live status.",
+      "criteria": {
+        "degree": "Undergraduate",
+        "study": "Final"
+      },
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Nationality and final-year undergraduate restricted; excluded from general UAE pool."
     },
     {
       "id": "workday-0c644a08fe63cda801",
@@ -3388,7 +3428,8 @@
         "English and Arabic essential",
         "UAE commercial real estate knowledge and modelling proficiency required",
         "Form asks about current work authorization and sponsorship; policy not stated",
-        "No publication date, closing date, start date, experience minimum or application cap stated"
+        "No publication date, closing date, start date, experience minimum or application cap stated",
+        "Same vacancy cross-posted on group and subsidiary career boards"
       ],
       "deadline": "",
       "publishedAt": "",
@@ -3427,7 +3468,9 @@
       },
       "detailsCheckedAt": "2026-12-27T21:37:00Z",
       "requisitionId": "8999775002",
-      "manualVerifiedAt": "2026-12-27T21:37:00Z"
+      "manualVerifiedAt": "2026-12-27T21:37:00Z",
+      "mirrorKey": "shared:namaa-real-estate-analyst-8999775002",
+      "mirrorPrimary": true
     },
     {
       "id": "greenhouse-c474ce288f4e870082",
@@ -4286,7 +4329,9 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Outside target analytical finance, investment or strategy disciplines; not a closed vacancy."
     },
     {
       "id": "board-868cbbe8788e7d23ca",
@@ -4306,7 +4351,9 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Outside target analytical finance, investment or strategy disciplines; not a closed vacancy."
     },
     {
       "id": "board-6cbf0554fcbb53bf4b",
@@ -4326,7 +4373,9 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "status": "active",
-      "eligibilityFlags": []
+      "eligibilityFlags": [],
+      "scopeExcluded": true,
+      "scopeExcludeReason": "Outside target analytical finance, investment or strategy disciplines; not a closed vacancy."
     },
     {
       "id": "accor-ref5862w",

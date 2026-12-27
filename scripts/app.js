@@ -41,7 +41,7 @@ const stages=['Applied','Screening','Online assessment invited','Online assessme
 const interview=s=>/round [123]|superday|interview|assessment centre/i.test(s),test=s=>/hirevue|prvi|assessment|case|test/i.test(s);
 const submitted=()=>jobs.filter(j=>app(j).applied);
 const due=j=>j.deadline&&/employer/i.test(j.deadlineSource||'')?date(j.deadline):'';
-const archived=j=>!!(j.deadline&&diff(j.deadline)<0)||/\b2025\b/.test(j.title)||j.status==='not_in_latest_feed'||(due(j)&&diff(due(j))<0)||j.status==='closed'||(j.endDate&&diff(j.endDate)<0);
+const archived=j=>!!j.scopeExcluded||!!(j.deadline&&diff(j.deadline)<0)||/\b2025\b/.test(j.title)||j.status==='not_in_latest_feed'||(due(j)&&diff(due(j))<0)||j.status==='closed'||(j.endDate&&diff(j.endDate)<0);
 const recent=d=>!!d&&diff(d)>-7&&diff(d)<=0;
 const fresh=j=>recent(j.firstSeenAt||j.firstSeen);
 const posted=j=>j.publishedAt&&!/external|assum/i.test(j.publicationDateSource||'')&&(j.source!=='curated'||/employer|official/i.test(j.publicationDateSource||'')||j.employerDate)?String(j.publishedAt).slice(0,10):'';
@@ -50,6 +50,7 @@ const shortPlace=j=>/dubai/i.test(j.location)&&/abu dhabi/i.test(j.location)?'Du
 const deadlineText=j=>due(j)?`<strong class="${diff(due(j))<=7?'urgent':''}">${when(due(j))}</strong><small>${diff(due(j))<0?'Passed':left(due(j))}</small>`:'<span class="sub">Unconfirmed</span>';
 const isOnly=j=>/uae nationals?(?![ -]+preferred)/i.test(j.title)||/\b(?:uae nationals? only|uae nationality required|emiratis? only|emiratisation|emiratization|only (?:for )?uae nationals?)\b/i.test([j.title,...(j.eligibilityFlags||[]),j.description].join(' '))||/\((?:uae nationals?|emiratis?)\)/i.test(j.title);
 function canonical(j){
+ if(String(j.mirrorKey||'').startsWith('shared:'))return j.mirrorKey;
  if(j.company==='Roland Berger'&&/hema internship.*dubai/i.test(j.title))return 'Roland Berger|hema-dubai';
  const u=String(j.url||'').split('#')[0].replace(/\/$/,'');
  let match=u.match(/\.myworkdayjobs\.com\/.*_([\w-]+)$/i)||u.match(/\.tal\.net\/.*\/opp\/(\d+)/i)||u.match(/oraclecloud\.com\/.*\/job\/(\d+)/i);
@@ -62,13 +63,13 @@ function build(){
  for(const j of rawJobs){let k=canonical(j);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(j)}
  jobs=[];const seen=new Set();
  for(const g of groups.values()){
-  g.sort((a,b)=>Number(!!due(b))-Number(!!due(a))||Number(!!posted(b))-Number(!!posted(a))||compare(b.firstSeen,a.firstSeen));
+  g.sort((a,b)=>Number(!!b.mirrorPrimary)-Number(!!a.mirrorPrimary)||Number(!!due(b))-Number(!!due(a))||Number(!!posted(b))-Number(!!posted(a))||compare(b.firstSeen,a.firstSeen));
   const j={...g[0]}, ids=g.map(r=>r.id);
   ids.forEach(i=>seen.add(i));
   const latest=g.slice().sort((a,b)=>compare(a.lastSeenAt||a.lastSeen,b.lastSeenAt||b.lastSeen))[0];
   j.firstSeen=g.map(i=>date(i.firstSeenAt)||i.firstSeen).filter(Boolean).sort()[0]||'';
   j.firstSeenAt=g.map(i=>i.firstSeenAt||i.firstSeen).filter(Boolean).sort()[0]||'';
-  if(latest.url&&latest.status==='active')j.url=latest.url;
+  if(latest.url&&latest.status==='active'&&!j.mirrorPrimary)j.url=latest.url;
   j.lastSeen=latest.lastSeen;j.lastSeenAt=latest.lastSeenAt;
   j.publishedAt=g.map(posted).filter(Boolean).sort()[0]||'';j.employerDate=!!j.publishedAt;
   j.description=g.map(i=>i.description||'').sort((a,b)=>b.length-a.length)[0];
@@ -228,7 +229,7 @@ const addBtn=()=>btn('add',icon('plus',16)+' Add application','','primary');
 const saveBtn=j=>btn('save',icon('bookmark',17),j.id,'icon'+(app(j).saved?' active':''),app(j).saved?'Remove bookmark':'Save role');
 const identity=(j,tags='',place=true)=>`<div class="identity">${logo(j.company)}<div><div class="company">${clean(j.company)}${place?' · '+clean(shortPlace(j)):''}</div>${btn('role',clean(j.title),j.id,'titleBtn')}${tags?`<div class="tags">${tags}</div>`:''}</div></div>`;
 function vacancy(j,home=false){
- const x=app(j),t=tag(track(j),'blue')+(x.applied?tag('Applied','good'):gradeTag(j))+(due(j)&&recent(j.deadlineChangedAt)?tag('Deadline updated','warn'):'')+(archived(j)?tag('Archived','warn'):!live(j)?tag('Recheck','warn'):fresh(j)?tag('New to Atlas','good'):'');
+ const x=app(j),t=tag(track(j),'blue')+(x.applied?tag('Applied','good'):gradeTag(j))+(due(j)&&recent(j.deadlineChangedAt)?tag('Deadline updated','warn'):'')+(j.scopeExcluded?tag('Out of scope','warn'):archived(j)?tag('Archived','warn'):!live(j)?tag('Recheck','warn'):fresh(j)?tag('New to Atlas','good'):'');
  return `<div class="op ${home?'home':'full'}">${identity(j,t,home)}${home?'':`<div class="location">${clean(shortPlace(j))}<small>${intake(j)}</small></div><div class="dateText">${posted(j)?when(posted(j),true):'Unknown'}<small title="${clean(j.firstSeenAt||j.firstSeen||'')}">Detected ${clean(foundAt(j))}</small></div>`}<div class="dateText">${deadlineText(j)}</div><div class="actions">${saveBtn(j)}${btn('role','Review',j.id,'act')}</div></div>`
 }
 let page='dashboard',tab='Top picks',q='',filters={},limit=40;
@@ -312,7 +313,7 @@ function role(j){
  ${x.applied?`<div class="notice">${clean(x.stage)} · Applied ${when(x.date,true)}${x.action?'<br>'+clean(x.action):''}</div>`:''}
  ${!live(j)?`<div class="notice amber">${archived(j)?'Archived or past deadline.':j.local?'Personal record.':'No recent confirmation.'} Verify availability directly with the employer.</div>`:''}
  ${notes.map(n=>`<div class="notice amber">${clean(n)}</div>`).join('')}
- <section><h3>Dates & evidence</h3>${dl('Published',when(posted(j),true))}${dl('First detected',when(j.firstSeen,true))}${dl('Last seen',when(last(j),true))}${dl('Application deadline',due(j)?when(due(j),true):'Unconfirmed')}${dl('Start',when(j.startDate,true))}${dl('Duration',j.duration||'Unconfirmed')}${j.requisitionId?dl('Requisition',j.requisitionId):''}${j.note?`<p class="space">${clean(j.note)}</p>`:''}<div class="actions">${link(j.deadlineUrl||j.boardUrl,'Employer board','textlink')}${c?btn('firm','Employer details',c.id,'plain textlink'):''}</div></section>
+ <section><h3>Dates & evidence</h3>${j.scopeExcluded?`<p>${clean(j.scopeExcludeReason||'Outside target scope.')}</p>`:''}${dl('Published',when(posted(j),true))}${dl('First detected',when(j.firstSeen,true))}${dl('Last seen',when(last(j),true))}${dl('Application deadline',due(j)?when(due(j),true):'Unconfirmed')}${dl('Start',when(j.startDate,true))}${dl('Duration',j.duration||'Unconfirmed')}${j.requisitionId?dl('Requisition',j.requisitionId):''}${j.note?`<p class="space">${clean(j.note)}</p>`:''}<div class="actions">${link(j.deadlineUrl||j.boardUrl,'Employer board','textlink')}${c?btn('firm','Employer details',c.id,'plain textlink'):''}</div></section>
  <section><div class="between"><h3>Eligibility</h3>${gradeTag(j)}</div><p>${e.result==='Eligible'?'You marked the requirements as met on '+when(x.checked,true)+'.':e.result==='Ineligible'?'A recorded restriction or your own review indicates a mismatch.':'Check the live description for enrolment, graduation, work rights, experience and dates.'}</p><ul>${e.why.map(v=>`<li>${clean(v)}</li>`).join('')}</ul>
  <div class="notice space">${cap?`Application limit · ${cap[0]}<br>${clean(cap[1])}. ${link(cap[2],'Check scope','textlink')}`:'Application cap unknown. Check the employer’s policy before submitting a second application.'}</div>
  <form class="formgrid" data-form="decision" data-id="${clean(j.id)}">${fld('decision','Your review',x.decision||'Unverified',['Unverified','Possible','Eligible','Ineligible'])}<label>Profile<a href="#notes" class="textlink">Edit private criteria ${icon('right',12)}</a></label>${fld('evidence','Requirement or question to verify',x.evidence,'area',true)}<div class="wide actions"><button>Save review</button><small>Only mark eligible after checking all requirements. Recheck after 7 days.</small></div></form></section>

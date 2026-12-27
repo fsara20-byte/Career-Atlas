@@ -979,5 +979,41 @@
     "JPMorgan Chase": [
       "https://careers.jpmorgan.com/"
     ]
-  }
+  },
+  "role_first_companies": [
+    "NAMAA",
+    "Aldar",
+    "Emaar",
+    "Dubai Holding",
+    "Majid Al Futtaim",
+    "DAMAC",
+    "Wasl",
+    "JLL",
+    "CBRE",
+    "Knight Frank",
+    "Savills Middle East",
+    "Colliers",
+    "Mubadala",
+    "Abu Dhabi Investment Authority",
+    "Lunate",
+    "Masdar",
+    "Amazon",
+    "Visa",
+    "Mastercard",
+    "Emirates Group",
+    "Chalhoub Group",
+    "Al-Futtaim",
+    "e&",
+    "Property Finder",
+    "Careem",
+    "DP World",
+    "talabat",
+    "G42",
+    "Cobblestone Energy",
+    "Emirates Investment Authority",
+    "Americana Restaurants",
+    "Aramex",
+    "ATOMS"
+  ],
+  "role_first_title_regex": "(?i)\\b(finance|financial|investment|investing|capital markets|portfolio|treasury|fp&a|financial planning|strategy|strategic|corporate development|project finance|acquisitions?|valuation|feasibility|real estate analyst|property analyst|market research|market analyst|commercial analyst|commercial analytics|business analyst|development analyst|pricing analyst|credit|structured finance|deal advisory|m&a)\\b"
 }

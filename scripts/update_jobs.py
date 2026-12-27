@@ -435,6 +435,7 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
     for source in selected:
         board, company = source['board'], source['company']
         provider=source['provider']
+        source_cfg={**cfg,'include_title_regex':cfg['role_first_title_regex']} if company in cfg.get('role_first_companies',[]) and cfg.get('role_first_title_regex') else cfg
         key_for_board=source_key(source)
         host=source.get('host','')
         if host and active_cooldown(host)>time.time():
@@ -446,7 +447,7 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
                 pause=1.5-(time.monotonic()-HOST_LAST_REQUEST.get(host,0))
                 if pause>0:time.sleep(pause)
                 HOST_LAST_REQUEST[host]=time.monotonic()
-                rows=official_boards.collect(source,lambda title,loc:relevant({'title':title,'location':loc},cfg))
+                rows=official_boards.collect(source,lambda title,loc:relevant({'title':title,'location':loc},source_cfg))
                 new,changed=official_boards.merge(rows,source,existing,NOW,key_for_board,flags_from_title,programme_from_title)
                 num_added+=len(new); num_changed+=len(changed); changed_ids+=changed
                 outcomes.append(dict(company=company,board=board,sourceKey=key_for_board,provider=provider,status='partial',count=len(rows),checkedAt=NOW,warning='Public listing page only. Additional pages may exist.'))
@@ -462,7 +463,7 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
                     title=str(raw.get('Title') or '').strip()
                     loc=oracle_locations(raw)
                     ident=str(raw.get('Id') or '')
-                    if not ident.isdigit() or not title or not relevant({'title':title,'location':loc},cfg):continue
+                    if not ident.isdigit() or not title or not relevant({'title':title,'location':loc},source_cfg):continue
                     count+=1
                     url='https://'+host+'/hcmUI/CandidateExperience/en/sites/'+source['site']+'/job/'+ident
                     canonical=(host,ident)
@@ -504,7 +505,7 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
                 for raw in records:
                     loc=raw.get('location') or {}
                     location=', '.join(str(loc.get(k) or '') for k in ('city','region','country') if loc.get(k))
-                    if not relevant({'title':raw.get('name',''),'location':location},cfg):continue
+                    if not relevant({'title':raw.get('name',''),'location':location},source_cfg):continue
                     item=smartrecruiters_normalize(raw,company,board)
                     if not item:continue
                     item['sourceKey']=key_for_board
@@ -538,7 +539,7 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
                 available=set();count=0
                 for raw in records:
                     normalized={'title':raw.get('title',''),'location':raw.get('locationsText','')}
-                    if not relevant(normalized,cfg):continue
+                    if not relevant(normalized,source_cfg):continue
                     item=workday_normalize(raw,company,base)
                     if not item:continue
                     count+=1
@@ -617,13 +618,13 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
             available=set(); count=0
             for raw in data['jobs']:
                 if provider=='ashby':
-                    if raw.get('isListed') is False or not relevant(raw,cfg): continue
+                    if raw.get('isListed') is False or not relevant(raw,source_cfg): continue
                     item=normalize(raw,company)
                 else:
                     location=raw.get('location') or {}
                     location=location.get('name','') if isinstance(location,dict) else str(location)
                     raw_normal={'location':location,'title':raw.get('title','')}
-                    if not relevant(raw_normal,cfg):continue
+                    if not relevant(raw_normal,source_cfg):continue
                     item=greenhouse_normalize(raw,company)
                 if not item: continue
                 count+=1
@@ -684,7 +685,7 @@ def update(path=DATA, config_path=SOURCES, fetcher=fetch_json, scan_mode='all'):
     for j in existing.values():
         if j.get("boardSeenAt")==NOW:j["status"]="active"
         old=next((x for x in doc.get('jobs',[]) if x.get('id')==j.get('id')), {})
-        for k in ('startDate','endDate','boardUrl','boardSeenAt','deadlineUrl','mirrorKey','directoryOnly','reviewRequired','criteria','publicationDateSource','publicationDateSourceUrl','deadlineVerifiedAt','previousDeadline','deadlineChangedAt','detailsCheckedAt','legacyIndex','descriptionSourceUrl','requisitionId','manualVerifiedAt','closedVerifiedAt','closureSourceUrl'):
+        for k in ('startDate','endDate','boardUrl','boardSeenAt','deadlineUrl','mirrorKey','directoryOnly','reviewRequired','criteria','publicationDateSource','publicationDateSourceUrl','deadlineVerifiedAt','previousDeadline','deadlineChangedAt','detailsCheckedAt','legacyIndex','descriptionSourceUrl','requisitionId','manualVerifiedAt','closedVerifiedAt','closureSourceUrl','mirrorPrimary','scopeExcluded','scopeExcludeReason'):
             if k not in j and k in old:j[k]=old[k]
         # A listing-page link alone does not override a direct employer closure notice.
         if old.get('manualVerifiedAt'):

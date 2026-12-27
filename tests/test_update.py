@@ -262,3 +262,12 @@ class FastLaneTests(unittest.TestCase):
         config={'location_keywords':['dubai'],'include_title_regex':r'(?i)\b(analyst|real estate|feasibility)\b','exclude_title_regex':r'(?i)sales'}
         self.assertTrue(update_jobs.relevant({'title':'Real Estate Analyst','location':'Dubai'},config))
         self.assertFalse(update_jobs.relevant({'title':'Real Estate Sales Agent','location':'Dubai'},config))
+
+
+class RoleFirstScopeTests(unittest.TestCase):
+    def test_scope_rejects_retail_and_keeps_finance(self):
+        cfg={'location_keywords':['dubai'],'include_title_regex':r'(?i)\b(financial|finance|investment|real estate analyst|strategy)\b'}
+        self.assertTrue(update_jobs.relevant({'title':'Real Estate Analyst','location':'Dubai'},cfg))
+        self.assertTrue(update_jobs.relevant({'title':'Associate Finance','location':'Dubai'},cfg))
+        self.assertFalse(update_jobs.relevant({'title':'Beauty Consultant','location':'Dubai'},cfg))
+        self.assertFalse(update_jobs.relevant({'title':'HR Consultant','location':'Dubai'},cfg))

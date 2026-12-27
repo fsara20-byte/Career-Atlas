@@ -40,14 +40,14 @@ const closed=s=>['Rejected','Withdrawn','Offer declined','Offer accepted','Close
 const stages=['Applied','Screening','Online assessment invited','Online assessment completed','HireVue invited','HireVue completed','PRVI invited','PRVI completed','Round 1 scheduled','Round 1 completed','Round 2 scheduled','Round 2 completed','Round 3 scheduled','Round 3 completed','Case / modelling test scheduled','Case / modelling test completed','Assessment centre scheduled','Assessment centre completed','Superday scheduled','Superday completed','Final interview scheduled','Final interview completed','Awaiting decision','Offer','Offer accepted','Offer declined','Rejected','Withdrawn','Closed'];
 const interview=s=>/round [123]|superday|interview|assessment centre/i.test(s),test=s=>/hirevue|prvi|assessment|case|test/i.test(s);
 const submitted=()=>jobs.filter(j=>app(j).applied);
-const due=j=>j.deadline&&/employer/i.test(j.deadlineSource||'')?date(j.deadline):'';
+const due=j=>j.deadline&&/employer/i.test(j.deadlineSource||'')&&Number(String(j.deadline).slice(0,4))<=new Date().getUTCFullYear()+5?date(j.deadline):'';
 const archived=j=>!!j.scopeExcluded||!!(j.deadline&&diff(j.deadline)<0)||/\b2025\b/.test(j.title)||j.status==='not_in_latest_feed'||(due(j)&&diff(due(j))<0)||j.status==='closed'||(j.endDate&&diff(j.endDate)<0);
 const recent=d=>!!d&&diff(d)>-7&&diff(d)<=0;
 const fresh=j=>recent(j.firstSeenAt||j.firstSeen);
 const posted=j=>j.publishedAt&&!/external|assum/i.test(j.publicationDateSource||'')&&(j.source!=='curated'||/employer|official/i.test(j.publicationDateSource||'')||j.employerDate)?String(j.publishedAt).slice(0,10):'';
 const compare=(a,b)=>String(b||'').localeCompare(String(a||''));
 const shortPlace=j=>/dubai/i.test(j.location)&&/abu dhabi/i.test(j.location)?'Dubai / Abu Dhabi':/dubai/i.test(j.location)?'Dubai':/abu dhabi/i.test(j.location)?'Abu Dhabi':j.location||'Location unconfirmed';
-const jdFieldLabel=(j,field)=>{const f=j.jdCheck?.fields?.[field];return ({not_disclosed:'Not disclosed',unavailable:'JD inaccessible',pending:'JD check pending',verified:'Verified'})[f?.status]||((j.jdCheck?.status==='unavailable')?'JD inaccessible':'JD check pending')};
+const jdFieldLabel=(j,field)=>{const f=j.jdCheck?.fields?.[field];return ({not_disclosed:'Not disclosed',unavailable:j.jdCheck?.status==='verified'?'Date unclear':'JD inaccessible',pending:'JD check pending',verified:'Verified'})[f?.status]||((j.jdCheck?.status==='unavailable')?'JD inaccessible':'JD check pending')};
 const jdDetailLabel=j=>({verified:'Official job description checked',unavailable:'Official JD inaccessible',pending:'JD check pending'})[j.jdCheck?.status]||'JD check pending';
 const deadlineText=j=>due(j)?`<strong class="${diff(due(j))<=7?'urgent':''}">${when(due(j))}</strong><small>${diff(due(j))<0?'Passed':left(due(j))}</small>`:`<span class="sub">${clean(jdFieldLabel(j,'deadline'))}</span>`;
 const isOnly=j=>/uae nationals?(?![ -]+preferred)/i.test(j.title)||/\b(?:uae nationals? only|uae nationality required|emiratis? only|emiratisation|emiratization|only (?:for )?uae nationals?)\b/i.test([j.title,...(j.eligibilityFlags||[]),j.description].join(' '))||/\((?:uae nationals?|emiratis?)\)/i.test(j.title);

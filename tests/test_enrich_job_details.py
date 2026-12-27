@@ -40,6 +40,11 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(ret['fields']['deadline']['value'],'2027-01-31')
         # Application opening is not necessarily original publication.
         self.assertEqual(ret['fields']['publishedAt']['status'],'not_disclosed')
+    def test_implausible_century_placeholder_deadline(self):
+        ret=jd.extract_html(html('2026-11-04','2126-11-04T09:48:11+00:00'),JOB,TODAY,JOB['url'])
+        self.assertEqual(ret['fields']['deadline']['status'],'unavailable')
+        self.assertNotIn('value',ret['fields']['deadline'])
+        self.assertIn('placeholder',ret['fields']['deadline']['evidence'])
     def test_no_inferred_relative_dates_or_time_metadata(self):
         ret=jd.extract_html(html(extra='<meta property="article:published_time" content="2026-12-01"><p>Posted 3 days ago</p><p>Applications reviewed on a rolling basis</p>'),JOB,TODAY,JOB['url'])
         self.assertEqual(ret['fields']['publishedAt']['status'],'not_disclosed')
@@ -122,6 +127,12 @@ class EnrichmentTests(unittest.TestCase):
         self.assertEqual(j['jdCheck']['fields']['deadline']['status'],'verified')
         self.assertEqual(j['jdCheck']['fields']['deadline']['lastAttemptStatus'],'unavailable')
         self.assertEqual(j['status'],'active')
+    def test_previously_captured_placeholder_is_removed(self):
+        j=fresh(deadline='2126-11-04',jdCheck={'fields':{'deadline':{'status':'verified','value':'2126-11-04'}}})
+        doc={'meta':{},'jobs':[j]}
+        jd.enrich(doc,CFG,COMPANIES,limit=0,fetcher=Fake(fake_ok),now=NOW)
+        self.assertEqual(j['deadline'],'')
+        self.assertEqual(j['jdCheck']['fields']['deadline']['status'],'unavailable')
     def test_existing_dates_not_erased_by_missing_disclosure(self):
         j=fresh(deadline='2027-02-01',publishedAt='2026-11-11')
         doc={'meta':{},'jobs':[j]}

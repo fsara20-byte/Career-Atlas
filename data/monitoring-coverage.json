@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-28T16:54:31.889198+00:00",
+  "generatedAt": "2026-12-28T22:30:54.805772+00:00",
   "employers": 213,
-  "verifiedFeeds": 23,
-  "freshVerifiedFeeds": 23,
+  "verifiedFeeds": 25,
+  "freshVerifiedFeeds": 25,
   "notConfigured": 80,
   "employersAttempted": 213,
-  "employersAttempted24h": 213,
+  "employersAttempted24h": 190,
   "employersWithoutAttempt": 0,
   "discoveryEvidenceEmployers": 4,
   "followUpQueue": [
     {
       "company": "Accor",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T22:54:18+00:00"
     },
     {
       "company": "abrdn",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
-      "nextRetryAt": "2026-12-28T22:27:14+00:00"
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "nextRetryAt": "2026-12-29T22:30:27+00:00"
     },
     {
       "company": "AllianceBernstein",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "nextRetryAt": "2026-12-28T12:53:33.640866+00:00"
     },
     {
@@ -48,13 +48,13 @@
     {
       "company": "AXA Investment Managers",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
-      "nextRetryAt": "2026-12-28T22:27:44+00:00"
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "nextRetryAt": "2026-12-29T22:30:54+00:00"
     },
     {
       "company": "BlackRock",
       "reason": "Integrate or validate additional official boards",
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T22:54:09.945609+00:00"
     },
     {
@@ -78,8 +78,8 @@
     {
       "company": "DWS Group",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
-      "nextRetryAt": "2026-12-28T22:27:24+00:00"
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "nextRetryAt": "2026-12-29T22:30:29+00:00"
     },
     {
       "company": "Eurizon Capital",
@@ -96,13 +96,13 @@
     {
       "company": "Fidelity International",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T22:54:09.945609+00:00"
     },
     {
       "company": "Franklin Templeton",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "nextRetryAt": "2026-12-28T12:53:33.640866+00:00"
     },
     {
@@ -114,14 +114,14 @@
     {
       "company": "GAM Investments",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
-      "nextRetryAt": "2026-12-27T19:31:57.803461+00:00"
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00"
     },
     {
       "company": "Invesco",
       "reason": "Validate discovered official board / retry failed access",
       "lastAttemptAt": "2026-12-28T16:54:13Z",
-      "nextRetryAt": "2026-12-28T22:54:24+00:00"
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00"
     },
     {
       "company": "Janus Henderson",
@@ -132,8 +132,8 @@
     {
       "company": "Lombard Odier Investment Managers",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
-      "nextRetryAt": "2026-12-28T22:27:32+00:00"
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "nextRetryAt": "2026-12-29T04:30:32+00:00"
     },
     {
       "company": "M&G Investments",
@@ -150,14 +150,14 @@
     {
       "company": "Neuberger Berman",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
-      "nextRetryAt": "2026-12-28T22:27:34+00:00"
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00"
     },
     {
       "company": "Ninety One",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
-      "nextRetryAt": "2026-12-28T22:27:34+00:00"
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "nextRetryAt": "2026-12-29T22:30:29+00:00"
     },
     {
       "company": "Nuveen",
@@ -174,7 +174,7 @@
     {
       "company": "PwC Consulting",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T22:54:28+00:00"
     },
     {
@@ -186,14 +186,14 @@
     {
       "company": "Schroders",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T22:54:31+00:00"
     },
     {
       "company": "State Street",
       "reason": "Validate discovered official board / retry failed access",
       "lastAttemptAt": "2026-12-28T06:53:40Z",
-      "nextRetryAt": "2026-12-27T19:31:57.803461+00:00"
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00"
     },
     {
       "company": "T. Rowe Price",
@@ -204,7 +204,7 @@
     {
       "company": "Vontobel Asset Management",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "nextRetryAt": "2026-12-28T12:53:33.640866+00:00"
     },
     {
@@ -222,14 +222,14 @@
     {
       "company": "AlixPartners",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
-      "nextRetryAt": "2026-12-28T12:54:08+00:00"
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "nextRetryAt": "2026-12-29T04:30:35+00:00"
     },
     {
       "company": "Alvarez & Marsal",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "nextRetryAt": "2026-12-28T22:27:47+00:00"
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "nextRetryAt": "2026-12-28T22:53:16.223590+00:00"
     },
     {
       "company": "Arthur D. Little",
@@ -264,7 +264,7 @@
     {
       "company": "Boston Consulting Group",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-29T06:54:10+00:00"
     },
     {
@@ -282,7 +282,7 @@
     {
       "company": "EY-Parthenon",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:16+00:00"
     },
     {
@@ -300,7 +300,7 @@
     {
       "company": "Grant Thornton",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:20+00:00"
     },
     {
@@ -312,31 +312,31 @@
     {
       "company": "Kearney",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T22:27:57+00:00"
     },
     {
       "company": "KPMG Deal Advisory",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:22+00:00"
     },
     {
       "company": "Kroll",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:20+00:00"
     },
     {
       "company": "L.E.K. Consulting",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:23+00:00"
     },
     {
       "company": "McKinsey & Company",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:21+00:00"
     },
     {
@@ -348,14 +348,14 @@
     {
       "company": "Oliver Wyman",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:26+00:00"
     },
     {
       "company": "Protiviti",
       "reason": "Validate discovered official board / retry failed access",
       "lastAttemptAt": "2026-12-28T06:53:40Z",
-      "nextRetryAt": "2026-12-27T19:31:57.803461+00:00"
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00"
     },
     {
       "company": "Publicis Sapient",
@@ -366,13 +366,13 @@
     {
       "company": "PwC Deals",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:25+00:00"
     },
     {
       "company": "Roland Berger",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:29+00:00"
     },
     {
@@ -384,13 +384,13 @@
     {
       "company": "Strategy&",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:30+00:00"
     },
     {
       "company": "Teneo",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:32+00:00"
     },
     {
@@ -444,7 +444,7 @@
     {
       "company": "Crédit Agricole CIB",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T22:28:18+00:00"
     },
     {
@@ -468,7 +468,7 @@
     {
       "company": "HSBC",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:42+00:00"
     },
     {
@@ -522,7 +522,7 @@
     {
       "company": "SMBC",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:48+00:00"
     },
     {
@@ -534,13 +534,13 @@
     {
       "company": "Standard Bank Group",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T22:28:31+00:00"
     },
     {
       "company": "Standard Chartered",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-29T06:54:53+00:00"
     },
     {
@@ -594,7 +594,7 @@
     {
       "company": "ExodusPoint Capital",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:54:56+00:00"
     },
     {
@@ -612,7 +612,7 @@
     {
       "company": "Marshall Wace",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:01+00:00"
     },
     {
@@ -642,7 +642,7 @@
     {
       "company": "Point72",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:06+00:00"
     },
     {
@@ -690,19 +690,19 @@
     {
       "company": "Bank of America",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:11+00:00"
     },
     {
       "company": "Barclays",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:13+00:00"
     },
     {
       "company": "Citi",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T22:54:09.945609+00:00"
     },
     {
@@ -714,13 +714,13 @@
     {
       "company": "Evercore",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:33+00:00"
     },
     {
       "company": "Goldman Sachs",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "nextRetryAt": "2026-12-28T22:28:57+00:00"
     },
     {
@@ -732,19 +732,19 @@
     {
       "company": "Jefferies",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:17+00:00"
     },
     {
       "company": "JPMorgan Chase",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
-      "nextRetryAt": "2026-12-28T22:54:15+00:00"
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "nextRetryAt": "2026-12-29T04:30:28+00:00"
     },
     {
       "company": "Lazard",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:19+00:00"
     },
     {
@@ -756,7 +756,7 @@
     {
       "company": "Morgan Stanley",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:22+00:00"
     },
     {
@@ -780,7 +780,7 @@
     {
       "company": "Rothschild & Co",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:29+00:00"
     },
     {
@@ -798,7 +798,7 @@
     {
       "company": "Edmond de Rothschild",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:31+00:00"
     },
     {
@@ -834,7 +834,7 @@
     {
       "company": "Mirabaud",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:36+00:00"
     },
     {
@@ -846,7 +846,7 @@
     {
       "company": "Swissquote",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-29T06:55:36+00:00"
     },
     {
@@ -865,7 +865,7 @@
       "company": "Ardian",
       "reason": "Validate discovered official board / retry failed access",
       "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "nextRetryAt": "2026-12-29T06:55:39+00:00"
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00"
     },
     {
       "company": "Ares Credit Group",
@@ -930,7 +930,7 @@
     {
       "company": "General Atlantic",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:47+00:00"
     },
     {
@@ -960,7 +960,7 @@
     {
       "company": "KKR",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:49+00:00"
     },
     {
@@ -1002,7 +1002,7 @@
     {
       "company": "TPG",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:54+00:00"
     },
     {
@@ -1038,14 +1038,14 @@
     {
       "company": "Fitch Ratings",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-29T06:55:57+00:00"
     },
     {
       "company": "LSEG",
       "reason": "Validate discovered official board / retry failed access",
       "lastAttemptAt": "2026-12-28T06:53:40Z",
-      "nextRetryAt": "2026-12-27T19:31:57.803461+00:00"
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00"
     },
     {
       "company": "Moody’s",
@@ -1080,7 +1080,7 @@
     {
       "company": "Guidepoint",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:58+00:00"
     },
     {
@@ -1092,13 +1092,13 @@
     {
       "company": "NAMAA",
       "reason": "Integrate or validate additional official boards",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:55:59+00:00"
     },
     {
       "company": "Aldar",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:56:04+00:00"
     },
     {
@@ -1110,13 +1110,13 @@
     {
       "company": "Dubai Holding",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:56:02+00:00"
     },
     {
       "company": "Majid Al Futtaim",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:56:04+00:00"
     },
     {
@@ -1158,7 +1158,7 @@
     {
       "company": "Colliers",
       "reason": "Integrate or validate additional official boards",
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:56:07+00:00"
     },
     {
@@ -1170,7 +1170,7 @@
     {
       "company": "Abu Dhabi Investment Authority",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:56:10+00:00"
     },
     {
@@ -1224,7 +1224,7 @@
     {
       "company": "e&",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:56:23+00:00"
     },
     {
@@ -1236,7 +1236,7 @@
     {
       "company": "Careem",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:56:17+00:00"
     },
     {
@@ -1254,19 +1254,19 @@
     {
       "company": "G42",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:56:25+00:00"
     },
     {
       "company": "Cobblestone Energy",
       "reason": "Integrate or validate additional official boards",
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:56:26+00:00"
     },
     {
       "company": "Emirates Investment Authority",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:56:25+00:00"
     },
     {
@@ -1284,7 +1284,7 @@
     {
       "company": "ATOMS",
       "reason": "Validate discovered official board / retry failed access",
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "nextRetryAt": "2026-12-28T12:56:25+00:00"
     }
   ],
@@ -1295,7 +1295,7 @@
       "careersUrl": "https://careers.accor.com/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:54:13Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 2,
       "error": "Employer listings: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -1305,20 +1305,20 @@
           "provider": "official_board",
           "url": "https://careers.accor.com/global/en/jobs?la=25.2048493&ln=Dubai+-+United+Arab+Emirates&lo=55.2707828&lr=1&options=&page=1&q=finance",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 2,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T16:54:13Z",
       "discoveryLastSuccessAt": null,
@@ -1449,7 +1449,7 @@
       "careersUrl": "https://www.abrdn.com/en/corporate/careers",
       "provider": "workday",
       "monitoringStatus": "awaiting_first_scan",
-      "lastCheckedAt": "2026-12-27T22:27:14Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": null,
       "error": "",
       "boards": [
@@ -1469,12 +1469,12 @@
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "lastSuccessAt": null,
       "lastFeedAttemptAt": null,
       "lastFeedSuccessAt": null,
       "discoveryStatus": "robots_unavailable",
-      "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
       "discoveryLastReachableAt": null,
       "discoveryRoutes": [
@@ -1495,7 +1495,7 @@
       "discoveryError": "Robots rules redirected, incomplete or not plain text",
       "coverageState": "retry_needed",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-28T22:27:14+00:00",
+      "nextRetryAt": "2026-12-29T22:30:27+00:00",
       "attempted24h": true
     },
     {
@@ -1503,7 +1503,7 @@
       "careersUrl": "https://www.alliancebernstein.com/corporate/en/careers.html",
       "provider": "workday",
       "monitoringStatus": "deferred",
-      "lastCheckedAt": "2026-12-27T22:27:14Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": null,
       "error": "alliancebernsteincareers: Rate-limit cooldown active; no new request sent",
       "boards": [
@@ -1523,12 +1523,12 @@
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "lastSuccessAt": "2026-12-27T05:56:56Z",
       "lastFeedAttemptAt": "2026-12-27T05:56:56Z",
       "lastFeedSuccessAt": "2026-12-27T05:56:56Z",
       "discoveryStatus": "robots_unavailable",
-      "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
       "discoveryLastReachableAt": null,
       "discoveryRoutes": [
@@ -1818,17 +1818,17 @@
       "careersUrl": "https://careers.axa.com/",
       "provider": null,
       "monitoringStatus": "not_configured",
-      "lastCheckedAt": "2026-12-27T22:27:14Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": null,
       "error": "",
       "boards": [],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "lastSuccessAt": null,
       "lastFeedAttemptAt": null,
       "lastFeedSuccessAt": null,
       "discoveryStatus": "robots_unavailable",
-      "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
       "discoveryLastReachableAt": null,
       "discoveryRoutes": [
@@ -1849,7 +1849,7 @@
       "discoveryError": "Could not read robots rules",
       "coverageState": "retry_needed",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-28T22:27:44+00:00",
+      "nextRetryAt": "2026-12-29T22:30:54+00:00",
       "attempted24h": true
     },
     {
@@ -1857,7 +1857,7 @@
       "careersUrl": "https://careers.blackrock.com/",
       "provider": "official_board, workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:54:13Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 3,
       "error": "Employer listings: No readable posting links. Manual verification needed.; EMEA early careers and international programmes: Public listing page only. Additional pages may exist; no closure inferred.; BlackRock_Professional: Rate-limit cooldown active; no new request sent",
       "boards": [
@@ -1868,9 +1868,9 @@
           "url": "https://careers.blackrock.com/location/dubai-united-arab-emirates-jobs/45831/290557-292224/3",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
@@ -1881,10 +1881,10 @@
           "provider": "official_board",
           "url": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 3,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
@@ -1907,10 +1907,10 @@
       "otherUnmonitoredBoards": [
         "Campus and lateral boards may contain additional locations or pagination."
       ],
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T16:54:13Z",
       "discoveryLastSuccessAt": null,
@@ -2431,17 +2431,17 @@
       "careersUrl": "https://group.dws.com/careers/",
       "provider": null,
       "monitoringStatus": "not_configured",
-      "lastCheckedAt": "2026-12-27T22:27:14Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": null,
       "error": "",
       "boards": [],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "lastSuccessAt": null,
       "lastFeedAttemptAt": null,
       "lastFeedSuccessAt": null,
       "discoveryStatus": "robots_unavailable",
-      "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
       "discoveryLastReachableAt": null,
       "discoveryRoutes": [
@@ -2462,7 +2462,7 @@
       "discoveryError": "Robots rules redirected, incomplete or not plain text",
       "coverageState": "retry_needed",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-28T22:27:24+00:00",
+      "nextRetryAt": "2026-12-29T22:30:29+00:00",
       "attempted24h": true
     },
     {
@@ -2554,7 +2554,7 @@
       "careersUrl": "https://careers.fidelityinternational.com/",
       "provider": "official_board, workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:54:13Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "001: Rate-limit cooldown active; no new request sent; Campus: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -2578,20 +2578,20 @@
           "provider": "official_board",
           "url": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/jobboard/vacancy/1/adv/",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 0,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T16:54:13Z",
       "discoveryLastSuccessAt": null,
@@ -2722,7 +2722,7 @@
       "careersUrl": "https://www.franklintempletoncareers.com/",
       "provider": "workday",
       "monitoringStatus": "deferred",
-      "lastCheckedAt": "2026-12-27T22:27:14Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": null,
       "error": "Primary-External-1: Rate-limit cooldown active; no new request sent",
       "boards": [
@@ -2742,12 +2742,12 @@
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "lastSuccessAt": null,
       "lastFeedAttemptAt": null,
       "lastFeedSuccessAt": null,
       "discoveryStatus": "robots_unavailable",
-      "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
       "discoveryLastReachableAt": null,
       "discoveryRoutes": [
@@ -2915,7 +2915,7 @@
       "careersUrl": "https://www.gam.com/en/careers",
       "provider": "workday",
       "monitoringStatus": "deferred",
-      "lastCheckedAt": "2026-12-27T22:27:14Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": null,
       "error": "GAM: Rate-limit cooldown active; no new request sent",
       "boards": [
@@ -2929,18 +2929,18 @@
           "lastAttemptAt": "2026-12-08T15:31:18Z",
           "status": "deferred",
           "checkedAt": "2026-12-08T15:31:18Z",
-          "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00",
+          "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
           "count": null,
           "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "lastSuccessAt": null,
       "lastFeedAttemptAt": "2026-12-08T15:31:18Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "robots_unavailable",
-      "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
       "discoveryLastReachableAt": null,
       "discoveryRoutes": [
@@ -2961,17 +2961,17 @@
       "discoveryError": "Robots rules redirected, incomplete or not plain text",
       "coverageState": "retry_needed",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-27T19:31:57.803461+00:00",
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00",
       "attempted24h": true
     },
     {
       "company": "Invesco",
       "careersUrl": "https://careers.invesco.com/",
       "provider": "workday",
-      "monitoringStatus": "awaiting_first_scan",
+      "monitoringStatus": "deferred",
       "lastCheckedAt": "2026-12-28T16:54:13Z",
       "matchingJobs": null,
-      "error": "",
+      "error": "IVZ: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "IVZ",
@@ -2981,11 +2981,11 @@
           "fastPriority": false,
           "lastSuccessAt": null,
           "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
+          "status": "deferred",
           "checkedAt": null,
-          "nextEligibleAt": null,
+          "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
           "count": null,
-          "error": ""
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": [],
@@ -3013,9 +3013,9 @@
         }
       ],
       "discoveryError": "Response byte limit reached",
-      "coverageState": "unverified",
+      "coverageState": "retry_needed",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-28T22:54:24+00:00",
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00",
       "attempted24h": true
     },
     {
@@ -3055,31 +3055,49 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:27:32+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Lombard Odier Investment Managers",
       "careersUrl": "https://am.lombardodier.com/professional/about-us/careers.html",
       "provider": null,
       "monitoringStatus": "not_configured",
-      "lastCheckedAt": "2026-12-27T22:27:14Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": null,
       "error": "",
       "boards": [],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "lastSuccessAt": null,
       "lastFeedAttemptAt": null,
       "lastFeedSuccessAt": null,
-      "discoveryStatus": "robots_unavailable",
-      "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
+      "discoveryStatus": "routes_identified_unverified",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
-      "discoveryLastReachableAt": null,
+      "discoveryLastReachableAt": "2026-12-28T22:30:27Z",
       "discoveryRoutes": [
         {
           "url": "https://am.lombardodier.com/professional/about-us/careers.html",
           "provider": "official_page",
           "evidence": "configured_careers_url",
+          "foundOn": "https://am.lombardodier.com/professional/about-us/careers.html"
+        },
+        {
+          "url": "https://am.lombardodier.com/it/professional/about-us/careers.html",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://am.lombardodier.com/professional/about-us/careers.html"
+        },
+        {
+          "url": "https://am.lombardodier.com/de/professional/about-us/careers.html",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://am.lombardodier.com/professional/about-us/careers.html"
+        },
+        {
+          "url": "https://am.lombardodier.com/fr/professional/about-us/careers.html",
+          "provider": "official_page",
+          "evidence": "official_career_link",
           "foundOn": "https://am.lombardodier.com/professional/about-us/careers.html"
         }
       ],
@@ -3087,13 +3105,23 @@
         {
           "url": "https://am.lombardodier.com/professional/about-us/careers.html",
           "kind": "configured_careers_url",
-          "outcome": "robots_unavailable"
+          "outcome": "reachable"
+        },
+        {
+          "url": "https://am.lombardodier.com/it/professional/about-us/careers.html",
+          "kind": "official_career_link",
+          "outcome": "reachable"
+        },
+        {
+          "url": "https://am.lombardodier.com/de/professional/about-us/careers.html",
+          "kind": "official_career_link",
+          "outcome": "reachable"
         }
       ],
-      "discoveryError": "Robots rules redirected, incomplete or not plain text",
-      "coverageState": "retry_needed",
+      "discoveryError": "",
+      "coverageState": "unverified",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-28T22:27:32+00:00",
+      "nextRetryAt": "2026-12-29T04:30:32+00:00",
       "attempted24h": true
     },
     {
@@ -3320,7 +3348,7 @@
       "careersUrl": "https://www.nb.com/en/global/careers",
       "provider": "workday",
       "monitoringStatus": "deferred",
-      "lastCheckedAt": "2026-12-27T22:27:14Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": null,
       "error": "nbcareers: Rate-limit cooldown active; no new request sent",
       "boards": [
@@ -3340,12 +3368,12 @@
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "lastSuccessAt": null,
       "lastFeedAttemptAt": null,
       "lastFeedSuccessAt": null,
       "discoveryStatus": "rate_limited",
-      "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
       "discoveryLastReachableAt": null,
       "discoveryRoutes": [
@@ -3366,7 +3394,7 @@
       "discoveryError": "HTTP 429; Retry-After respected",
       "coverageState": "retry_needed",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-28T22:27:34+00:00",
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00",
       "attempted24h": true
     },
     {
@@ -3374,17 +3402,17 @@
       "careersUrl": "https://ninetyone.com/en/careers",
       "provider": null,
       "monitoringStatus": "not_configured",
-      "lastCheckedAt": "2026-12-27T22:27:14Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": null,
       "error": "",
       "boards": [],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-27T22:27:14Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "lastSuccessAt": null,
       "lastFeedAttemptAt": null,
       "lastFeedSuccessAt": null,
       "discoveryStatus": "robots_blocked",
-      "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
       "discoveryLastReachableAt": null,
       "discoveryRoutes": [
@@ -3405,7 +3433,7 @@
       "discoveryError": "Robots access forbidden",
       "coverageState": "retry_needed",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-28T22:27:34+00:00",
+      "nextRetryAt": "2026-12-29T22:30:29+00:00",
       "attempted24h": true
     },
     {
@@ -3580,7 +3608,7 @@
       "careersUrl": "https://careers.pwc.com/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:54:13Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 7,
       "error": "Employer listings: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -3590,20 +3618,20 @@
           "provider": "official_board",
           "url": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 7,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T16:54:13Z",
       "discoveryLastSuccessAt": null,
@@ -3882,7 +3910,7 @@
       "careersUrl": "https://www.schroders.com/en/middle-east/professional/about-us/careers/",
       "provider": "official_board, oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:54:13Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.; Schroders-Careers: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -3893,9 +3921,9 @@
           "url": "https://www.schroders.com/en/global/individual/about-us/careers/",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
@@ -3916,9 +3944,9 @@
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": "2026-12-28T06:52:27Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": "2026-12-28T06:52:27Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T16:54:13Z",
@@ -3986,7 +4014,7 @@
           "lastAttemptAt": "2026-12-08T15:31:18Z",
           "status": "deferred",
           "checkedAt": "2026-12-08T15:31:18Z",
-          "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00",
+          "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
           "count": null,
           "error": "Rate-limit cooldown active; no new request sent"
         }
@@ -4064,7 +4092,7 @@
       "discoveryError": "HTTP 429; Retry-After respected",
       "coverageState": "retry_needed",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-27T19:31:57.803461+00:00",
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00",
       "attempted24h": true
     },
     {
@@ -4226,7 +4254,7 @@
       "careersUrl": "https://www.vontobel.com/en/about-vontobel/careers/open-positions/",
       "provider": "workday",
       "monitoringStatus": "deferred",
-      "lastCheckedAt": "2026-12-28T06:53:40Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": null,
       "error": "Vontobel_External_Career: Rate-limit cooldown active; no new request sent",
       "boards": [
@@ -4246,14 +4274,14 @@
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
-      "lastSuccessAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "lastSuccessAt": "2026-12-28T22:30:27Z",
       "lastFeedAttemptAt": "2026-12-27T21:24:21Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "listing_evidence_found_no_verified_match",
-      "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
-      "discoveryLastSuccessAt": "2026-12-28T06:53:40Z",
-      "discoveryLastReachableAt": "2026-12-28T06:53:40Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
+      "discoveryLastSuccessAt": "2026-12-28T22:30:27Z",
+      "discoveryLastReachableAt": "2026-12-28T22:30:27Z",
       "discoveryRoutes": [
         {
           "url": "https://www.vontobel.com/en/about-vontobel/careers/open-positions/",
@@ -4616,19 +4644,19 @@
       "careersUrl": "https://www.alixpartners.com/careers/",
       "provider": null,
       "monitoringStatus": "not_configured",
-      "lastCheckedAt": "2026-12-28T06:53:40Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": null,
       "error": "",
       "boards": [],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "lastSuccessAt": null,
       "lastFeedAttemptAt": null,
       "lastFeedSuccessAt": null,
       "discoveryStatus": "routes_identified_unverified",
-      "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
-      "discoveryLastReachableAt": "2026-12-28T06:53:40Z",
+      "discoveryLastReachableAt": "2026-12-28T22:30:27Z",
       "discoveryRoutes": [
         {
           "url": "https://www.alixpartners.com/careers/",
@@ -4703,17 +4731,17 @@
       "discoveryError": "unsupported operand type(s) for +=: 'NoneType' and 'str'",
       "coverageState": "unverified",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-28T12:54:08+00:00",
+      "nextRetryAt": "2026-12-29T04:30:35+00:00",
       "attempted24h": true
     },
     {
       "company": "Alvarez & Marsal",
       "careersUrl": "https://careers.alvarezandmarsal.com/search/region/middle-east/jobs",
       "provider": "official_board",
-      "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "monitoringStatus": "deferred",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": null,
-      "error": "Employer listings: HTTP Error 403: Forbidden",
+      "error": "Employer listings: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "Employer listings",
@@ -4723,20 +4751,20 @@
           "fastPriority": false,
           "lastSuccessAt": null,
           "lastAttemptAt": "2026-12-28T16:52:56Z",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-28T16:52:56Z",
-          "nextEligibleAt": null,
+          "nextEligibleAt": "2026-12-28T22:53:16.223590+00:00",
           "count": null,
-          "error": "HTTP Error 403: Forbidden"
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
       "lastSuccessAt": null,
       "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "robots_blocked",
-      "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
       "discoveryLastReachableAt": null,
       "discoveryRoutes": [
@@ -4757,7 +4785,7 @@
       "discoveryError": "Robots access forbidden",
       "coverageState": "retry_needed",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-28T22:27:47+00:00",
+      "nextRetryAt": "2026-12-28T22:53:16.223590+00:00",
       "attempted24h": true
     },
     {
@@ -4797,7 +4825,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:27:48+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Bain & Company",
@@ -5031,7 +5059,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:27:49+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Booz Allen Hamilton",
@@ -5192,7 +5220,7 @@
       "careersUrl": "https://careers.bcg.com/global/en/locations/uae",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -5203,18 +5231,18 @@
           "url": "https://careers.bcg.com/global/en/locations/uae",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
@@ -5528,7 +5556,7 @@
       "careersUrl": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -5539,18 +5567,18 @@
           "url": "https://careers.ey.com/ey/search/?q=Parthenon&locationsearch=Dubai",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
@@ -5791,14 +5819,14 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:27:54+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Grant Thornton",
       "careersUrl": "https://careers.grantthornton.ae/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 7,
       "error": "UAE public listings: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -5808,20 +5836,20 @@
           "provider": "official_board",
           "url": "https://careers.grantthornton.ae/",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 7,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -6091,7 +6119,7 @@
       "careersUrl": "https://kearney.recsolu.com/job_boards/1?locale=en",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Employer listings: Unverified redirect destination",
       "boards": [
@@ -6102,18 +6130,18 @@
           "url": "https://kearney.recsolu.com/job_boards/1?locale=en",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "Unverified redirect destination"
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "rate_limited",
       "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
@@ -6145,7 +6173,7 @@
       "careersUrl": "https://ema-careers.kpmg.com/viewalljobs/",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -6156,18 +6184,18 @@
           "url": "https://ema-careers.kpmg.com/viewalljobs/",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
@@ -6299,7 +6327,7 @@
       "careersUrl": "https://careers.kroll.com/en/listing-page",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -6310,18 +6338,18 @@
           "url": "https://careers.kroll.com/en/listing-page",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "page_reachable_no_verified_feed",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
@@ -6353,7 +6381,7 @@
       "careersUrl": "https://www.lek.com/careers",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Middle East job board: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -6363,20 +6391,20 @@
           "provider": "official_board",
           "url": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-middle_east/brand-2/spa-1/candidate/jobboard/vacancy/11/adv/",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 0,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -6507,7 +6535,7 @@
       "careersUrl": "https://www.mckinsey.com/careers/search-jobs?countries=United+Arab+Emirates",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -6518,18 +6546,18 @@
           "url": "https://www.mckinsey.com/careers/search-jobs?countries=United+Arab+Emirates",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "page_reachable_no_verified_feed",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
@@ -6593,14 +6621,14 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:28:01+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Oliver Wyman",
       "careersUrl": "https://www.oliverwyman.com/middle-east/careers/recruiting-events.html",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -6611,18 +6639,18 @@
           "url": "https://careers.marsh.com/global/en/oliver-wyman-search/",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
@@ -6768,7 +6796,7 @@
           "lastAttemptAt": "2026-12-08T15:31:18Z",
           "status": "deferred",
           "checkedAt": "2026-12-08T15:31:18Z",
-          "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00",
+          "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
           "count": null,
           "error": "Rate-limit cooldown active; no new request sent"
         }
@@ -6846,7 +6874,7 @@
       "discoveryError": "HTTP 429; Retry-After respected",
       "coverageState": "retry_needed",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-27T19:31:57.803461+00:00",
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00",
       "attempted24h": true
     },
     {
@@ -6927,7 +6955,7 @@
       "careersUrl": "https://careers.pwc.com/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 8,
       "error": "Employer listings: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -6937,20 +6965,20 @@
           "provider": "official_board",
           "url": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 8,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -7081,7 +7109,7 @@
       "careersUrl": "https://www.rolandberger.com/en/Locations/Middle-East/Career/",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 2,
       "error": "",
       "boards": [
@@ -7091,20 +7119,20 @@
           "provider": "smartrecruiters",
           "url": "",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 2,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -7374,7 +7402,7 @@
       "careersUrl": "https://www.strategyand.pwc.com/m1/en/careers.html",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -7384,20 +7412,20 @@
           "provider": "greenhouse",
           "url": "https://www.strategyand.pwc.com/m1/en/careers.html",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -7528,7 +7556,7 @@
       "careersUrl": "https://www.teneo.com/careers/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 3,
       "error": "",
       "boards": [
@@ -7538,20 +7566,20 @@
           "provider": "greenhouse",
           "url": "",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 3,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -7714,7 +7742,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:28:11+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Bank of New York Mellon",
@@ -8164,7 +8192,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:28:17+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "CIC (Crédit Mutuel Alliance Fédérale)",
@@ -8349,7 +8377,7 @@
       "careersUrl": "https://jobs.ca-cib.com/",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -8360,18 +8388,18 @@
           "url": "https://jobs.ca-cib.com/pages/offre/listeoffre.aspx?LCID=2057&changefacet=1&facet_JobCountry=-79&mode=list",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "robots_unavailable",
       "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
@@ -8435,7 +8463,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:28:18+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Crédit Mutuel",
@@ -8641,7 +8669,7 @@
       "careersUrl": "https://www.hsbc.com/careers",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 6,
       "error": "Employer listings: No readable posting links. Manual verification needed.; Official Dubai listings: Public listing page only. Additional pages may exist; no closure inferred.; Official Abu Dhabi listings: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -8652,9 +8680,9 @@
           "url": "https://portal.careers.hsbc.com/careers?location=United+Arab+Emirates",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
@@ -8665,10 +8693,10 @@
           "provider": "official_board",
           "url": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 4,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
@@ -8679,20 +8707,20 @@
           "provider": "official_board",
           "url": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Abu+Dhabi&q=",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 2,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -9498,10 +9526,10 @@
       "company": "RBC Capital Markets",
       "careersUrl": "https://www.rbccm.com/en/careers.page",
       "provider": "workday",
-      "monitoringStatus": "partial_feed",
+      "monitoringStatus": "deferred",
       "lastCheckedAt": "2026-12-28T16:52:56Z",
       "matchingJobs": null,
-      "error": "RBCEARLYTALENT1: Geography keyword search may miss UAE jobs; do not infer absence.",
+      "error": "RBCEARLYTALENT1: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "RBCEARLYTALENT1",
@@ -9511,11 +9539,11 @@
           "fastPriority": false,
           "lastSuccessAt": "2026-12-28T16:52:56Z",
           "lastAttemptAt": "2026-12-28T16:52:56Z",
-          "status": "partial",
+          "status": "deferred",
           "checkedAt": "2026-12-28T16:52:56Z",
-          "nextEligibleAt": null,
-          "count": 0,
-          "error": "Geography keyword search may miss UAE jobs; do not infer absence."
+          "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
+          "count": null,
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": [
@@ -9615,7 +9643,7 @@
         }
       ],
       "discoveryError": "",
-      "coverageState": "partial",
+      "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:54:48+00:00",
       "attempted24h": true
@@ -9625,7 +9653,7 @@
       "careersUrl": "https://www.smbcgroup.com/emea/careers",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 1,
       "error": "Dubai listings: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -9635,20 +9663,20 @@
           "provider": "official_board",
           "url": "https://careersemea.smbcgroup.com/search/?q=&locationsearch=Dubai",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -9918,7 +9946,7 @@
       "careersUrl": "https://www.standardbank.com/sbg/standard-bank-group/careers",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -9928,20 +9956,20 @@
           "provider": "smartrecruiters",
           "url": "https://jobs.smartrecruiters.com/StandardBankGroup",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "robots_unavailable",
       "discoveryLastAttemptAt": "2026-12-27T22:27:14Z",
       "discoveryLastSuccessAt": null,
@@ -9972,7 +10000,7 @@
       "careersUrl": "https://www.sc.com/en/global-careers/",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -9983,18 +10011,18 @@
           "url": "https://jobs.standardchartered.com/search/?q=&locationsearch=Dubai",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
@@ -10604,7 +10632,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:28:39+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Dymon Asia Capital",
@@ -10660,9 +10688,9 @@
       "company": "ExodusPoint Capital",
       "careersUrl": "https://job-boards.greenhouse.io/exoduspoint",
       "provider": "greenhouse",
-      "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
-      "matchingJobs": null,
+      "monitoringStatus": "verified_feed",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
+      "matchingJobs": 0,
       "error": "",
       "boards": [
         {
@@ -10685,20 +10713,20 @@
           "provider": "greenhouse",
           "url": "https://job-boards.greenhouse.io/xpcampus",
           "fastPriority": false,
-          "lastSuccessAt": null,
-          "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
-          "checkedAt": null,
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
+          "status": "ok",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
-          "count": null,
+          "count": 0,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -10743,7 +10771,7 @@
         }
       ],
       "discoveryError": "",
-      "coverageState": "partial",
+      "coverageState": "verified",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:54:56+00:00",
       "attempted24h": true
@@ -10973,9 +11001,9 @@
       "company": "Marshall Wace",
       "careersUrl": "https://www.mwam.com/",
       "provider": "greenhouse",
-      "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
-      "matchingJobs": null,
+      "monitoringStatus": "verified_feed",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
+      "matchingJobs": 0,
       "error": "",
       "boards": [
         {
@@ -11012,20 +11040,20 @@
           "provider": "greenhouse",
           "url": "https://job-boards.greenhouse.io/mw-tech-grad",
           "fastPriority": false,
-          "lastSuccessAt": null,
-          "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
-          "checkedAt": null,
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
+          "status": "ok",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
-          "count": null,
+          "count": 0,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -11116,7 +11144,7 @@
         }
       ],
       "discoveryError": "URL can't contain control characters. '/join-us/Internships, https:/www.mwam.com/join-us/internships/,' (found at least ' ')",
-      "coverageState": "partial",
+      "coverageState": "verified",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:55:01+00:00",
       "attempted24h": true
@@ -11326,7 +11354,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:28:47+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "North Rock Capital",
@@ -11394,7 +11422,7 @@
       "careersUrl": "https://careers.point72.com/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -11404,20 +11432,20 @@
           "provider": "greenhouse",
           "url": "",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -11571,7 +11599,7 @@
       "coverageState": "verified",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:28:48+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Schonfeld Strategic Advisors",
@@ -12083,7 +12111,7 @@
       "careersUrl": "https://careers.bankofamerica.com/en-us/job-search",
       "provider": "official_board, workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 1,
       "error": "lateral-us: Rate-limit cooldown active; no new request sent; Campus: Public listing page only. Additional pages may exist; no closure inferred.; lateral-emea: Rate-limit cooldown active; no new request sent",
       "boards": [
@@ -12107,10 +12135,10 @@
           "provider": "official_board",
           "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/jobboard/vacancy/1/adv/",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
@@ -12131,10 +12159,10 @@
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -12211,7 +12239,7 @@
       "careersUrl": "https://search.jobs.barclays/",
       "provider": "official_board, workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 1,
       "error": "External_Career_Site_Barclays: Rate-limit cooldown active; no new request sent; Employer listings: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -12235,20 +12263,20 @@
           "provider": "official_board",
           "url": "https://search.jobs.barclays/search-jobs/?alrpm=290557-292224&orgIds=13015",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -12379,7 +12407,7 @@
       "careersUrl": "https://jobs.citi.com/",
       "provider": "official_board, workday",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 3,
       "error": "2: Rate-limit cooldown active; no new request sent; Employer listings: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -12403,20 +12431,20 @@
           "provider": "official_board",
           "url": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 3,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -12701,7 +12729,7 @@
       "careersUrl": "https://www.evercore.com/careers/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Students and Graduates: Public listing page only. Additional pages may exist; no closure inferred.; Experienced hires: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -12711,10 +12739,10 @@
           "provider": "official_board",
           "url": "https://evercore.tal.net/candidate/jobboard/vacancy/2",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 0,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
@@ -12725,20 +12753,20 @@
           "provider": "official_board",
           "url": "https://evercore.tal.net/candidate/jobboard/vacancy/3",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 0,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -12809,7 +12837,7 @@
       "careersUrl": "https://www.goldmansachs.com/careers/",
       "provider": "oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:54:13Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": 4,
       "error": "CampusHiring: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -12819,24 +12847,24 @@
           "provider": "oracle",
           "url": "",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 4,
           "error": "UAE keyword scan; no closure inferred. "
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
-      "discoveryLastAttemptAt": "2026-12-28T16:54:13Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
-      "discoveryLastReachableAt": "2026-12-28T16:54:13Z",
+      "discoveryLastReachableAt": "2026-12-28T22:30:27Z",
       "discoveryRoutes": [
         {
           "url": "https://www.goldmansachs.com/careers/",
@@ -12980,7 +13008,7 @@
       "careersUrl": "https://www.jefferies.com/careers/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 1,
       "error": "Campus: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -12990,20 +13018,20 @@
           "provider": "official_board",
           "url": "https://jefferies.tal.net/candidate/jobboard/vacancy/2/adv/?clear=1",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -13086,7 +13114,7 @@
       "careersUrl": "https://careers.jpmorgan.com/",
       "provider": "oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:54:13Z",
+      "lastCheckedAt": "2026-12-28T22:30:27Z",
       "matchingJobs": 2,
       "error": "CX_1002: UAE keyword scan; no closure inferred. ; CX_1001: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -13096,10 +13124,10 @@
           "provider": "oracle",
           "url": "",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": "UAE keyword scan; no closure inferred. "
@@ -13110,22 +13138,22 @@
           "provider": "oracle",
           "url": "",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": "UAE keyword scan; no closure inferred. "
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:54:13Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:30:27Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "untrusted_redirect",
-      "discoveryLastAttemptAt": "2026-12-28T16:54:13Z",
+      "discoveryLastAttemptAt": "2026-12-28T22:30:27Z",
       "discoveryLastSuccessAt": null,
       "discoveryLastReachableAt": null,
       "discoveryRoutes": [
@@ -13146,7 +13174,7 @@
       "discoveryError": "Redirect left official employer/ATS allowlist",
       "coverageState": "partial",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-28T22:54:15+00:00",
+      "nextRetryAt": "2026-12-29T04:30:28+00:00",
       "attempted24h": true
     },
     {
@@ -13154,7 +13182,7 @@
       "careersUrl": "https://www.lazard.com/careers/",
       "provider": "oracle",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 1,
       "error": "LazardStudentCareers: UAE keyword scan; no closure inferred. ",
       "boards": [
@@ -13164,20 +13192,20 @@
           "provider": "oracle",
           "url": "",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": "UAE keyword scan; no closure inferred. "
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -13360,7 +13388,7 @@
       "careersUrl": "https://www.morganstanley.com/people-opportunities/students-graduates",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -13371,18 +13399,18 @@
           "url": "https://morganstanley.eightfold.ai/careers?filter_distance=160&filter_include_remote=1&location=Dubai%2C++United+Arab+Emirates&sort_by=distance&source=mscom&start=0",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
@@ -13656,7 +13684,7 @@
       "careersUrl": "https://www.rothschildandco.com/en/careers/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 1,
       "error": "Campus: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -13666,20 +13694,20 @@
           "provider": "official_board",
           "url": "https://rothschildandco.tal.net/vx/mobile-0/appcentre-1/brand-4/spa-1/candidate/jobboard/vacancy/2",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -13996,16 +14024,16 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:29:14+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Edmond de Rothschild",
       "careersUrl": "https://www.edmond-de-rothschild.com/en/careers",
       "provider": "oracle",
-      "monitoringStatus": "awaiting_first_scan",
-      "lastCheckedAt": "2026-12-28T06:53:40Z",
+      "monitoringStatus": "partial_feed",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
-      "error": "",
+      "error": "CX_2001: UAE keyword scan; no closure inferred. ",
       "boards": [
         {
           "board": "CX_2001",
@@ -14013,13 +14041,13 @@
           "provider": "oracle",
           "url": "https://evht.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_2001",
           "fastPriority": false,
-          "lastSuccessAt": null,
-          "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
-          "checkedAt": null,
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
+          "status": "partial",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
-          "count": null,
-          "error": ""
+          "count": 0,
+          "error": "UAE keyword scan; no closure inferred. "
         },
         {
           "board": "CX_7001",
@@ -14037,10 +14065,10 @@
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
-      "lastSuccessAt": null,
-      "lastFeedAttemptAt": null,
-      "lastFeedSuccessAt": null,
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "page_reachable_no_verified_feed",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -14061,7 +14089,7 @@
         }
       ],
       "discoveryError": "",
-      "coverageState": "unverified",
+      "coverageState": "partial",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:55:31+00:00",
       "attempted24h": true
@@ -14142,7 +14170,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:29:16+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "J. Safra Sarasin",
@@ -14297,14 +14325,14 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T03:25:12.036556+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Mirabaud",
       "careersUrl": "https://www.mirabaud.com/en/careers/job-opportunities",
       "provider": "official_board",
       "monitoringStatus": "failed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "Employer listings: No readable posting links. Manual verification needed.",
       "boards": [
@@ -14315,18 +14343,18 @@
           "url": "https://www.mirabaud.com/en/careers/job-opportunities",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "failed",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
           "error": "No readable posting links. Manual verification needed."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
@@ -14567,7 +14595,7 @@
       "careersUrl": "https://www.swissquote.com/en/careers",
       "provider": "smartrecruiters",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T06:53:40Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -14577,20 +14605,20 @@
           "provider": "smartrecruiters",
           "url": "",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
-          "lastAttemptAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 0,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
-      "lastSuccessAt": "2026-12-27T18:05:09Z",
-      "lastFeedAttemptAt": "2026-12-27T18:05:09Z",
-      "lastFeedSuccessAt": "2026-12-27T18:05:09Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -14836,10 +14864,10 @@
       "company": "Ardian",
       "careersUrl": "https://www.ardian.com/join-us?page=1",
       "provider": "workday",
-      "monitoringStatus": "failed",
+      "monitoringStatus": "deferred",
       "lastCheckedAt": "2026-12-28T16:52:56Z",
       "matchingJobs": null,
-      "error": "ArdianCareers: UAE search unavailable: HTTP Error 429: Too Many Requests",
+      "error": "ArdianCareers: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "ArdianCareers",
@@ -14849,11 +14877,11 @@
           "fastPriority": false,
           "lastSuccessAt": null,
           "lastAttemptAt": "2026-12-28T16:52:56Z",
-          "status": "failed",
+          "status": "deferred",
           "checkedAt": "2026-12-28T16:52:56Z",
-          "nextEligibleAt": null,
+          "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
           "count": null,
-          "error": "UAE search unavailable: HTTP Error 429: Too Many Requests"
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": [],
@@ -14983,7 +15011,7 @@
       "discoveryError": "HTTP 429; Retry-After respected; Provider cooldown respected",
       "coverageState": "retry_needed",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-29T06:55:39+00:00",
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00",
       "attempted24h": true
     },
     {
@@ -15211,7 +15239,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:53:33.640866+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Blue Owl Capital",
@@ -15347,10 +15375,10 @@
       "company": "Brookfield",
       "careersUrl": "https://www.brookfield.com/careers",
       "provider": "workday",
-      "monitoringStatus": "awaiting_first_scan",
+      "monitoringStatus": "deferred",
       "lastCheckedAt": "2026-12-28T06:53:40Z",
       "matchingJobs": null,
-      "error": "",
+      "error": "brookfield: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "brookfield",
@@ -15360,11 +15388,11 @@
           "fastPriority": false,
           "lastSuccessAt": null,
           "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
+          "status": "deferred",
           "checkedAt": null,
-          "nextEligibleAt": null,
+          "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
           "count": null,
-          "error": ""
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": [],
@@ -15492,7 +15520,7 @@
         }
       ],
       "discoveryError": "",
-      "coverageState": "unverified",
+      "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:55:44+00:00",
       "attempted24h": true
@@ -15549,7 +15577,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:29:25+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "CVC Capital Partners",
@@ -15749,7 +15777,7 @@
       "careersUrl": "https://www.generalatlantic.com/careers/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -15759,20 +15787,20 @@
           "provider": "greenhouse",
           "url": "",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 0,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -15863,7 +15891,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:29:28+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "HPS Investment Partners",
@@ -16123,14 +16151,14 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:29:40+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "KKR",
       "careersUrl": "https://www.kkr.com/careers",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -16140,10 +16168,10 @@
           "provider": "greenhouse",
           "url": "https://www.kkr.com/careers/career-opportunities",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 0,
           "error": ""
@@ -16154,20 +16182,20 @@
           "provider": "greenhouse",
           "url": "https://www.kkr.com/careers/student-careers/student-career-opportunities",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 0,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -16751,7 +16779,7 @@
       "careersUrl": "https://www.tpg.com/careers",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -16761,20 +16789,20 @@
           "provider": "greenhouse",
           "url": "",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 0,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -17329,7 +17357,7 @@
       "careersUrl": "https://careers.fitch.group/",
       "provider": "official_board",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 1,
       "error": "Dubai listings: Public listing page only. Additional pages may exist; no closure inferred.",
       "boards": [
@@ -17339,20 +17367,20 @@
           "provider": "official_board",
           "url": "https://careers.fitch.group/search/?q=&locationsearch=Dubai",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "partial",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": "Public listing page only. Additional pages may exist; no closure inferred."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -17497,7 +17525,7 @@
           "lastAttemptAt": "2026-12-08T15:31:18Z",
           "status": "deferred",
           "checkedAt": "2026-12-08T15:31:18Z",
-          "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00",
+          "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
           "count": null,
           "error": "Rate-limit cooldown active; no new request sent"
         }
@@ -17569,7 +17597,7 @@
       "discoveryError": "HTTP 429; Retry-After respected",
       "coverageState": "retry_needed",
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-27T19:31:57.803461+00:00",
+      "nextRetryAt": "2026-12-28T22:54:09.945609+00:00",
       "attempted24h": true
     },
     {
@@ -17715,10 +17743,10 @@
       "company": "Morningstar",
       "careersUrl": "https://careers.morningstar.com/",
       "provider": "workday",
-      "monitoringStatus": "awaiting_first_scan",
+      "monitoringStatus": "deferred",
       "lastCheckedAt": "2026-12-27T22:27:14Z",
       "matchingJobs": null,
-      "error": "",
+      "error": "morningstar: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "morningstar",
@@ -17728,11 +17756,11 @@
           "fastPriority": false,
           "lastSuccessAt": null,
           "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
+          "status": "deferred",
           "checkedAt": null,
-          "nextEligibleAt": null,
+          "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
           "count": null,
-          "error": ""
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": [],
@@ -17763,7 +17791,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:29:43+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "MSCI",
@@ -17956,7 +17984,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:30:11+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "SimCorp",
@@ -18087,7 +18115,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/guidepoint",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T06:53:40Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -18097,20 +18125,20 @@
           "provider": "greenhouse",
           "url": "",
           "fastPriority": false,
-          "lastSuccessAt": "2026-12-27T18:05:09Z",
-          "lastAttemptAt": "2026-12-27T18:05:09Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-27T18:05:09Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 0,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
-      "lastSuccessAt": "2026-12-27T18:05:09Z",
-      "lastFeedAttemptAt": "2026-12-27T18:05:09Z",
-      "lastFeedSuccessAt": "2026-12-27T18:05:09Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -18285,7 +18313,7 @@
       "careersUrl": "https://job-boards.greenhouse.io/namaa",
       "provider": "greenhouse",
       "monitoringStatus": "partial_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -18295,10 +18323,10 @@
           "provider": "greenhouse",
           "url": "https://job-boards.greenhouse.io/namaa",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": ""
@@ -18307,10 +18335,10 @@
       "otherUnmonitoredBoards": [
         "Parent group ATOMS has a separate public career board captured under ATOMS."
       ],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -18389,7 +18417,7 @@
       "careersUrl": "https://www.aldar.com/en/careers",
       "provider": "lever",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 5,
       "error": "",
       "boards": [
@@ -18399,20 +18427,20 @@
           "provider": "lever",
           "url": "https://jobs.lever.co/aldar",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 5,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -18624,10 +18652,10 @@
       "company": "Dubai Holding",
       "careersUrl": "https://esbe.fa.em8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs",
       "provider": "oracle",
-      "monitoringStatus": "awaiting_first_scan",
-      "lastCheckedAt": "2026-12-28T06:53:40Z",
+      "monitoringStatus": "partial_feed",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
-      "error": "",
+      "error": "CX_1001: UAE keyword scan; no closure inferred. ",
       "boards": [
         {
           "board": "CX_1001",
@@ -18635,20 +18663,20 @@
           "provider": "oracle",
           "url": "https://esbe.fa.em8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
           "fastPriority": false,
-          "lastSuccessAt": null,
-          "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
-          "checkedAt": null,
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
+          "status": "partial",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
-          "count": null,
-          "error": ""
+          "count": 0,
+          "error": "UAE keyword scan; no closure inferred. "
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
-      "lastSuccessAt": null,
-      "lastFeedAttemptAt": null,
-      "lastFeedSuccessAt": null,
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "page_reachable_no_verified_feed",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -18669,7 +18697,7 @@
         }
       ],
       "discoveryError": "",
-      "coverageState": "unverified",
+      "coverageState": "partial",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:56:02+00:00",
       "attempted24h": true
@@ -18678,10 +18706,10 @@
       "company": "Majid Al Futtaim",
       "careersUrl": "https://careers.majidalfuttaim.com/global/en/c/legal-finance-audit-jobs",
       "provider": "official_board",
-      "monitoringStatus": "awaiting_first_scan",
-      "lastCheckedAt": "2026-12-28T06:53:40Z",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
-      "error": "",
+      "error": "UAE public listings: No readable posting links. Manual verification needed.",
       "boards": [
         {
           "board": "UAE public listings",
@@ -18690,18 +18718,18 @@
           "url": "https://careers.majidalfuttaim.com/global/en/c/legal-finance-audit-jobs",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
-          "checkedAt": null,
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
+          "status": "failed",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
-          "error": ""
+          "error": "No readable posting links. Manual verification needed."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": null,
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
@@ -18740,7 +18768,7 @@
         }
       ],
       "discoveryError": "",
-      "coverageState": "unverified",
+      "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:56:04+00:00",
       "attempted24h": true
@@ -19438,8 +19466,8 @@
       "company": "Colliers",
       "careersUrl": "https://www.colliers.com/en-ae/careers",
       "provider": "smartrecruiters",
-      "monitoringStatus": "awaiting_first_scan",
-      "lastCheckedAt": "2026-12-28T06:53:40Z",
+      "monitoringStatus": "partial_feed",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
       "error": "",
       "boards": [
@@ -19449,22 +19477,22 @@
           "provider": "smartrecruiters",
           "url": "https://jobs.smartrecruiters.com/ColliersInternationalEMEA",
           "fastPriority": false,
-          "lastSuccessAt": null,
-          "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
-          "checkedAt": null,
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
+          "status": "ok",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
-          "count": null,
+          "count": 0,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [
         "This EMEA board may not include all UAE country-specific opportunities."
       ],
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
-      "lastSuccessAt": null,
-      "lastFeedAttemptAt": null,
-      "lastFeedSuccessAt": null,
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "budget_deferred",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -19485,7 +19513,7 @@
         }
       ],
       "discoveryError": "Robots crawl-delay exceeds bounded scan budget",
-      "coverageState": "retry_needed",
+      "coverageState": "partial",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:56:07+00:00",
       "attempted24h": true
@@ -19598,7 +19626,7 @@
       "careersUrl": "https://apply.workable.com/adia/",
       "provider": "workable",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 3,
       "error": "",
       "boards": [
@@ -19608,20 +19636,20 @@
           "provider": "workable",
           "url": "https://apply.workable.com/adia/",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 3,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "untrusted_redirect",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -19684,7 +19712,7 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:30:02+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Masdar",
@@ -19738,7 +19766,7 @@
       "coverageState": "verified",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:30:02+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "Amazon",
@@ -19885,10 +19913,10 @@
       "company": "Mastercard",
       "careersUrl": "https://careers.mastercard.com/us/en/dubai-united-arab-emirates",
       "provider": "workday",
-      "monitoringStatus": "awaiting_first_scan",
+      "monitoringStatus": "deferred",
       "lastCheckedAt": "2026-12-28T06:53:40Z",
       "matchingJobs": null,
-      "error": "",
+      "error": "CorporateCareers: Rate-limit cooldown active; no new request sent",
       "boards": [
         {
           "board": "CorporateCareers",
@@ -19898,11 +19926,11 @@
           "fastPriority": false,
           "lastSuccessAt": null,
           "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
+          "status": "deferred",
           "checkedAt": null,
-          "nextEligibleAt": null,
+          "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
           "count": null,
-          "error": ""
+          "error": "Rate-limit cooldown active; no new request sent"
         }
       ],
       "otherUnmonitoredBoards": [],
@@ -19947,7 +19975,7 @@
         }
       ],
       "discoveryError": "",
-      "coverageState": "unverified",
+      "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:56:12+00:00",
       "attempted24h": true
@@ -20418,10 +20446,10 @@
       "company": "e&",
       "careersUrl": "https://www.eand.ae/content/careers/ae/en/index.html",
       "provider": "oracle",
-      "monitoringStatus": "awaiting_first_scan",
-      "lastCheckedAt": "2026-12-28T06:53:40Z",
+      "monitoringStatus": "partial_feed",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
-      "error": "",
+      "error": "CX_1: UAE keyword scan; no closure inferred. ",
       "boards": [
         {
           "board": "CX_1",
@@ -20429,20 +20457,20 @@
           "provider": "oracle",
           "url": "https://iaayey.fa.ocs.oraclecloud26.com/hcmUI/CandidateExperience/en/sites/CX_1",
           "fastPriority": false,
-          "lastSuccessAt": null,
-          "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
-          "checkedAt": null,
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
+          "status": "partial",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
-          "count": null,
-          "error": ""
+          "count": 0,
+          "error": "UAE keyword scan; no closure inferred. "
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
-      "lastSuccessAt": null,
-      "lastFeedAttemptAt": null,
-      "lastFeedSuccessAt": null,
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -20491,7 +20519,7 @@
         }
       ],
       "discoveryError": "",
-      "coverageState": "unverified",
+      "coverageState": "partial",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:56:23+00:00",
       "attempted24h": true
@@ -20655,7 +20683,7 @@
       "careersUrl": "https://jobs.careem.com/",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 0,
       "error": "",
       "boards": [
@@ -20665,20 +20693,20 @@
           "provider": "greenhouse",
           "url": "https://job-boards.greenhouse.io/careem",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 0,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "page_reachable_no_verified_feed",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -21030,10 +21058,10 @@
       "company": "G42",
       "careersUrl": "https://careers.g42.ai/global/en/",
       "provider": "official_board",
-      "monitoringStatus": "awaiting_first_scan",
-      "lastCheckedAt": "2026-12-28T06:53:40Z",
+      "monitoringStatus": "failed",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": null,
-      "error": "",
+      "error": "UAE public listings: No readable posting links. Manual verification needed.",
       "boards": [
         {
           "board": "UAE public listings",
@@ -21042,18 +21070,18 @@
           "url": "https://careers.g42.ai/global/en/search-results?location=Abu+Dhabi%2C+Abu+Dhabi%2C+United+Arab+Emirates&m=3",
           "fastPriority": false,
           "lastSuccessAt": null,
-          "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
-          "checkedAt": null,
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
+          "status": "failed",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": null,
-          "error": ""
+          "error": "No readable posting links. Manual verification needed."
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
       "lastSuccessAt": null,
-      "lastFeedAttemptAt": null,
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
       "lastFeedSuccessAt": null,
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
@@ -21109,7 +21137,7 @@
         }
       ],
       "discoveryError": "",
-      "coverageState": "unverified",
+      "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:56:25+00:00",
       "attempted24h": true
@@ -21118,9 +21146,9 @@
       "company": "Cobblestone Energy",
       "careersUrl": "https://cobblestoneenergy.com/careers/vacancies/",
       "provider": "greenhouse",
-      "monitoringStatus": "awaiting_first_scan",
-      "lastCheckedAt": "2026-12-28T06:53:40Z",
-      "matchingJobs": null,
+      "monitoringStatus": "partial_feed",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
+      "matchingJobs": 1,
       "error": "",
       "boards": [
         {
@@ -21129,22 +21157,22 @@
           "provider": "greenhouse",
           "url": "https://job-boards.greenhouse.io/cobblestoneenergy1",
           "fastPriority": false,
-          "lastSuccessAt": null,
-          "lastAttemptAt": null,
-          "status": "awaiting_first_scan",
-          "checkedAt": null,
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
+          "status": "ok",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
-          "count": null,
+          "count": 1,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [
         "Other public recruitment boards discovered; equivalent programmes must be cross-checked."
       ],
-      "lastAttemptAt": "2026-12-28T06:53:40Z",
-      "lastSuccessAt": null,
-      "lastFeedAttemptAt": null,
-      "lastFeedSuccessAt": null,
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -21217,7 +21245,7 @@
         }
       ],
       "discoveryError": "",
-      "coverageState": "unverified",
+      "coverageState": "partial",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T12:56:26+00:00",
       "attempted24h": true
@@ -21227,7 +21255,7 @@
       "careersUrl": "https://apply.workable.com/emirates-investment-authority/",
       "provider": "workable",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 3,
       "error": "",
       "boards": [
@@ -21237,20 +21265,20 @@
           "provider": "workable",
           "url": "https://apply.workable.com/emirates-investment-authority/",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 3,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "page_reachable_no_verified_feed",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,
@@ -21395,14 +21423,14 @@
       "coverageState": "retry_needed",
       "retryRecommended": true,
       "nextRetryAt": "2026-12-28T22:30:20+00:00",
-      "attempted24h": true
+      "attempted24h": false
     },
     {
       "company": "ATOMS",
       "careersUrl": "https://job-boards.greenhouse.io/cssmerge",
       "provider": "greenhouse",
       "monitoringStatus": "verified_feed",
-      "lastCheckedAt": "2026-12-28T16:52:56Z",
+      "lastCheckedAt": "2026-12-28T22:29:26Z",
       "matchingJobs": 1,
       "error": "",
       "boards": [
@@ -21412,20 +21440,20 @@
           "provider": "greenhouse",
           "url": "https://job-boards.greenhouse.io/cssmerge",
           "fastPriority": true,
-          "lastSuccessAt": "2026-12-28T16:52:56Z",
-          "lastAttemptAt": "2026-12-28T16:52:56Z",
+          "lastSuccessAt": "2026-12-28T22:29:26Z",
+          "lastAttemptAt": "2026-12-28T22:29:26Z",
           "status": "ok",
-          "checkedAt": "2026-12-28T16:52:56Z",
+          "checkedAt": "2026-12-28T22:29:26Z",
           "nextEligibleAt": null,
           "count": 1,
           "error": ""
         }
       ],
       "otherUnmonitoredBoards": [],
-      "lastAttemptAt": "2026-12-28T16:52:56Z",
-      "lastSuccessAt": "2026-12-28T16:52:56Z",
-      "lastFeedAttemptAt": "2026-12-28T16:52:56Z",
-      "lastFeedSuccessAt": "2026-12-28T16:52:56Z",
+      "lastAttemptAt": "2026-12-28T22:29:26Z",
+      "lastSuccessAt": "2026-12-28T22:29:26Z",
+      "lastFeedAttemptAt": "2026-12-28T22:29:26Z",
+      "lastFeedSuccessAt": "2026-12-28T22:29:26Z",
       "discoveryStatus": "routes_identified_unverified",
       "discoveryLastAttemptAt": "2026-12-28T06:53:40Z",
       "discoveryLastSuccessAt": null,

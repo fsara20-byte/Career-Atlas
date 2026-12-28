@@ -1,175 +1,174 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T06:52:27Z",
-    "lastAttemptAt": "2026-12-28T06:52:27Z",
+    "generatedAt": "2026-12-28T16:52:56Z",
+    "lastAttemptAt": "2026-12-28T16:52:56Z",
     "jdEnrichment": {
-      "lastRunAt": "2026-12-28T06:53:33Z",
-      "attempted": 5,
+      "lastRunAt": "2026-12-28T16:54:10Z",
+      "attempted": 2,
       "eligibleActiveJobs": 121,
       "outcomes": {
         "cooldown_deferred": 32,
-        "verified": 4,
         "unavailable": 1,
-        "host_budget_deferred": 2
+        "verified": 1
       },
       "statusCounts": {
-        "unavailable": 30,
-        "verified": 57,
-        "pending": 34
+        "unavailable": 31,
+        "verified": 58,
+        "pending": 32
       },
       "fieldStatusCounts": {
         "publishedAt": {
-          "unavailable": 30,
+          "unavailable": 31,
           "verified": 24,
-          "not_disclosed": 33,
-          "pending": 34
+          "not_disclosed": 34,
+          "pending": 32
         },
         "deadline": {
-          "unavailable": 32,
-          "not_disclosed": 50,
+          "unavailable": 33,
+          "not_disclosed": 51,
           "verified": 5,
-          "pending": 34
+          "pending": 32
         },
         "description": {
-          "unavailable": 30,
-          "verified": 57,
-          "pending": 34
+          "unavailable": 31,
+          "verified": 58,
+          "pending": 32
         },
         "eligibility": {
-          "unavailable": 30,
-          "verified": 57,
-          "pending": 34
+          "unavailable": 31,
+          "verified": 58,
+          "pending": 32
         }
       },
       "hostCooldowns": {
-        "careers.alvarezandmarsal.com": 1798462371.2682726,
-        "ghr.wd1.myworkdayjobs.com": 1798462413.640866,
-        "blackrock.wd1.myworkdayjobs.com": 1798462413.640866,
-        "brevanhoward.wd3.myworkdayjobs.com": 1798462413.640866,
-        "fticonsulting.wd108.myworkdayjobs.com": 1798462413.640866,
-        "fil.wd3.myworkdayjobs.com": 1798462413.640866,
-        "wellington.wd5.myworkdayjobs.com": 1798462413.640866,
-        "mufgub.wd3.myworkdayjobs.com": 1798462413.640866,
-        "barclays.wd3.myworkdayjobs.com": 1798462413.640866,
-        "citi.wd5.myworkdayjobs.com": 1798462413.640866,
-        "juliusbaer.wd3.myworkdayjobs.com": 1798462413.640866,
-        "hl.wd1.myworkdayjobs.com": 1798462413.640866,
-        "moelis.wd1.myworkdayjobs.com": 1798462413.640866,
-        "pjtpartners.wd1.myworkdayjobs.com": 1798462413.640866,
-        "db.wd3.myworkdayjobs.com": 1798462413.640866,
-        "abglobal.wd1.myworkdayjobs.com": 1798462413.640866,
-        "capgroup.wd1.myworkdayjobs.com": 1798462413.640866,
-        "gam.wd3.myworkdayjobs.com": 1798462413.640866,
-        "mgpru.wd3.myworkdayjobs.com": 1798462413.640866,
-        "mfs.wd1.myworkdayjobs.com": 1798462413.640866,
-        "tiaa.wd1.myworkdayjobs.com": 1798462413.640866,
-        "statestreet.wd1.myworkdayjobs.com": 1798462413.640866,
-        "troweprice.wd5.myworkdayjobs.com": 1798462413.640866,
-        "vontobel.wd3.myworkdayjobs.com": 1798462413.640866,
-        "accenture.wd103.myworkdayjobs.com": 1798462413.640866,
-        "bah.wd1.myworkdayjobs.com": 1798462413.640866,
-        "roberthalf.wd1.myworkdayjobs.com": 1798462413.640866,
-        "dbs.wd3.myworkdayjobs.com": 1798462413.640866,
-        "ntrs.wd1.myworkdayjobs.com": 1798462413.640866,
-        "ocbc.wd102.myworkdayjobs.com": 1798462413.640866,
-        "athene.wd5.myworkdayjobs.com": 1798462413.640866,
-        "baincapital.wd1.myworkdayjobs.com": 1798462413.640866,
-        "blueowl.wd1.myworkdayjobs.com": 1798462413.640866,
-        "fortress.wd503.myworkdayjobs.com": 1798462413.640866,
-        "icg.wd3.myworkdayjobs.com": 1798462413.640866,
-        "oaktree.wd1.myworkdayjobs.com": 1798462413.640866,
-        "sixthstreet.wd1.myworkdayjobs.com": 1798462413.640866,
-        "lseg.wd3.myworkdayjobs.com": 1798462413.640866,
-        "spgi.wd5.myworkdayjobs.com": 1798462413.640866,
-        "aresmgmt.wd1.myworkdayjobs.com": 1798462413.640866,
-        "jll.wd1.myworkdayjobs.com": 1798462413.640866,
-        "mastercard.wd1.myworkdayjobs.com": 1798462413.640866,
-        "blackstone.wd1.myworkdayjobs.com": 1798462413.640866,
-        "carlyle.wd1.myworkdayjobs.com": 1798462413.640866,
-        "brookfield.wd5.myworkdayjobs.com": 1798462413.640866,
-        "mlp.wd5.myworkdayjobs.com": 1798462413.640866,
-        "franklintempleton.wd5.myworkdayjobs.com": 1798462413.640866,
-        "nb.wd1.myworkdayjobs.com": 1798462413.640866,
-        "invesco.wd1.myworkdayjobs.com": 1798462413.640866,
-        "lombardodier.wd3.myworkdayjobs.com": 1798462413.640866,
-        "rbc.wd3.myworkdayjobs.com": 1798462413.640866,
-        "robeco.wd3.myworkdayjobs.com": 1798462413.640866,
-        "abrdn.wd3.myworkdayjobs.com": 1798462413.640866,
-        "ing.wd3.myworkdayjobs.com": 1798462413.640866,
-        "factset.wd108.myworkdayjobs.com": 1798462413.640866,
-        "morningstar.wd5.myworkdayjobs.com": 1798462413.640866,
-        "simcorp.wd3.myworkdayjobs.com": 1798462413.640866,
-        "ardian.wd103.myworkdayjobs.com": 1798462413.640866,
-        "knightfrank.wd103.myworkdayjobs.com": 1798462413.640866
+        "careers.alvarezandmarsal.com": 1798498396.22359,
+        "rbc.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "ardian.wd103.myworkdayjobs.com": 1798498449.9456086,
+        "aresmgmt.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "fticonsulting.wd108.myworkdayjobs.com": 1798498449.9456086,
+        "fil.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "wellington.wd5.myworkdayjobs.com": 1798498449.9456086,
+        "mufgub.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "ghr.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "barclays.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "citi.wd5.myworkdayjobs.com": 1798498449.9456086,
+        "juliusbaer.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "hl.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "moelis.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "pjtpartners.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "db.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "abglobal.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "capgroup.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "gam.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "mgpru.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "mfs.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "tiaa.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "statestreet.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "troweprice.wd5.myworkdayjobs.com": 1798498449.9456086,
+        "vontobel.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "accenture.wd103.myworkdayjobs.com": 1798498449.9456086,
+        "bah.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "roberthalf.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "dbs.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "ntrs.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "ocbc.wd102.myworkdayjobs.com": 1798498449.9456086,
+        "athene.wd5.myworkdayjobs.com": 1798498449.9456086,
+        "baincapital.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "blueowl.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "fortress.wd503.myworkdayjobs.com": 1798498449.9456086,
+        "icg.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "oaktree.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "sixthstreet.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "lseg.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "spgi.wd5.myworkdayjobs.com": 1798498449.9456086,
+        "jll.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "mastercard.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "blackrock.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "blackstone.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "carlyle.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "brookfield.wd5.myworkdayjobs.com": 1798498449.9456086,
+        "brevanhoward.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "mlp.wd5.myworkdayjobs.com": 1798498449.9456086,
+        "franklintempleton.wd5.myworkdayjobs.com": 1798498449.9456086,
+        "nb.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "invesco.wd1.myworkdayjobs.com": 1798498449.9456086,
+        "lombardodier.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "robeco.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "abrdn.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "ing.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "factset.wd108.myworkdayjobs.com": 1798498449.9456086,
+        "morningstar.wd5.myworkdayjobs.com": 1798498449.9456086,
+        "simcorp.wd3.myworkdayjobs.com": 1798498449.9456086,
+        "knightfrank.wd103.myworkdayjobs.com": 1798498449.9456086
       },
       "note": "JD-only checks. Pending/unavailable are not evidence of missing dates or closure. Verified values are retained when later checks fail."
     },
-    "lastSuccessfulAt": "2026-12-28T06:52:27Z",
-    "scanMode": "slot0",
+    "lastSuccessfulAt": "2026-12-28T16:52:56Z",
+    "scanMode": "slot1",
     "feedsAttemptedLastRun": 64,
     "configuredFeeds": 152,
     "hostCooldowns": {
-      "careers.alvarezandmarsal.com": 1798462371.2682726,
-      "ghr.wd1.myworkdayjobs.com": 1798462413.640866,
-      "blackrock.wd1.myworkdayjobs.com": 1798462413.640866,
-      "brevanhoward.wd3.myworkdayjobs.com": 1798462413.640866,
-      "fticonsulting.wd108.myworkdayjobs.com": 1798462413.640866,
-      "fil.wd3.myworkdayjobs.com": 1798462413.640866,
-      "wellington.wd5.myworkdayjobs.com": 1798462413.640866,
-      "mufgub.wd3.myworkdayjobs.com": 1798462413.640866,
-      "barclays.wd3.myworkdayjobs.com": 1798462413.640866,
-      "citi.wd5.myworkdayjobs.com": 1798462413.640866,
-      "juliusbaer.wd3.myworkdayjobs.com": 1798462413.640866,
-      "hl.wd1.myworkdayjobs.com": 1798462413.640866,
-      "moelis.wd1.myworkdayjobs.com": 1798462413.640866,
-      "pjtpartners.wd1.myworkdayjobs.com": 1798462413.640866,
-      "db.wd3.myworkdayjobs.com": 1798462413.640866,
-      "abglobal.wd1.myworkdayjobs.com": 1798462413.640866,
-      "capgroup.wd1.myworkdayjobs.com": 1798462413.640866,
-      "gam.wd3.myworkdayjobs.com": 1798462413.640866,
-      "mgpru.wd3.myworkdayjobs.com": 1798462413.640866,
-      "mfs.wd1.myworkdayjobs.com": 1798462413.640866,
-      "tiaa.wd1.myworkdayjobs.com": 1798462413.640866,
-      "statestreet.wd1.myworkdayjobs.com": 1798462413.640866,
-      "troweprice.wd5.myworkdayjobs.com": 1798462413.640866,
-      "vontobel.wd3.myworkdayjobs.com": 1798462413.640866,
-      "accenture.wd103.myworkdayjobs.com": 1798462413.640866,
-      "bah.wd1.myworkdayjobs.com": 1798462413.640866,
-      "roberthalf.wd1.myworkdayjobs.com": 1798462413.640866,
-      "dbs.wd3.myworkdayjobs.com": 1798462413.640866,
-      "ntrs.wd1.myworkdayjobs.com": 1798462413.640866,
-      "ocbc.wd102.myworkdayjobs.com": 1798462413.640866,
-      "athene.wd5.myworkdayjobs.com": 1798462413.640866,
-      "baincapital.wd1.myworkdayjobs.com": 1798462413.640866,
-      "blueowl.wd1.myworkdayjobs.com": 1798462413.640866,
-      "fortress.wd503.myworkdayjobs.com": 1798462413.640866,
-      "icg.wd3.myworkdayjobs.com": 1798462413.640866,
-      "oaktree.wd1.myworkdayjobs.com": 1798462413.640866,
-      "sixthstreet.wd1.myworkdayjobs.com": 1798462413.640866,
-      "lseg.wd3.myworkdayjobs.com": 1798462413.640866,
-      "spgi.wd5.myworkdayjobs.com": 1798462413.640866,
-      "aresmgmt.wd1.myworkdayjobs.com": 1798462413.640866,
-      "jll.wd1.myworkdayjobs.com": 1798462413.640866,
-      "mastercard.wd1.myworkdayjobs.com": 1798462413.640866,
-      "blackstone.wd1.myworkdayjobs.com": 1798462413.640866,
-      "carlyle.wd1.myworkdayjobs.com": 1798462413.640866,
-      "brookfield.wd5.myworkdayjobs.com": 1798462413.640866,
-      "mlp.wd5.myworkdayjobs.com": 1798462413.640866,
-      "franklintempleton.wd5.myworkdayjobs.com": 1798462413.640866,
-      "nb.wd1.myworkdayjobs.com": 1798462413.640866,
-      "invesco.wd1.myworkdayjobs.com": 1798462413.640866,
-      "lombardodier.wd3.myworkdayjobs.com": 1798462413.640866,
-      "rbc.wd3.myworkdayjobs.com": 1798462413.640866,
-      "robeco.wd3.myworkdayjobs.com": 1798462413.640866,
-      "abrdn.wd3.myworkdayjobs.com": 1798462413.640866,
-      "ing.wd3.myworkdayjobs.com": 1798462413.640866,
-      "factset.wd108.myworkdayjobs.com": 1798462413.640866,
-      "morningstar.wd5.myworkdayjobs.com": 1798462413.640866,
-      "simcorp.wd3.myworkdayjobs.com": 1798462413.640866,
-      "ardian.wd103.myworkdayjobs.com": 1798462413.640866,
-      "knightfrank.wd103.myworkdayjobs.com": 1798462413.640866
+      "careers.alvarezandmarsal.com": 1798498396.22359,
+      "rbc.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "ardian.wd103.myworkdayjobs.com": 1798498449.9456086,
+      "aresmgmt.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "fticonsulting.wd108.myworkdayjobs.com": 1798498449.9456086,
+      "fil.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "wellington.wd5.myworkdayjobs.com": 1798498449.9456086,
+      "mufgub.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "ghr.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "barclays.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "citi.wd5.myworkdayjobs.com": 1798498449.9456086,
+      "juliusbaer.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "hl.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "moelis.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "pjtpartners.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "db.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "abglobal.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "capgroup.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "gam.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "mgpru.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "mfs.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "tiaa.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "statestreet.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "troweprice.wd5.myworkdayjobs.com": 1798498449.9456086,
+      "vontobel.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "accenture.wd103.myworkdayjobs.com": 1798498449.9456086,
+      "bah.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "roberthalf.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "dbs.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "ntrs.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "ocbc.wd102.myworkdayjobs.com": 1798498449.9456086,
+      "athene.wd5.myworkdayjobs.com": 1798498449.9456086,
+      "baincapital.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "blueowl.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "fortress.wd503.myworkdayjobs.com": 1798498449.9456086,
+      "icg.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "oaktree.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "sixthstreet.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "lseg.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "spgi.wd5.myworkdayjobs.com": 1798498449.9456086,
+      "jll.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "mastercard.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "blackrock.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "blackstone.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "carlyle.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "brookfield.wd5.myworkdayjobs.com": 1798498449.9456086,
+      "brevanhoward.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "mlp.wd5.myworkdayjobs.com": 1798498449.9456086,
+      "franklintempleton.wd5.myworkdayjobs.com": 1798498449.9456086,
+      "nb.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "invesco.wd1.myworkdayjobs.com": 1798498449.9456086,
+      "lombardodier.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "robeco.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "abrdn.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "ing.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "factset.wd108.myworkdayjobs.com": 1798498449.9456086,
+      "morningstar.wd5.myworkdayjobs.com": 1798498449.9456086,
+      "simcorp.wd3.myworkdayjobs.com": 1798498449.9456086,
+      "knightfrank.wd103.myworkdayjobs.com": 1798498449.9456086
     },
-    "workdayCooldownUntil": 1798462413.640866,
+    "workdayCooldownUntil": 1798498449.9456086,
     "newRolesLastRun": 0,
     "deadlineChangesLastRun": 0,
     "deadlineChangedIds": [],
@@ -180,10 +179,10 @@
         "sourceKey": "Goldman Sachs|oracle|hdpc.fa.us2.oraclecloud.com|CampusHiring",
         "status": "partial",
         "count": 4,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "JPMorgan Chase",
@@ -191,10 +190,10 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1002",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "JPMorgan Chase",
@@ -202,10 +201,10 @@
         "sourceKey": "JPMorgan Chase|oracle|jpmc.fa.oraclecloud.com|CX_1001",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "FTI Consulting",
@@ -219,9 +218,9 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-27T21:24:21Z",
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Fidelity International",
@@ -235,9 +234,9 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-27T21:24:21Z",
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Wellington Management",
@@ -251,9 +250,9 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-25T13:58:55Z",
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Roland Berger",
@@ -261,10 +260,10 @@
         "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 212,
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "MUFG",
@@ -276,8 +275,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "MUFG",
@@ -289,8 +288,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Point72",
@@ -298,9 +297,9 @@
         "sourceKey": "Point72|greenhouse||point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Bank of America",
@@ -312,8 +311,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Barclays",
@@ -325,8 +324,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Citi",
@@ -338,8 +337,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Julius Baer",
@@ -351,8 +350,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Houlihan Lokey",
@@ -364,8 +363,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Moelis & Company",
@@ -379,9 +378,9 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-26T13:21:44Z",
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "PJT Partners",
@@ -393,8 +392,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Deutsche Bank",
@@ -406,8 +405,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Schonfeld Strategic Advisors",
@@ -425,9 +424,9 @@
         "sourceKey": "Addepar|greenhouse||addepar1",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-28T01:43:02Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-28T01:43:02Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Teneo",
@@ -435,9 +434,9 @@
         "sourceKey": "Teneo|greenhouse||teneolinkedin",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Guidepoint",
@@ -479,12 +478,14 @@
         "company": "Capital Group",
         "board": "capitalgroupcareers",
         "sourceKey": "Capital Group|workday|capgroup.wd1.myworkdayjobs.com|capitalgroupcareers",
-        "status": "failed",
+        "status": "deferred",
         "count": null,
         "checkedAt": "2026-12-27T13:31:27Z",
         "provider": "workday",
-        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests",
-        "lastSuccessAt": null
+        "error": "Rate-limit cooldown active; no new request sent",
+        "lastSuccessAt": null,
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "GAM Investments",
@@ -535,12 +536,14 @@
         "company": "Nuveen",
         "board": "Search",
         "sourceKey": "Nuveen|workday|tiaa.wd1.myworkdayjobs.com|Search",
-        "status": "failed",
+        "status": "deferred",
         "count": null,
         "checkedAt": "2026-12-27T13:31:27Z",
         "provider": "workday",
-        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests",
-        "lastSuccessAt": null
+        "error": "Rate-limit cooldown active; no new request sent",
+        "lastSuccessAt": null,
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "State Street",
@@ -591,19 +594,21 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Booz Allen Hamilton",
         "board": "BAH_Jobs",
         "sourceKey": "Booz Allen Hamilton|workday|bah.wd1.myworkdayjobs.com|BAH_Jobs",
-        "status": "failed",
+        "status": "deferred",
         "count": null,
         "checkedAt": "2026-12-27T13:31:27Z",
         "provider": "workday",
-        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests",
-        "lastSuccessAt": null
+        "error": "Rate-limit cooldown active; no new request sent",
+        "lastSuccessAt": null,
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Protiviti",
@@ -656,9 +661,9 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-25T13:58:55Z",
-        "lastAttemptAt": "2026-12-27T13:31:27Z",
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Swissquote",
@@ -683,9 +688,9 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-26T21:52:03Z",
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Bain Capital",
@@ -697,8 +702,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Blue Owl Capital",
@@ -735,9 +740,9 @@
         "sourceKey": "General Atlantic|greenhouse||generalatlantic",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "ICG",
@@ -749,8 +754,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Oaktree Capital Management",
@@ -764,9 +769,9 @@
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
         "lastSuccessAt": "2026-12-27T05:56:56Z",
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Sixth Street",
@@ -778,8 +783,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-27T13:31:27Z",
-        "nextEligibleAt": "2026-12-27T19:31:57.803461+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "TPG",
@@ -787,9 +792,9 @@
         "sourceKey": "TPG|greenhouse||tpgcareers",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "LSEG",
@@ -814,8 +819,8 @@
         "provider": "workday",
         "error": "Rate-limit cooldown active; no new request sent",
         "lastSuccessAt": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00"
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Rothschild & Co",
@@ -824,9 +829,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Fidelity International",
@@ -835,9 +840,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Bank of America",
@@ -846,9 +851,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Jefferies",
@@ -857,9 +862,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Citi",
@@ -867,10 +872,10 @@
         "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
         "provider": "official_board",
         "status": "partial",
-        "count": 4,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "count": 3,
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Barclays",
@@ -879,9 +884,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "HSBC",
@@ -890,7 +895,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -901,7 +906,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -912,7 +917,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "HTTP Error 403: Forbidden",
         "lastSuccessAt": null
       },
@@ -923,9 +928,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 8,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "PwC Consulting",
@@ -934,9 +939,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 7,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "EY-Parthenon",
@@ -945,7 +950,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -956,7 +961,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -967,7 +972,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -978,7 +983,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -989,7 +994,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -1000,7 +1005,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "Unverified redirect destination",
         "lastSuccessAt": null
       },
@@ -1011,7 +1016,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -1022,7 +1027,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -1033,7 +1038,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -1044,7 +1049,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -1055,7 +1060,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -1066,9 +1071,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 2,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Schroders",
@@ -1077,7 +1082,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": null
       },
@@ -1087,10 +1092,10 @@
         "sourceKey": "Lazard|oracle|icbpjb.fa.ocs.oraclecloud.com|LazardStudentCareers",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Qube Research & Technologies",
@@ -1113,6 +1118,16 @@
         "lastSuccessAt": "2026-12-28T06:52:27Z"
       },
       {
+        "company": "ExodusPoint Capital",
+        "board": "exoduspoint",
+        "sourceKey": "ExodusPoint Capital|greenhouse||exoduspoint",
+        "status": "ok",
+        "count": 0,
+        "checkedAt": "2026-12-28T16:52:56Z",
+        "provider": "greenhouse",
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
+      },
+      {
         "company": "Verition Fund Management",
         "board": "veritiongroupllcinternships",
         "sourceKey": "Verition Fund Management|greenhouse||veritiongroupllcinternships",
@@ -1133,6 +1148,16 @@
         "lastSuccessAt": "2026-12-28T06:52:27Z"
       },
       {
+        "company": "Marshall Wace",
+        "board": "mwinternshipprogram",
+        "sourceKey": "Marshall Wace|greenhouse||mwinternshipprogram",
+        "status": "ok",
+        "count": 0,
+        "checkedAt": "2026-12-28T16:52:56Z",
+        "provider": "greenhouse",
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
+      },
+      {
         "company": "Warburg Pincus",
         "board": "warburgpincusllc",
         "sourceKey": "Warburg Pincus|greenhouse||warburgpincusllc",
@@ -1148,10 +1173,10 @@
         "sourceKey": "Standard Bank Group|smartrecruiters||StandardBankGroup",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "smartrecruiters",
-        "totalBoardPostings": 123,
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "totalBoardPostings": 125,
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "BlackRock",
@@ -1160,9 +1185,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 3,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Schroders",
@@ -1176,14 +1201,27 @@
         "lastSuccessAt": "2026-12-28T06:52:27Z"
       },
       {
+        "company": "Ares Management",
+        "board": "External",
+        "sourceKey": "Ares Management|workday|aresmgmt.wd1.myworkdayjobs.com|External",
+        "status": "partial",
+        "count": 0,
+        "checkedAt": "2026-12-28T16:52:56Z",
+        "provider": "workday",
+        "totalBoardPostingsScanned": 0,
+        "scanMode": "partial",
+        "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
+      },
+      {
         "company": "NAMAA",
         "board": "namaa",
         "sourceKey": "NAMAA|greenhouse||namaa",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "ATOMS",
@@ -1191,9 +1229,9 @@
         "sourceKey": "ATOMS|greenhouse||cssmerge",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Careem",
@@ -1201,9 +1239,9 @@
         "sourceKey": "Careem|greenhouse||careem",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Masdar",
@@ -1228,6 +1266,17 @@
         "lastSuccessAt": "2026-12-28T06:52:27Z"
       },
       {
+        "company": "Emaar",
+        "board": "CX_1001",
+        "sourceKey": "Emaar|oracle|emhm.fa.em2.oraclecloud.com|CX_1001",
+        "status": "partial",
+        "count": 0,
+        "checkedAt": "2026-12-28T16:52:56Z",
+        "provider": "oracle",
+        "warning": "UAE keyword scan; no closure inferred. ",
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
+      },
+      {
         "company": "DAMAC",
         "board": "CX_1",
         "sourceKey": "DAMAC|oracle|ejwe.fa.em2.oraclecloud.com|CX_1",
@@ -1248,6 +1297,18 @@
         "provider": "oracle",
         "warning": "UAE keyword scan; no closure inferred. ",
         "lastSuccessAt": "2026-12-28T06:52:27Z"
+      },
+      {
+        "company": "JLL",
+        "board": "jllcareers",
+        "sourceKey": "JLL|workday|jll.wd1.myworkdayjobs.com|jllcareers",
+        "provider": "workday",
+        "status": "deferred",
+        "count": null,
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
+        "lastSuccessAt": null
       },
       {
         "company": "Wasl",
@@ -1272,6 +1333,17 @@
         "lastSuccessAt": "2026-12-28T06:52:27Z"
       },
       {
+        "company": "Savills Middle East",
+        "board": "UAE public listings",
+        "sourceKey": "Savills Middle East|official_board|careers.savills.me|UAE public listings",
+        "provider": "official_board",
+        "status": "partial",
+        "count": 0,
+        "checkedAt": "2026-12-28T16:52:56Z",
+        "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
+      },
+      {
         "company": "Property Finder",
         "board": "UAE public listings",
         "sourceKey": "Property Finder|official_board|www.propertyfinder.com|UAE public listings",
@@ -1294,6 +1366,17 @@
         "lastSuccessAt": "2026-12-28T06:52:27Z"
       },
       {
+        "company": "Emirates Group",
+        "board": "UAE public listings",
+        "sourceKey": "Emirates Group|official_board|www.emiratesgroupcareers.com|UAE public listings",
+        "provider": "official_board",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-28T16:52:56Z",
+        "error": "No readable posting links. Manual verification needed.",
+        "lastSuccessAt": null
+      },
+      {
         "company": "DP World",
         "board": "Direct UAE listings",
         "sourceKey": "DP World|official_board|www.dpworld.com|Direct UAE listings",
@@ -1308,25 +1391,30 @@
         "company": "Bank of America",
         "board": "lateral-emea",
         "sourceKey": "Bank of America|workday|ghr.wd1.myworkdayjobs.com|lateral-emea",
-        "status": "partial",
-        "count": 0,
+        "status": "deferred",
+        "count": null,
         "checkedAt": "2026-12-28T06:52:27Z",
         "provider": "workday",
         "totalBoardPostingsScanned": 0,
         "scanMode": "partial",
         "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T06:52:27Z",
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "BlackRock",
         "board": "BlackRock_Professional",
         "sourceKey": "BlackRock|workday|blackrock.wd1.myworkdayjobs.com|BlackRock_Professional",
-        "status": "failed",
+        "status": "deferred",
         "count": null,
         "checkedAt": "2026-12-28T06:52:27Z",
         "provider": "workday",
-        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests",
-        "lastSuccessAt": null
+        "error": "Rate-limit cooldown active; no new request sent",
+        "lastSuccessAt": null,
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Blackstone",
@@ -1341,15 +1429,29 @@
         "lastSuccessAt": null
       },
       {
+        "company": "Carlyle",
+        "board": "Carlyle",
+        "sourceKey": "Carlyle|workday|carlyle.wd1.myworkdayjobs.com|Carlyle",
+        "provider": "workday",
+        "status": "deferred",
+        "count": null,
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
+        "lastSuccessAt": null
+      },
+      {
         "company": "Brevan Howard",
         "board": "BH_ExternalCareers",
         "sourceKey": "Brevan Howard|workday|brevanhoward.wd3.myworkdayjobs.com|BH_ExternalCareers",
-        "status": "failed",
+        "status": "deferred",
         "count": null,
         "checkedAt": "2026-12-28T06:52:27Z",
         "provider": "workday",
-        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests",
-        "lastSuccessAt": null
+        "error": "Rate-limit cooldown active; no new request sent",
+        "lastSuccessAt": null,
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00"
       },
       {
         "company": "Millennium Management",
@@ -1376,6 +1478,18 @@
         "lastSuccessAt": null
       },
       {
+        "company": "Neuberger Berman",
+        "board": "nbcareers",
+        "sourceKey": "Neuberger Berman|workday|nb.wd1.myworkdayjobs.com|nbcareers",
+        "provider": "workday",
+        "status": "deferred",
+        "count": null,
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
+        "error": "Rate-limit cooldown active; no new request sent",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
+        "lastSuccessAt": null
+      },
+      {
         "company": "Lombard Odier",
         "board": "Lombard_Odier_Careers",
         "sourceKey": "Lombard Odier|workday|lombardodier.wd3.myworkdayjobs.com|Lombard_Odier_Careers",
@@ -1391,13 +1505,14 @@
         "company": "RBC Capital Markets",
         "board": "RBCEARLYTALENT1",
         "sourceKey": "RBC Capital Markets|workday|rbc.wd3.myworkdayjobs.com|RBCEARLYTALENT1",
+        "status": "partial",
+        "count": 0,
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "workday",
-        "status": "deferred",
-        "count": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
-        "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00",
-        "lastSuccessAt": null
+        "totalBoardPostingsScanned": 0,
+        "scanMode": "partial",
+        "warning": "Geography keyword search may miss UAE jobs; do not infer absence.",
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Robeco",
@@ -1412,15 +1527,25 @@
         "lastSuccessAt": null
       },
       {
+        "company": "Man Group",
+        "board": "mangroup",
+        "sourceKey": "Man Group|greenhouse||mangroup",
+        "status": "ok",
+        "count": 0,
+        "checkedAt": "2026-12-28T16:52:56Z",
+        "provider": "greenhouse",
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
+      },
+      {
         "company": "Grant Thornton",
         "board": "UAE public listings",
         "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
         "provider": "official_board",
         "status": "partial",
         "count": 7,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "KKR",
@@ -1428,9 +1553,9 @@
         "sourceKey": "KKR|greenhouse||stage",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "KKR",
@@ -1438,9 +1563,9 @@
         "sourceKey": "KKR|greenhouse||staged",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "ING",
@@ -1455,15 +1580,26 @@
         "lastSuccessAt": null
       },
       {
-        "company": "Ardian",
-        "board": "ArdianCareers",
-        "sourceKey": "Ardian|workday|ardian.wd103.myworkdayjobs.com|ArdianCareers",
+        "company": "FactSet",
+        "board": "FactSetCareers",
+        "sourceKey": "FactSet|workday|factset.wd108.myworkdayjobs.com|FactSetCareers",
         "provider": "workday",
         "status": "deferred",
         "count": null,
-        "lastAttemptAt": "2026-12-28T06:52:27Z",
+        "lastAttemptAt": "2026-12-28T16:52:56Z",
         "error": "Rate-limit cooldown active; no new request sent",
-        "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00",
+        "nextEligibleAt": "2026-12-28T22:54:09.945609+00:00",
+        "lastSuccessAt": null
+      },
+      {
+        "company": "Ardian",
+        "board": "ArdianCareers",
+        "sourceKey": "Ardian|workday|ardian.wd103.myworkdayjobs.com|ArdianCareers",
+        "status": "failed",
+        "count": null,
+        "checkedAt": "2026-12-28T16:52:56Z",
+        "provider": "workday",
+        "error": "UAE search unavailable: HTTP Error 429: Too Many Requests",
         "lastSuccessAt": null
       },
       {
@@ -1477,6 +1613,17 @@
         "error": "Rate-limit cooldown active; no new request sent",
         "nextEligibleAt": "2026-12-28T12:53:33.640866+00:00",
         "lastSuccessAt": null
+      },
+      {
+        "company": "Bank of New York Mellon",
+        "board": "BNY-Careers",
+        "sourceKey": "Bank of New York Mellon|oracle|eofe.fa.us2.oraclecloud.com|BNY-Careers",
+        "status": "partial",
+        "count": 0,
+        "checkedAt": "2026-12-28T16:52:56Z",
+        "provider": "oracle",
+        "warning": "UAE keyword scan; no closure inferred. ",
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Union Bancaire Privée (UBP)",
@@ -1495,9 +1642,9 @@
         "sourceKey": "Strategy&|greenhouse||strategyandmiddleeast",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "HSBC",
@@ -1506,9 +1653,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 4,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "HSBC",
@@ -1517,9 +1664,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 2,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Evercore",
@@ -1528,9 +1675,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Evercore",
@@ -1539,9 +1686,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "L.E.K. Consulting",
@@ -1550,9 +1697,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "SMBC",
@@ -1561,9 +1708,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Fitch Ratings",
@@ -1572,9 +1719,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Abu Dhabi Investment Authority",
@@ -1583,11 +1730,11 @@
         "provider": "workable",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "scanMode": "complete",
         "totalBoardPostingsScanned": 10,
         "warning": "",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Emirates Investment Authority",
@@ -1596,11 +1743,11 @@
         "provider": "workable",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "scanMode": "complete",
         "totalBoardPostingsScanned": 7,
         "warning": "",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       },
       {
         "company": "Aldar",
@@ -1609,15 +1756,26 @@
         "provider": "lever",
         "status": "ok",
         "count": 5,
-        "checkedAt": "2026-12-28T06:52:27Z",
+        "checkedAt": "2026-12-28T16:52:56Z",
         "scanMode": "complete",
         "totalBoardPostingsScanned": 17,
         "warning": "",
-        "lastSuccessAt": "2026-12-28T06:52:27Z"
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
+      },
+      {
+        "company": "Americana Restaurants",
+        "board": "CX_3002",
+        "sourceKey": "Americana Restaurants|oracle|fa-eucb-saasfaprod1.fa.ocs.oraclecloud.com|CX_3002",
+        "status": "partial",
+        "count": 0,
+        "checkedAt": "2026-12-28T16:52:56Z",
+        "provider": "oracle",
+        "warning": "UAE keyword scan; no closure inferred. ",
+        "lastSuccessAt": "2026-12-28T16:52:56Z"
       }
     ],
     "note": "Only successfully completed full-board scans are comprehensive for a configured feed. Workday geographic fallback scans are partial and may miss UAE jobs. Other employer portals need separate monitoring; missing deadlines remain blank.",
-    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG, Qube Research & Technologies, EQT, Verition Fund Management, Marshall Wace, Warburg Pincus, Standard Bank Group, NAMAA, ATOMS, Careem, Masdar, Visa, KKR, KKR, Strategy&, Abu Dhabi Investment Authority, Emirates Investment Authority, Aldar. Geographic partial: Goldman Sachs, JPMorgan Chase, JPMorgan Chase, Rothschild & Co, Fidelity International, Bank of America, Jefferies, Citi, Barclays, PwC Deals, PwC Consulting, Accor, Lazard, BlackRock, Schroders, DAMAC, DP World, Wasl, Chalhoub Group, talabat, DP World, Bank of America, Grant Thornton, Union Bancaire Privée (UBP), HSBC, HSBC, Evercore, Evercore, L.E.K. Consulting, SMBC, Fitch Ratings. Other employers: official career portals."
+    "sourceCoverage": "Verified complete: Roland Berger, Point72, Schonfeld Strategic Advisors, Addepar, Teneo, Guidepoint, Third Bridge, Swissquote, General Atlantic, TPG, Qube Research & Technologies, EQT, ExodusPoint Capital, Verition Fund Management, Marshall Wace, Marshall Wace, Warburg Pincus, Standard Bank Group, NAMAA, ATOMS, Careem, Masdar, Visa, Man Group, KKR, KKR, Strategy&, Abu Dhabi Investment Authority, Emirates Investment Authority, Aldar. Geographic partial: Goldman Sachs, JPMorgan Chase, JPMorgan Chase, Rothschild & Co, Fidelity International, Bank of America, Jefferies, Citi, Barclays, PwC Deals, PwC Consulting, Accor, Lazard, BlackRock, Schroders, Ares Management, Emaar, DAMAC, DP World, Wasl, Chalhoub Group, Savills Middle East, talabat, DP World, RBC Capital Markets, Grant Thornton, Bank of New York Mellon, Union Bancaire Privée (UBP), HSBC, HSBC, Evercore, Evercore, L.E.K. Consulting, SMBC, Fitch Ratings, Americana Restaurants. Other employers: official career portals."
   },
   "jobs": [
     {
@@ -1649,7 +1807,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -1698,7 +1856,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -1768,7 +1926,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -1838,7 +1996,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -1885,9 +2043,9 @@
       "source": "official_board",
       "sourceKey": "Accor|official_board|careers.accor.com|Employer listings",
       "sourceBoard": "Accor",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.accor.com/global/en/jobs?la=25.2048493&ln=Dubai+-+United+Arab+Emirates&lo=55.2707828&lr=1&options=&page=1&q=finance",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T20:07:47Z",
@@ -1963,9 +2121,9 @@
       "source": "official_board",
       "sourceKey": "Accor|official_board|careers.accor.com|Employer listings",
       "sourceBoard": "Accor",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.accor.com/global/en/jobs?la=25.2048493&ln=Dubai+-+United+Arab+Emirates&lo=55.2707828&lr=1&options=&page=1&q=finance",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T20:07:47Z",
@@ -2117,7 +2275,7 @@
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T01:43:02Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -2209,7 +2367,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2295,7 +2453,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2380,7 +2538,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2469,7 +2627,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2558,7 +2716,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2640,8 +2798,8 @@
       },
       "description": "This site stores cookies on your device that contain information about you and your preferences. Strictly Necessary cookies are always on and help our site run smoothly. Others help create customised experiences. If you choose to not make a choice, you will be opted out of all cookies except Strictly Necessary cookies. You can access your preferences at any time by clicking 'View Cookie / Data Protection Notice'. Cookie Policy\nAccept all cookies I accept the cookie policy Disable non-essential cookies I would like to opt out of cookies Read more Read more about our cookie policy\nSkip to content\nReturn to search results\nInvestment Banking 2027 Full-time Analyst - Dubai\nPlease note the maximum number of applications that you can submit per recruitment season is 8.\nYou are only allowed to submit:\n- 3 applications in total to U.S. and Canada programs\n- 2 applications in total to APAC programs\n- 2 applications in total to LATAM programs\n- EMEA applicants are limited to 1 application per recruitment season. Once your application has been submitted, you will be unable to apply to any additional EMEA programs.\nProgram ID\n15283\nRegion\nEurope, Middle East & Africa\nLocation\nUnited Arab Emirates\nCity\nDubai\nProgram\nGlobal Investment Banking Program\nProgram type\nFull time\nEntry level\nAnalyst\nProgram description\nInvestment Banking 2027 Analyst\nDubai, UAE\nAbout Us\nAt Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. Responsible Growth is how we run our company and how we deliver for our clients, teammates, communities, and shareholders every day.\nOne of the keys to driving Responsible Growth is being a great place to work for our teammates around the world. We are devoted to being a diverse and inclusive workplace for everyone. We hire individuals with a broad range of backgrounds and experiences and invest heavily in our teammates and their families by offering competitive benefits to support their physical, emotional, and financial well-being.\nBank of America believes both in the importance of working together and offering flexibility to our employees. We use a multi-faceted approach for flexibility, depending on the various roles in our organisation.\nWorking at Bank of America will give you a great career with opportunities to learn, grow and make an impact, along with the power to make a difference. Join us!\nThe team:\nThe Investment Banking division is organised across industry, country, and product coverage teams. Industry teams include Consumer and Retail; Natural Resources; Financial Institutions; Healthcare; Multi-Industries; Real Estate, Gaming and Leisure; and Technology, Media and Telecoms amongst others. Country teams are partially or fully based in regional offices, and work across industries and products. Coverage teams work together with product specialists and industry experts across the Investment Banking division to provide solutions to our clients on a range of strategic topics covering corporate finance, mergers and acquisitions and capital markets advice.\nProgramme Overview\nOur Analyst programme is designed to offer you a broad and exciting experience within Investment Banking.\nTraining and Development\nYour training and development are our top priority with extensive formal training offered at the start of the programme in addition to on-the-job support, educational speaker events and mentorship throughout.\nResponsibilities:\nAs a Full-Time Analyst, your key tasks and responsibilities may include but are not limited to:\nWork on projects alongside bankers in specific industry, product and country coverage groups providing you with a unique learning opportunity\nHelp the team deliver solutions to clients leveraging the full spectrum of the bank's capabilities\nActively contribute to the preparation of client presentations and underlying financial analysis\nBuild relationships, knowledge and experience that will open doors to a wide range of future career opportunities\nActively participate in executing transactions, including work with clients as well as representatives of other investment banks and other advisors\nEligibility\nCandidates must be either recent graduates or in their final year of study at an accredited college or university, and must have completed all degree requirements and graduated prior to joining the Graduate Analyst programme in April or July 2027\nPrior investment banking experience, including full-time roles or internships, is valued, particularly if gained in the region\nWhat we are looking for\nEssential:\nFluency in English is essential for all roles\nYou will need to demonstrate drive, innovation, and a genuine interest in the financial markets\nTeamwork, leadership, and problem-solving skills, plus creativity are key qualities, as is the ability to work in a fast-paced environment, multi-task and interact with a variety of people\nDisplay analytical and problem-solving skills\nInfluence decisions and outcomes through effective communication and interpersonal skills\nDemonstrate integrity and ethics by earning other’s trust and respect through consistent honesty and professionalism in all interactions\nDesired:\nAs the role is a regional Middle East and North Africa (MENA) coverage role, knowledge of the region, the constituent countries, and a general understanding of the investment banking market is required\nA strong understanding of corporate finance and ability to apply concepts in real work settings is required\nOur recruitment process\nAnalyst internship and full-time recruiting takes place on a rolling basis once our applications are open. Assessments often begin before the deadline, so it is best to submit your application early as this will give you the best chance of being considered for the role.\nWe care deeply about shaping the world of work to be an equal and inclusive one – and that starts with our recruitment process. We know just how important and valuable it is to have a wide range of skills, backgrounds and experiences shaping our work and ideas. We welcome applicants from all backgrounds, and we are proud to focus on attracting, retaining, and developing diverse talent within Bank of America. Together, we aim to mirror the customers, clients, and communities we serve.\nWe are an equal opportunities employer and ensure that no applicant is subject to less favourable treatment on the grounds of gender, gender identity or gender reassignment, marital or civil partner status, race, religion or belief, colour, nationality, ethnic or national origins, age, sexual orientation, being pregnant or on maternity leave, socio-economic background, responsibilities for dependents, physical or mental disability. The Bank selects candidates for interview based on their skills, qualifications, and experience.\nWhat if I need workplace adjustments?\nWe are committed to ensuring our online application process provides an equal employment opportunity to all job seekers. If you need a workplace adjustment to search for a job opening, need help completing your application or video interview, please email juniortalentemea@bofa.com and let us know. We will get back to you within two business days.\nWe offer a competitive Salary and Benefits package\nApplication Deadline\nDecember 31 2026\nView Cookie / Data Protection Notice\nConnect with us :\nConnect with us on linkedin\nConnect with us on twitter\nConnect with us on youtube\nCareers for experienced professionals\nAbout us\nPrivacy & security\nPay transparency\nEEO statement\nMerrill Lynch makes available products and services offered by Merrill Lynch, Pierce, Fenner & Smith, Incorporated (MLPF&S), a registered broker-dealer and Member Securities Investor Protection Corporation (SIPC) , and other subsidiaries of Bank of America Corporation.\n© Bank of America Corporation. All rights reserved.",
       "sourceBoard": "Bank of America",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/jobboard/vacancy/1/adv/",
       "jdCheck": {
         "status": "verified",
@@ -2809,9 +2967,9 @@
       "source": "official_board",
       "sourceKey": "Barclays|official_board|search.jobs.barclays|Employer listings",
       "sourceBoard": "Barclays",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://search.jobs.barclays/search-jobs/?alrpm=290557-292224&orgIds=13015",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -2888,9 +3046,9 @@
       "source": "official_board",
       "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
       "sourceBoard": "BlackRock",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:24:21Z",
@@ -2969,7 +3127,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:23:00Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "detailsCheckedAt": "2026-12-27T22:51:38Z",
       "manualVerifiedAt": "2026-12-27T21:23:00Z",
       "deadline": "2027-01-31",
@@ -3003,7 +3161,7 @@
       ],
       "note": "Older posting newly captured in tracker, not newly published. Actual application form opened on 27 December. Confirm graduation year and any prior BlackRock application. FAQ: https://careers.blackrock.com/en/candidate-faqs-emea",
       "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
       "jdCheck": {
         "status": "verified",
@@ -3064,9 +3222,9 @@
       "source": "official_board",
       "sourceKey": "BlackRock|official_board|careers.blackrock.com|EMEA early careers and international programmes",
       "sourceBoard": "BlackRock",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.blackrock.com/search-jobs?k=2027&orgIds=45831",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:24:21Z",
@@ -3697,9 +3855,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -3770,9 +3928,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-25",
       "firstSeenAt": "2026-12-25T13:58:55Z",
@@ -3973,9 +4131,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -5463,7 +5621,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -5535,7 +5693,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -5605,7 +5763,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -5862,9 +6020,9 @@
       "source": "official_board",
       "sourceKey": "Fitch Ratings|official_board|careers.fitch.group|Dubai listings",
       "sourceBoard": "Fitch Ratings",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.fitch.group/search/?q=&locationsearch=Dubai",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -5954,7 +6112,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "detailsCheckedAt": "2026-12-27T21:40:40Z",
       "publishedAt": "2026-09-07",
       "deadline": "",
@@ -6023,7 +6181,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "detailsCheckedAt": "2026-12-28T06:52:27Z",
       "publishedAt": "2026-11-25",
       "deadline": "",
@@ -6094,7 +6252,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "detailsCheckedAt": "2026-12-28T06:52:27Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -6163,7 +6321,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "detailsCheckedAt": "2026-12-28T06:52:27Z",
       "publishedAt": "2026-08-15",
       "deadline": "",
@@ -6301,9 +6459,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -6365,9 +6523,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -6435,9 +6593,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -6501,9 +6659,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -6570,9 +6728,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -6637,9 +6795,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -6710,9 +6868,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -6862,9 +7020,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Abu Dhabi listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Abu+Dhabi&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -6929,9 +7087,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -7016,9 +7174,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -7082,9 +7240,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -7167,9 +7325,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -7235,9 +7393,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Abu Dhabi listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Abu+Dhabi&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -7320,7 +7478,7 @@
       "firstSeen": "2026-12-08",
       "firstSeenAt": "2026-12-08T18:00:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "detailsCheckedAt": "2026-12-27T05:56:56Z",
       "publishedAt": "2026-12-03",
       "deadline": "",
@@ -7385,8 +7543,8 @@
       "sourceKey": "Jefferies|official_board|jefferies.tal.net|Campus",
       "description": "Skip to content\nIntern and Entry-Level Programs\nReturn to search results\n2027 Investment Banking Off Cycle Internship Programme - Dubai, MENA (January - June 2027)\nCandidates are limited to one application per recruiting cycle. We encourage you to carefully review all available roles and opportunities before submitting your application. Applications cannot be transferred between opportunities once submitted, and withdrawing an application will not permit you to apply to another role during the same recruiting cycle.\nOpportunity ID\n1838\nRegion\nEMEA\nLocation\nDubai\nBusiness unit(s)\nInvestment Banking\nProgram type\nOff-Cycle Internship\nJob description\nPlease note: EMEA off-cycle internships are posted in line with local recruitment cycles throughout the year. You can only make one application (globally) per recruitment season; duplicate profiles will not be reviewed.\nRecruitment Timelines:\nStart Date: We are looking for a January 2027 start. You will be based in our Dubai office.\nIndicative Recruiting Timelines: on a rolling basis from October\nAbout Jefferies:\nJefferies is a leading global, full-service investment banking and capital markets firm that provides advisory, sales and trading, research and wealth and asset management services. With more than 47 offices in 21 countries around the world, we offer insights and expertise to investors, companies and governments.\nOur talented professionals provide a full range of advisory and underwriting services through creative and idea-driven M&A, leveraged finance, equity & equity-linked financing and restructuring & recapitalization solutions. With approximately 1,300 investment banking professionals we provide global coverage across all products and sectors.\nMENA Team Overview:\nJefferies’ MENA IB Group offers a full range of investment banking services to a wide range of companies across many sectors, including M&A ECM and DCM. Established in late 2023, the MENA Investment Banking Group has grown to a team of approximately 10–15 bankers, providing bankers with significant responsibility and the opportunity to be entrepreneurial, creative and actively involved in building the franchise as the business continues to expand.\nWhat you can expect:\nJefferies Investment Banking Interns have a unique opportunity to gain insight into a global, client-focused investment bank and experience an entrepreneurial environment where employees have the opportunity to make an immediate impact and gain recognition.\nOur Interns are exposed to the breadth of Jefferies’ offering across investment banking products and leading industry expertise by working closely with senior bankers on pitches and live deals. Our lean deal team structure will not only provide you with unparalleled hands-on experience, it will help you develop lasting personal and professional relationships with peers and senior bankers that will serve as the foundation for a successful career.\nIn addition to performing fundamental analysis and research into companies and markets, Interns are challenged to think creatively, offer their input, and add value to the team from day one. As with everyone at Jefferies, Interns are expected to pursue their projects with excellence, a collaborative spirit, and with the highest levels of integrity.\nResponsibilities may include, but are not limited to:\nPerforming financial valuation, discounted cash flow and multiples-based analysis\nBuilding and operating financial models\nPreparing pitchbooks and live deal materials, such as management presentations, offering memorandums and prospectuses\nConducting industry and product research\nAnalysing detailed corporate and financial information\nParticipating in the execution of M&A, equity and debt transactions\nInteraction with clients, potential buyers etc.\nHelping to build out the MENA business / office and franchise\nRequirements:\nSuccessful candidates must show an ability to work as part of a global team, with a self-starting approach to problem solving, quantitative skills, accuracy, flexibility, reliability, dedication, and enthusiasm\nExcellent academic credentials and professional drive\nPrevious investment banking / corporate finance experience is an advantage\nAbility to work under pressure and demonstrate a passion for excellence\nProficiency in MS Excel and PowerPoint\nFluency in Arabic is an advantage\nBoth attention to detail and the ability to see the bigger picture\nWhat we like to offer you:\nWe would like to offer you a long term internship within the Investment Banking MENA team. You will be based in our Dubai office.\nEqual Employment Opportunity and Reasonable Accommodations\nAt Jefferies, we are committed to building a culture that provides opportunities for all employees regardless of our differences and supports a workforce that is reflective of the communities where we work and live. As a result, we are able to pool our collective insights and intelligence to provide fresh and innovative thinking for our clients.\nJefferies is committed to creating and sustaining a workforce that welcomes individuals from all backgrounds to apply. Our employment decisions are made without regard to race, creed, color, national origin, ancestry, religion, pregnancy, age, medical condition, physical or mental disability, marital status, domestic partner status, sex, sexual orientation, gender, gender identity or expression, veteran or military status, genetic information, reproductive health decisions, or any other factor protected by applicable law. We are committed to hiring the most qualified applicants and complying with all federal, state, and local equal employment opportunity laws. As part of this commitment, Jefferies will extend reasonable accommodations to individuals with disabilities, as required by applicable law.\nView Data Protection Notice\n⚠ Important Message - Fraud Alert / Alerta de Fraude / Alerte à la Fraude\nWe have been made aware of bad actors holding themselves out as Jefferies representatives targeting individuals around the world.\nMore Info ⌃ ×\nImportant Message – Fraud Alert / Alerta de Fraude / Alerte à la Fraude\nJefferies has recently learned that unknown persons are using the Jefferies name and the names and photographs of Jefferies employees, without authorization, to offer investment clubs or other investments or employment to individuals around the world, likely for fraudulent purposes. The persons are using the Jefferies name to impersonate Jefferies on fake websites, fake mobile device software, unauthorized accounts on WhatsApp, Telegram and Instagram and unauthorized promotional items such as water bottles and other items, often in Portuguese. Jefferies does not solicit investors through WhatsApp or other social media .\nAuthentic Jefferies emails are sent only from the Jefferies.com domain (for example jdoe@je f feries.com ).\nJefferies only uses the following authentic mobile applications:\nhttps://play.google.com/store/apps/details?id=com.netxinvestor.jefferies&hl=en_US\nhttps://play.google.com/store/apps/details?id=com.meetmax.jefferies&hl=en_US\nhttps://apps.apple.com/us/app/jefferies-conferences-events/id1620227495\nhttps://apps.apple.com/us/app/jefferies-wealth-management/id1502973867\nhttps://apps.apple.com/us/app/jprime/id975164890\nhttps://apps.apple.com/us/app/jefferies-client-portal/id1575735244\nOur authentic social media accounts are located at:\nhttps://linkedin.com/company/Jefferies\nhttps://twitter.com/Jefferies\nhttps://www.instagram.com/Jefferies\nYou should verify that any messages you received were sent from jefferies.com, or via official Jefferies mobile applications listed above, and not from social media accounts.\nFor additional guidance, see the following government agency alerts (additional government/police guidance may be available in your country):\nUS Securities and Exchange Commission / Investor.gov:\nhttps://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/beware-fraudsters-impersonating-investment-professionals-and-firms-investor-alert\nUS Federal Bureau of Investigation / Business and Investment Fraud:\nhttps://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/business-and-investment-fraud\nUnited Kingdom / Action Fraud Reporting Centre\nhttps://www.actionfraud.police.uk/a-z-of-fraud/investment-fraud\n----------------------------------------------------------------------\nPortuguês\nO Jefferies tomou conhecimento recentemente de que pessoas desconhecidas estão utilizando o nome do Jefferies, bem como os nomes e fotografias de seus funcionários, sem autorização, para oferecer clubes de investimento, outras oportunidades de investimento ou emprego a indivíduos ao redor do mundo — provavelmente com fins fraudulentos.\nEssas pessoas estão se passando pelo Jefferies por meio de sites falsos, aplicativos móveis falsos, contas não autorizadas no WhatsApp, Telegram e Instagram, além de materiais promocionais não autorizados, como garrafas de água e outros itens, frequentemente em português. O Jefferies não solicita investidores por meio do WhatsApp ou outras redes sociais .\nOs e-mails legítimos do Jefferies são enviados apenas a partir do domínio jefferies.com (por exemplo: jdoe@jefferies.com ).\nO Jefferies utiliza apenas os seguintes aplicativos móveis oficiais:\nNossas contas oficiais nas redes sociais estão localizadas em:\nVocê deve verificar se qualquer mensagem recebida foi enviada a partir do domínio jefferies.com , e não por redes sociais ou aplicativos não listados acima.\nPara orientações adicionais, consulte os alertas das seguintes agências governamentais (podem haver orientações adicionais disponíveis em seu país):\nUS Securities and Exchange Commission / Investor.gov\nFBI / Fraudes Empresariais e de Investimento\nReino Unido / Action Fraud Reporting Centre\nPolítica Federal do Brasil\nhttps://www.gov.br/pf/pt-br/canais_atendimento/comunicacao-de-crimes\nEspañol\nRecientemente, Jefferies tomó conocimiento de que personas desconocidas han utilizado, sin autorización, la marca de Jefferies y los nombres y las fotografías de sus empleados para ofrecer clubes de inversión u otras inversiones, o empleos, a personas de todo el mundo, probablemente con fines fraudulentos. Estas personas utilizan la marca de Jefferies para simular ser la empresa en sitios web falsos, en software móviles falsos, cuentas no autorizadas de WhatsApp, Telegram e Instagram y elementos de promoción no autorizados, tales como botellas de agua y otros artículos, a menudo en idioma portugués. Jefferies no capta inversores a través de WhatsApp u otras redes sociales.\nLos correos electrónicos de Jefferies verdaderos se envían únicamente desde el dominio Jefferies.com (por ejemplo: jdoe@jefferies.com ).\nEstas son las únicas aplicaciones móviles auténticas que utiliza Jefferies:\nLas URL de nuestras redes sociales auténticas son las siguientes:\nAl recibir cualquier tipo de mensaje, siempre verifique que haya sido enviado desde el dominio Jefferies.com o a través de alguna de las aplicaciones móviles de Jefferies indicadas arriba, y no desde cuentas de redes sociales.\nPara conocer más información, lea las siguientes alertas emitidas por agencias gubernamentales (es posible que en su país existan guías adicionales por parte de su gobierno o policía local):\nComisión de Bolsa y Valores de los Estados Unidos / Investor.gov:\nBuró Federal de Investigaciones / Fraudes Comerciales y de Inversiones:\nCentro de Denuncias de Acción contra el Fraude del Reino Unido:\nFrançais\nJefferies a récemment appris que des inconnus utilisaient sans autorisation le nom de Jefferies ainsi que les noms et photographies de ses employés, pour proposer des clubs d'investissement, d'autres investissements ou des emplois à des personnes du monde entier, probablement à des fins frauduleuses. Ils utilisent le nom de Jefferies pour se faire passer pour Jefferies sur de faux sites web, de faux logiciels pour appareils mobiles, des comptes non autorisés sur WhatsApp, Telegram et",
       "sourceBoard": "Jefferies",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://jefferies.tal.net/candidate/jobboard/vacancy/2/adv/?clear=1",
       "firstSeenAt": "2026-10-29",
       "jdCheck": {
@@ -7464,7 +7622,7 @@
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "detailsCheckedAt": "2026-12-27T22:51:38Z",
       "publishedAt": "2026-12-14",
       "deadline": "2027-02-24",
@@ -7864,7 +8022,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:37:00Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -7963,7 +8121,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -8031,9 +8189,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -8102,9 +8260,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -8158,9 +8316,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -8169,21 +8327,36 @@
       "detailsCheckedAt": "2026-12-27T21:23:00Z",
       "manualVerifiedAt": "2026-12-27T21:23:00Z",
       "jdCheck": {
-        "status": "pending",
+        "status": "unavailable",
         "fields": {
           "publishedAt": {
-            "status": "pending"
+            "status": "unavailable",
+            "sourceUrl": "https://careers.pwc.com/job/Dubai-FY27-Consulting-AI-Research-Engineer-Manager-UAE/1462460833/",
+            "lastAttemptStatus": "unavailable",
+            "lastAttemptAt": "2026-12-28T16:54:10Z"
           },
           "deadline": {
-            "status": "pending"
+            "status": "unavailable",
+            "sourceUrl": "https://careers.pwc.com/job/Dubai-FY27-Consulting-AI-Research-Engineer-Manager-UAE/1462460833/",
+            "lastAttemptStatus": "unavailable",
+            "lastAttemptAt": "2026-12-28T16:54:10Z"
           },
           "description": {
-            "status": "pending"
+            "status": "unavailable",
+            "sourceUrl": "https://careers.pwc.com/job/Dubai-FY27-Consulting-AI-Research-Engineer-Manager-UAE/1462460833/",
+            "lastAttemptStatus": "unavailable",
+            "lastAttemptAt": "2026-12-28T16:54:10Z"
           },
           "eligibility": {
-            "status": "pending"
+            "status": "unavailable",
+            "sourceUrl": "https://careers.pwc.com/job/Dubai-FY27-Consulting-AI-Research-Engineer-Manager-UAE/1462460833/",
+            "lastAttemptStatus": "unavailable",
+            "lastAttemptAt": "2026-12-28T16:54:10Z"
           }
-        }
+        },
+        "lastAttemptAt": "2026-12-28T16:54:10Z",
+        "error": "Readable individual JD not established",
+        "nextEligibleAt": "2026-12-29T16:54:10Z"
       }
     },
     {
@@ -8197,9 +8370,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -8270,9 +8443,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -8326,9 +8499,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -8396,9 +8569,9 @@
       "source": "official_board",
       "sourceKey": "PwC Consulting|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Consulting",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Consulting&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -8634,9 +8807,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -8685,38 +8858,68 @@
       "company": "PwC Deals",
       "url": "https://careers.pwc.com/job/Dubai-Deals%2C-Performance-&-Restructuring-Services-Manager-%28UAE%29/1463901533/",
       "location": "UAE",
-      "description": "",
+      "description": "We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\nModify Cookie Preferences\nAccept All Cookies\nSkip to main content\nView Profile\nRegister\nSearch by Keyword\nSearch by Location\nClear\nSelect how often (in days) to receive an alert:\nCreate Alert\n×\nDeals, Performance & Restructuring Services - Manager (UAE)\nApply now »\nDate: Dec 7, 2026\nLocation: Dubai, AE\nCompany: PwC MiddleEast\nAbout Us\nWith offices in 152 countries and nearly 328,000 professionals, we are one of the world’s leading professional services networks, helping organisations and individuals create lasting value through Assurance, Tax and Advisory services. For over 40 years, we have contributed to the Middle East’s transformation journey, partnering with governments and businesses to deliver sustainable solutions. Today, more than 12,000 of us across Bahrain, Egypt, Iraq, Jordan, Kuwait, Lebanon, Libya, Oman, Palestine, Qatar, Saudi Arabia and the UAE are shaping the region’s future.\nLine of Service Overview\nOur Deals practice helps organisations create, realise, and protect value throughout the deal lifecycle. We provide strategic advice and execution support across mergers and acquisitions, restructuring, and capital projects, enabling clients to make informed decisions and achieve sustainable growth.\nBusiness Unit Overview\nPerformance & Restructuring (P&R) focuses on helping businesses navigate financial distress, improve performance, and manage stakeholder expectations. We deliver solutions that preserve value, optimise operations, and support clients through complex restructuring and turnaround situations.\nHow You’ll Contribute\nAs a P&R Manager, you’ll work as part of a team of problem solvers, helping to solve complex business issues from strategy to execution. Responsibilities include but are not limited to:\nWorking within a team helping manage financial restructuring engagements, including independent business reviews, cash flow reviews, contingency planning and insolvency mandates, managing workstreams, and supporting senior team members in delivery.\nConducting detailed financial analysis, cash flow modelling, and scenario planning, including stress-testing integrated business plans.\nDeveloping and implementing turnaround strategies for underperforming businesses\nManaging stakeholder communications and supporting in negotiations with lenders, investors, and regulators\nPreparing high-quality reports and presentations for senior management and external stakeholders\nCoaching and developing junior team members, fostering a culture of collaboration and excellence\nDriving business development initiatives and contributing to proposals and client pitches\nEnsuring compliance with regulatory requirements and PwC quality standards\nLeveraging digital tools and analytics to enhance client solutions\nBuilding trusted relationships with clients and acting as a key point of contact throughout engagements\nWhat You’ll Bring\n6–8 years of experience in restructuring, corporate finance, or related advisory roles\nBachelor’s degree in Accounting, Finance, Economics, or a related field; a Master’s degree is a plus\nProfessional certifications such as ACA, ACCA, CFA, or equivalent are highly desirable\nStrong technical skills in financial analysis, modelling, and performance analysis\nExcellent stakeholder management and negotiation skills\nAbility to lead teams and manage multiple projects under tight deadlines\nStrong communication and presentation skills in English; Arabic is an advantage\nHigh level of integrity and commitment to delivering quality outcomes\nProficiency in digital tools and data analytics\nYour flexibility to travel up to 40% of the time. This means we may require you to work away from your base office location on a regular basis and frequent overnight stays may be required.\nHow You’ll Make a Difference\nAt PwC Middle East, we expect all our people to embody the skills and behaviours of The PwC Professional framework, helping us deliver on our strategy while growing and developing as leaders at every level.\nWhy You’ll Love Working at PwC\nAt PwC Middle East, you’ll find more than just a job – you’ll build a meaningful career, supported by rewards and benefits that help you thrive. We offer competitive pay, comprehensive benefits, and programs that promote well-being, balance, and personal growth. You’ll have access to continuous learning, digital upskilling, and a collaborative environment that values innovation, mentorship, and diversity. Are you ready to make a difference? Want to unlock new value by applying your unique perspective and talents? You can grow exponentially here. Discover more about Life at PwC Middle East.\nView All Jobs\nOpens in a new tab.\n© 2017 - 2026 PwC. All rights reserved. PwC refers to the PwC network and/or one or more of its member firms, each of which is a separate legal entity. Please see www.pwc.com/structure for further details.\nCookie Consent Manager\nWhen you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. Because we respect your right to privacy, you can choose not to allow some types of cookies. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer.\nRequired Cookies\nThese cookies are required to use this website and can't be turned off.\nShow More Details\nProvider Description Enabled\nSAP as service provider\nWe use the following session cookies, which are all required to enable the website to function:\n\"route\" is used for session stickiness\n\"careerSiteCompanyId\" is used to send the request to the correct data center\n\"JSESSIONID\" is placed on the visitor's device during the session so the server can identify the visitor\n\"Load balancer cookie\" (actual cookie name may vary) prevents a visitor from bouncing from one instance to another\nCookies from provider SAPasserviceprovider are required and cannot be turned off\nConfirm My Choices",
       "programme": "Full-time / other",
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
       "status": "active",
       "eligibilityFlags": [],
-      "detailsCheckedAt": "2026-12-27T21:23:00Z",
+      "detailsCheckedAt": "2026-12-28T16:54:10Z",
       "manualVerifiedAt": "2026-12-27T21:23:00Z",
       "jdCheck": {
-        "status": "pending",
+        "status": "verified",
         "fields": {
           "publishedAt": {
-            "status": "pending"
+            "status": "not_disclosed",
+            "sourceUrl": "https://careers.pwc.com/job/Dubai-Deals%2C-Performance-&-Restructuring-Services-Manager-%28UAE%29/1463901533/",
+            "lastAttemptStatus": "not_disclosed",
+            "lastAttemptAt": "2026-12-28T16:54:10Z"
           },
           "deadline": {
-            "status": "pending"
+            "status": "not_disclosed",
+            "sourceUrl": "https://careers.pwc.com/job/Dubai-Deals%2C-Performance-&-Restructuring-Services-Manager-%28UAE%29/1463901533/",
+            "lastAttemptStatus": "not_disclosed",
+            "lastAttemptAt": "2026-12-28T16:54:10Z"
           },
           "description": {
-            "status": "pending"
+            "status": "verified",
+            "value": "We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.\nModify Cookie Preferences\nAccept All Cookies\nSkip to main content\nView Profile\nRegister\nSearch by Keyword\nSearch by Location\nClear\nSelect how often (in days) to receive an alert:\nCreate Alert\n×\nDeals, Performance & Restructuring Services - Manager (UAE)\nApply now »",
+            "evidence": "Employer individual detail page",
+            "sourceUrl": "https://careers.pwc.com/job/Dubai-Deals%2C-Performance-&-Restructuring-Services-Manager-%28UAE%29/1463901533/",
+            "lastAttemptStatus": "verified",
+            "lastAttemptAt": "2026-12-28T16:54:10Z",
+            "verifiedAt": "2026-12-28T16:54:10Z"
           },
           "eligibility": {
-            "status": "pending"
+            "status": "verified",
+            "value": [
+              "Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies.",
+              "6–8 years of experience in restructuring, corporate finance, or related advisory roles",
+              "Bachelor’s degree in Accounting, Finance, Economics, or a related field",
+              "a Master’s degree is a plus",
+              "However, blocking some types of cookies may impact your experience of the site and the services we are able to offer."
+            ],
+            "evidence": "Explicit eligibility/requirement excerpts from individual JD",
+            "sourceUrl": "https://careers.pwc.com/job/Dubai-Deals%2C-Performance-&-Restructuring-Services-Manager-%28UAE%29/1463901533/",
+            "lastAttemptStatus": "verified",
+            "lastAttemptAt": "2026-12-28T16:54:10Z",
+            "verifiedAt": "2026-12-28T16:54:10Z"
           }
-        }
-      }
+        },
+        "lastAttemptAt": "2026-12-28T16:54:10Z",
+        "checkedAt": "2026-12-28T16:54:10Z",
+        "sourceUrl": "https://careers.pwc.com/job/Dubai-Deals%2C-Performance-&-Restructuring-Services-Manager-%28UAE%29/1463901533/",
+        "method": "Employer individual detail page"
+      },
+      "descriptionSourceUrl": "https://careers.pwc.com/job/Dubai-Deals%2C-Performance-&-Restructuring-Services-Manager-%28UAE%29/1463901533/",
+      "criteria": {}
     },
     {
       "id": "board-6a658eb61571416762",
@@ -8729,9 +8932,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -8800,9 +9003,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -8856,9 +9059,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-23",
       "firstSeenAt": "2026-12-23T19:00:00Z",
@@ -8929,9 +9132,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -9002,9 +9205,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -9073,9 +9276,9 @@
       "source": "official_board",
       "sourceKey": "PwC Deals|official_board|careers.pwc.com|Employer listings",
       "sourceBoard": "PwC Deals",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careers.pwc.com/search/?q=Deals&locationsearch=Dubai",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -9354,7 +9557,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "jdCheck": {
         "status": "unavailable",
@@ -9418,7 +9621,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "jdCheck": {
         "status": "unavailable",
@@ -9482,8 +9685,8 @@
       "description": "Dubai Global Advisory internship in the Debt Advisory and Restructuring team. Support financing transactions across industries, capital structure analysis, debt raising and recapitalisations. The team considers corporate finance experience with clear interest in debt advisory or restructuring. Demonstrate strong academics, numerical analysis, attention to detail and coordination under tight deadlines. Tools include Excel, PowerPoint, Word and research platforms such as Capital IQ, Bloomberg and FactSet. English fluency is required. Arabic and regional transaction experience are advantageous.",
       "note": "Official employer opportunity page listed and linked to application on 27 December. Exact work authorization, start day and application cap require confirmation. Previously recorded deadline retained; current direct ATS detail no longer displays date.",
       "sourceBoard": "Rothschild & Co",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://rothschildandco.tal.net/vx/mobile-0/appcentre-1/brand-4/spa-1/candidate/jobboard/vacancy/2",
       "firstSeenAt": "2026-12-22",
       "detailsCheckedAt": "2026-12-27T21:23:00Z",
@@ -9532,9 +9735,9 @@
       "source": "official_board",
       "sourceKey": "SMBC|official_board|careersemea.smbcgroup.com|Dubai listings",
       "sourceBoard": "SMBC",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "lastSeen": "2026-12-28",
-      "boardSeenAt": "2026-12-28T06:52:27Z",
+      "boardSeenAt": "2026-12-28T16:52:56Z",
       "boardUrl": "https://careersemea.smbcgroup.com/search/?q=&locationsearch=Dubai",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -9620,7 +9823,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "deadlineSource": "",
       "jdCheck": {
         "status": "unavailable",
@@ -9762,7 +9965,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -9834,7 +10037,7 @@
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -9926,7 +10129,7 @@
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -10019,7 +10222,7 @@
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
       "lastSeen": "2026-12-28",
-      "lastSeenAt": "2026-12-28T06:52:27Z",
+      "lastSeenAt": "2026-12-28T16:52:56Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",

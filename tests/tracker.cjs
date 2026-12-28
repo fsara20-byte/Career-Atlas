@@ -25,6 +25,37 @@ for(let k of run('Object.keys(pages)')){run("go('"+k+"')");assert(elements.root.
 run('jobs.forEach(j=>{role(j);editApp(j);prepare(j)});companies.forEach(company);healthPanel();backup();findAll();contact();editApp(null);hide()')
 async function submit(form,values,id=''){await events.submit({target:{dataset:{form,id},values},preventDefault(){}})}
 const click=(act,id='')=>events.click({target:{closest(){return {dataset:{act,id}}}}});
+
+console.log('15-day deduplicated snapshot:',run('jobs.filter(views.New).length'));
+run(`var originalRaw=rawJobs.slice();var sampleDay=n=>new Date(Date.parse(today())-n*86400000).toISOString().slice(0,10);
+for(let i=0;i<45;i++)rawJobs.push({id:'recent-test-'+i,company:'Sample Bank',title:'Analyst Fixture '+i,location:'Dubai',firstSeen:today(),status:'active',url:'https://example.com/jobs/'+i,requisitionId:'t'+i});
+rawJobs.push({id:'recent-edge',company:'Sample Bank',title:'Recent published test',publishedAt:sampleDay(14),firstSeen:sampleDay(16),status:'archived'},{id:'old-edge',company:'Sample Bank',title:'Old test',publishedAt:sampleDay(15),firstSeen:sampleDay(16),status:'active'},{id:'detected-edge',company:'Sample Bank',title:'Old posting detected recently',publishedAt:sampleDay(40),firstSeen:sampleDay(14),status:'archived'});
+saved.entries['job:recent-test-0']={applied:true,stage:'Interview scheduled',notes:'Notes fixture'};
+saved.entries['job:recent-test-1']={hidden:true};
+saved.custom['manual-test']={company:'Sample Bank',title:'Analyst Fixture 2',location:'Dubai',url:'https://example.com/jobs/2'};
+saved.entries['job:manual-test']={applied:true,ref:'t2',notes:'Manual application fixture'};
+saved.custom['manual-conflict']={company:'Sample Bank',title:'Analyst Fixture 3',location:'Dubai'};
+saved.entries['job:manual-conflict']={applied:true,ref:'different-reference',notes:'Different requisition'};
+build();go('dashboard','New')`);
+assert.equal(run("views.New(byId('recent-edge'))"),true);
+assert.equal(run("views.New(byId('old-edge'))"),false);
+assert.equal(run("views.New(byId('detected-edge'))"),true);
+assert.equal(run("views.New(byId('recent-test-0'))&&views.New(byId('recent-test-1'))"),true);
+assert.equal(run("applicationFor(byId('recent-test-2')).id"),'manual-test');
+assert.equal(run("applicationFor(byId('recent-test-3'))"),null);
+assert(elements.root.innerHTML.includes('Analyst Fixture 44'));
+assert(elements.root.innerHTML.includes('data-act="application" data-id="recent-test-0"'));
+run("go('openings','New')");
+assert(elements.root.innerHTML.includes('Analyst Fixture 44'));
+assert.equal((elements.root.innerHTML.match(/class="op full"/g)||[]).length,run("jobs.filter(views.New).length"));
+click('application','recent-test-0');
+assert.equal(run("page"),'applications');
+assert(elements.drawer.innerHTML.includes('Notes fixture'));
+click('application','manual-test');
+assert(elements.drawer.innerHTML.includes('Manual application fixture'));
+run("rawJobs.splice(0,rawJobs.length,...originalRaw);for(const id of ['recent-test-0','recent-test-1','manual-test','manual-conflict']){delete saved.entries['job:'+id];delete saved.custom[id]}build();hide();go('dashboard')");
+console.log('15-day boundary, all rows, applied note links and requisition conflict checks OK');
+
 (async()=>{
 let job='synthetic-fixture';
 run("rawJobs.push({company:'Sample Bank',title:'Internship',id:'synthetic-fixture',startDate:'2027-02',duration:'6 months',status:'active',lastSeen:today()});build()");

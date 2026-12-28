@@ -295,3 +295,6 @@ button.primary:hover,.primary:hover{background:#104c40}
 /* Never let a long employer title, application stage or task dictate page width. */
 .panel,.grid,.stack,.identity,.search,.tabs,.chips,.filterBar,.dateText,.role-location,.role-published,.role-deadline,.role-actions,.formgrid,.titleRow{min-width:0;max-width:100%}
 .op>*,.app>*,.firm>*,.contact>*,.line>*{min-width:0;overflow-wrap:anywhere}
+
+/* Applied status opens the existing private application record. */
+button.appliedLink{border:0;cursor:pointer;align-items:center;gap:4px;text-align:left;font:inherit;font-size:10.8px;font-weight:600;padding:3px 7px;min-height:0;box-shadow:none}button.appliedLink:hover{text-decoration:underline;background:#cdebe0}button.appliedLink:focus-visible{outline:2px solid #15735b;outline-offset:2px}

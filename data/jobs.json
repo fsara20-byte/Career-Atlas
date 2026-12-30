@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T06:44:33Z",
-    "lastAttemptAt": "2026-12-30T06:44:33Z",
+    "generatedAt": "2026-12-30T10:35:34Z",
+    "lastAttemptAt": "2026-12-30T10:35:34Z",
     "jdEnrichment": {
       "lastRunAt": "2026-12-30T06:45:32Z",
       "attempted": 52,
@@ -106,9 +106,9 @@
       },
       "note": "JD-only checks. Pending/unavailable are not evidence of missing dates or closure. Verified values are retained when later checks fail."
     },
-    "lastSuccessfulAt": "2026-12-30T06:44:33Z",
-    "scanMode": "slot0",
-    "feedsAttemptedLastRun": 64,
+    "lastSuccessfulAt": "2026-12-30T10:35:34Z",
+    "scanMode": "fast",
+    "feedsAttemptedLastRun": 27,
     "configuredFeeds": 152,
     "hostCooldowns": {
       "careers.alvarezandmarsal.com": 1798634692.981168,
@@ -264,10 +264,10 @@
         "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 212,
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "MUFG",
@@ -301,9 +301,9 @@
         "sourceKey": "Point72|greenhouse||point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Bank of America",
@@ -418,9 +418,9 @@
         "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Addepar",
@@ -428,9 +428,9 @@
         "sourceKey": "Addepar|greenhouse||addepar1",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-30T03:06:11Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-30T03:06:11Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Teneo",
@@ -438,9 +438,9 @@
         "sourceKey": "Teneo|greenhouse||teneolinkedin",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Guidepoint",
@@ -829,9 +829,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Fidelity International",
@@ -862,9 +862,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Citi",
@@ -873,9 +873,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 2,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Barclays",
@@ -884,9 +884,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "HSBC",
@@ -1193,10 +1193,10 @@
         "sourceKey": "Standard Bank Group|smartrecruiters||StandardBankGroup",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "provider": "smartrecruiters",
-        "totalBoardPostings": 121,
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "totalBoardPostings": 123,
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "BlackRock",
@@ -1242,9 +1242,9 @@
         "sourceKey": "NAMAA|greenhouse||namaa",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "ATOMS",
@@ -1252,9 +1252,9 @@
         "sourceKey": "ATOMS|greenhouse||cssmerge",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Careem",
@@ -1262,9 +1262,9 @@
         "sourceKey": "Careem|greenhouse||careem",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Cobblestone Energy",
@@ -1655,9 +1655,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 7,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "KKR",
@@ -1665,9 +1665,9 @@
         "sourceKey": "KKR|greenhouse||stage",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "KKR",
@@ -1675,9 +1675,9 @@
         "sourceKey": "KKR|greenhouse||staged",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "abrdn",
@@ -1814,9 +1814,9 @@
         "sourceKey": "Strategy&|greenhouse||strategyandmiddleeast",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "HSBC",
@@ -1825,9 +1825,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 4,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "HSBC",
@@ -1836,9 +1836,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 2,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Evercore",
@@ -1847,9 +1847,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Evercore",
@@ -1858,9 +1858,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "L.E.K. Consulting",
@@ -1869,9 +1869,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "SMBC",
@@ -1880,7 +1880,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": "2026-12-29T19:58:45Z"
       },
@@ -1891,9 +1891,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Abu Dhabi Investment Authority",
@@ -1902,11 +1902,11 @@
         "provider": "workable",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "scanMode": "complete",
         "totalBoardPostingsScanned": 10,
         "warning": "",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Emirates Investment Authority",
@@ -1915,11 +1915,11 @@
         "provider": "workable",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "scanMode": "complete",
         "totalBoardPostingsScanned": 7,
         "warning": "",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Aldar",
@@ -1928,11 +1928,11 @@
         "provider": "lever",
         "status": "ok",
         "count": 5,
-        "checkedAt": "2026-12-30T06:44:33Z",
+        "checkedAt": "2026-12-30T10:35:34Z",
         "scanMode": "complete",
         "totalBoardPostingsScanned": 17,
         "warning": "",
-        "lastSuccessAt": "2026-12-30T06:44:33Z"
+        "lastSuccessAt": "2026-12-30T10:35:34Z"
       },
       {
         "company": "Americana Restaurants",
@@ -2001,7 +2001,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -2050,7 +2050,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2120,7 +2120,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2190,7 +2190,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2469,7 +2469,7 @@
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -2854,7 +2854,7 @@
       "sourceKey": "Aldar|lever|api.lever.co|aldar",
       "status": "active",
       "requisitionId": "f5340ed5-e29b-4597-8ae9-3046ad82b2f2",
-      "description": "JOB PURPOSE\nExecuting effective financial forecasting and planning, including monitoring and tracking divisional and projects’ financial performance\nQuarterly performance and KPIs review\nFinancial analysis for new business proposals\nPreparation of FP&A presentations and reports for the Management\nThis role is for a UAE National\nROLES AND RESPONSIBILITIES\nBusiness Planning & Forecasting\nAssist in the preparation, update and overall management of the 5-year Business Plan & financial projections\nMonitor the Business Plan and Forecast for deviations, keep the plan updated for quarterly changes, and escalate changes to the Management as necessary\nSupport the Management in planning capital allocation by building financial models, to ensure that adequate funds are available and investments appropriately valued\nPrepare Management reports and presentations (funding requirements, valuations, capital allocation and surplus capital, scenario/sensitivity analysis, dividend analysis, and other financial analysis)\nMonthly Business Update\nAssist in the preparation and management of the Monthly Business Update report, in coordination with all the relevant corporate functions, teams and divisions\nPresentation of the results to the Management\nQuarterly Performance and KPI Review\nPreparation and development of the quarterly performance reports and KPIs for various projects and divisions, in coordination with the Financial Reporting and Development teams\nNew Developments/Projects/JVs/Ventures Financial analysis\nProvide financial analysis in line with internal policies for new business proposals, focusing on valuation, funding requirements and returns\nFinancial Policies\nAssist in updating, monitoring and reviewing internal financial policies\nRELATED YEAR OF EXPERIENCE\nMin of 6+ years of related experience in corporate finance/financial analysis\nFIELD OF EXPERIENCE\nAdvanced corporate finance and investment analysis experience\nGood understanding of IFRS accounting for a real estate developer preferrable\nTECHNICAL AND INTERPERSONAL SKILLS\nExcellent Excel modeling and PowerPoint drafting skills\nExcellent analytical skills and attention to detail\nHigh level of professional and personal ethical standards\nStrong communication and interpersonal skills (verbal and written), adept at building strong relationships and teamwork\nStrong time management capabilities\nQUALIFICATION\nBachelor’s degree in finance, management or economics from a reputable university\nProfessional financial qualification is preferred e.g., CFA, MBA, CIMA, CMA, CPA, etc.",
+      "description": "JOB PURPOSE Executing effective financial forecasting and planning, including monitoring and tracking divisional and projects’ financial performance Quarterly performance and KPIs review Financial analysis for new business proposals Preparation of FP&A presentations and reports for the Management This role is for a UAE National ROLES AND RESPONSIBILITIES Business Planning & Forecasting Assist in the preparation, update and overall management of the 5-year Business Plan & financial projections Monitor the Business Plan and Forecast for deviations, keep the plan updated for quarterly changes, and escalate changes to the Management as necessary Support the Management in planning capital allocation by building financial models, to ensure that adequate funds are available and investments appropriately valued Prepare Management reports and presentations (funding requirements, valuations, capital allocation and surplus capital, scenario/sensitivity analysis, dividend analysis, and other financial analysis) Monthly Business Update Assist in the preparation and management of the Monthly Business Update report, in coordination with all the relevant corporate functions, teams and divisions Presentation of the results to the Management Quarterly Performance and KPI Review Preparation and development of the quarterly performance reports and KPIs for various projects and divisions, in coordination with the Financial Reporting and Development teams New Developments/Projects/JVs/Ventures Financial analysis Provide financial analysis in line with internal policies for new business proposals, focusing on valuation, funding requirements and returns Financial Policies Assist in updating, monitoring and reviewing internal financial policies RELATED YEAR OF EXPERIENCE Min of 6+ years of related experience in corporate finance/financial analysis FIELD OF EXPERIENCE Advanced corporate finance and investment analysis experience Good understanding of IFRS accounting for a real estate developer preferrable TECHNICAL AND INTERPERSONAL SKILLS Excellent Excel modeling and PowerPoint drafting skills Excellent analytical skills and attention to detail High level of professional and personal ethical standards Strong communication and interpersonal skills (verbal and written), adept at building strong relationships and teamwork Strong time management capabilities QUALIFICATION Bachelor’s degree in finance, management or economics from a reputable university Professional financial qualification is preferred e.g., CFA, MBA, CIMA, CMA, CPA, etc.",
       "guidance": {
         "showcase": [
           "Highlight financial analysis, valuation projects and transaction exposure."
@@ -2872,7 +2872,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2940,7 +2940,7 @@
       "sourceKey": "Aldar|lever|api.lever.co|aldar",
       "status": "active",
       "requisitionId": "2c241407-acb5-4d0c-839b-4131cae09d4e",
-      "description": "Job Purpose\nLead portfolio-wide programme planning, governance and performance management across the D-Sell development portfolio. Establish and maintain integrated portfolio plans, monitor delivery performance, risks and dependencies, ensure compliance with Compass Gateway governance, and provide executive reporting that enables timely decision-making and successful delivery of Aldar's development pipeline.\nJob Responsibilities\nPortfolio Planning & Performance\nDevelop and maintain integrated portfolio programmes across all D-Sell projects.\nMonitor critical milestones, dependencies, programme health, schedule performance and delivery KPIs across the portfolio.\nDrive planning consistency across all D-Sell Pods.\nProduce executive portfolio dashboards and performance reports.\nIdentify strategic delivery risks, escalate issues and recommend mitigation actions.\nGovernance & Portfolio Assurance\nReview Gateway submissions for planning completeness and programme readiness.\nEnsure compliance with Development Management planning standards, governance requirements and reporting obligations.\nCoordinate executive governance forums, portfolio reviews and reporting cycles.\nProvide independent oversight of portfolio planning quality and delivery readiness.\nStakeholder Alignment & Continuous Improvement\nCoordinate planning activities across Design, Delivery, Procurement, Commercial and Finance.\nFacilitate cross-functional alignment on programme priorities, sequencing and critical dependencies.\nDrive continuous improvement of portfolio planning processes, methodologies and governance.\nChampion digital planning tools, AI-enabled reporting and the adoption of portfolio management best practices.\nLeadership & Capability Development\nLead and develop the portfolio planning function and team capability.\nFoster a high-performance, collaborative and continuous improvement culture.\nBuild organisational capability by embedding lessons learned and standard planning practices.\nKey Measures of Success\n95% of portfolio reports delivered on time\nPortfolio schedule variance maintained within agreed tolerance\n95% Gateway planning compliance\nReduction in cross-project planning conflicts\nExecutive stakeholder satisfaction\nWorking Conditions\nOffice-based (Abu Dhabi HQ), with periodic site visits.\nExperience, Skills & Qualifications\nYears of Experience\n14+ years in programme, portfolio or project controls within real estate development or major infrastructure\nMinimum 6 years leading portfolio planning\nTechnical Skills\nProgramme management\nPrimavera P6 / MS Project\nPortfolio reporting\nRisk management\nPower BI / Oracle / AI-enabled reporting tools\nInterpersonal Skills\nStrategic thinker with a highly structured approach to work\nExcellent communicator, capable of building and nurturing partnerships across key stakeholders to build collective spirit towards shared development objectives\nQualifications\nBachelor's degree in Engineering, Construction or Project Management\nMaster's degree preferred\nPMP or equivalent certification preferred",
+      "description": "Job Purpose Lead portfolio-wide programme planning, governance and performance management across the D-Sell development portfolio. Establish and maintain integrated portfolio plans, monitor delivery performance, risks and dependencies, ensure compliance with Compass Gateway governance, and provide executive reporting that enables timely decision-making and successful delivery of Aldar's development pipeline. Job Responsibilities Portfolio Planning & Performance Develop and maintain integrated portfolio programmes across all D-Sell projects. Monitor critical milestones, dependencies, programme health, schedule performance and delivery KPIs across the portfolio. Drive planning consistency across all D-Sell Pods. Produce executive portfolio dashboards and performance reports. Identify strategic delivery risks, escalate issues and recommend mitigation actions. Governance & Portfolio Assurance Review Gateway submissions for planning completeness and programme readiness. Ensure compliance with Development Management planning standards, governance requirements and reporting obligations. Coordinate executive governance forums, portfolio reviews and reporting cycles. Provide independent oversight of portfolio planning quality and delivery readiness. Stakeholder Alignment & Continuous Improvement Coordinate planning activities across Design, Delivery, Procurement, Commercial and Finance. Facilitate cross-functional alignment on programme priorities, sequencing and critical dependencies. Drive continuous improvement of portfolio planning processes, methodologies and governance. Champion digital planning tools, AI-enabled reporting and the adoption of portfolio management best practices. Leadership & Capability Development Lead and develop the portfolio planning function and team capability. Foster a high-performance, collaborative and continuous improvement culture. Build organisational capability by embedding lessons learned and standard planning practices. Key Measures of Success 95% of portfolio reports delivered on time Portfolio schedule variance maintained within agreed tolerance 95% Gateway planning compliance Reduction in cross-project planning conflicts Executive stakeholder satisfaction Working Conditions Office-based (Abu Dhabi HQ), with periodic site visits. Experience, Skills & Qualifications Years of Experience 14+ years in programme, portfolio or project controls within real estate development or major infrastructure Minimum 6 years leading portfolio planning Technical Skills Programme management Primavera P6 / MS Project Portfolio reporting Risk management Power BI / Oracle / AI-enabled reporting tools Interpersonal Skills Strategic thinker with a highly structured approach to work Excellent communicator, capable of building and nurturing partnerships across key stakeholders to build collective spirit towards shared development objectives Qualifications Bachelor's degree in Engineering, Construction or Project Management Master's degree preferred PMP or equivalent certification preferred",
       "guidance": {
         "showcase": [
           "Quantified achievements and analytical projects."
@@ -2958,7 +2958,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -3025,7 +3025,7 @@
       "sourceKey": "Aldar|lever|api.lever.co|aldar",
       "status": "active",
       "requisitionId": "cde758c6-7342-4ea8-8d67-c27f297d3f1b",
-      "description": "JOB PURPOSE\nSupport the timely and accurate financial close, consolidation and reporting of multiple entities and ledgers in accordance with IFRS and Group requirements\nAssist in maintaining financial data and general ledger integrity, including reconciliations, financial statements and audit requirements\nSupport the use of AI-enabled and digital finance tools to improve reporting efficiency, accuracy and financial analysis\nROLES AND RESPONSIBILITIES\nGroup Consolidation & Financial Reporting\nSupport monthly, quarterly and annual Group consolidation and financial reporting\nAssist with reporting submissions, account mapping, intercompany eliminations and Group-level adjustments\nPrepare consolidation schedules, reconciliations and supporting documentation\nCoordinate with subsidiaries and finance teams for accurate, timely information\nFinancial Close & General Ledger\nSupport monthly, quarterly and annual close across assigned entities and ledgers\nPrepare journals, accruals, provisions, reclassifications and period-end adjustments\nAssist in reviewing trial balances and identifying accounting or reporting discrepancies\nSupport accurate account mapping and financial reporting classifications\nReconciliations & Financial Controls\nPrepare and review general ledger, balance sheet and intercompany reconciliations\nFollow up on outstanding reconciliation items and support timely resolution\nAssist in maintaining accurate financial records and supporting documentation\nSupport compliance with Group policies, internal controls and reporting procedures\nAudit & Compliance\nSupport internal and external audits with schedules, reconciliations, financial statements and documentation\nAssist in responding to audit queries and coordinating required information\nSupport compliance with IFRS, statutory requirements and Group financial policies\nFinancial Analysis & Management Reporting\nAssist in preparing variance analysis, financial analysis and management reports\nSupport analysis of performance against budget, forecast and prior periods\nPrepare supporting analysis and commentary on key financial movements\nAssist with budget, forecast and cash-flow reporting requirements\nAI, Digital & Process Improvement\nUse approved AI-enabled, analytics and digital tools to support reconciliations, financial reporting and analysis\nAssist in identifying opportunities to automate repetitive finance activities\nSupport improvements to reporting processes, controls and ERP workflows\nApply appropriate validation and review to AI-generated outputs and insights\nRELATED YEAR OF EXPERIENCE\nMin of 6+ years of experience of financial accounting and management accounting experience\nFIELD OF EXPERIENCE\nExperience of accounting within real estate or related industry is preferred\nExperience in complex Group-wide accounting and reporting, preferably in a public company\nTECHNICAL AND INTERPERSONAL SKILLS\nGood knowledge of financial accounting, IFRS and financial reporting principles.\nGood understanding of general ledger, reconciliations and consolidation processes.\nProficiency in ERP systems, Excel and financial reporting tools; Oracle experience preferred.\nStrong analytical and problem-solving skills, with accuracy and attention to detail.\nWorking knowledge of AI-enabled and digital finance tools for analysis, reporting and process efficiency\nGood communication, stakeholder coordination and time-management skills.\nQUALIFICATION\nBachelor’s degree in accounting\nProfessional accounting qualification e.g., CPA, CIMA, CA, ACCA is preferred",
+      "description": "JOB PURPOSE Support the timely and accurate financial close, consolidation and reporting of multiple entities and ledgers in accordance with IFRS and Group requirements Assist in maintaining financial data and general ledger integrity, including reconciliations, financial statements and audit requirements Support the use of AI-enabled and digital finance tools to improve reporting efficiency, accuracy and financial analysis ROLES AND RESPONSIBILITIES Group Consolidation & Financial Reporting Support monthly, quarterly and annual Group consolidation and financial reporting Assist with reporting submissions, account mapping, intercompany eliminations and Group-level adjustments Prepare consolidation schedules, reconciliations and supporting documentation Coordinate with subsidiaries and finance teams for accurate, timely information Financial Close & General Ledger Support monthly, quarterly and annual close across assigned entities and ledgers Prepare journals, accruals, provisions, reclassifications and period-end adjustments Assist in reviewing trial balances and identifying accounting or reporting discrepancies Support accurate account mapping and financial reporting classifications Reconciliations & Financial Controls Prepare and review general ledger, balance sheet and intercompany reconciliations Follow up on outstanding reconciliation items and support timely resolution Assist in maintaining accurate financial records and supporting documentation Support compliance with Group policies, internal controls and reporting procedures Audit & Compliance Support internal and external audits with schedules, reconciliations, financial statements and documentation Assist in responding to audit queries and coordinating required information Support compliance with IFRS, statutory requirements and Group financial policies Financial Analysis & Management Reporting Assist in preparing variance analysis, financial analysis and management reports Support analysis of performance against budget, forecast and prior periods Prepare supporting analysis and commentary on key financial movements Assist with budget, forecast and cash-flow reporting requirements AI, Digital & Process Improvement Use approved AI-enabled, analytics and digital tools to support reconciliations, financial reporting and analysis Assist in identifying opportunities to automate repetitive finance activities Support improvements to reporting processes, controls and ERP workflows Apply appropriate validation and review to AI-generated outputs and insights RELATED YEAR OF EXPERIENCE Min of 6+ years of experience of financial accounting and management accounting experience FIELD OF EXPERIENCE Experience of accounting within real estate or related industry is preferred Experience in complex Group-wide accounting and reporting, preferably in a public company TECHNICAL AND INTERPERSONAL SKILLS Good knowledge of financial accounting, IFRS and financial reporting principles. Good understanding of general ledger, reconciliations and consolidation processes. Proficiency in ERP systems, Excel and financial reporting tools; Oracle experience preferred. Strong analytical and problem-solving skills, with accuracy and attention to detail. Working knowledge of AI-enabled and digital finance tools for analysis, reporting and process efficiency Good communication, stakeholder coordination and time-management skills. QUALIFICATION Bachelor’s degree in accounting Professional accounting qualification e.g., CPA, CIMA, CA, ACCA is preferred",
       "guidance": {
         "showcase": [
           "Quantified achievements and analytical projects."
@@ -3043,7 +3043,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -3114,7 +3114,7 @@
       "sourceKey": "Aldar|lever|api.lever.co|aldar",
       "status": "active",
       "requisitionId": "9cbfb6e3-1d37-4591-8349-3bf3cd79ec65",
-      "description": "JOB PURPOSE\nLead the Portfolio Management & Performance pillar, owning asset business plans, budgets, NOI, occupancy and capex across the I&L portfolio\nProvide independent portfolio intelligence and challenge of growth and operations performance to support investment and hold decisions\nThe role is for a UAE National only.\nROLES AND RESPONSIBILITIES\nAsset Business Plans & NOI\nOwn asset business plans, budgets, NOI, occupancy and capex targets for all operational assets\nAccept assets from Investment Management at close against the handover pack and track delivery against the underwriting case\nPrepare the operations handover pack (leases, budget, capex, warranties) for the Operations pillar\nReporting & KPIs\nDeliver financial reporting, the asset register, KPI dashboards and valuation insight\nLead quarterly portfolio reviews and re-forecasts; prepare Investment Committee documents\nIndependent Challenge & Insight\nProvide market, competitor and tenant insight to inform growth cases and Investment Management underwriting, without a parallel model\nIndependently challenge growth and operations performance against plan\nBusiness Planning & Recycling\nLead the annual business plan and budget with Group Finance\nPrepare hold, reposition or recycle recommendations for D4\nTeam Leadership\nLead and develop the Portfolio Management team\nRelated Years of Experience\n10+ years of relevant professional experience\nYears of Experience in Managerial Positions\n2+ years in managerial positions\nField(s) of Experience\nReal estate asset and portfolio management\nFinancial reporting, budgeting and valuation of income-generating assets\nIndustrial & logistics or commercial real estate markets\nBusiness and Interpersonal Skills\nFunctional: Financial Analysis; Real Estate Investments\nBusiness: Performance Measurement\nBehavioural: Analytical Thinking\nEducation Qualification\nBachelor’s degree in Finance, Real Estate, Economics or a related field\nMaster’s degree preferred",
+      "description": "JOB PURPOSE Lead the Portfolio Management & Performance pillar, owning asset business plans, budgets, NOI, occupancy and capex across the I&L portfolio Provide independent portfolio intelligence and challenge of growth and operations performance to support investment and hold decisions The role is for a UAE National only. ROLES AND RESPONSIBILITIES Asset Business Plans & NOI Own asset business plans, budgets, NOI, occupancy and capex targets for all operational assets Accept assets from Investment Management at close against the handover pack and track delivery against the underwriting case Prepare the operations handover pack (leases, budget, capex, warranties) for the Operations pillar Reporting & KPIs Deliver financial reporting, the asset register, KPI dashboards and valuation insight Lead quarterly portfolio reviews and re-forecasts; prepare Investment Committee documents Independent Challenge & Insight Provide market, competitor and tenant insight to inform growth cases and Investment Management underwriting, without a parallel model Independently challenge growth and operations performance against plan Business Planning & Recycling Lead the annual business plan and budget with Group Finance Prepare hold, reposition or recycle recommendations for D4 Team Leadership Lead and develop the Portfolio Management team Related Years of Experience 10+ years of relevant professional experience Years of Experience in Managerial Positions 2+ years in managerial positions Field(s) of Experience Real estate asset and portfolio management Financial reporting, budgeting and valuation of income-generating assets Industrial & logistics or commercial real estate markets Business and Interpersonal Skills Functional: Financial Analysis; Real Estate Investments Business: Performance Measurement Behavioural: Analytical Thinking Education Qualification Bachelor’s degree in Finance, Real Estate, Economics or a related field Master’s degree preferred",
       "guidance": {
         "showcase": [
           "Highlight financial analysis, valuation projects and transaction exposure."
@@ -3132,7 +3132,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -3201,7 +3201,7 @@
       "sourceKey": "Aldar|lever|api.lever.co|aldar",
       "status": "active",
       "requisitionId": "829cbda0-a570-439c-96eb-ed9c070fc4b7",
-      "description": "JOB PURPOSE\nSupport in retail leasing activities and budgeted income related to Aldar retail asset while achieving the retail leasing NOI targets\nROLES AND RESPONSIBILITIES\nProvide input to the tenant mix strategy\nSupport the Retail Asset management team in valuation assumptions related to new projects\nSupport in deal origination and negotiation on a strategic leasing basis\nAssist in sourcing and securing anchor and ancillary tenants\nWork with the Retail Delivery Team to ensure that the shops open on time\nProvide monthly update reports to the Senior manager Retail Leasing\nDevelop and implement a sourcing tenants' strategy\nNegotiate prices within/above range agreed with the Director - Retail Leasing\nIssue lease proposals to potential tenants\nObtain supporting documents for the lease processes such as trade license, passport copy, Power of Attorney, Article of Association etc.…required to draft Leases/Licenses until the signing of the lease documents and paying of all monies due (rent, service charges, marketing fees, deposits, fit out deposit etc.)\nTrack lease expiries and initiate lease renewals six months in advance\nSupport in the execution of the leasing plan, with the goal of maximizing value creation and improving the tenant mix\nPrepare annual budgetary review of the asset and recommend adjustment to market conditions if required\nAssess leasing issues on an on-going basis and recommend strategies to mitigate risk\nBe proactive to identify issues that may have meaningful economic consequences and work on finding solutions\nMaintain a comprehensive understanding of regional retailers and their portfolios\nOriginate and expand relationships with Middle East regional retailers\nWork collaboratively with the various stakeholder teams and executive management, as appropriate\nInitiate and oversee legal proceedings where legal action is required relating to tenancies\nCoordinate with Retail Delivery Team the design, graphics and fit out of retail units.\nEnsure CRM system meets Retail Leasing needs and liaise with IT/ERP on platform maintenance and update\nAssist peers in leasing activities with their projects\nRELATED YEARS OF EXPERIENCE\nMin of 10+ years of related experience in Retail Leasing\nYOE IN MANAGERIAL POSITION\nMin of 2+ years of experience in a similar managerial position heading a division / department\nFIELD OF EXPERIENCE\nSuper-regional / local malls, regional malls and community retail\nTECHNICAL AND INTERPERSONAL SKILLS\nExcellent knowledge of the total gamut of the international retail brands and exceptional relationship with the decision makers of the major retail groups / brand holders / Executives in the Middle East\nCapable of preparing the layout and outline of the retail facility, with the purpose of maximizing the rental and asset value of the project\nAble to formulate tenancy mix strategy for the project whilst being cognizant of the indigenous demographics and socio-economic retail spend of the catchment\nExcellent business relationship with the retailers in order to gain periodic market intelligence\nExperienced negotiator to ensure rentals are above the target rents, to maximize the asset value\nAn inherent team player with remarkable skills for interacting successfully at every level of hierarchy\nDemonstrated skills in building and maintaining strong relationships with internal and external stakeholders\nExcellent negotiation and persuasion skills\nExcellent conflict resolution/management skills\nExcellent communication and interpersonal skills\nExcellent relationship with major Middle East regional retailers\nLarge and diverse network of clients (especially within the UAE)\nQUALIFICATION\nBachelor’s degree in Urban Estate Management , Business Administration , ICSC or equivalent is preferred",
+      "description": "JOB PURPOSE Support in retail leasing activities and budgeted income related to Aldar retail asset while achieving the retail leasing NOI targets ROLES AND RESPONSIBILITIES Provide input to the tenant mix strategy Support the Retail Asset management team in valuation assumptions related to new projects Support in deal origination and negotiation on a strategic leasing basis Assist in sourcing and securing anchor and ancillary tenants Work with the Retail Delivery Team to ensure that the shops open on time Provide monthly update reports to the Senior manager Retail Leasing Develop and implement a sourcing tenants' strategy Negotiate prices within/above range agreed with the Director - Retail Leasing Issue lease proposals to potential tenants Obtain supporting documents for the lease processes such as trade license, passport copy, Power of Attorney, Article of Association etc.…required to draft Leases/Licenses until the signing of the lease documents and paying of all monies due (rent, service charges, marketing fees, deposits, fit out deposit etc.) Track lease expiries and initiate lease renewals six months in advance Support in the execution of the leasing plan, with the goal of maximizing value creation and improving the tenant mix Prepare annual budgetary review of the asset and recommend adjustment to market conditions if required Assess leasing issues on an on-going basis and recommend strategies to mitigate risk Be proactive to identify issues that may have meaningful economic consequences and work on finding solutions Maintain a comprehensive understanding of regional retailers and their portfolios Originate and expand relationships with Middle East regional retailers Work collaboratively with the various stakeholder teams and executive management, as appropriate Initiate and oversee legal proceedings where legal action is required relating to tenancies Coordinate with Retail Delivery Team the design, graphics and fit out of retail units. Ensure CRM system meets Retail Leasing needs and liaise with IT/ERP on platform maintenance and update Assist peers in leasing activities with their projects RELATED YEARS OF EXPERIENCE Min of 10+ years of related experience in Retail Leasing YOE IN MANAGERIAL POSITION Min of 2+ years of experience in a similar managerial position heading a division / department FIELD OF EXPERIENCE Super-regional / local malls, regional malls and community retail TECHNICAL AND INTERPERSONAL SKILLS Excellent knowledge of the total gamut of the international retail brands and exceptional relationship with the decision makers of the major retail groups / brand holders / Executives in the Middle East Capable of preparing the layout and outline of the retail facility, with the purpose of maximizing the rental and asset value of the project Able to formulate tenancy mix strategy for the project whilst being cognizant of the indigenous demographics and socio-economic retail spend of the catchment Excellent business relationship with the retailers in order to gain periodic market intelligence Experienced negotiator to ensure rentals are above the target rents, to maximize the asset value An inherent team player with remarkable skills for interacting successfully at every level of hierarchy Demonstrated skills in building and maintaining strong relationships with internal and external stakeholders Excellent negotiation and persuasion skills Excellent conflict resolution/management skills Excellent communication and interpersonal skills Excellent relationship with major Middle East regional retailers Large and diverse network of clients (especially within the UAE) QUALIFICATION Bachelor’s degree in Urban Estate Management , Business Administration , ICSC or equivalent is preferred",
       "guidance": {
         "showcase": [
           "Show client-facing projects and structured commercial problem solving.",
@@ -3221,7 +3221,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -3472,9 +3472,9 @@
       "source": "official_board",
       "sourceKey": "Barclays|official_board|search.jobs.barclays|Employer listings",
       "sourceBoard": "Barclays",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://search.jobs.barclays/search-jobs/?alrpm=290557-292224&orgIds=13015",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4435,9 +4435,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-25",
       "firstSeenAt": "2026-12-25T13:58:55Z",
@@ -4638,9 +4638,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -6221,7 +6221,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -6293,7 +6293,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -6363,7 +6363,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -6620,9 +6620,9 @@
       "source": "official_board",
       "sourceKey": "Fitch Ratings|official_board|careers.fitch.group|Dubai listings",
       "sourceBoard": "Fitch Ratings",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://careers.fitch.group/search/?q=&locationsearch=Dubai",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -7059,9 +7059,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7123,9 +7123,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7193,9 +7193,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7259,9 +7259,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7328,9 +7328,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7395,9 +7395,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7468,9 +7468,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7689,9 +7689,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Abu Dhabi listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Abu+Dhabi&q=",
       "firstSeen": "2026-12-29",
       "firstSeenAt": "2026-12-29T22:52:06Z",
@@ -7756,9 +7756,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -7843,9 +7843,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -7909,9 +7909,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -7994,9 +7994,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -8062,9 +8062,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Abu Dhabi listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Abu+Dhabi&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -8200,9 +8200,9 @@
       "source": "official_board",
       "sourceKey": "Jefferies|official_board|jefferies.tal.net|Campus",
       "sourceBoard": "Jefferies",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "lastSeen": "2026-12-30",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://jefferies.tal.net/candidate/jobboard/vacancy/2/adv/?clear=1",
       "firstSeen": "2026-12-29",
       "firstSeenAt": "2026-12-29T15:10:22Z",
@@ -8759,7 +8759,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:37:00Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -8841,7 +8841,7 @@
       "source": "greenhouse",
       "sourceBoard": "Point72",
       "status": "active",
-      "description": "ABOUT CUBIST\nCubist Systematic Strategies, an affiliate of Point72, deploys systematic, computer-driven trading strategies across multiple liquid asset classes, including equities, futures and foreign exchange. The core of our effort is rigorous research into a wide range of market anomalies, fueled by our unparalleled access to a wide range of publicly available data sources.\nROLE\nDynamically managing portfolio risk by evaluating historical and real-time strategy performance.\nOverseeing automated trade execution and monitoring transaction costs.\nSupervising a small team of researchers and developers on a daily basis.\nDesigning, researching, and managing sophisticated investment strategies by creating and engineering advance quantitative financial computer modeling systems to aid in analysis and research.\nPerforming research to acquire historical and production data sources needed to build investment models.\nDesigning and developing quantitative mathematical algorithms to link the diverse data sets from various providers.\nEngineering investment models that will make the buy and sell recommendations for the portfolios using advanced quantitative mathematic statistics and investment theory to design and program strategies that explicitly forecast risk, return, and trading costs.\nUsing quantitative models to value securities.\nConducting ongoing, cutting-edge quantitative research and analysis to enhance existing strategies and to expand into new markets.\nDeveloping aspects of successful statistical models, focusing on forecasting and optimization.\nExpanding trading universe and volume and expanding to other exchanges and products.\nREQUIREMENTS\nAdvance degree (Masters or Ph.D.) in a computational or analytical field.\nMinimum of 10 years’ experience developing, researching or implementing quantitative models for equities, futures and/or FX.\nHands on experience with all aspects of the research process, including methodology section, data collection and analysis, testing, prototyping, backtesting, and performance monitoring.\nInnovative, intellectually driven, with an intense curiosity about financial markets and human behavior.",
+      "description": "&lt;p&gt;&lt;strong&gt;ABOUT CUBIST&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Cubist Systematic Strategies, an affiliate of Point72, deploys systematic, computer-driven trading strategies across multiple liquid asset classes, including equities, futures and foreign exchange. The core of our effort is rigorous research into a wide range of market anomalies, fueled by our unparalleled access to a wide range of publicly available data sources.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;ROLE&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Dynamically managing portfolio risk by evaluating historical and real-time strategy performance.&lt;/li&gt;\n&lt;li&gt;Overseeing automated trade execution and monitoring transaction costs.&lt;/li&gt;\n&lt;li&gt;Supervising a small team of researchers and developers on a daily basis.&lt;/li&gt;\n&lt;li&gt;Designing, researching, and managing sophisticated investment strategies by creating and engineering advance quantitative financial computer modeling systems to aid in analysis and research.&lt;/li&gt;\n&lt;li&gt;Performing research to acquire historical and production data sources needed to build investment models.&lt;/li&gt;\n&lt;li&gt;Designing and developing quantitative mathematical algorithms to link the diverse data sets from various providers.&lt;/li&gt;\n&lt;li&gt;Engineering investment models that will make the buy and sell recommendations for the portfolios using advanced quantitative mathematic statistics and investment theory to design and program strategies that explicitly forecast risk, return, and trading costs.&lt;/li&gt;\n&lt;li&gt;Using quantitative models to value securities.&lt;/li&gt;\n&lt;li&gt;Conducting ongoing, cutting-edge quantitative research and analysis to enhance existing strategies and to expand into new markets.&lt;/li&gt;\n&lt;li&gt;Developing aspects of successful statistical models, focusing on forecasting and optimization.&lt;/li&gt;\n&lt;li&gt;Expanding trading universe and volume and expanding to other exchanges and products.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;REQUIREMENTS&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Advance degree (Masters or Ph.D.) in a computational or analytical field.&lt;/li&gt;\n&lt;li&gt;Minimum of 10 years’ experience developing, researching or implementing quantitative models for equities, futures and/or FX.&lt;/li&gt;\n&lt;li&gt;Hands on experience with all aspects of the research process, including methodology section, data collection and analysis, testing, prototyping, backtesting, and performance monitoring.&lt;/li&gt;\n&lt;li&gt;Innovative, intellectually driven, with an intense curiosity about financial markets and human behavior.&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;",
       "guidance": {
         "showcase": [
           "Show client-facing projects and structured commercial problem solving.",
@@ -8858,7 +8858,7 @@
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -10360,12 +10360,12 @@
       },
       "note": "Public SmartRecruiters employer posting; confirm eligibility and deadline.",
       "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
-      "detailsCheckedAt": "2026-12-28T06:52:27Z",
+      "detailsCheckedAt": "2026-12-30T10:35:34Z",
       "description": " Roland Berger, founded in 1967, is the only leading consultancy with German heritage and European origin. By joining Roland Berger, you choose an employer who has supported diversity of cultures, mentalities, and perspectives since its founding. We believe that great ideas and new perspectives are inspired by diverse teams from a variety of backgrounds. That's why we want you to be authentic, be yourself. Be the Original You.   Are you a motivated and analytical student looking to gain hands-on experience in strategy consulting? Join our team in  Abu Dhabi&#xa0; as a Consulting Intern and build a strong foundation in problem-solving, business analysis, and client engagement.    UAE Nationals ONLY   Collaborate with project teams on assignments for top companies in various industries  Conduct research and gather data to support project objectives  Assist in analyzing complex business problems and developing innovative solutions  Prepare presentations and reports to communicate findings and recommendations  Participate in client meetings and interviews to gather information and present results  Support the development of project deliverables, including strategic plans and organizational redesigns  Contribute to internal knowledge-building initiatives and team discussions  Assist in market analysis, production strategies, and sourcing optimization projects.     Bachelors Degree in Business Administration, STEM, Data Analytics  Excellent academic record   Applicant preferably based in Abu Dhabi   Demonstrated analytical and problem-solving skills  Excellent English and Arabic&#xa0;communication skills  Proficiency in Microsoft Excel and PowerPoint  Ability to work collaboratively in a fast-paced, team-oriented environment  Proactive, hard-working, and enthusiastic attitude with a willingness to learn  Confident and personable demeanor with a sense of humor  Adaptability and openness to feedback and continuous improvement  Strong time management and organizational skills  Ability to think critically and make data-driven decisions  Previous internship or relevant experience.     Start Date:  Immediate start   ",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "jdCheck": {
         "status": "unavailable",
@@ -10424,12 +10424,12 @@
       },
       "note": "Public SmartRecruiters employer posting; confirm eligibility and deadline.",
       "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
-      "detailsCheckedAt": "2026-12-28T06:52:27Z",
+      "detailsCheckedAt": "2026-12-30T10:35:34Z",
       "description": " Roland Berger, founded in 1967, is the only leading consultancy with German heritage and European origin. By joining Roland Berger, you choose an employer who has supported diversity of cultures, mentalities, and perspectives since its founding. We believe that great ideas and new perspectives are inspired by diverse teams from a variety of backgrounds. That's why we want you to be authentic, be yourself. Be the Original You.   Are you a motivated and analytical student looking to gain hands-on experience in strategy consulting? Join our team in  Dubai&#xa0; as a Consulting Intern and build a strong foundation in problem-solving, business analysis, and client engagement.   Collaborate with project teams on assignments for top companies in various industries  Conduct research and gather data to support project objectives  Assist in analyzing complex business problems and developing innovative solutions  Prepare presentations and reports to communicate findings and recommendations  Participate in client meetings and interviews to gather information and present results  Support the development of project deliverables, including strategic plans and organizational redesigns  Contribute to internal knowledge-building initiatives and team discussions  Assist in market analysis, production strategies, and sourcing optimization projects.     Bachelors Degree in Business Administration, STEM, Data Analytics  Excellent academic record   Applicant preferably based in Dubai   Demonstrated analytical and problem-solving skills  Excellent English and Arabic&#xa0;communication skills  Proficiency in Microsoft Excel and PowerPoint  Ability to work collaboratively in a fast-paced, team-oriented environment  Proactive, hard-working, and enthusiastic attitude with a willingness to learn  Confident and personable demeanor with a sense of humor  Adaptability and openness to feedback and continuous improvement  Strong time management and organizational skills  Ability to think critically and make data-driven decisions  Previous internship or relevant experience.     Start Date: Immediately  ",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "jdCheck": {
         "status": "unavailable",
@@ -10493,8 +10493,8 @@
       "description": "Dubai Global Advisory internship in the Debt Advisory and Restructuring team. Support financing transactions across industries, capital structure analysis, debt raising and recapitalisations. The team considers corporate finance experience with clear interest in debt advisory or restructuring. Demonstrate strong academics, numerical analysis, attention to detail and coordination under tight deadlines. Tools include Excel, PowerPoint, Word and research platforms such as Capital IQ, Bloomberg and FactSet. English fluency is required. Arabic and regional transaction experience are advantageous.",
       "note": "Official employer opportunity page listed and linked to application on 27 December. Exact work authorization, start day and application cap require confirmation. Previously recorded deadline retained; current direct ATS detail no longer displays date.",
       "sourceBoard": "Rothschild & Co",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
-      "boardSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
+      "boardSeenAt": "2026-12-30T10:35:34Z",
       "boardUrl": "https://rothschildandco.tal.net/vx/mobile-0/appcentre-1/brand-4/spa-1/candidate/jobboard/vacancy/2",
       "firstSeenAt": "2026-12-22",
       "detailsCheckedAt": "2026-12-27T21:23:00Z",
@@ -10633,7 +10633,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:24:21Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "deadlineSource": "",
       "jdCheck": {
         "status": "unavailable",
@@ -10775,7 +10775,7 @@
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -10830,7 +10830,7 @@
       "source": "greenhouse",
       "sourceBoard": "Teneo",
       "status": "active",
-      "description": "The Management Consulting Team at Teneo\nOur Management Consulting division advises senior leaders on strategic issues that define the success of their organisations. We combine rigorous analysis, commercial judgement and deep sector expertise with the broader capabilities of Teneo to help clients solve complex business challenges and deliver meaningful outcomes.\nWe work across a diverse range of sectors, including Consumer Goods, Healthcare, Leisure & Hospitality, Software, Transport and Telecom and Digital Infrastructure, amongst others. Within these markets, we provide strategic, operational, and due diligence support, advising FTSE 100 and Fortune 500 companies, key public-sector organisations, and leading private equity investors.\nKey Attributes\nAs a Director, you’ll be a key member of our senior team in Management Consulting team. Your focus will be on delivering exceptional outcomes for clients, while growing and developing our team. Working closely with Senior Managing Directors, you will establish and nurture client relationships, contribute to business development activities, and support the continued growth of the practice.\nYou will be an ambitious and commercially minded leader with experience advising senior executives on complex business challenges. You will bring a track record of delivering high-impact engagements, building trusted relationships, and leading high-performing teams across a range of strategic, operational and organisational topics.\nKey Responsibilities\nStructure and lead complex projects, working directly with a Managing Director\nDemonstrate a strong consulting skill set, leading complex analytical programmes, generating insight-driven recommendations for clients, and producing high quality written deliverables\nDevelop recommendations from initial hypothesis through to refinement and validation with senior colleagues and clients\nLead case teams on a day-to-day basis, including workload planning, delegation, coaching and development of junior colleagues\nLead and support business development activities, including identifying opportunities with existing and prospective clients, developing thought leadership, preparing proposals, and participating client pitches\nDevelop and maintain trusted relationships with senior client stakeholders, acting as a strategic advisor and ensuring the successful delivery of client engagements. Build lasting relationships beyond the scope of individual project engagements.\nLead client presentations and workshops, communicating complex ideas clearly and effectively to senior audiences\nBasic Qualifications\nBachelor’s degree or higher in any discipline\n10+ years’ relevant experience in a Strategy, Management Consulting or a related advisory environment\nDemonstrated experience leading complex client engagements and major strategic programmes\nProven track record of leading consulting teams and delivering high-quality client outcomes\nStrong analytical, problem-solving and quantitative skills\nExcellent written and verbal communication skills\nStrong stakeholder management, influencing and relationship-building skills\nExperience developing and managing senior client relationships\nDemonstrated leadership capabilities, including coaching and developing junior colleagues\nStrong commercial judgement and the ability to operate effectively in a fast-paced environment\nPreferred Qualifications\nFluency in Arabic\nEntrepreneurial mindset and approach to problem-solving\nExperience supporting business development activities, including proposal development, thought leadership and client pitches\nExperience working with public sector, or sovereign-linked organisations\nAdditional language capabilities at business communication level\nWhat we offer:\nBy advancing your career with our team, you'll enjoy unique benefits, including:\nChallenging and Diverse Projects – Work on high-impact projects that drive real change for leading organizations across multiple sectors\nCareer Growth and Learning – Build your career alongside experienced professionals that will support your development complemented by structured training programmes\nInternational Exposure – Gain exposure to global business challenges with opportunities to work on international projects across the region and across our offices\nAn Entrepreneurial Environment – Play a key role in shaping the growth, culture and future direction of a fast-growing practice, office and team\nCompetitive Compensation – Benefit from a highly competitive compensation package, with opportunities for performance-based bonuses and additional benefits\nAbout Teneo\nTeneo is the global CEO advisory firm. We partner with our clients globally to do great things for a better future.\nDrawing upon our global team and expansive network of senior advisors, we provide advisory services across our five business segments on a stand-alone or fully integrated basis to help our clients solve complex business challenges. Our clients include a significant number of the Fortune 100 and FTSE 100, as well as other corporations, financial institutions and organisations.\nOur full range of advisory services includes strategic communications, investor relations, financial transactions and restructuring, management consulting, physical and cyber risk, organisational design, board and executive search, geopolitics and government affairs, corporate governance and ESG.\nThe firm has more than 1,800 employees located in 50+ offices around the world.",
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;The Management Consulting Team at Teneo &lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;Our Management Consulting division advises senior leaders on strategic issues that define the success of their organisations. We combine rigorous analysis, commercial judgement and deep sector&amp;nbsp;expertise&amp;nbsp;with the broader capabilities of Teneo to help clients solve complex business challenges and deliver meaningful outcomes.&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;We work across a diverse&amp;nbsp;range&amp;nbsp;of sectors,&amp;nbsp;including Consumer Goods, Healthcare, Leisure &amp;amp; Hospitality, Software, Transport&amp;nbsp;and&amp;nbsp;Telecom and Digital Infrastructure, amongst others. Within these markets, we provide strategic, operational, and due diligence support, advising FTSE 100 and Fortune 500&amp;nbsp;companies, key public-sector organisations, and leading private equity&amp;nbsp;investors.&lt;/span&gt;&lt;span data-contrast=&quot;none&quot;&gt; &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt; &lt;/span&gt;&lt;span data-contrast=&quot;auto&quot;&gt; &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Key Attributes &lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;As a&amp;nbsp;Director, you’ll be a key member of our senior team in Management Consulting&amp;nbsp;team. Your focus will be on delivering exceptional outcomes for clients,&amp;nbsp;while growing and developing our team.&amp;nbsp;Working closely with Senior&amp;nbsp;Managing Directors, you will&amp;nbsp;establish and nurture client relationships, contribute to business development activities, and support the continued growth of the practice. &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;You will be an ambitious&amp;nbsp;and commercially minded leader with experience advising senior executives on complex business challenges. You will bring&amp;nbsp;a track record&amp;nbsp;of delivering high-impact engagements, building trusted relationships, and leading high-performing teams across a range of strategic,&amp;nbsp;operational&amp;nbsp;and organisational topics.&amp;nbsp; &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Key Responsibilities &lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;6&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Structure and lead&amp;nbsp;complex projects, working directly with a Managing Director&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;5&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Demonstrate a strong consulting skill set,&amp;nbsp;leading complex&amp;nbsp;analytical programmes, generating insight-driven recommendations&amp;nbsp;for clients,&amp;nbsp;and producing&amp;nbsp;high quality&amp;nbsp;written deliverables&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;2&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Develop&amp;nbsp;recommendations from&amp;nbsp;initial&amp;nbsp;hypothesis through to refinement and validation with senior colleagues and clients&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Lead&amp;nbsp;case teams on a day-to-day basis, including workload planning,&amp;nbsp;delegation,&amp;nbsp;coaching&amp;nbsp;and development&amp;nbsp;of&amp;nbsp;junior colleagues &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;3&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Lead and support business&amp;nbsp;development&amp;nbsp;activities, including&amp;nbsp;identifying opportunities with existing and prospective clients,&amp;nbsp;developing thought leadership,&amp;nbsp;preparing&amp;nbsp;proposals, and&amp;nbsp;participating&amp;nbsp;client&amp;nbsp;pitches &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;12&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Develop and&amp;nbsp;maintain&amp;nbsp;trusted relationships with senior client&amp;nbsp;stakeholders, acting as a strategic advisor and ensuring the successful delivery of client engagements. Build lasting relationships beyond the scope of individual project engagements.&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;8&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Lead&amp;nbsp;client&amp;nbsp;presentations&amp;nbsp;and workshops, communicating complex ideas clearly and effectively to senior audiences&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Basic Qualifications&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;11&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Bachelor’s degree or higher in any discipline&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;11&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;2&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;10+&amp;nbsp;years’ relevant experience&amp;nbsp;in&amp;nbsp;a Strategy,&amp;nbsp;Management&amp;nbsp;Consulting&amp;nbsp;or a related advisory environment&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;11&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;3&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;De",
       "guidance": {
         "showcase": [
           "Show client-facing projects and structured commercial problem solving.",
@@ -10847,7 +10847,7 @@
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -10922,7 +10922,7 @@
       "source": "greenhouse",
       "sourceBoard": "Teneo",
       "status": "active",
-      "description": "The Management Consulting Team at Teneo\nOur Management Consulting division advises senior leaders on strategic issues that define the success of their organisations. We combine rigorous analysis, commercial judgement and deep sector expertise with the broader capabilities of Teneo to help clients solve complex business challenges and deliver meaningful outcomes.\nWe work across a diverse range of sectors, including Consumer Goods, Healthcare, Leisure & Hospitality, Software, Transport and Telecoms and Digital Infrastructure, amongst others. Within these markets, we provide strategic, operational, and due diligence support, advising FTSE 100 and Fortune 500 companies, key public-sector organisations, and leading private equity investors.\nKey Attributes\nAs a Manager, you will be a high-performing member of the Teneo Consulting team, leading project delivery with the support of Managing Directors while developing and mentoring junior team members. You will combine strong analytical and problem-solving capabilities with commercial judgement, team leadership and a commitment to delivering exceptional outcomes for clients.\nKey Responsibilities\nStructure and lead smaller projects or significant workstreams within complex engagements\nDemonstrate a strong consulting skill set, leading complex research and analysis programmes, generating insights for clients and producing high quality written deliverables\nDevelop evidence-based recommendations from initial hypothesis through to refinement and validation with senior colleagues and clients\nLead case teams on a day-to-day basis, including workload planning and delegating, coaching and performance development of junior colleagues\nSupport Directors and Managing Directors in all aspects of Business Development, including developing thought leadership, drafting proposals, and attending pitches\nBuild trusted relationships with senior clients, managing day-to-day communications and escalating issues appropriately\nLead client presentations and workshops, communicating complex ideas clearly and effectively to senior audiences\nBasic Qualifications\nBachelor’s degree or higher in any discipline\n5+-7 years’ relevant experience in strategy or management consulting or a related advisory environment\nStrong analytical, problem-solving and quantitative skills\nExcellent written and verbal communication skills\nDemonstrated leadership, teamwork and people development experience\nStrong stakeholder management, influencing and relationship-building skills, with the ability to operate effectively in a fast-paced environment\nAbility to quickly establish credibility and build effective working relationships\nStrong attention to detail and a proactive approach to tackling unfamiliar challenges\nPreferred Qualifications\nFluency in Arabic\nExperience working with public sector, government or sovereign-linked organisations\nEntrepreneurial mindset and approach to problem-solving\nExposure to a variety of sectors or industries\nWhile sector specialisation is not required, sector preferences may be considered when allocating projects where capability is consistent across multiple sectors\nWhat we offer:\nBy advancing your career with our team, you'll enjoy unique benefits, including:\nChallenging and Diverse Projects – Work on high-impact projects that drive real change for leading organizations across multiple sectors\nCareer Growth and Learning – Build your career alongside experienced professionals that will support your development complemented by structured training programmes\nInternational Exposure – Gain exposure to global business challenges with opportunities to work on international projects across the region and across our offices\nAn Entrepreneurial Environment – Help build and shape the culture and ways of working in a fast-growing company, office, and team\nCompetitive Compensation – Benefit from a highly competitive compensation package, with opportunities for performance-based bonuses and additional benefits\nAbout Teneo\nTeneo is the global CEO advisory firm. We partner with our clients globally to do great things for a better future.\nDrawing upon our global team and expansive network of senior advisors, we provide advisory services across our five business segments on a stand-alone or fully integrated basis to help our clients solve complex business challenges. Our clients include a significant number of the Fortune 100 and FTSE 100, as well as other corporations, financial institutions and organisations.\nOur full range of advisory services includes strategic communications, investor relations, financial transactions and restructuring, management consulting, physical and cyber risk, organisational design, board and executive search, geopolitics and government affairs, corporate governance and ESG.\nThe firm has more than 1,800 employees located in 50+ offices around the world.",
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;none&quot;&gt;The Management Consulting Team at Teneo&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;Our Management Consulting division advises senior leaders on strategic issues that define the success of their organisations. We combine rigorous analysis, commercial judgement and deep sector&amp;nbsp;expertise&amp;nbsp;with the broader capabilities of Teneo to help clients solve complex business challenges and deliver meaningful outcomes.&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;We work across a diverse range of sectors, including Consumer Goods, Healthcare, Leisure &amp;amp; Hospitality, Software, Transport and Telecoms and Digital Infrastructure, amongst others. Within these markets, we provide strategic, operational, and due diligence support, advising FTSE 100 and Fortune 500 companies, key public-sector organisations, and leading private equity investors.&lt;/span&gt;&lt;span data-contrast=&quot;none&quot;&gt; &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Key Attributes &lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;As a&amp;nbsp;Manager, you will be a high-performing member of the Teneo Consulting team, leading project delivery with the support of Managing Directors while developing and mentoring junior team members. You will combine strong analytical and problem-solving capabilities with commercial judgement, team&amp;nbsp;leadership&amp;nbsp;and a commitment to delivering exceptional outcomes for clients.&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Key Responsibilities &lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;4&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Structure and lead&amp;nbsp;smaller projects or significant workstreams within complex engagements &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;5&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Demonstrate a strong consulting skill set,&amp;nbsp;leading complex research and analysis programmes, generating insights for clients and producing&amp;nbsp;high quality&amp;nbsp;written deliverables&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;6&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Develop&amp;nbsp;evidence-based recommendations from&amp;nbsp;initial&amp;nbsp;hypothesis through to refinement and validation with senior colleagues and clients&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;7&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Lead&amp;nbsp;case teams on a day-to-day basis, including workload planning and&amp;nbsp;delegating, coaching and&amp;nbsp;performance&amp;nbsp;development&amp;nbsp;of&amp;nbsp;junior colleagues &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;8&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Support Directors and Managing Directors in all aspects of Business Development, including developing thought leadership, drafting proposals, and attending pitches &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;9&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Build trusted relationships with senior clients, managing day-to-day communications and escalating issues appropriately&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;10&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Lead&amp;nbsp;client&amp;nbsp;presentations&amp;nbsp;and workshops, communicating complex ideas clearly and effectively to senior audiences&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Basic Qualifications&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;11&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Bachelor’s degree or higher in any discipline&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;11&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;2&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;5+-7&amp;nbsp;years’ relevant experience&amp;nbsp;in strategy or&amp;nbsp;management&amp;nbsp;consulting&amp;nbsp;or a related advisory environment&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;11&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;3&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Strong analytical,&amp;nbsp;problem-solving&amp;nbsp;and quantitative skills&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;11&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;4&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Excellent written and verbal communication skills&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;11&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;33555",
       "guidance": {
         "showcase": [
           "Show client-facing projects and structured commercial problem solving.",
@@ -10939,7 +10939,7 @@
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -11015,7 +11015,7 @@
       "source": "greenhouse",
       "sourceBoard": "Teneo",
       "status": "active",
-      "description": "The Management Consulting Team at Teneo\nOur Management Consulting division advises senior leaders on strategic issues that define the success of their organisations. We combine rigorous analysis, commercial judgement and deep sector expertise with the broader capabilities of Teneo to help clients solve complex business challenges and deliver meaningful outcomes.\nWe work across a diverse range of sectors, including Consumer Goods, Healthcare, Leisure & Hospitality, Software, Transport and Telecoms and Digital Infrastructure, amongst others. Within these markets, we provide strategic, operational, and due diligence support, advising FTSE 100 and Fortune 500 companies, key public-sector organisations, and leading private equity investors.\nWhat You’ll Do\nAs a Senior Consultant you will be an accomplished and effective member of the Teneo Consulting team supporting Managers, Directors and Managing Directors in the successful delivery of client engagements, while managing smaller engagements or discrete workstreams within larger, more complex cases:\nLead discrete workstreams or manage smaller engagements directly with support from a Manager, Director or Managing Director\nDevelop recommendations from initial hypothesis through refinement and validation\nManage case or workstream teams on a day-to-day basis, including workload planning, delegation and coaching support\nWork independently with minimal need for support\nBuild relationships with junior and mid-level client stakeholders, managing day-to-day communications and supporting successful client outcomes\nLead presentations confidently and effectively, communicating recommendations and insights to clients\nSupport with business development activities, including research, proposal development and thought leadership initiatives\nBuild strong client relationships and actively support the development of junior team members\nBasic Qualifications\nBachelor’s degree or higher in any discipline\n3 - 5 years’ relevant experience within a Strategy, Management Consulting or related advisory environment\nStrong analytical, problem-solving and quantitative skills\nExcellent written and verbal communication skills\nDemonstrated teamwork, leadership and professional ambition\nAbility to manage workstreams independently and deliver high-quality outputs\nStrong stakeholder management and relationship-building skills\nAbility to operate effectively in a fast-paced environment and confidently challenge thinking where appropriate\nStrong attention to detail and commitment to delivering high-quality work\nProactive approach to taking ownership of unfamiliar tasks and challenges\nPreferred Qualifications\nFluency in Arabic\nEntrepreneurial mindset and approach to problem-solving\nExperience leading workstreams or smaller consulting engagements\nAdditional language capabilities at business communication level\nWhile sector specialisation is not required, sector preferences may be considered when allocating projects where capability is consistent across multiple sectors\nWhat we offer\nBy advancing your career with our team, you'll enjoy unique benefits, including:\nChallenging and Diverse Projects – Work on high-impact projects that drive real change for leading organisations across multiple sectors\nCareer Growth and Learning – Build your career alongside experienced professionals who will support your growth, complemented by structured training programmes\nInternational Exposure – Gain exposure to global business challenges with opportunities to work on international projects across the region and across our offices\nAn Entrepreneurial Environment – Help build and shape the culture and ways of working in a fast-growing company, office, and team\nCompetitive Compensation – Benefit from a highly competitive compensation package, with opportunities for performance-based bonuses and additional benefits\nAbout Teneo\nTeneo is the global CEO advisory firm. We partner with our clients globally to do great things for a better future.\nDrawing upon our global team and expansive network of senior advisors, we provide advisory services across our five business segments on a stand-alone or fully integrated basis to help our clients solve complex business challenges. Our clients include a significant number of the Fortune 100 and FTSE 100, as well as other corporations, financial institutions and organisations.\nOur full range of advisory services includes strategic communications, investor relations, financial transactions and restructuring, management consulting, physical and cyber risk, organisational design, board and executive search, geopolitics and government affairs, corporate governance and ESG.\nThe firm has more than 1,800 employees located in 50+ offices around the world.",
+      "description": "&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;The Management Consulting Team at Teneo&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;Our Management Consulting division&amp;nbsp;advises senior leaders on&amp;nbsp;strategic&amp;nbsp;issues that define the success of their organisations. We combine rigorous analysis, commercial judgement and deep sector&amp;nbsp;expertise&amp;nbsp;with the broader capabilities&amp;nbsp;of Teneo to help clients solve complex business challenges and deliver meaningful outcomes.&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;We&amp;nbsp;work across a diverse range of sectors,&amp;nbsp;including Consumer Goods, Healthcare, Leisure &amp;amp; Hospitality, Software, Transport and&amp;nbsp;Telecoms and Digital Infrastructure, amongst others. Within these markets, we provide strategic, operational, and due diligence support, advising FTSE 100 and Fortune 500 companies, key public-sector organisations, and leading private equity investors.&lt;/span&gt;&lt;span data-contrast=&quot;none&quot;&gt; &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;What&amp;nbsp;You’ll&amp;nbsp;Do&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;As a Senior&amp;nbsp;Consultant&amp;nbsp;you&amp;nbsp;will&amp;nbsp;be an accomplished&amp;nbsp;and&amp;nbsp;effective member of the Teneo Consulting team supporting&amp;nbsp;Managers,&amp;nbsp;Directors&amp;nbsp;and Managing Directors in the&amp;nbsp;successful&amp;nbsp;delivery of&amp;nbsp;client engagements, while&amp;nbsp;managing smaller&amp;nbsp;engagements&amp;nbsp;or discrete workstreams within larger, more complex cases:&lt;/span&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:1,&amp;quot;335551620&amp;quot;:1,&amp;quot;335559685&amp;quot;:0,&amp;quot;335559737&amp;quot;:0,&amp;quot;335559738&amp;quot;:0,&amp;quot;335559739&amp;quot;:160,&amp;quot;335559740&amp;quot;:278}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Lead&amp;nbsp;discrete workstreams or manage smaller&amp;nbsp;engagements&amp;nbsp;directly with&amp;nbsp;support from a&amp;nbsp;Manager,&amp;nbsp;Director&amp;nbsp;or Managing Director&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;2&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Develop&amp;nbsp;recommendations&amp;nbsp;from&amp;nbsp;initial&amp;nbsp;hypothesis through refinement and validation &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;3&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Manage&amp;nbsp;case or workstream teams&amp;nbsp;on a day-to-day basis,&amp;nbsp;including&amp;nbsp;workload&amp;nbsp;planning,&amp;nbsp;delegation&amp;nbsp;and&amp;nbsp;coaching support &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;4&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Work independently with minimal need for support &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;5&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Build relationships with&amp;nbsp;junior and mid-level client&amp;nbsp;stakeholders, managing day-to-day communications and supporting successful client outcomes&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;6&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Lead presentations confidently and&amp;nbsp;effectively, communicating recommendations and insights to clients&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;7&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Support with business development activities, including research, proposal&amp;nbsp;development&amp;nbsp;and thought leadership initiatives&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;1&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;8&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Build&amp;nbsp;strong&amp;nbsp;client relationships and actively&amp;nbsp;support the development of&amp;nbsp;junior team members &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt; &lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Basic&amp;nbsp;Qualifications&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;2&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;1&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Bachelor’s degree or higher in any discipline&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;2&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;2&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;3 - 5 years’ relevant experience within a Strategy,&amp;nbsp;Management&amp;nbsp;Consulting&amp;nbsp;or related advisory environment&amp;nbsp;&lt;/span&gt;&lt;span data-ccp-props=&quot;{}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;ul&gt;\n&lt;li data-leveltext=&quot;&quot; data-font=&quot;Symbol&quot; data-listid=&quot;2&quot; data-list-defn-props=&quot;{&amp;quot;335552541&amp;quot;:1,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:360,&amp;quot;469769226&amp;quot;:&amp;quot;Symbol&amp;quot;,&amp;quot;469769242&amp;quot;:[8226],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;}&quot; data-aria-posinset=&quot;3&quot; data-aria-level=&quot;1&quot;&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Strong analytical,&amp;nbsp;problem-solving&amp;nbsp;and quantitative skills&lt;/span&gt;&lt;span data-ccp-pro",
       "guidance": {
         "showcase": [
           "Show client-facing projects and structured commercial problem solving.",
@@ -11032,7 +11032,7 @@
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
       "lastSeen": "2026-12-30",
-      "lastSeenAt": "2026-12-30T06:44:33Z",
+      "lastSeenAt": "2026-12-30T10:35:34Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",

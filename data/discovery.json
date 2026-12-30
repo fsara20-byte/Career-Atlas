@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:34:47Z",
+  "generatedAt": "2026-12-30T23:40:40Z",
   "employers": 213,
   "employerPages": 214,
   "attemptedThisRun": 14,
@@ -7,10 +7,10 @@
     {
       "company": "Accor",
       "careersUrl": "https://careers.accor.com/",
-      "checkedAt": "2026-12-30T14:30:52Z",
-      "lastAttemptAt": "2026-12-30T14:30:52Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2026-12-30T14:30:52Z",
+      "lastReachableAt": "2026-12-30T23:40:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -139,7 +139,7 @@
       "fingerprint": "4187b961fbde7a0ee5f655b8c9a549f1398c57b50a1f5542373f0cd2105ebbe2",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-30T20:30:57+00:00",
+      "nextRetryAt": "2026-12-31T05:40:45+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -239,10 +239,10 @@
     {
       "company": "Allianz Global Investors",
       "careersUrl": "https://careers.allianz.com/",
-      "checkedAt": "2026-12-30T14:30:52Z",
-      "lastAttemptAt": "2026-12-30T14:30:52Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2026-12-30T14:30:52Z",
+      "lastReachableAt": "2026-12-30T23:40:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -359,7 +359,7 @@
       "fingerprint": "76fc770ced479f5a220e5f6c5785024732016abf83d2393871ded86e50a5206c",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-30T20:30:58+00:00"
+      "nextRetryAt": "2026-12-31T05:40:45+00:00"
     },
     {
       "company": "Allspring Global Investments",
@@ -554,10 +554,10 @@
     {
       "company": "BlackRock",
       "careersUrl": "https://careers.blackrock.com/",
-      "checkedAt": "2026-12-30T14:30:52Z",
-      "lastAttemptAt": "2026-12-30T14:30:52Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2026-12-30T14:30:52Z",
+      "lastReachableAt": "2026-12-30T23:40:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -686,7 +686,7 @@
       "fingerprint": "984e098f3d12a920a0b8bde0a24c4b4f6c6dcdcfec98f0ccd27e1c9cef049471",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-30T20:30:57+00:00",
+      "nextRetryAt": "2026-12-31T05:40:45+00:00",
       "configuredProviders": [
         "official_board",
         "workday"
@@ -695,10 +695,10 @@
     {
       "company": "Capgemini",
       "careersUrl": "https://www.capgemini.com/ae-en/join-us/",
-      "checkedAt": "2026-12-30T14:30:52Z",
-      "lastAttemptAt": "2026-12-30T14:30:52Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2026-12-30T14:30:52Z",
+      "lastReachableAt": "2026-12-30T23:40:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -827,7 +827,7 @@
       "fingerprint": "0c1654ae5a9df8a91a8dae7896d727dff1eef4a7be2dd6fbbc314f6008775bd9",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-30T20:31:00+00:00"
+      "nextRetryAt": "2026-12-31T05:40:48+00:00"
     },
     {
       "company": "Capital Group",
@@ -1002,8 +1002,8 @@
     {
       "company": "Eurizon Capital",
       "careersUrl": "https://www.eurizoncapital.com/",
-      "checkedAt": "2026-12-30T14:30:52Z",
-      "lastAttemptAt": "2026-12-30T14:30:52Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "untrusted_redirect",
@@ -1040,15 +1040,15 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-30T20:31:01+00:00"
+      "nextRetryAt": "2026-12-31T05:40:49+00:00"
     },
     {
       "company": "Federated Hermes",
       "careersUrl": "https://www.federatedhermes.com/us/careers/",
-      "checkedAt": "2026-12-30T14:30:52Z",
-      "lastAttemptAt": "2026-12-30T14:30:52Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2026-12-30T14:30:52Z",
+      "lastReachableAt": "2026-12-30T23:40:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -1083,15 +1083,15 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-30T20:31:00+00:00"
+      "nextRetryAt": "2026-12-31T05:40:48+00:00"
     },
     {
       "company": "Fidelity International",
       "careersUrl": "https://careers.fidelityinternational.com/",
-      "checkedAt": "2026-12-30T14:30:52Z",
-      "lastAttemptAt": "2026-12-30T14:30:52Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2026-12-30T14:30:52Z",
+      "lastReachableAt": "2026-12-30T23:40:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -1220,7 +1220,7 @@
       "fingerprint": "11f8624dcaa090143837f396bb87607a2f99724684a94bb3ce6a2df407431e5a",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-30T20:31:04+00:00",
+      "nextRetryAt": "2026-12-31T05:40:52+00:00",
       "configuredProviders": [
         "official_board",
         "workday"
@@ -1275,10 +1275,10 @@
     {
       "company": "Franklin Templeton Alternatives",
       "careersUrl": "https://careers.franklintempleton.com/",
-      "checkedAt": "2026-12-30T14:30:52Z",
-      "lastAttemptAt": "2026-12-30T14:30:52Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2026-12-30T14:30:52Z",
+      "lastReachableAt": "2026-12-30T23:40:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -1407,7 +1407,7 @@
       "fingerprint": "fc83cac6bc90adc98c54c0f9b481c4d163eefa7ff8fa9d827d40db6e6b645a58",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-30T20:31:04+00:00"
+      "nextRetryAt": "2026-12-31T05:40:52+00:00"
     },
     {
       "company": "GAM Investments",
@@ -1458,10 +1458,10 @@
     {
       "company": "Invesco",
       "careersUrl": "https://careers.invesco.com/",
-      "checkedAt": "2026-12-30T14:30:52Z",
-      "lastAttemptAt": "2026-12-30T14:30:52Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2026-12-30T14:30:52Z",
+      "lastReachableAt": "2026-12-30T23:40:40Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -1496,7 +1496,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-30T20:31:02+00:00",
+      "nextRetryAt": "2026-12-31T05:40:50+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -2043,10 +2043,10 @@
     {
       "company": "PwC Consulting",
       "careersUrl": "https://careers.pwc.com/",
-      "checkedAt": "2026-12-30T14:30:52Z",
-      "lastAttemptAt": "2026-12-30T14:30:52Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2026-12-30T14:30:52Z",
+      "lastReachableAt": "2026-12-30T23:40:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -2172,10 +2172,10 @@
       "failures": [],
       "pendingRoutes": 16,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "5c9a23f471731224a7c88807b8ccd471c33e10380f43428cb85019a4b927b627",
-      "changed": false,
+      "fingerprint": "a759e2e1ef54a4470b1c4b456cb4b1c1cc18bd37809d34355d814b32490fae15",
+      "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-30T20:31:06+00:00",
+      "nextRetryAt": "2026-12-31T05:40:53+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -2183,10 +2183,10 @@
     {
       "company": "Robeco",
       "careersUrl": "https://www.robeco.com/en-int/careers",
-      "checkedAt": "2026-12-30T14:30:52Z",
-      "lastAttemptAt": "2026-12-30T14:30:52Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2026-12-30T14:30:52Z",
+      "lastReachableAt": "2026-12-30T23:40:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -2309,7 +2309,7 @@
       "fingerprint": "e7e9179b79fac4e0e209a177228836ba9d99452b437f7c766eb3fb3bcd6dc525",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-30T20:31:07+00:00",
+      "nextRetryAt": "2026-12-31T05:40:55+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -4258,10 +4258,10 @@
     {
       "company": "Grant Thornton",
       "careersUrl": "https://careers.grantthornton.ae/",
-      "checkedAt": "2026-12-30T06:46:44Z",
-      "lastAttemptAt": "2026-12-30T06:46:44Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2026-12-30T06:46:44Z",
+      "lastReachableAt": "2026-12-30T23:40:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4390,7 +4390,7 @@
       "fingerprint": "f451837e25d43703d7f24fb98697feee63e94362af5d77463a59a1051be8c0cd",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-30T12:47:20+00:00",
+      "nextRetryAt": "2026-12-31T05:40:58+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -10800,8 +10800,8 @@
     {
       "company": "JPMorgan Chase",
       "careersUrl": "https://careers.jpmorgan.com/",
-      "checkedAt": "2026-12-30T19:34:47Z",
-      "lastAttemptAt": "2026-12-30T19:34:47Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "untrusted_redirect",
@@ -10838,7 +10838,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-31T01:34:49+00:00",
+      "nextRetryAt": "2026-12-31T05:40:42+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -18351,10 +18351,10 @@
     {
       "company": "Goldman Sachs",
       "careersUrl": "https://higher.gs.com/",
-      "checkedAt": "2026-12-30T19:34:47Z",
-      "lastAttemptAt": "2026-12-30T19:34:47Z",
+      "checkedAt": "2026-12-30T23:40:40Z",
+      "lastAttemptAt": "2026-12-30T23:40:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2026-12-30T19:34:47Z",
+      "lastReachableAt": "2026-12-30T23:40:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -18389,7 +18389,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2026-12-31T01:34:49+00:00",
+      "nextRetryAt": "2026-12-31T05:40:42+00:00",
       "configuredProviders": [
         "oracle"
       ]

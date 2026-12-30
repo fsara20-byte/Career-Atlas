@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T23:41:29Z",
-    "lastAttemptAt": "2026-12-29T23:41:29Z",
+    "generatedAt": "2026-12-30T03:06:11Z",
+    "lastAttemptAt": "2026-12-30T03:06:11Z",
     "jdEnrichment": {
       "lastRunAt": "2026-12-29T23:42:32Z",
       "attempted": 28,
@@ -105,13 +105,11 @@
       },
       "note": "JD-only checks. Pending/unavailable are not evidence of missing dates or closure. Verified values are retained when later checks fail."
     },
-    "lastSuccessfulAt": "2026-12-29T23:41:29Z",
-    "scanMode": "slot3",
-    "feedsAttemptedLastRun": 63,
+    "lastSuccessfulAt": "2026-12-30T03:06:11Z",
+    "scanMode": "fast",
+    "feedsAttemptedLastRun": 27,
     "configuredFeeds": 152,
     "hostCooldowns": {
-      "jpmc.fa.oraclecloud.com": 1798595857.6659222,
-      "kearney.recsolu.com": 1798595947.9942777,
       "careers.alvarezandmarsal.com": 1798609303.222529,
       "simcorp.wd3.myworkdayjobs.com": 1798609352.8633819,
       "mgpru.wd3.myworkdayjobs.com": 1798609352.8633819,
@@ -173,7 +171,7 @@
       "knightfrank.wd103.myworkdayjobs.com": 1798609352.8633819
     },
     "workdayCooldownUntil": 1798609352.8633819,
-    "newRolesLastRun": 1,
+    "newRolesLastRun": 0,
     "deadlineChangesLastRun": 0,
     "deadlineChangedIds": [],
     "sources": [
@@ -270,10 +268,10 @@
         "sourceKey": "Roland Berger|smartrecruiters||RolandBerger",
         "status": "ok",
         "count": 2,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 212,
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "MUFG",
@@ -307,9 +305,9 @@
         "sourceKey": "Point72|greenhouse||point72",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Bank of America",
@@ -424,9 +422,9 @@
         "sourceKey": "Schonfeld Strategic Advisors|greenhouse||schonfeld",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-29T22:52:06Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-29T22:52:06Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Addepar",
@@ -434,9 +432,9 @@
         "sourceKey": "Addepar|greenhouse||addepar1",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-29T22:52:06Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-29T22:52:06Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Teneo",
@@ -444,9 +442,9 @@
         "sourceKey": "Teneo|greenhouse||teneolinkedin",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Guidepoint",
@@ -835,9 +833,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Fidelity International",
@@ -868,9 +866,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Citi",
@@ -879,9 +877,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 2,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Barclays",
@@ -890,9 +888,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "HSBC",
@@ -1201,10 +1199,10 @@
         "sourceKey": "Standard Bank Group|smartrecruiters||StandardBankGroup",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "provider": "smartrecruiters",
         "totalBoardPostings": 121,
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "BlackRock",
@@ -1250,9 +1248,9 @@
         "sourceKey": "NAMAA|greenhouse||namaa",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "ATOMS",
@@ -1260,9 +1258,9 @@
         "sourceKey": "ATOMS|greenhouse||cssmerge",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Careem",
@@ -1270,9 +1268,9 @@
         "sourceKey": "Careem|greenhouse||careem",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Cobblestone Energy",
@@ -1666,9 +1664,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 7,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "KKR",
@@ -1676,9 +1674,9 @@
         "sourceKey": "KKR|greenhouse||stage",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "KKR",
@@ -1686,9 +1684,9 @@
         "sourceKey": "KKR|greenhouse||staged",
         "status": "ok",
         "count": 0,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "abrdn",
@@ -1825,9 +1823,9 @@
         "sourceKey": "Strategy&|greenhouse||strategyandmiddleeast",
         "status": "ok",
         "count": 1,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "provider": "greenhouse",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "HSBC",
@@ -1836,9 +1834,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 4,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "HSBC",
@@ -1847,9 +1845,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 2,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Evercore",
@@ -1858,9 +1856,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Evercore",
@@ -1869,9 +1867,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "L.E.K. Consulting",
@@ -1880,9 +1878,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 0,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "SMBC",
@@ -1891,7 +1889,7 @@
         "provider": "official_board",
         "status": "failed",
         "count": null,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "error": "No readable posting links. Manual verification needed.",
         "lastSuccessAt": "2026-12-29T19:58:45Z"
       },
@@ -1902,9 +1900,9 @@
         "provider": "official_board",
         "status": "partial",
         "count": 1,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "warning": "Public listing page only. Additional pages may exist; no closure inferred.",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Abu Dhabi Investment Authority",
@@ -1913,11 +1911,11 @@
         "provider": "workable",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "scanMode": "complete",
         "totalBoardPostingsScanned": 10,
         "warning": "",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Emirates Investment Authority",
@@ -1926,11 +1924,11 @@
         "provider": "workable",
         "status": "ok",
         "count": 3,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "scanMode": "complete",
         "totalBoardPostingsScanned": 7,
         "warning": "",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Aldar",
@@ -1939,11 +1937,11 @@
         "provider": "lever",
         "status": "ok",
         "count": 5,
-        "checkedAt": "2026-12-29T23:41:29Z",
+        "checkedAt": "2026-12-30T03:06:11Z",
         "scanMode": "complete",
         "totalBoardPostingsScanned": 17,
         "warning": "",
-        "lastSuccessAt": "2026-12-29T23:41:29Z"
+        "lastSuccessAt": "2026-12-30T03:06:11Z"
       },
       {
         "company": "Americana Restaurants",
@@ -2011,8 +2009,8 @@
       "sourceKey": "ATOMS|greenhouse||cssmerge",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:40:40Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -2060,8 +2058,8 @@
       "publicationDateSourceUrl": "https://apply.workable.com/j/6989DC7A7A",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2130,8 +2128,8 @@
       "publicationDateSourceUrl": "https://apply.workable.com/j/F18DA76604",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2200,8 +2198,8 @@
       "publicationDateSourceUrl": "https://apply.workable.com/j/4CFA7E24F7",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2479,8 +2477,8 @@
       "sourceKey": "Addepar|greenhouse||addepar1",
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T22:52:06Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -2882,8 +2880,8 @@
       "publicationDateSourceUrl": "",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -2968,8 +2966,8 @@
       "publicationDateSourceUrl": "",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -3053,8 +3051,8 @@
       "publicationDateSourceUrl": "",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -3142,8 +3140,8 @@
       "publicationDateSourceUrl": "",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -3231,8 +3229,8 @@
       "publicationDateSourceUrl": "",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -3483,9 +3481,9 @@
       "source": "official_board",
       "sourceKey": "Barclays|official_board|search.jobs.barclays|Employer listings",
       "sourceBoard": "Barclays",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://search.jobs.barclays/search-jobs/?alrpm=290557-292224&orgIds=13015",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -4446,9 +4444,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-25",
       "firstSeenAt": "2026-12-25T13:58:55Z",
@@ -4649,9 +4647,9 @@
       "source": "official_board",
       "sourceKey": "Citi|official_board|jobs.citi.com|Employer listings",
       "sourceBoard": "Citi",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://jobs.citi.com/location/dubai-united-arab-emirates/5441/290557-292224/3",
       "firstSeen": "2026-12-22",
       "firstSeenAt": "2026-12-22T19:49:14Z",
@@ -6231,8 +6229,8 @@
       "publicationDateSourceUrl": "https://apply.workable.com/j/DB1B40AE25",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -6303,8 +6301,8 @@
       "publicationDateSourceUrl": "https://apply.workable.com/j/3F582B34EB",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -6373,8 +6371,8 @@
       "publicationDateSourceUrl": "https://apply.workable.com/j/2F44761867",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "deadlineVerifiedAt": "",
       "jdCheck": {
@@ -6631,9 +6629,9 @@
       "source": "official_board",
       "sourceKey": "Fitch Ratings|official_board|careers.fitch.group|Dubai listings",
       "sourceBoard": "Fitch Ratings",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://careers.fitch.group/search/?q=&locationsearch=Dubai",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -7070,9 +7068,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7134,9 +7132,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7204,9 +7202,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7270,9 +7268,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7339,9 +7337,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7406,9 +7404,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7479,9 +7477,9 @@
       "source": "official_board",
       "sourceKey": "Grant Thornton|official_board|careers.grantthornton.ae|UAE public listings",
       "sourceBoard": "Grant Thornton",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://careers.grantthornton.ae/",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:03:05Z",
@@ -7700,9 +7698,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Abu Dhabi listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Abu+Dhabi&q=",
       "firstSeen": "2026-12-29",
       "firstSeenAt": "2026-12-29T22:52:06Z",
@@ -7767,9 +7765,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -7854,9 +7852,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -7920,9 +7918,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -8005,9 +8003,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Dubai listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Dubai&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -8073,9 +8071,9 @@
       "source": "official_board",
       "sourceKey": "HSBC|official_board|apply.careers.hsbc.com|Official Abu Dhabi listings",
       "sourceBoard": "HSBC",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://apply.careers.hsbc.com/search/?locale=en_GB&locationsearch=Abu+Dhabi&q=",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
@@ -8211,9 +8209,9 @@
       "source": "official_board",
       "sourceKey": "Jefferies|official_board|jefferies.tal.net|Campus",
       "sourceBoard": "Jefferies",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "lastSeen": "2026-12-29",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "lastSeen": "2026-12-30",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://jefferies.tal.net/candidate/jobboard/vacancy/2/adv/?clear=1",
       "firstSeen": "2026-12-29",
       "firstSeenAt": "2026-12-29T15:10:22Z",
@@ -8755,7 +8753,7 @@
       "source": "greenhouse",
       "sourceBoard": "NAMAA",
       "status": "active",
-      "description": "Who we are\nAt Namaa, we build and operate tech-enabled urban infrastructure that gives consumers fast, reliable access to meals, groceries, and everyday essentials.\nTraditional retail models, built around brick-and-mortar locations, often struggle to compete in today’s digital-first landscape. Challenges such as cost efficiency per square foot, logistics-optimized locations, and seamless technology integration have made it clear that a new approach is needed.\nWe believe the future of foodservice and commerce lies in purpose-built infrastructure designed for speed, accuracy, and scalability. That’s why Namaa was established—to power the next generation of digital food and quick commerce ecosystems across the Middle East.\nOur ecosystem is driven by a portfolio of specialized business units, including KitchenPark , CloudRetail , and Profood Properties , each playing a key role in enabling brands to grow and thrive in an increasingly on-demand world.\nAbout the role\nWe are seeking a highly motivated and detail-oriented Junior Analyst in our Real Estate division to support our team in sourcing new properties across the UAE, evaluating investment opportunities, and providing strategic insights. The ideal candidate will have a strong background in market analysis (ideally commercial real estate), financial modelling, or mechanical/facility/civil/construction engineering.\nWhat you'll do\nSource new properties, landlords, and local authority areas\nNegotiate with owners and/or landlords\nConduct comprehensive market research and analysis to identify real estate trends, opportunities, and risks.\nPrepare detailed financial models, forecasts, and feasibility studies for potential investments and developments.\nAssist in the preparation of investment memorandums, presentations, and reports for stakeholders.\nMonitor and analyze key economic indicators, regulatory changes, and market dynamics impacting the real estate sector in the UAE\nCollaborate with cross-functional teams, including finance, legal, and development, to support decision-making processes.\nMaintain and update real estate databases, ensuring data accuracy and integrity.\nWhat we're looking for\nBachelor’s degree in Real Estate, Architecture, or Engineering\nStrong proficiency in financial modelling, Excel, and data analysis tools.\nExcellent analytical and quantitative skills with attention to detail.\nAn understanding of the commercial real estate market in the UAE\nStrong written and verbal communication skills in English and Arabic (essential), with the ability to present complex information clearly and concisely.\nAbility to work independently and as part of a team in a fast-paced environment.\nPreferred qualifications\nCuriosity - an insatiable appetite to understand customers’ challenges; a lifelong learner, coachable\nHustler - bold, hard-working and an inner drive to hit targets\nAdaptability - you’re highly flexible and responsive to changing external conditions\nCommunicator - creative, innovative, strategic\nWhy join us\nDemand for online food delivery is growing really fast! In the last 5 years, just in the US, the overall market has expanded 10X from $10B to $100B, and could expand to $500bn- $1T by 2030.\nChanging the restaurant industry: You’ll be part of a team that helps restaurants succeed in online food delivery.\nCollaborative environment: You will receive support and guidance from experienced colleagues and managers, helping you to learn, grow and achieve your goals, and you’ll work closely with other teams to ensure our customer’s success.\nWhat else you need to know\nThis role is based in our Dubai office location. As a company driven by innovation and continuous change, close collaboration is essential. We’re constantly reimagining our industry, creating new products, and refining our processes, and we do our best work together. That’s why all of our office-based teams work onsite, five days a week.\nReady to join us as we serve those who serve others?\n#LI-Onsite",
+      "description": "&lt;p&gt;&lt;strong&gt;Who we are&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At Namaa, we build and operate tech-enabled urban infrastructure that gives consumers fast, reliable access to meals, groceries, and everyday essentials.&lt;/p&gt;\n&lt;p&gt;Traditional retail models, built around brick-and-mortar locations, often struggle to compete in today’s digital-first landscape. Challenges such as cost efficiency per square foot, logistics-optimized locations, and seamless technology integration have made it clear that a new approach is needed.&lt;/p&gt;\n&lt;p&gt;We believe the future of foodservice and commerce lies in purpose-built infrastructure designed for speed, accuracy, and scalability. That’s why Namaa was established—to power the next generation of digital food and quick commerce ecosystems across the Middle East.&lt;/p&gt;\n&lt;p&gt;Our ecosystem is driven by a portfolio of specialized business units, including &lt;strong&gt;KitchenPark&lt;/strong&gt;, &lt;strong&gt;CloudRetail&lt;/strong&gt;, and &lt;strong&gt;Profood Properties&lt;/strong&gt;, each playing a key role in enabling brands to grow and thrive in an increasingly on-demand world.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;We are seeking a highly motivated and detail-oriented Junior Analyst in our Real Estate division to support our team in sourcing new properties across the UAE, evaluating investment opportunities, and providing strategic insights. The ideal candidate will have a strong background in market analysis (ideally commercial real estate), financial modelling, or mechanical/facility/civil/construction engineering.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll do&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Source new properties, landlords, and local authority areas&lt;/li&gt;\n&lt;li&gt;Negotiate with owners and/or landlords&lt;/li&gt;\n&lt;li&gt;Conduct comprehensive market research and analysis to identify real estate trends, opportunities, and risks.&lt;/li&gt;\n&lt;li&gt;Prepare detailed financial models, forecasts, and feasibility studies for potential investments and developments.&lt;/li&gt;\n&lt;li&gt;Assist in the preparation of investment memorandums, presentations, and reports for stakeholders.&lt;/li&gt;\n&lt;li&gt;Monitor and analyze key economic indicators, regulatory changes, and market dynamics impacting the real estate sector in the UAE&lt;/li&gt;\n&lt;li&gt;Collaborate with cross-functional teams, including finance, legal, and development, to support decision-making processes.&lt;/li&gt;\n&lt;li&gt;Maintain and update real estate databases, ensuring data accuracy and integrity.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What we&#39;re looking for&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor’s degree in Real Estate, Architecture, or Engineering&lt;/li&gt;\n&lt;li&gt;Strong proficiency in financial modelling, Excel, and data analysis tools.&lt;/li&gt;\n&lt;li&gt;Excellent analytical and quantitative skills with attention to detail.&lt;/li&gt;\n&lt;li&gt;An understanding of the commercial real estate market in the UAE&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Strong written and verbal communication skills in English and Arabic (essential), with the ability to present complex information clearly and concisely.&lt;/li&gt;\n&lt;li&gt;Ability to work independently and as part of a team in a fast-paced environment.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Preferred qualifications&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Curiosity - an insatiable appetite to understand customers’ challenges; a lifelong learner, coachable&lt;/li&gt;\n&lt;li&gt;Hustler - bold, hard-working and an inner drive to hit targets&lt;/li&gt;\n&lt;li&gt;Adaptability - you’re highly flexible and responsive to changing external conditions&lt;/li&gt;\n&lt;li&gt;Communicator - creative, innovative, strategic&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Why join us&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Demand for online food delivery is growing really fast! In the last 5 years, just in the US, the overall market has expanded 10X from $10B to $100B, and could expand to $500bn- $1T by 2030.&lt;/li&gt;\n&lt;li&gt;Changing the restaurant industry: You’ll be part of a team that helps restaurants succeed in online food delivery.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Collaborative environment: You will receive support and guidance from experienced colleagues and managers, helping you to learn, grow and achieve your goals, and you’ll work closely with other teams to ensure our customer’s success.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What else you need to know&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;This role is based in our Dubai office location. As a company driven by innovation and continuous change, close collaboration is essential. We’re constantly reimagining our industry, creating new products, and refining our processes, and we do our best work together. That’s why all of our office-based teams work onsite, five days a week.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;Ready to join us as we serve those who serve others?&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;#LI-Onsite&lt;/em&gt;&lt;/p&gt;",
       "guidance": {
         "showcase": [
           "Highlight financial analysis, valuation projects and transaction exposure."
@@ -8769,8 +8767,8 @@
       "sourceKey": "NAMAA|greenhouse||namaa",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:37:00Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -8868,8 +8866,8 @@
       "sourceKey": "Point72|greenhouse||point72",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -10375,8 +10373,8 @@
       "description": " Roland Berger, founded in 1967, is the only leading consultancy with German heritage and European origin. By joining Roland Berger, you choose an employer who has supported diversity of cultures, mentalities, and perspectives since its founding. We believe that great ideas and new perspectives are inspired by diverse teams from a variety of backgrounds. That's why we want you to be authentic, be yourself. Be the Original You.   Are you a motivated and analytical student looking to gain hands-on experience in strategy consulting? Join our team in  Abu Dhabi&#xa0; as a Consulting Intern and build a strong foundation in problem-solving, business analysis, and client engagement.    UAE Nationals ONLY   Collaborate with project teams on assignments for top companies in various industries  Conduct research and gather data to support project objectives  Assist in analyzing complex business problems and developing innovative solutions  Prepare presentations and reports to communicate findings and recommendations  Participate in client meetings and interviews to gather information and present results  Support the development of project deliverables, including strategic plans and organizational redesigns  Contribute to internal knowledge-building initiatives and team discussions  Assist in market analysis, production strategies, and sourcing optimization projects.     Bachelors Degree in Business Administration, STEM, Data Analytics  Excellent academic record   Applicant preferably based in Abu Dhabi   Demonstrated analytical and problem-solving skills  Excellent English and Arabic&#xa0;communication skills  Proficiency in Microsoft Excel and PowerPoint  Ability to work collaboratively in a fast-paced, team-oriented environment  Proactive, hard-working, and enthusiastic attitude with a willingness to learn  Confident and personable demeanor with a sense of humor  Adaptability and openness to feedback and continuous improvement  Strong time management and organizational skills  Ability to think critically and make data-driven decisions  Previous internship or relevant experience.     Start Date:  Immediate start   ",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "jdCheck": {
         "status": "unavailable",
@@ -10439,8 +10437,8 @@
       "description": " Roland Berger, founded in 1967, is the only leading consultancy with German heritage and European origin. By joining Roland Berger, you choose an employer who has supported diversity of cultures, mentalities, and perspectives since its founding. We believe that great ideas and new perspectives are inspired by diverse teams from a variety of backgrounds. That's why we want you to be authentic, be yourself. Be the Original You.   Are you a motivated and analytical student looking to gain hands-on experience in strategy consulting? Join our team in  Dubai&#xa0; as a Consulting Intern and build a strong foundation in problem-solving, business analysis, and client engagement.   Collaborate with project teams on assignments for top companies in various industries  Conduct research and gather data to support project objectives  Assist in analyzing complex business problems and developing innovative solutions  Prepare presentations and reports to communicate findings and recommendations  Participate in client meetings and interviews to gather information and present results  Support the development of project deliverables, including strategic plans and organizational redesigns  Contribute to internal knowledge-building initiatives and team discussions  Assist in market analysis, production strategies, and sourcing optimization projects.     Bachelors Degree in Business Administration, STEM, Data Analytics  Excellent academic record   Applicant preferably based in Dubai   Demonstrated analytical and problem-solving skills  Excellent English and Arabic&#xa0;communication skills  Proficiency in Microsoft Excel and PowerPoint  Ability to work collaboratively in a fast-paced, team-oriented environment  Proactive, hard-working, and enthusiastic attitude with a willingness to learn  Confident and personable demeanor with a sense of humor  Adaptability and openness to feedback and continuous improvement  Strong time management and organizational skills  Ability to think critically and make data-driven decisions  Previous internship or relevant experience.     Start Date: Immediately  ",
       "firstSeen": "2026-10-30",
       "firstSeenAt": "2026-10-30T12:08:31Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "jdCheck": {
         "status": "unavailable",
@@ -10485,10 +10483,10 @@
       "deadline": "2027-01-17",
       "deadlineUrl": "https://rothschildandco.tal.net/vx/mobile-0/appcentre-1/brand-4/spa-1/candidate/jobboard/vacancy/2",
       "deadlineSource": "Employer listings page",
-      "deadlineVerifiedAt": "2026-12-29",
+      "deadlineVerifiedAt": "2026-12-30",
       "publishedAt": "",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "manualVerifiedAt": "2026-12-22",
       "source": "curated",
       "sourceKey": "Rothschild & Co|official_board|rothschildandco.tal.net|Campus",
@@ -10504,8 +10502,8 @@
       "description": "Dubai Global Advisory internship in the Debt Advisory and Restructuring team. Support financing transactions across industries, capital structure analysis, debt raising and recapitalisations. The team considers corporate finance experience with clear interest in debt advisory or restructuring. Demonstrate strong academics, numerical analysis, attention to detail and coordination under tight deadlines. Tools include Excel, PowerPoint, Word and research platforms such as Capital IQ, Bloomberg and FactSet. English fluency is required. Arabic and regional transaction experience are advantageous.",
       "note": "Official employer opportunity page listed and linked to application on 27 December. Exact work authorization, start day and application cap require confirmation. Previously recorded deadline retained; current direct ATS detail no longer displays date.",
       "sourceBoard": "Rothschild & Co",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
-      "boardSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
+      "boardSeenAt": "2026-12-30T03:06:11Z",
       "boardUrl": "https://rothschildandco.tal.net/vx/mobile-0/appcentre-1/brand-4/spa-1/candidate/jobboard/vacancy/2",
       "firstSeenAt": "2026-12-22",
       "detailsCheckedAt": "2026-12-27T21:23:00Z",
@@ -10641,8 +10639,8 @@
       "description": " Standard Bank Group is a leading Africa-focused financial services group, and an innovative player on the global stage, that offers a variety of career-enhancing opportunities – plus the chance to work alongside some of the sector’s most talented, motivated professionals. Our clients range from individuals, to businesses of all sizes, high net worth families and large multinational corporates and institutions. We’re passionate about creating growth in Africa. Bringing true, meaningful value to our clients and the communities we serve and creating a real sense of purpose for you.   Build your career in Dubai. Be part of Africa's growth story.&#xa0;  Join Standard Bank Corporate &amp; Investment Banking for an 8-week Summer Internship in Dubai, where you will gain hands-on experience working with teams that connect international clients and capital with opportunities across Africa.&#xa0;  You will contribute to meaningful work, learn from experienced colleagues and gain exposure to the businesses and markets that shape Corporate &amp; Investment Banking. Along the way, you will build relationships across our international and African network and experience Standard Bank’s culture first-hand.&#xa0;  It’s an opportunity to start your career in one of the world’s leading international financial centres while developing a distinctly African perspective.&#xa0;  High-performing interns may be considered for future opportunities within our Graduate Programme.&#xa0;  Why Standard Bank? Why Dubai? Why Africa?&#xa0;&#xa0;  Africa is home to some of the world’s most dynamic and fast-evolving markets. From Dubai, Standard Bank connects international clients and investors with opportunities across our African footprint.&#xa0;  That creates a different kind of internship experience. You will gain exposure to the intersection of global capital and African growth, working across markets, cultures and teams while seeing how a leading African financial institution operates internationally. We are looking for people who are excited by Africa’s potential and interested in building an international career with Africa at its heart.&#xa0;  &#xa0;     Students expected to graduate in 2027, or recent graduates who meet the programme requirements&#xa0;      Strong academic performance, equivalent to a UK 2:1 or above&#xa0;      Open to candidates from all degree disciplines&#xa0;&#xa0;      Legal right to work in the UAE for the full duration of the internship&#xa0;     What you'll experience&#xa0;  During the eight weeks, you'll have opportunities to:&#xa0;    Contribute to real client and business work&#xa0;      Learn from colleagues and leaders across Corporate &amp; Investment Banking&#xa0;      Build your understanding of African and international markets&#xa0;      Develop your technical, commercial and professional skills&#xa0;      Build relationships across our Dubai and African network&#xa0;      Gain insight into potential longer-term career opportunities with Standard Bank&#xa0;    Who we're looking for&#xa0;  We're looking for people who:&#xa0;    Are curious about Africa, its markets and its future&#xa0;      Think analytically and enjoy solving complex problems&#xa0;      Take initiative and are eager to learn&#xa0;      Bring fresh perspectives and ideas&#xa0;      Work well across different cultures and teams&#xa0;      Are curious about how data, AI and technology are reshaping financial services&#xa0;      Want to build a career with an international outlook and Africa at its heart    Programme Duration:&#xa0;  7 June 2027 – 30 July 2027 ",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T21:24:21Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "deadlineSource": "",
       "jdCheck": {
         "status": "unavailable",
@@ -10783,8 +10781,8 @@
       "sourceKey": "Strategy&|greenhouse||strategyandmiddleeast",
       "firstSeen": "2026-12-27",
       "firstSeenAt": "2026-12-27T22:26:20Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -10855,8 +10853,8 @@
       "sourceKey": "Teneo|greenhouse||teneolinkedin",
       "firstSeen": "2026-10-29",
       "firstSeenAt": "2026-10-29T11:09:04Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -10947,8 +10945,8 @@
       "sourceKey": "Teneo|greenhouse||teneolinkedin",
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",
@@ -11040,8 +11038,8 @@
       "sourceKey": "Teneo|greenhouse||teneolinkedin",
       "firstSeen": "2026-11-04",
       "firstSeenAt": "2026-11-04T12:10:05Z",
-      "lastSeen": "2026-12-29",
-      "lastSeenAt": "2026-12-29T23:41:29Z",
+      "lastSeen": "2026-12-30",
+      "lastSeenAt": "2026-12-30T03:06:11Z",
       "previousDeadline": "",
       "deadlineChangedAt": "",
       "deadlineSource": "",

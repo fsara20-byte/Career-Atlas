@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:54:40Z",
+  "generatedAt": "2027-01-01T23:41:50Z",
   "employers": 213,
   "employerPages": 214,
   "attemptedThisRun": 14,
@@ -7,10 +7,10 @@
     {
       "company": "Accor",
       "careersUrl": "https://careers.accor.com/",
-      "checkedAt": "2027-01-01T15:07:27Z",
-      "lastAttemptAt": "2027-01-01T15:07:27Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T15:07:27Z",
+      "lastReachableAt": "2027-01-01T23:41:50Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -139,7 +139,7 @@
       "fingerprint": "4187b961fbde7a0ee5f655b8c9a549f1398c57b50a1f5542373f0cd2105ebbe2",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T21:07:32+00:00",
+      "nextRetryAt": "2027-01-02T05:41:54+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -239,10 +239,10 @@
     {
       "company": "Allianz Global Investors",
       "careersUrl": "https://careers.allianz.com/",
-      "checkedAt": "2027-01-01T15:07:27Z",
-      "lastAttemptAt": "2027-01-01T15:07:27Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T15:07:27Z",
+      "lastReachableAt": "2027-01-01T23:41:50Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -359,7 +359,7 @@
       "fingerprint": "76fc770ced479f5a220e5f6c5785024732016abf83d2393871ded86e50a5206c",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T21:07:32+00:00"
+      "nextRetryAt": "2027-01-02T05:41:56+00:00"
     },
     {
       "company": "Allspring Global Investments",
@@ -554,10 +554,10 @@
     {
       "company": "BlackRock",
       "careersUrl": "https://careers.blackrock.com/",
-      "checkedAt": "2027-01-01T15:07:27Z",
-      "lastAttemptAt": "2027-01-01T15:07:27Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T15:07:27Z",
+      "lastReachableAt": "2027-01-01T23:41:50Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -686,7 +686,7 @@
       "fingerprint": "984e098f3d12a920a0b8bde0a24c4b4f6c6dcdcfec98f0ccd27e1c9cef049471",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T21:07:31+00:00",
+      "nextRetryAt": "2027-01-02T05:41:55+00:00",
       "configuredProviders": [
         "official_board",
         "workday"
@@ -695,10 +695,10 @@
     {
       "company": "Capgemini",
       "careersUrl": "https://www.capgemini.com/ae-en/join-us/",
-      "checkedAt": "2027-01-01T15:07:27Z",
-      "lastAttemptAt": "2027-01-01T15:07:27Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T15:07:27Z",
+      "lastReachableAt": "2027-01-01T23:41:50Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -827,7 +827,7 @@
       "fingerprint": "0c1654ae5a9df8a91a8dae7896d727dff1eef4a7be2dd6fbbc314f6008775bd9",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T21:07:35+00:00"
+      "nextRetryAt": "2027-01-02T05:41:58+00:00"
     },
     {
       "company": "Capital Group",
@@ -1002,8 +1002,8 @@
     {
       "company": "Eurizon Capital",
       "careersUrl": "https://www.eurizoncapital.com/",
-      "checkedAt": "2027-01-01T15:07:27Z",
-      "lastAttemptAt": "2027-01-01T15:07:27Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "untrusted_redirect",
@@ -1040,15 +1040,15 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T21:07:36+00:00"
+      "nextRetryAt": "2027-01-02T05:41:59+00:00"
     },
     {
       "company": "Federated Hermes",
       "careersUrl": "https://www.federatedhermes.com/us/careers/",
-      "checkedAt": "2027-01-01T15:07:27Z",
-      "lastAttemptAt": "2027-01-01T15:07:27Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T15:07:27Z",
+      "lastReachableAt": "2027-01-01T23:41:50Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -1083,15 +1083,15 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T21:07:35+00:00"
+      "nextRetryAt": "2027-01-02T05:41:58+00:00"
     },
     {
       "company": "Fidelity International",
       "careersUrl": "https://careers.fidelityinternational.com/",
-      "checkedAt": "2027-01-01T15:07:27Z",
-      "lastAttemptAt": "2027-01-01T15:07:27Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T15:07:27Z",
+      "lastReachableAt": "2027-01-01T23:41:50Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -1220,7 +1220,7 @@
       "fingerprint": "11f8624dcaa090143837f396bb87607a2f99724684a94bb3ce6a2df407431e5a",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T21:07:39+00:00",
+      "nextRetryAt": "2027-01-02T05:42:01+00:00",
       "configuredProviders": [
         "official_board",
         "workday"
@@ -1275,10 +1275,10 @@
     {
       "company": "Franklin Templeton Alternatives",
       "careersUrl": "https://careers.franklintempleton.com/",
-      "checkedAt": "2027-01-01T15:07:27Z",
-      "lastAttemptAt": "2027-01-01T15:07:27Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T15:07:27Z",
+      "lastReachableAt": "2027-01-01T23:41:50Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -1407,7 +1407,7 @@
       "fingerprint": "fc83cac6bc90adc98c54c0f9b481c4d163eefa7ff8fa9d827d40db6e6b645a58",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T21:07:38+00:00"
+      "nextRetryAt": "2027-01-02T05:42:02+00:00"
     },
     {
       "company": "GAM Investments",
@@ -1458,10 +1458,10 @@
     {
       "company": "Invesco",
       "careersUrl": "https://careers.invesco.com/",
-      "checkedAt": "2027-01-01T15:07:27Z",
-      "lastAttemptAt": "2027-01-01T15:07:27Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T15:07:27Z",
+      "lastReachableAt": "2027-01-01T23:41:50Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -1496,7 +1496,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T21:07:38+00:00",
+      "nextRetryAt": "2027-01-02T05:42:00+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -3907,10 +3907,10 @@
     {
       "company": "Deloitte Deals",
       "careersUrl": "https://www.deloitte.com/global/en/careers.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-01T23:41:50Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4009,15 +4009,15 @@
       "fingerprint": "849237119f406c5ae31db58de65c0e4ca05b761c46af57299e0e36ac10942c8c",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:19+00:00"
+      "nextRetryAt": "2027-01-02T05:42:02+00:00"
     },
     {
       "company": "EY-Parthenon",
       "careersUrl": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-01T23:41:50Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4029,49 +4029,31 @@
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Warszawa-Konsultant-Konsultantka-Finansowe-Due-Diligence-EY-Parthenon-00-124/1462873533/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
-        },
-        {
           "url": "https://careers.ey.com/ey/job/London-Manager%2C-Procurement%2C-Operational-Strategy%2C-Strategy-and-Execution%2C-EY-Parthenon-SE1-2AF/1384141033/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Riga-Manager-EY-Parthenon-Strategy-&-Execution-Riga-1010/1387813233/",
+          "url": "https://careers.ey.com/ey/job/Wroc%C5%82aw-M&A-Consultant-for-Data-&-AI-DS-50-086/1444799033/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/New-York-EY-Parthenon-Strategy-&-Execution-Deal-Technology-Health-Enterprise-Architect-Director-NY-10001-8604/1393822033/",
+          "url": "https://careers.ey.com/ey/job/Vilnius-Consultant-in-EYP-Transactions-and-Corporate-Finance-LT-11341/1444732233/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Financial-Diligence-Healthcare-Director-IL-60606/1454485433/",
+          "url": "https://careers.ey.com/ey/job/San-Francisco-EY-Parthenon-EY-Capital-Advisors-Investment-Banking-Technology-Vice-President-CA-94105-2907/1444755833/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Ottawa-Senior-Manager%2C-Economics-Advisory-%28Ottawa%29-ON-K1P-6B9/1454460633/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
-        },
-        {
-          "url": "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Strat-and-Exec-Deal-Mgmt-Senior-Manager-Multiple-Positions-1758124-IL-60606/1454416333/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
-        },
-        {
-          "url": "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Financial-Diligence-Healthcare-Senior-Associate-IL-60606/1454485133/",
+          "url": "https://careers.ey.com/ey/job/EY-Parthenon-Associate-DirectorDirector-Government-&-Public-Sector-048583/1444554033/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
@@ -4083,25 +4065,13 @@
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Financial-Diligence-Healthcare-Senior-Director-IL-60606/1454485833/",
+          "url": "https://careers.ey.com/ey/job/Istanbul-EY-Parthenon-T%C3%BCrkiye-Mergers-&-Acquisitions-Senior-Manager-34398/1444616733/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/S%C3%A3o-Paulo-JK-Programa-Summer-Job-da-EY-Brasil-2027-SP-04543-011/1454430133/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
-        },
-        {
-          "url": "https://careers.ey.com/ey/job/Montr%C3%A9al-Professionnel-senior-ou-chef-d&apos;%C3%A9quipe%2C-%C3%89valuation-%28Montr%C3%A9al-ou-Qu%C3%A9bec%29-Qu%C3%A9b-H3A-0A8/1454494333/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
-        },
-        {
-          "url": "https://careers.ey.com/ey/job/Lisbon-EY-Parthenon-Corporate-Strategy-Senior-LisboaPorto-Lisb-1349-066/1384161433/",
+          "url": "https://careers.ey.com/ey/job/Warszawa-Konsultant-Konsultantka-Finansowe-Due-Diligence-EY-Parthenon-00-124/1462873533/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
@@ -4113,7 +4083,37 @@
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Istanbul-EY-Parthenon-T%C3%BCrkiye-Mergers-&-Acquisitions-Senior-Manager-34398/1444616733/",
+          "url": "https://careers.ey.com/ey/job/S%C3%A3o-Paulo-JK-Programa-Summer-Job-da-EY-Brasil-2027-SP-04543-011/1454430133/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
+        },
+        {
+          "url": "https://careers.ey.com/ey/job/Riga-Senior-Consultant-EY-Parthenon-Strategy-and-Execution-Riga-1010/1387738133/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
+        },
+        {
+          "url": "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Financial-Diligence-Healthcare-Senior-Director-IL-60606/1454485833/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
+        },
+        {
+          "url": "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Financial-Diligence-Healthcare-Director-IL-60606/1454485433/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
+        },
+        {
+          "url": "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Financial-Diligence-Healthcare-Senior-Associate-IL-60606/1454485133/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
+        },
+        {
+          "url": "https://careers.ey.com/ey/job/Kolkata-Associate-SaT-AMI-SaT-TCF-Financial-Diligence-Kolkata-WB-700016/1454141133/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
@@ -4126,12 +4126,12 @@
           "outcome": "reachable"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Warszawa-Konsultant-Konsultantka-Finansowe-Due-Diligence-EY-Parthenon-00-124/1462873533/",
+          "url": "https://careers.ey.com/ey/job/London-Manager%2C-Procurement%2C-Operational-Strategy%2C-Strategy-and-Execution%2C-EY-Parthenon-SE1-2AF/1384141033/",
           "kind": "official_career_link",
           "outcome": "reachable"
         },
         {
-          "url": "https://careers.ey.com/ey/job/London-Manager%2C-Procurement%2C-Operational-Strategy%2C-Strategy-and-Execution%2C-EY-Parthenon-SE1-2AF/1384141033/",
+          "url": "https://careers.ey.com/ey/job/Wroc%C5%82aw-M&A-Consultant-for-Data-&-AI-DS-50-086/1444799033/",
           "kind": "official_career_link",
           "outcome": "reachable"
         }
@@ -4143,10 +4143,10 @@
       "failures": [],
       "pendingRoutes": 16,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "7fbe7fbdaf0060b7d24ca8d480345193b788c38e099c943ba210240333eab3ca",
+      "fingerprint": "7afbb19fe0ace3e4e820ea66db830cacfdc692a839c10d0c3779461487feac21",
       "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:21+00:00",
+      "nextRetryAt": "2027-01-02T05:42:04+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -4154,10 +4154,10 @@
     {
       "company": "FTI Consulting",
       "careersUrl": "https://www.fticonsulting.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-01T23:41:50Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4209,7 +4209,7 @@
       "fingerprint": "ab7cf38f7bde0531796506d1e0ea78b3092175d7086af044f3cb61edb2928873",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:21+00:00",
+      "nextRetryAt": "2027-01-02T05:42:04+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -10819,8 +10819,8 @@
     {
       "company": "JPMorgan Chase",
       "careersUrl": "https://careers.jpmorgan.com/",
-      "checkedAt": "2027-01-01T19:54:40Z",
-      "lastAttemptAt": "2027-01-01T19:54:40Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "untrusted_redirect",
@@ -10857,7 +10857,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T01:54:42+00:00",
+      "nextRetryAt": "2027-01-02T05:41:52+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -18356,10 +18356,10 @@
     {
       "company": "Goldman Sachs",
       "careersUrl": "https://higher.gs.com/",
-      "checkedAt": "2027-01-01T19:54:40Z",
-      "lastAttemptAt": "2027-01-01T19:54:40Z",
+      "checkedAt": "2027-01-01T23:41:50Z",
+      "lastAttemptAt": "2027-01-01T23:41:50Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T19:54:40Z",
+      "lastReachableAt": "2027-01-01T23:41:50Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -18394,7 +18394,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T01:54:42+00:00",
+      "nextRetryAt": "2027-01-02T05:41:52+00:00",
       "configuredProviders": [
         "oracle"
       ]

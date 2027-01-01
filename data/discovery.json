@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:07:27Z",
+  "generatedAt": "2027-01-01T19:54:40Z",
   "employers": 213,
   "employerPages": 214,
   "attemptedThisRun": 14,
@@ -1827,8 +1827,8 @@
     {
       "company": "Ninety One",
       "careersUrl": "https://ninetyone.com/en/careers",
-      "checkedAt": "2026-12-31T19:53:07Z",
-      "lastAttemptAt": "2026-12-31T19:53:07Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "robots_blocked",
@@ -1865,7 +1865,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T19:53:07+00:00"
+      "nextRetryAt": "2027-01-02T19:54:40+00:00"
     },
     {
       "company": "Nuveen",
@@ -2043,10 +2043,10 @@
     {
       "company": "PwC Consulting",
       "careersUrl": "https://careers.pwc.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-01T19:54:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -2173,9 +2173,9 @@
       "pendingRoutes": 16,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
       "fingerprint": "abb1605ff97a90801605e70fbe1d2d95474bb62c52050c76e307b2c5262a0e7b",
-      "changed": true,
+      "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:04+00:00",
+      "nextRetryAt": "2027-01-02T01:54:44+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -2183,10 +2183,10 @@
     {
       "company": "Robeco",
       "careersUrl": "https://www.robeco.com/en-int/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-01T19:54:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -2309,7 +2309,7 @@
       "fingerprint": "e7e9179b79fac4e0e209a177228836ba9d99452b437f7c766eb3fb3bcd6dc525",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:04+00:00",
+      "nextRetryAt": "2027-01-02T01:54:44+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -2317,10 +2317,10 @@
     {
       "company": "Schroders",
       "careersUrl": "https://www.schroders.com/en/middle-east/professional/about-us/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-01T19:54:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -2363,20 +2363,26 @@
         {
           "url": "https://www.schroders.com/en/middle-east/professional/the-active-edge/",
           "kind": "official_career_link",
-          "outcome": "reachable"
+          "outcome": "fetch_failed"
         }
       ],
       "pagesAttempted": 3,
-      "pagesFetched": 3,
+      "pagesFetched": 2,
       "completeVacancyScan": false,
       "matchingJobs": null,
-      "failures": [],
+      "failures": [
+        {
+          "url": "https://www.schroders.com/en/middle-east/professional/the-active-edge/",
+          "status": "fetch_failed",
+          "error": "The read operation timed out"
+        }
+      ],
       "pendingRoutes": 0,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "dd5d9c6c9171c0c1be38bbf57526d36674d1eb865d6af12a0ea01589a6a93acc",
-      "changed": false,
+      "fingerprint": "7ee582a3af0297323dd1167b2c45a8d32c6d54e0fe0cbc2814437ec2810cb197",
+      "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:08+00:00",
+      "nextRetryAt": "2027-01-02T01:54:55+00:00",
       "configuredProviders": [
         "official_board",
         "oracle"
@@ -2638,10 +2644,10 @@
     {
       "company": "Vontobel Asset Management",
       "careersUrl": "https://www.vontobel.com/en/about-vontobel/careers/open-positions/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
-      "lastSuccessAt": "2027-01-01T07:11:39Z",
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
+      "lastSuccessAt": "2027-01-01T19:54:40Z",
+      "lastReachableAt": "2027-01-01T19:54:40Z",
       "status": "listing_evidence_found_no_verified_match",
       "jobs": [],
       "detectedPlatforms": [],
@@ -2769,7 +2775,7 @@
       "fingerprint": "79da9c7ada4c328fa9159515574ba9f67fab94a2b3ff540750b5c21c01975b64",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:11+00:00",
+      "nextRetryAt": "2027-01-02T01:54:49+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -3007,10 +3013,10 @@
     {
       "company": "AlixPartners",
       "careersUrl": "https://www.alixpartners.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-01T19:54:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -3106,13 +3112,13 @@
       "fingerprint": "73742af060836591f5121caa453d327597e35cd21d9ada226967f5bfbde61a73",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:13+00:00"
+      "nextRetryAt": "2027-01-02T01:54:47+00:00"
     },
     {
       "company": "Alvarez & Marsal",
       "careersUrl": "https://careers.alvarezandmarsal.com/search/region/middle-east/jobs",
-      "checkedAt": "2026-12-31T19:53:07Z",
-      "lastAttemptAt": "2026-12-31T19:53:07Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "robots_blocked",
@@ -3149,7 +3155,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T19:53:14+00:00",
+      "nextRetryAt": "2027-01-02T19:54:47+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -3157,8 +3163,8 @@
     {
       "company": "Arthur D. Little",
       "careersUrl": "https://www.adlittle.com/en/careers",
-      "checkedAt": "2026-12-31T19:53:07Z",
-      "lastAttemptAt": "2026-12-31T19:53:07Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "robots_blocked",
@@ -3195,15 +3201,15 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T19:53:14+00:00"
+      "nextRetryAt": "2027-01-02T19:54:47+00:00"
     },
     {
       "company": "Bain & Company",
       "careersUrl": "https://www.bain.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-01T19:54:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -3332,15 +3338,15 @@
       "fingerprint": "0ff6b3d8a41279d90cab985c550ccea054d96e0bc18e525071c19bd7c997f3a3",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:14+00:00"
+      "nextRetryAt": "2027-01-02T01:54:50+00:00"
     },
     {
       "company": "BDO",
       "careersUrl": "https://www.bdo.global/en-gb/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-01T19:54:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -3386,15 +3392,15 @@
       "fingerprint": "727945306cd3175862a4bad4c2954db348b53bfd22b2821ab089984092548687",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:16+00:00"
+      "nextRetryAt": "2027-01-02T01:54:53+00:00"
     },
     {
       "company": "BearingPoint",
       "careersUrl": "https://www.bearingpoint.com/en/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-01T19:54:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -3523,7 +3529,7 @@
       "fingerprint": "e336bf7fa02d3931a9aa0ac425fa8a51fd6878b5137cd7b8a74645edf2d84a5d",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:17+00:00"
+      "nextRetryAt": "2027-01-02T01:54:54+00:00"
     },
     {
       "company": "Booz Allen Hamilton",
@@ -3764,10 +3770,10 @@
     {
       "company": "Capgemini Invent",
       "careersUrl": "https://www.capgemini.com/ae-en/join-us/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-01T19:54:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -3896,7 +3902,7 @@
       "fingerprint": "0c1654ae5a9df8a91a8dae7896d727dff1eef4a7be2dd6fbbc314f6008775bd9",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:19+00:00"
+      "nextRetryAt": "2027-01-02T01:54:56+00:00"
     },
     {
       "company": "Deloitte Deals",
@@ -10813,8 +10819,8 @@
     {
       "company": "JPMorgan Chase",
       "careersUrl": "https://careers.jpmorgan.com/",
-      "checkedAt": "2027-01-01T15:07:27Z",
-      "lastAttemptAt": "2027-01-01T15:07:27Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "untrusted_redirect",
@@ -10851,7 +10857,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T21:07:29+00:00",
+      "nextRetryAt": "2027-01-02T01:54:42+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -18350,10 +18356,10 @@
     {
       "company": "Goldman Sachs",
       "careersUrl": "https://higher.gs.com/",
-      "checkedAt": "2027-01-01T15:07:27Z",
-      "lastAttemptAt": "2027-01-01T15:07:27Z",
+      "checkedAt": "2027-01-01T19:54:40Z",
+      "lastAttemptAt": "2027-01-01T19:54:40Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T15:07:27Z",
+      "lastReachableAt": "2027-01-01T19:54:40Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -18388,7 +18394,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T21:07:29+00:00",
+      "nextRetryAt": "2027-01-02T01:54:42+00:00",
       "configuredProviders": [
         "oracle"
       ]

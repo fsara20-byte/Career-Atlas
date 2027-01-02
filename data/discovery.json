@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2027-01-01T23:41:50Z",
+  "generatedAt": "2027-01-02T06:41:27Z",
   "employers": 213,
   "employerPages": 214,
-  "attemptedThisRun": 14,
+  "attemptedThisRun": 175,
   "results": [
     {
       "company": "Accor",
       "careersUrl": "https://careers.accor.com/",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T23:41:50Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -139,7 +139,7 @@
       "fingerprint": "4187b961fbde7a0ee5f655b8c9a549f1398c57b50a1f5542373f0cd2105ebbe2",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:41:54+00:00",
+      "nextRetryAt": "2027-01-02T12:41:31+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -239,10 +239,10 @@
     {
       "company": "Allianz Global Investors",
       "careersUrl": "https://careers.allianz.com/",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T23:41:50Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -359,15 +359,15 @@
       "fingerprint": "76fc770ced479f5a220e5f6c5785024732016abf83d2393871ded86e50a5206c",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:41:56+00:00"
+      "nextRetryAt": "2027-01-02T12:41:30+00:00"
     },
     {
       "company": "Allspring Global Investments",
       "careersUrl": "https://www.allspringglobal.com/corporate/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -429,15 +429,15 @@
       "fingerprint": "2ac3aa1209faf9d300275852f5f788c7555a36bf2348b3de0ed6edda88b43ce5",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:11:41+00:00"
+      "nextRetryAt": "2027-01-03T06:41:29+00:00"
     },
     {
       "company": "Amundi",
       "careersUrl": "https://about.amundi.com/our-job-board",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -506,7 +506,7 @@
       "fingerprint": "c26c92382bf42caf7f7a3560476c063c0f64ff8f49975d8bbc1ba725a0f2f1b3",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:11:43+00:00"
+      "nextRetryAt": "2027-01-03T06:41:31+00:00"
     },
     {
       "company": "AXA Investment Managers",
@@ -554,10 +554,10 @@
     {
       "company": "BlackRock",
       "careersUrl": "https://careers.blackrock.com/",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T23:41:50Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -686,7 +686,7 @@
       "fingerprint": "984e098f3d12a920a0b8bde0a24c4b4f6c6dcdcfec98f0ccd27e1c9cef049471",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:41:55+00:00",
+      "nextRetryAt": "2027-01-02T12:41:33+00:00",
       "configuredProviders": [
         "official_board",
         "workday"
@@ -695,10 +695,10 @@
     {
       "company": "Capgemini",
       "careersUrl": "https://www.capgemini.com/ae-en/join-us/",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T23:41:50Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -827,15 +827,15 @@
       "fingerprint": "0c1654ae5a9df8a91a8dae7896d727dff1eef4a7be2dd6fbbc314f6008775bd9",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:41:58+00:00"
+      "nextRetryAt": "2027-01-02T12:41:35+00:00"
     },
     {
       "company": "Capital Group",
       "careersUrl": "https://www.capitalgroup.com/about-us/careers.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -951,7 +951,7 @@
       "fingerprint": "785cb6c176923738139a97a8ac4464d14c73f41272e2362a726ca2af72817dd2",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:11:49+00:00",
+      "nextRetryAt": "2027-01-03T06:41:34+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -1002,8 +1002,8 @@
     {
       "company": "Eurizon Capital",
       "careersUrl": "https://www.eurizoncapital.com/",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "untrusted_redirect",
@@ -1040,15 +1040,15 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:41:59+00:00"
+      "nextRetryAt": "2027-01-02T12:41:38+00:00"
     },
     {
       "company": "Federated Hermes",
       "careersUrl": "https://www.federatedhermes.com/us/careers/",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T23:41:50Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -1083,15 +1083,15 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:41:58+00:00"
+      "nextRetryAt": "2027-01-02T12:41:37+00:00"
     },
     {
       "company": "Fidelity International",
       "careersUrl": "https://careers.fidelityinternational.com/",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T23:41:50Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -1220,7 +1220,7 @@
       "fingerprint": "11f8624dcaa090143837f396bb87607a2f99724684a94bb3ce6a2df407431e5a",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:42:01+00:00",
+      "nextRetryAt": "2027-01-02T12:41:39+00:00",
       "configuredProviders": [
         "official_board",
         "workday"
@@ -1275,10 +1275,10 @@
     {
       "company": "Franklin Templeton Alternatives",
       "careersUrl": "https://careers.franklintempleton.com/",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T23:41:50Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -1407,7 +1407,7 @@
       "fingerprint": "fc83cac6bc90adc98c54c0f9b481c4d163eefa7ff8fa9d827d40db6e6b645a58",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:42:02+00:00"
+      "nextRetryAt": "2027-01-02T12:41:41+00:00"
     },
     {
       "company": "GAM Investments",
@@ -1458,10 +1458,10 @@
     {
       "company": "Invesco",
       "careersUrl": "https://careers.invesco.com/",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T23:41:50Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -1496,7 +1496,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:42:00+00:00",
+      "nextRetryAt": "2027-01-02T12:41:39+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -1568,10 +1568,10 @@
     {
       "company": "M&G Investments",
       "careersUrl": "https://www.mandg.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -1687,7 +1687,7 @@
         {
           "url": "https://mgpru.wd3.myworkdayjobs.com/mandgprudential",
           "kind": "linked_ats",
-          "outcome": "rate_limited"
+          "outcome": "robots_unavailable"
         },
         {
           "url": "https://group.mandg.com/careers/life-at-mandg",
@@ -1702,8 +1702,8 @@
       "failures": [
         {
           "url": "https://mgpru.wd3.myworkdayjobs.com/mandgprudential",
-          "status": "rate_limited",
-          "error": "HTTP 429; Retry-After respected"
+          "status": "robots_unavailable",
+          "error": "Robots rules redirected, incomplete or not plain text"
         }
       ],
       "pendingRoutes": 14,
@@ -1711,7 +1711,7 @@
       "fingerprint": "910a79b1ab808da9b89ef44e7e16f43bbcd22af027e4316d5c8954bd19aa707e",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:11:59+00:00",
+      "nextRetryAt": "2027-01-03T06:41:42+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -1719,10 +1719,10 @@
     {
       "company": "MFS Investment Management",
       "careersUrl": "https://www.mfs.com/en-us/individual-investor/about-mfs/careers.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -1754,7 +1754,7 @@
         {
           "url": "https://mfs.wd1.myworkdayjobs.com/MFS-Careers",
           "kind": "linked_ats",
-          "outcome": "robots_unavailable"
+          "outcome": "rate_limited"
         }
       ],
       "pagesAttempted": 2,
@@ -1764,8 +1764,8 @@
       "failures": [
         {
           "url": "https://mfs.wd1.myworkdayjobs.com/MFS-Careers",
-          "status": "robots_unavailable",
-          "error": "Robots rules redirected, incomplete or not plain text"
+          "status": "rate_limited",
+          "error": "HTTP 429; Retry-After respected"
         }
       ],
       "pendingRoutes": 0,
@@ -1773,7 +1773,7 @@
       "fingerprint": "f55ec146e94b0f45e2b23824622a875a3861eb2b743978346ab26b81b75c173a",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:11:58+00:00",
+      "nextRetryAt": "2027-01-03T06:41:40+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -1870,10 +1870,10 @@
     {
       "company": "Nuveen",
       "careersUrl": "https://www.nuveen.com/global/about-us/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -1935,7 +1935,7 @@
       "fingerprint": "551891debacf70d0d68228217291e1704106dfb3165ec8272e848d59889e0dfc",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:12:01+00:00",
+      "nextRetryAt": "2027-01-03T06:41:43+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -1943,10 +1943,10 @@
     {
       "company": "PIMCO",
       "careersUrl": "https://www.pimco.com/gbl/en/about-us/careers/professionals",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -2038,15 +2038,15 @@
       "fingerprint": "2fa711e0b2b168cb3b68efdb87bb68f262f326912c5ed81e09f1af5cff068816",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:12:01+00:00"
+      "nextRetryAt": "2027-01-03T06:41:43+00:00"
     },
     {
       "company": "PwC Consulting",
       "careersUrl": "https://careers.pwc.com/",
-      "checkedAt": "2027-01-01T19:54:40Z",
-      "lastAttemptAt": "2027-01-01T19:54:40Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T19:54:40Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -2124,25 +2124,25 @@
           "foundOn": "https://www.pwc.com/m1/en/careers.html"
         },
         {
+          "url": "https://careers.pwc.com/job/Riyadh-Deals-Strategy-&-Operations-Senior-Manager-%28Energy%2C-Resources%2C-&-Sustainability-Sector%29/1462109033/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://careers.pwc.com/search/"
+        },
+        {
           "url": "https://careers.pwc.com/job/Amman-Consulting-D&C-Engineering%2C-Cloud-&-Data-%28AI-Solution-Architect%29-Senior-Manager-%28Jordan%29/1462014833/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.pwc.com/search/"
         },
         {
+          "url": "https://careers.pwc.com/job/Amman-Consulting-Digital-&-Cyber-Data-Scientist-Senior-Associate-Manager-%28Jordan%29/1462014633/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://careers.pwc.com/search/"
+        },
+        {
           "url": "https://careers.pwc.com/job/Dubai-Consulting-D&C-Engineering%2C-Cloud-&-Data-%28AI-Solution-Architect%29-Senior-Manager-%28Dubai%29/1462014733/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://careers.pwc.com/search/"
-        },
-        {
-          "url": "https://careers.pwc.com/job/Amman-FY27-Consulting-LLMops-Engineer-Senior-Associate-Manager/1462022833/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://careers.pwc.com/search/"
-        },
-        {
-          "url": "https://careers.pwc.com/job/Riyadh-Deals-Strategy-&-Operations-Senior-Manager-%28Energy%2C-Resources%2C-&-Sustainability-Sector%29/1462109033/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.pwc.com/search/"
@@ -2172,10 +2172,10 @@
       "failures": [],
       "pendingRoutes": 16,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "abb1605ff97a90801605e70fbe1d2d95474bb62c52050c76e307b2c5262a0e7b",
-      "changed": false,
+      "fingerprint": "25853a01116f0872029f065def253ef4474c32c6a83650fb2407085a87674092",
+      "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T01:54:44+00:00",
+      "nextRetryAt": "2027-01-02T12:41:45+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -2183,10 +2183,10 @@
     {
       "company": "Robeco",
       "careersUrl": "https://www.robeco.com/en-int/careers",
-      "checkedAt": "2027-01-01T19:54:40Z",
-      "lastAttemptAt": "2027-01-01T19:54:40Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T19:54:40Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -2309,7 +2309,7 @@
       "fingerprint": "e7e9179b79fac4e0e209a177228836ba9d99452b437f7c766eb3fb3bcd6dc525",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T01:54:44+00:00",
+      "nextRetryAt": "2027-01-02T12:41:45+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -2317,10 +2317,10 @@
     {
       "company": "Schroders",
       "careersUrl": "https://www.schroders.com/en/middle-east/professional/about-us/careers/",
-      "checkedAt": "2027-01-01T19:54:40Z",
-      "lastAttemptAt": "2027-01-01T19:54:40Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T19:54:40Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -2363,26 +2363,20 @@
         {
           "url": "https://www.schroders.com/en/middle-east/professional/the-active-edge/",
           "kind": "official_career_link",
-          "outcome": "fetch_failed"
+          "outcome": "reachable"
         }
       ],
       "pagesAttempted": 3,
-      "pagesFetched": 2,
+      "pagesFetched": 3,
       "completeVacancyScan": false,
       "matchingJobs": null,
-      "failures": [
-        {
-          "url": "https://www.schroders.com/en/middle-east/professional/the-active-edge/",
-          "status": "fetch_failed",
-          "error": "The read operation timed out"
-        }
-      ],
+      "failures": [],
       "pendingRoutes": 0,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "7ee582a3af0297323dd1167b2c45a8d32c6d54e0fe0cbc2814437ec2810cb197",
+      "fingerprint": "dd5d9c6c9171c0c1be38bbf57526d36674d1eb865d6af12a0ea01589a6a93acc",
       "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T01:54:55+00:00",
+      "nextRetryAt": "2027-01-02T12:41:47+00:00",
       "configuredProviders": [
         "official_board",
         "oracle"
@@ -2391,10 +2385,10 @@
     {
       "company": "State Street",
       "careersUrl": "https://careers.statestreet.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -2456,7 +2450,7 @@
         {
           "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/introduceYourself",
           "kind": "linked_ats",
-          "outcome": "robots_unavailable"
+          "outcome": "rate_limited"
         },
         {
           "url": "https://careers.statestreet.com/global/en/cookiesettings",
@@ -2471,8 +2465,8 @@
       "failures": [
         {
           "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/introduceYourself",
-          "status": "robots_unavailable",
-          "error": "Robots rules redirected, incomplete or not plain text"
+          "status": "rate_limited",
+          "error": "HTTP 429; Retry-After respected"
         }
       ],
       "pendingRoutes": 2,
@@ -2480,7 +2474,7 @@
       "fingerprint": "7ccca2b05f1c2285bc35ea4aa4e5970f8f0d427095c18edf345487ad095d300c",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:12:07+00:00",
+      "nextRetryAt": "2027-01-03T06:41:48+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -2488,10 +2482,10 @@
     {
       "company": "T. Rowe Price",
       "careersUrl": "https://www.troweprice.com/corporate/us/en/careers.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -2636,7 +2630,7 @@
       "fingerprint": "868a006d4e69a0577371435ba58bb0d7321ad69541a1358da9b642514a67ed1b",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:12:09+00:00",
+      "nextRetryAt": "2027-01-03T06:41:48+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -2644,10 +2638,10 @@
     {
       "company": "Vontobel Asset Management",
       "careersUrl": "https://www.vontobel.com/en/about-vontobel/careers/open-positions/",
-      "checkedAt": "2027-01-01T19:54:40Z",
-      "lastAttemptAt": "2027-01-01T19:54:40Z",
-      "lastSuccessAt": "2027-01-01T19:54:40Z",
-      "lastReachableAt": "2027-01-01T19:54:40Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
+      "lastSuccessAt": "2027-01-02T06:41:27Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "listing_evidence_found_no_verified_match",
       "jobs": [],
       "detectedPlatforms": [],
@@ -2775,7 +2769,7 @@
       "fingerprint": "79da9c7ada4c328fa9159515574ba9f67fab94a2b3ff540750b5c21c01975b64",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T01:54:49+00:00",
+      "nextRetryAt": "2027-01-02T12:41:50+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -2783,10 +2777,10 @@
     {
       "company": "Wellington Management",
       "careersUrl": "https://www.wellington.com/en/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -2854,7 +2848,7 @@
       "fingerprint": "dfca832c53625dd70c8c2ee121f77df6d3811c069c8a204e49bb768f4386dfc9",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:12:11+00:00",
+      "nextRetryAt": "2027-01-03T06:41:49+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -2862,10 +2856,10 @@
     {
       "company": "Accenture Strategy",
       "careersUrl": "https://www.accenture.com/ae-en/careers/jobsearch",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -3005,7 +2999,7 @@
       "fingerprint": "d5178fa5467bd4ec8dec841891dcc583ed1f3a1105e61e55d76015a5ad0a4c31",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:12:12+00:00",
+      "nextRetryAt": "2027-01-03T06:41:50+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -3013,10 +3007,10 @@
     {
       "company": "AlixPartners",
       "careersUrl": "https://www.alixpartners.com/careers/",
-      "checkedAt": "2027-01-01T19:54:40Z",
-      "lastAttemptAt": "2027-01-01T19:54:40Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T19:54:40Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -3112,7 +3106,7 @@
       "fingerprint": "73742af060836591f5121caa453d327597e35cd21d9ada226967f5bfbde61a73",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T01:54:47+00:00"
+      "nextRetryAt": "2027-01-02T12:41:52+00:00"
     },
     {
       "company": "Alvarez & Marsal",
@@ -3206,10 +3200,10 @@
     {
       "company": "Bain & Company",
       "careersUrl": "https://www.bain.com/careers/",
-      "checkedAt": "2027-01-01T19:54:40Z",
-      "lastAttemptAt": "2027-01-01T19:54:40Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T19:54:40Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -3338,15 +3332,15 @@
       "fingerprint": "0ff6b3d8a41279d90cab985c550ccea054d96e0bc18e525071c19bd7c997f3a3",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T01:54:50+00:00"
+      "nextRetryAt": "2027-01-02T12:41:53+00:00"
     },
     {
       "company": "BDO",
       "careersUrl": "https://www.bdo.global/en-gb/careers",
-      "checkedAt": "2027-01-01T19:54:40Z",
-      "lastAttemptAt": "2027-01-01T19:54:40Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T19:54:40Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -3392,15 +3386,15 @@
       "fingerprint": "727945306cd3175862a4bad4c2954db348b53bfd22b2821ab089984092548687",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T01:54:53+00:00"
+      "nextRetryAt": "2027-01-02T12:41:54+00:00"
     },
     {
       "company": "BearingPoint",
       "careersUrl": "https://www.bearingpoint.com/en/careers/",
-      "checkedAt": "2027-01-01T19:54:40Z",
-      "lastAttemptAt": "2027-01-01T19:54:40Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T19:54:40Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -3529,15 +3523,15 @@
       "fingerprint": "e336bf7fa02d3931a9aa0ac425fa8a51fd6878b5137cd7b8a74645edf2d84a5d",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T01:54:54+00:00"
+      "nextRetryAt": "2027-01-02T12:41:55+00:00"
     },
     {
       "company": "Booz Allen Hamilton",
       "careersUrl": "https://careers.boozallen.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -3653,7 +3647,7 @@
         {
           "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs",
           "kind": "linked_ats",
-          "outcome": "robots_unavailable"
+          "outcome": "rate_limited"
         },
         {
           "url": "https://www.boozallen.com/tools/footer-navigation/careers-privacy-policy.html",
@@ -3668,8 +3662,8 @@
       "failures": [
         {
           "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs",
-          "status": "robots_unavailable",
-          "error": "Robots rules redirected, incomplete or not plain text"
+          "status": "rate_limited",
+          "error": "HTTP 429; Retry-After respected"
         }
       ],
       "pendingRoutes": 16,
@@ -3677,7 +3671,7 @@
       "fingerprint": "f13aa7095e3b36ce24f1f9fb2c23f3cc3a03c9da1dc22507d56c614cdc61a8dd",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:12:17+00:00",
+      "nextRetryAt": "2027-01-03T06:41:56+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -3685,10 +3679,10 @@
     {
       "company": "Boston Consulting Group",
       "careersUrl": "https://careers.bcg.com/global/en/locations/uae",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -3762,7 +3756,7 @@
       "fingerprint": "af4a61c929c916fb0602ef9222a5cef71d10f7b47e17c1825fc568573e75dd50",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:12:18+00:00",
+      "nextRetryAt": "2027-01-03T06:41:56+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -3770,10 +3764,10 @@
     {
       "company": "Capgemini Invent",
       "careersUrl": "https://www.capgemini.com/ae-en/join-us/",
-      "checkedAt": "2027-01-01T19:54:40Z",
-      "lastAttemptAt": "2027-01-01T19:54:40Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T19:54:40Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -3902,15 +3896,15 @@
       "fingerprint": "0c1654ae5a9df8a91a8dae7896d727dff1eef4a7be2dd6fbbc314f6008775bd9",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T01:54:56+00:00"
+      "nextRetryAt": "2027-01-02T12:41:58+00:00"
     },
     {
       "company": "Deloitte Deals",
       "careersUrl": "https://www.deloitte.com/global/en/careers.html",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T23:41:50Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4009,15 +4003,15 @@
       "fingerprint": "849237119f406c5ae31db58de65c0e4ca05b761c46af57299e0e36ac10942c8c",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:42:02+00:00"
+      "nextRetryAt": "2027-01-02T12:41:58+00:00"
     },
     {
       "company": "EY-Parthenon",
       "careersUrl": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T23:41:50Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4029,91 +4023,91 @@
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/London-Manager%2C-Procurement%2C-Operational-Strategy%2C-Strategy-and-Execution%2C-EY-Parthenon-SE1-2AF/1384141033/",
+          "url": "https://careers.ey.com/ey/job/New-York-EY-Parthenon-Strategy-&-Execution-Deal-Technology-Health-Enterprise-Architect-Director-NY-10001-8604/1393822033/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Wroc%C5%82aw-M&A-Consultant-for-Data-&-AI-DS-50-086/1444799033/",
+          "url": "https://careers.ey.com/ey/job/Karachi-Valuations-and-Business-Modeling-Executive-1-EY-Parthenon-Karachi-75600/1434539233/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Vilnius-Consultant-in-EYP-Transactions-and-Corporate-Finance-LT-11341/1444732233/",
+          "url": "https://careers.ey.com/ey/job/Lisbon-EY-Parthenon-Corporate-Strategy-Senior-LisboaPorto-Lisb-1349-066/1384161433/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/San-Francisco-EY-Parthenon-EY-Capital-Advisors-Investment-Banking-Technology-Vice-President-CA-94105-2907/1444755833/",
+          "url": "https://careers.ey.com/ey/job/Ciudad-de-M%C3%A9xico-Senior-de-Project-Management-Ciud-11520/1463177433/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/EY-Parthenon-Associate-DirectorDirector-Government-&-Public-Sector-048583/1444554033/",
+          "url": "https://careers.ey.com/ey/job/Atlanta-EY-Parthenon-Strategy-and-Execution-Deal-Technology-Director-Multiple-Locations-GA-30309/1394247233/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Berlin-EY-Parthenon-Manager-Strategy-Life-Science-Commercial-Strategy-%28fmd%29-BE-10117/1462840033/",
+          "url": "https://careers.ey.com/ey/job/Melbourne-EY-Parthenon-Manager-or-Senior-Manager-Sales-and-Purchase-Agreement-Advisory-VIC-3000/1374597933/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Istanbul-EY-Parthenon-T%C3%BCrkiye-Mergers-&-Acquisitions-Senior-Manager-34398/1444616733/",
+          "url": "https://careers.ey.com/ey/job/Belo-Horizonte-Consultor%28a%29-Consultor%28a%29-Senior-de-Finan%C3%A7as-Corporativas-Infraestrutura-MG-38082-049/1375128333/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Warszawa-Konsultant-Konsultantka-Finansowe-Due-Diligence-EY-Parthenon-00-124/1462873533/",
+          "url": "https://careers.ey.com/ey/job/M%C3%BCnchen-EY-Parthenon-Werkstudent-Real-Estate-Transaction-Advisory-%28wmd%29-BY-80636/1221854901/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/EY-Parthenon-Manager-Government-&-Public-Sector-048583/1444551833/",
+          "url": "https://careers.ey.com/ey/job/Jakarta-EY-Parthenon-Infrastructure-Advisory-%28Junior-and-Senior-Consultant%29-12190/1285177701/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/S%C3%A3o-Paulo-JK-Programa-Summer-Job-da-EY-Brasil-2027-SP-04543-011/1454430133/",
+          "url": "https://careers.ey.com/ey/job/Berlin-EY-Parthenon-Praktikant-Real-Estate%2C-Transaction-Advisory-%28wmd%29-BE-10117/1221864501/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Riga-Senior-Consultant-EY-Parthenon-Strategy-and-Execution-Riga-1010/1387738133/",
+          "url": "https://careers.ey.com/ey/job/Hong-Kong-EY-Parthenon-Infrastructure-Advisory-Project%2C-Programme-and-Portfolio-Management-Senior-Hong-Kong-Hong/854074501/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Financial-Diligence-Healthcare-Senior-Director-IL-60606/1454485833/",
+          "url": "https://careers.ey.com/ey/job/London-Assistant-Director%2C-EY-Parthenon%2C-Strategy-&-Execution%2C-Financial-Restructuring-SE1-2AF/1454801133/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Financial-Diligence-Healthcare-Director-IL-60606/1454485433/",
+          "url": "https://careers.ey.com/sgv/job/Makati-City-SGV-Valuation%2C-Modeling-and-Economics-Manager-1226/1454517133/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Chicago-EY-Parthenon-Deals-Financial-Diligence-Healthcare-Senior-Associate-IL-60606/1454485133/",
+          "url": "https://careers.ey.com/ey/job/Lima-Analista-Senior-en-Valuaciones-y-Modelamiento-financiero-15073/1445406833/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Kolkata-Associate-SaT-AMI-SaT-TCF-Financial-Diligence-Kolkata-WB-700016/1454141133/",
+          "url": "https://careers.ey.com/ey/job/New-York-EY-Parthenon-Strategy-and-Execution-Strategy-Health-Senior-AssociateConsultant-NY-10001-8604/1445261033/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.ey.com/go/EY-Parthenon-Strategy-and-Transactions-IL/9618001/"
@@ -4126,12 +4120,12 @@
           "outcome": "reachable"
         },
         {
-          "url": "https://careers.ey.com/ey/job/London-Manager%2C-Procurement%2C-Operational-Strategy%2C-Strategy-and-Execution%2C-EY-Parthenon-SE1-2AF/1384141033/",
+          "url": "https://careers.ey.com/ey/job/New-York-EY-Parthenon-Strategy-&-Execution-Deal-Technology-Health-Enterprise-Architect-Director-NY-10001-8604/1393822033/",
           "kind": "official_career_link",
           "outcome": "reachable"
         },
         {
-          "url": "https://careers.ey.com/ey/job/Wroc%C5%82aw-M&A-Consultant-for-Data-&-AI-DS-50-086/1444799033/",
+          "url": "https://careers.ey.com/ey/job/Karachi-Valuations-and-Business-Modeling-Executive-1-EY-Parthenon-Karachi-75600/1434539233/",
           "kind": "official_career_link",
           "outcome": "reachable"
         }
@@ -4143,10 +4137,10 @@
       "failures": [],
       "pendingRoutes": 16,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "7afbb19fe0ace3e4e820ea66db830cacfdc692a839c10d0c3779461487feac21",
+      "fingerprint": "84b6780ba21b9708fccd4e2f05cdb17b2965ca13eaf10c8e805eab997913e180",
       "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:42:04+00:00",
+      "nextRetryAt": "2027-01-02T12:42:00+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -4154,10 +4148,10 @@
     {
       "company": "FTI Consulting",
       "careersUrl": "https://www.fticonsulting.com/careers",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T23:41:50Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4209,7 +4203,7 @@
       "fingerprint": "ab7cf38f7bde0531796506d1e0ea78b3092175d7086af044f3cb61edb2928873",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:42:04+00:00",
+      "nextRetryAt": "2027-01-02T12:42:00+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -4260,10 +4254,10 @@
     {
       "company": "Grant Thornton",
       "careersUrl": "https://careers.grantthornton.ae/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4390,9 +4384,9 @@
       "pendingRoutes": 15,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
       "fingerprint": "ca936bfae431e695543207ec5948ae1e6f14e7ae21429e5941e50f0052f4a502",
-      "changed": true,
+      "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:24+00:00",
+      "nextRetryAt": "2027-01-02T12:42:03+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -4400,10 +4394,10 @@
     {
       "company": "IBM Consulting",
       "careersUrl": "https://www.ibm.com/careers/search",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4532,7 +4526,7 @@
       "fingerprint": "5b6a49d0183cddba838aa729467884873037d36ab9d8d5989d91b1fe1caf1b02",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:24+00:00"
+      "nextRetryAt": "2027-01-02T12:42:02+00:00"
     },
     {
       "company": "Kearney",
@@ -4583,10 +4577,10 @@
     {
       "company": "KPMG Deal Advisory",
       "careersUrl": "https://ema-careers.kpmg.com/viewalljobs/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4715,7 +4709,7 @@
       "fingerprint": "a5041009197a52a10215acca9b8b38446d5d7f48daf2bda5caaeadef227a6131",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:26+00:00",
+      "nextRetryAt": "2027-01-02T12:42:04+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -4723,10 +4717,10 @@
     {
       "company": "Kroll",
       "careersUrl": "https://careers.kroll.com/en/listing-page",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4755,7 +4749,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:25+00:00",
+      "nextRetryAt": "2027-01-02T12:42:03+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -4763,10 +4757,10 @@
     {
       "company": "McKinsey & Company",
       "careersUrl": "https://www.mckinsey.com/careers/search-jobs?countries=United+Arab+Emirates",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4795,7 +4789,7 @@
       "fingerprint": "a3e2fbe95db9f05baaaa8672f4abe8e06f6341cabfa88dfb77ac6049a1aa07f9",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:25+00:00",
+      "nextRetryAt": "2027-01-02T12:42:04+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -4846,10 +4840,10 @@
     {
       "company": "Oliver Wyman",
       "careersUrl": "https://www.oliverwyman.com/middle-east/careers/recruiting-events.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -4978,7 +4972,7 @@
       "fingerprint": "d44ac6a41076880cb023d7332279861e28c352021acbd92ac846039671681df9",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:30+00:00",
+      "nextRetryAt": "2027-01-02T12:42:08+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -4986,10 +4980,10 @@
     {
       "company": "Protiviti",
       "careersUrl": "https://www.protiviti.com/us-en/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -5075,7 +5069,7 @@
       "fingerprint": "c7f149310dede02a93c737d3f817bec849d983c32c7d76c75ccb205a0dbe7968",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:12:28+00:00",
+      "nextRetryAt": "2027-01-03T06:42:06+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -5083,10 +5077,10 @@
     {
       "company": "Publicis Sapient",
       "careersUrl": "https://careers.publicissapient.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -5149,15 +5143,15 @@
       "fingerprint": "1062eb2e7e8ac202b144f8709dc0f8b444cf5b4969b6eb4e0d0d37821f2ae89e",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:31+00:00"
+      "nextRetryAt": "2027-01-02T12:42:09+00:00"
     },
     {
       "company": "PwC Deals",
       "careersUrl": "https://careers.pwc.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -5235,25 +5229,25 @@
           "foundOn": "https://www.pwc.com/m1/en/careers.html"
         },
         {
+          "url": "https://careers.pwc.com/job/Riyadh-Deals-Strategy-&-Operations-Senior-Manager-%28Energy%2C-Resources%2C-&-Sustainability-Sector%29/1462109033/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://careers.pwc.com/search/"
+        },
+        {
           "url": "https://careers.pwc.com/job/Amman-Consulting-D&C-Engineering%2C-Cloud-&-Data-%28AI-Solution-Architect%29-Senior-Manager-%28Jordan%29/1462014833/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.pwc.com/search/"
         },
         {
+          "url": "https://careers.pwc.com/job/Amman-Consulting-Digital-&-Cyber-Data-Scientist-Senior-Associate-Manager-%28Jordan%29/1462014633/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://careers.pwc.com/search/"
+        },
+        {
           "url": "https://careers.pwc.com/job/Dubai-Consulting-D&C-Engineering%2C-Cloud-&-Data-%28AI-Solution-Architect%29-Senior-Manager-%28Dubai%29/1462014733/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://careers.pwc.com/search/"
-        },
-        {
-          "url": "https://careers.pwc.com/job/Amman-FY27-Consulting-LLMops-Engineer-Senior-Associate-Manager/1462022833/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://careers.pwc.com/search/"
-        },
-        {
-          "url": "https://careers.pwc.com/job/Riyadh-Deals-Strategy-&-Operations-Senior-Manager-%28Energy%2C-Resources%2C-&-Sustainability-Sector%29/1462109033/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.pwc.com/search/"
@@ -5283,10 +5277,10 @@
       "failures": [],
       "pendingRoutes": 16,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "abb1605ff97a90801605e70fbe1d2d95474bb62c52050c76e307b2c5262a0e7b",
+      "fingerprint": "25853a01116f0872029f065def253ef4474c32c6a83650fb2407085a87674092",
       "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:29+00:00",
+      "nextRetryAt": "2027-01-02T12:42:08+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -5294,10 +5288,10 @@
     {
       "company": "Roland Berger",
       "careersUrl": "https://www.rolandberger.com/en/Locations/Middle-East/Career/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -5442,7 +5436,7 @@
       "fingerprint": "da579042f883aa516c7749ac8b9c5f3f1481135fbda66143653ca03b090b01bf",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:33+00:00",
+      "nextRetryAt": "2027-01-02T12:42:11+00:00",
       "configuredProviders": [
         "smartrecruiters"
       ]
@@ -5450,10 +5444,10 @@
     {
       "company": "Simon-Kucher",
       "careersUrl": "https://www.simon-kucher.com/en/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -5483,25 +5477,25 @@
           "foundOn": "https://www.simon-kucher.com/en/careers"
         },
         {
-          "url": "https://www.simon-kucher.com/en/careers/people-stories/power-opportunity-conversation-robert-dumitrescu",
+          "url": "https://www.simon-kucher.com/index%2Ephp/en/careers/people-stories/power-opportunity-conversation-robert-dumitrescu",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.simon-kucher.com/en/careers"
         },
         {
-          "url": "https://www.simon-kucher.com/en/careers/people-stories/crossing-continents-andreas-experience-tokyo",
+          "url": "https://www.simon-kucher.com/index%2Ephp/en/careers/people-stories/crossing-continents-andreas-experience-tokyo",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.simon-kucher.com/en/careers"
         },
         {
-          "url": "https://www.simon-kucher.com/en/careers/people-stories/how-curiosity-and-drive-opened-doors-samer-simon-kucher-dubai",
+          "url": "https://www.simon-kucher.com/index%2Ephp/en/careers/people-stories/how-curiosity-and-drive-opened-doors-samer-simon-kucher-dubai",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.simon-kucher.com/en/careers"
         },
         {
-          "url": "https://www.simon-kucher.com/en/careers/people-stories/award-spotlight-david-transforming-strategy-measurable-impact-simon-kucher",
+          "url": "https://www.simon-kucher.com/index%2Ephp/en/careers/people-stories/award-spotlight-david-transforming-strategy-measurable-impact-simon-kucher",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.simon-kucher.com/en/careers"
@@ -5513,7 +5507,7 @@
           "foundOn": "https://www.simon-kucher.com/en/careers"
         },
         {
-          "url": "https://www.simon-kucher.com/en/careers/people-stories/working-abroad-simon-kucher-erins-experience-london",
+          "url": "https://www.simon-kucher.com/index%2Ephp/en/careers/people-stories/working-abroad-simon-kucher-erins-experience-london",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.simon-kucher.com/en/careers"
@@ -5525,19 +5519,19 @@
           "foundOn": "https://www.simon-kucher.com/en/careers"
         },
         {
-          "url": "https://www.simon-kucher.com/en/careers/people-stories/shaping-better-decisions-data-lynn-pellicano-power-market-research",
+          "url": "https://www.simon-kucher.com/index%2Ephp/en/careers/people-stories/shaping-better-decisions-data-lynn-pellicano-power-market-research",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.simon-kucher.com/en/careers"
         },
         {
-          "url": "https://www.simon-kucher.com/en/careers/people-stories/simon-kucher-tokyo-office-celebrates-25-years",
+          "url": "https://www.simon-kucher.com/index%2ephp/en/careers/people-stories/simon-kucher-tokyo-office-celebrates-25-years",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.simon-kucher.com/en/careers"
         },
         {
-          "url": "https://www.simon-kucher.com/en/careers/people-stories/beyond-qualifications-what-we-look-applicants-simon-kucher",
+          "url": "https://www.simon-kucher.com/index%2Ephp/en/careers/people-stories/beyond-qualifications-what-we-look-applicants-simon-kucher",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.simon-kucher.com/en/careers"
@@ -5549,7 +5543,7 @@
           "foundOn": "https://www.simon-kucher.com/en/careers"
         },
         {
-          "url": "https://www.simon-kucher.com/en/careers/people-stories/learning-fast-luca-starting-his-consulting-career-simon-kucher",
+          "url": "https://www.simon-kucher.com/index%2Ephp/en/careers/people-stories/learning-fast-luca-starting-his-consulting-career-simon-kucher",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.simon-kucher.com/en/careers"
@@ -5579,18 +5573,18 @@
       "failures": [],
       "pendingRoutes": 14,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "188540805a182466f569470022442cf44c18e0d6d73dba1a891a61b95416985e",
-      "changed": false,
+      "fingerprint": "2d735aa973a6b2731ff803e7f39ffcb4141ab872d961209722055e197a4d4730",
+      "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:34+00:00"
+      "nextRetryAt": "2027-01-02T12:42:11+00:00"
     },
     {
       "company": "Strategy&",
       "careersUrl": "https://www.strategyand.pwc.com/m1/en/careers.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -5719,7 +5713,7 @@
       "fingerprint": "da643b9dab3bb155307cfa223b751f03bb691cbf7bd8093efb713b62da1e9abf",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:33+00:00",
+      "nextRetryAt": "2027-01-02T12:42:12+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -5727,10 +5721,10 @@
     {
       "company": "Teneo",
       "careersUrl": "https://www.teneo.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -5865,7 +5859,7 @@
       "fingerprint": "615b9b3e9bbddf820f78460e99838c95e642e39b737ba9e37c4530e54dd6b73e",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:36+00:00",
+      "nextRetryAt": "2027-01-02T12:42:14+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -5916,10 +5910,10 @@
     {
       "company": "Banque Transatlantique",
       "careersUrl": "https://www.banquetransatlantique.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -6048,15 +6042,15 @@
       "fingerprint": "acba782c0845dd5674920c43741cadcd7a6a23a64632fb26f267e0b96bc53e2b",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:40+00:00"
+      "nextRetryAt": "2027-01-02T12:42:17+00:00"
     },
     {
       "company": "BNP Paribas",
       "careersUrl": "https://group.bnpparibas/en/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -6185,15 +6179,15 @@
       "fingerprint": "032f93df61b2707d3e2a5a0bf7dba1dd56218d5a84df806439cd6212e1309582",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:40+00:00"
+      "nextRetryAt": "2027-01-02T12:42:17+00:00"
     },
     {
       "company": "BPCE / Groupe BPCE",
       "careersUrl": "https://recrutement.bpce.fr/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -6222,7 +6216,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:39+00:00"
+      "nextRetryAt": "2027-01-02T12:42:16+00:00"
     },
     {
       "company": "China Construction Bank",
@@ -6270,8 +6264,8 @@
     {
       "company": "CIC (Crédit Mutuel Alliance Fédérale)",
       "careersUrl": "https://www.creditmutuelalliancefederale.fr/en/careers.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "untrusted_redirect",
@@ -6308,7 +6302,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:42+00:00"
+      "nextRetryAt": "2027-01-02T12:42:18+00:00"
     },
     {
       "company": "Commerzbank",
@@ -6550,10 +6544,10 @@
     {
       "company": "Crédit Mutuel",
       "careersUrl": "https://recrutement.creditmutuel.fr/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -6588,7 +6582,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:44+00:00"
+      "nextRetryAt": "2027-01-02T12:42:20+00:00"
     },
     {
       "company": "DBS Bank",
@@ -6744,10 +6738,10 @@
     {
       "company": "HSBC",
       "careersUrl": "https://www.hsbc.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -6876,7 +6870,7 @@
       "fingerprint": "6f6dea3ab043571cf2a1bee359a7ea0b6a07f3ea1552fc4cebdf568c436d5bb4",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:44+00:00",
+      "nextRetryAt": "2027-01-02T12:42:21+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -6927,10 +6921,10 @@
     {
       "company": "ING",
       "careersUrl": "https://careers.ing.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -7056,10 +7050,10 @@
       "failures": [],
       "pendingRoutes": 16,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "400619b5084dc2891326770608e8fff7e540f9337b8501c4038444e2c66350e4",
+      "fingerprint": "593f9dae66783a8256ce34fe76b1a3f8c2d43edc2e990c10eb29926e8cef9c81",
       "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:46+00:00",
+      "nextRetryAt": "2027-01-02T12:42:21+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -7067,10 +7061,10 @@
     {
       "company": "Mizuho",
       "careersUrl": "https://www.mizuhogroup.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -7169,15 +7163,15 @@
       "fingerprint": "5cd8ca799a15bf6247f2f6850ea62c955a9ee3473063f039ce728757ad24efb3",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:46+00:00"
+      "nextRetryAt": "2027-01-02T12:42:22+00:00"
     },
     {
       "company": "MUFG",
       "careersUrl": "https://careers.mufgamericas.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -7263,7 +7257,7 @@
       "fingerprint": "0f75f209f380459aced7a9d041187ff515136de6f1db452a1cf9471ba1314001",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:12:46+00:00",
+      "nextRetryAt": "2027-01-03T06:42:23+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -7271,10 +7265,10 @@
     {
       "company": "Natixis CIB",
       "careersUrl": "https://recrutement.natixis.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -7303,15 +7297,15 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:47+00:00"
+      "nextRetryAt": "2027-01-02T12:42:22+00:00"
     },
     {
       "company": "Natixis Investment Managers",
       "careersUrl": "https://www.im.natixis.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -7368,15 +7362,15 @@
       "fingerprint": "7d2c72322b2228143ece85b5056f0734193123e36c3fb6501b9b183f6b6fd274",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:49+00:00"
+      "nextRetryAt": "2027-01-02T12:42:25+00:00"
     },
     {
       "company": "Northern Trust",
       "careersUrl": "https://www.northerntrust.com/united-states/about-us/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -7492,7 +7486,7 @@
         {
           "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust",
           "kind": "linked_ats",
-          "outcome": "rate_limited"
+          "outcome": "robots_unavailable"
         },
         {
           "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Senior-Relationship-Manager--Securities-Finance_R159165?source=APPLICANT_SOURCE-3-358&locationCountry=29247e57dbaf46fb855b224e03170bc7",
@@ -7507,13 +7501,13 @@
       "failures": [
         {
           "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust",
-          "status": "rate_limited",
-          "error": "HTTP 429; Retry-After respected"
+          "status": "robots_unavailable",
+          "error": "Robots rules redirected, incomplete or not plain text"
         },
         {
           "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Senior-Relationship-Manager--Securities-Finance_R159165?source=APPLICANT_SOURCE-3-358&locationCountry=29247e57dbaf46fb855b224e03170bc7",
           "status": "rate_limited",
-          "error": "Provider cooldown respected"
+          "error": "HTTP 429; Retry-After respected"
         }
       ],
       "pendingRoutes": 13,
@@ -7521,7 +7515,7 @@
       "fingerprint": "4f6a083fca51e0ae35d588e129e837c65c432a17d0aaa15c1b08578ff31cdd9c",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:12:47+00:00",
+      "nextRetryAt": "2027-01-03T06:42:24+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -7529,10 +7523,10 @@
     {
       "company": "RBC Capital Markets",
       "careersUrl": "https://www.rbccm.com/en/careers.page",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -7640,7 +7634,7 @@
       "fingerprint": "aaa1a6eeff6cd5a3ffa905d2616d15cd014986c92d8b3f296c153a09f7f46c24",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:51+00:00",
+      "nextRetryAt": "2027-01-02T12:42:26+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -7648,10 +7642,10 @@
     {
       "company": "SMBC",
       "careersUrl": "https://www.smbcgroup.com/emea/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -7780,7 +7774,7 @@
       "fingerprint": "11925a63d80f2b8aac11a12542206e5092f2f860e1f47c62b3b9ce81f48493a7",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:51+00:00",
+      "nextRetryAt": "2027-01-02T12:42:27+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -7788,10 +7782,10 @@
     {
       "company": "Société Générale",
       "careersUrl": "https://careers.societegenerale.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -7925,7 +7919,7 @@
       "fingerprint": "70230781186dc65295161875248bb93fbbe4b147f8a5c557e938352f7e9ad1ec",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:53+00:00"
+      "nextRetryAt": "2027-01-02T12:42:29+00:00"
     },
     {
       "company": "Standard Bank Group",
@@ -7976,10 +7970,10 @@
     {
       "company": "Standard Chartered",
       "careersUrl": "https://www.sc.com/en/global-careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -8114,7 +8108,7 @@
       "fingerprint": "4349977d77acf22a1591d650394b65e4499d15f56ac49d3fac3b4fd4e1f57c9f",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:12:53+00:00",
+      "nextRetryAt": "2027-01-03T06:42:29+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -8122,10 +8116,10 @@
     {
       "company": "UniCredit",
       "careersUrl": "https://www.unicreditgroup.eu/en/careers.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -8254,15 +8248,15 @@
       "fingerprint": "ed09ff2a9857d2e6a49d0123a7e86f9651c05098289c9081e867265b74569c45",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:57+00:00"
+      "nextRetryAt": "2027-01-02T12:42:33+00:00"
     },
     {
       "company": "Balyasny Asset Management",
       "careersUrl": "https://www.bamfunds.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -8325,15 +8319,15 @@
       "fingerprint": "9195d5248804de4ebe42c468e1fec7517b84564650d21dd2ffd6764e8ec7f1e6",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:57+00:00"
+      "nextRetryAt": "2027-01-02T12:42:32+00:00"
     },
     {
       "company": "Baron Capital",
       "careersUrl": "https://www.baroncapitalgroup.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -8379,15 +8373,15 @@
       "fingerprint": "3aa0acca21cfc65c316abf2fb515beb89ad91ac4436e7267160b823e120c55a2",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:55+00:00"
+      "nextRetryAt": "2027-01-02T12:42:31+00:00"
     },
     {
       "company": "BlueCrest Capital Management",
       "careersUrl": "https://www.bluecrestcapital.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -8416,15 +8410,15 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:56+00:00"
+      "nextRetryAt": "2027-01-02T12:42:32+00:00"
     },
     {
       "company": "Brevan Howard",
       "careersUrl": "https://www.brevanhoward.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -8505,7 +8499,7 @@
       "fingerprint": "1d31cb2d5e2556feda4ce5a684bda637d5c16a7efd74d15a7b7e6e1a6135db06",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:00+00:00",
+      "nextRetryAt": "2027-01-02T12:42:36+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -8513,8 +8507,8 @@
     {
       "company": "Citadel",
       "careersUrl": "https://www.citadel.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "fetch_failed",
@@ -8551,7 +8545,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:57+00:00"
+      "nextRetryAt": "2027-01-02T12:42:33+00:00"
     },
     {
       "company": "Citadel Securities",
@@ -8599,10 +8593,10 @@
     {
       "company": "Dymon Asia Capital",
       "careersUrl": "https://www.dymonasia.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -8642,15 +8636,15 @@
       "fingerprint": "87310ac64058d9c847ddba553282612064bbee911886a72ea009866e394e33ae",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:03+00:00"
+      "nextRetryAt": "2027-01-02T12:42:39+00:00"
     },
     {
       "company": "ExodusPoint Capital",
       "careersUrl": "https://job-boards.greenhouse.io/exoduspoint",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -8708,7 +8702,7 @@
       "fingerprint": "836d02bab536f0ce4f37334fb0d8dc6e156c4a0bf7185412b28ba9ae736d7ae1",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:58+00:00",
+      "nextRetryAt": "2027-01-02T12:42:34+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -8716,10 +8710,10 @@
     {
       "company": "Hudson Bay Capital Management",
       "careersUrl": "https://www.hudsonbaycapital.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -8812,15 +8806,15 @@
       "fingerprint": "5e0c576cea8e790d2355f0441434e869d8d44d9a8d994a71690f97e36429d58a",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:01+00:00"
+      "nextRetryAt": "2027-01-02T12:42:37+00:00"
     },
     {
       "company": "Man Group",
       "careersUrl": "https://www.man.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -8913,7 +8907,7 @@
       "fingerprint": "bac4b0bb1a260eeb2c8b47f0b50fe7ba397bd8b358849badeed01b3bbecc800f",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:04+00:00",
+      "nextRetryAt": "2027-01-02T12:42:40+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -8921,10 +8915,10 @@
     {
       "company": "Marshall Wace",
       "careersUrl": "https://www.mwam.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -9029,7 +9023,7 @@
       "fingerprint": "8c44bdb20782a8633f92b2b828076aa5aaf3525ae729c36120804614eb8e7c56",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:03+00:00",
+      "nextRetryAt": "2027-01-02T12:42:39+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -9037,10 +9031,10 @@
     {
       "company": "Millennium Management",
       "careersUrl": "https://www.mlp.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -9149,7 +9143,7 @@
       "fingerprint": "553ee5c4c7f1fc541660d1803cf43fff9c6d9a1bb0e0110c11faa6518be8c7c0",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:05+00:00",
+      "nextRetryAt": "2027-01-03T06:42:41+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -9157,10 +9151,10 @@
     {
       "company": "Naya Capital Management",
       "careersUrl": "https://www.nayacapital.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -9200,7 +9194,7 @@
       "fingerprint": "b0375bb5e446f13e46ef0f9fab7a231c8e1d985a04957e24f42441d1f0de4f14",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:05+00:00"
+      "nextRetryAt": "2027-01-02T12:42:41+00:00"
     },
     {
       "company": "Nine Masts Capital",
@@ -9248,10 +9242,10 @@
     {
       "company": "North Rock Capital",
       "careersUrl": "https://www.northrockllc.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -9302,15 +9296,15 @@
       "fingerprint": "293e1d9d97fe57687358827a4162e808677689774fc6bb3778b8584e54178e96",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:06+00:00"
+      "nextRetryAt": "2027-01-02T12:42:43+00:00"
     },
     {
       "company": "Point72",
       "careersUrl": "https://careers.point72.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -9426,7 +9420,7 @@
       "fingerprint": "927f469a927aa880408ea6afc58dfbb4f517080bc3ee214c3a6453b5edb49e7a",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:08+00:00",
+      "nextRetryAt": "2027-01-02T12:42:44+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -9480,10 +9474,10 @@
     {
       "company": "Schonfeld Strategic Advisors",
       "careersUrl": "https://job-boards.greenhouse.io/schonfeld",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -9607,7 +9601,7 @@
       "fingerprint": "b6fdf958abdbc41bca532767c10f61907f0e96b0a8e806f2f9afa14bb8e26bc6",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:05+00:00",
+      "nextRetryAt": "2027-01-02T12:42:41+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -9615,10 +9609,10 @@
     {
       "company": "Select Equity Group",
       "careersUrl": "https://www.selectequity.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -9658,15 +9652,15 @@
       "fingerprint": "874a9360fb238efd72b006347585f04f8bbcbb37fae0144d8ba1d5c07ac9cbad",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:07+00:00"
+      "nextRetryAt": "2027-01-02T12:42:43+00:00"
     },
     {
       "company": "Silver Point Capital",
       "careersUrl": "https://www.silverpointcapital.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -9771,13 +9765,13 @@
       "fingerprint": "33470533a16f8add69e807360b6022463cbf5a5b90c285228dc6a1a32b963594",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:10+00:00"
+      "nextRetryAt": "2027-01-02T12:42:45+00:00"
     },
     {
       "company": "Squarepoint Capital",
       "careersUrl": "https://www.squarepoint-capital.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "fetch_failed",
@@ -9814,15 +9808,15 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:08+00:00"
+      "nextRetryAt": "2027-01-02T12:42:44+00:00"
     },
     {
       "company": "Varenne Capital Partners",
       "careersUrl": "https://www.varennecapital.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -9885,15 +9879,15 @@
       "fingerprint": "4e94d1e65621a4e16df3581d03c1037f68e05c08039ad150ee07dacb88c98483",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:12+00:00"
+      "nextRetryAt": "2027-01-02T12:42:48+00:00"
     },
     {
       "company": "Verition Fund Management",
       "careersUrl": "https://www.verition.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -9956,7 +9950,7 @@
       "fingerprint": "47b322c83f303b8538da0b36cee97f73f26e7c79a835f7a282b0b8a6655c5325",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:11+00:00",
+      "nextRetryAt": "2027-01-02T12:42:47+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -9964,10 +9958,10 @@
     {
       "company": "Bank of America",
       "careersUrl": "https://careers.bankofamerica.com/en-us/job-search",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -10048,7 +10042,7 @@
       "fingerprint": "1f8d4f67117687c71b89e1e1e3489c4545d737880b7658b0da1aaae1a9ee4bde",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:13+00:00",
+      "nextRetryAt": "2027-01-02T12:42:49+00:00",
       "configuredProviders": [
         "official_board",
         "workday"
@@ -10057,10 +10051,10 @@
     {
       "company": "Barclays",
       "careersUrl": "https://search.jobs.barclays/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -10091,18 +10085,6 @@
         },
         {
           "url": "https://search.jobs.barclays/search-jobs",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://search.jobs.barclays/"
-        },
-        {
-          "url": "https://search.jobs.barclays/job/gurugram/kyc-high-risk-refresh/13015/105278933200",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://search.jobs.barclays/"
-        },
-        {
-          "url": "https://search.jobs.barclays/job/glasgow/customer-service-advisor/13015/102338239856",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://search.jobs.barclays/"
@@ -10156,6 +10138,18 @@
           "foundOn": "https://search.jobs.barclays/"
         },
         {
+          "url": "https://search.jobs.barclays/job/mumbai/ciso-bilipl/13015/105317311248",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://search.jobs.barclays/"
+        },
+        {
+          "url": "https://search.jobs.barclays/job/mumbai/analyst-financial-control/13015/102844619344",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://search.jobs.barclays/"
+        },
+        {
           "url": "https://search.jobs.barclays/recruitment-scams",
           "provider": "official_page",
           "evidence": "official_career_link",
@@ -10186,10 +10180,10 @@
       "failures": [],
       "pendingRoutes": 14,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "4d1d23f5565e1fa987548fe94550d3311d0063d8a748404146f4851fea9d8214",
+      "fingerprint": "90684f10f37597e4002a10309524837fd952ae6e873e7095da4513e83eb353a9",
       "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:14+00:00",
+      "nextRetryAt": "2027-01-02T12:42:49+00:00",
       "configuredProviders": [
         "official_board",
         "workday"
@@ -10198,10 +10192,10 @@
     {
       "company": "Citi",
       "careersUrl": "https://jobs.citi.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -10350,7 +10344,7 @@
       "fingerprint": "4512ab22352b0f007a417748b9d52d01253d733864536a531187107e4a8b5497",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:13+00:00",
+      "nextRetryAt": "2027-01-03T06:42:49+00:00",
       "configuredProviders": [
         "official_board",
         "workday"
@@ -10359,10 +10353,10 @@
     {
       "company": "Deutsche Bank",
       "careersUrl": "https://careers.db.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -10491,7 +10485,7 @@
       "fingerprint": "8e05669b54dc91a990493bd77272a4ceb137fb48dca58bca443be73d57e82ee3",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:16+00:00",
+      "nextRetryAt": "2027-01-02T12:42:52+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -10499,10 +10493,10 @@
     {
       "company": "Evercore",
       "careersUrl": "https://www.evercore.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -10571,7 +10565,7 @@
       "fingerprint": "aebc8ab5eb24b9b1104f634d27e431a0327d77cf52d994a97a447efeefc25876",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:34+00:00",
+      "nextRetryAt": "2027-01-02T12:43:10+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -10625,10 +10619,10 @@
     {
       "company": "Houlihan Lokey",
       "careersUrl": "https://hl.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -10719,7 +10713,7 @@
       "fingerprint": "4a44cbdd1607415999111a71b84c1a2c6d2f370ee3bf7c230c30a51dd3122504",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:15+00:00",
+      "nextRetryAt": "2027-01-03T06:42:51+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -10727,10 +10721,10 @@
     {
       "company": "Jefferies",
       "careersUrl": "https://www.jefferies.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -10811,7 +10805,7 @@
       "fingerprint": "90349a63976b3ba28ce23cfc06d11f27c66d9f305ad2ebcc208a5d8276568e79",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:18+00:00",
+      "nextRetryAt": "2027-01-02T12:42:53+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -10819,8 +10813,8 @@
     {
       "company": "JPMorgan Chase",
       "careersUrl": "https://careers.jpmorgan.com/",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "untrusted_redirect",
@@ -10857,7 +10851,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:41:52+00:00",
+      "nextRetryAt": "2027-01-02T12:42:54+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -10865,10 +10859,10 @@
     {
       "company": "Lazard",
       "careersUrl": "https://www.lazard.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -10954,7 +10948,7 @@
       "fingerprint": "faec191714a93fe0f77b17ac6c159df253c3eb52298c5c2d4b06c066ddbf701d",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:20+00:00",
+      "nextRetryAt": "2027-01-02T12:42:56+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -10962,10 +10956,10 @@
     {
       "company": "Moelis & Company",
       "careersUrl": "https://www.moelis.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -11051,7 +11045,7 @@
       "fingerprint": "66489ceb224cd20408e7d59c13391a67c257a8d7ec041703d73fb969a15d1e40",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:29+00:00",
+      "nextRetryAt": "2027-01-03T06:43:04+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -11059,10 +11053,10 @@
     {
       "company": "Morgan Stanley",
       "careersUrl": "https://www.morganstanley.com/people-opportunities/students-graduates",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -11173,7 +11167,7 @@
       "fingerprint": "846b53bd49df8b465881df9c34d06d0060b41d56987ecb81addc73581d948265",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:23+00:00",
+      "nextRetryAt": "2027-01-02T12:42:59+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -11181,8 +11175,8 @@
     {
       "company": "Perella Weinberg",
       "careersUrl": "https://pwpartners.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "fetch_failed",
@@ -11219,15 +11213,15 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:25+00:00"
+      "nextRetryAt": "2027-01-02T12:43:01+00:00"
     },
     {
       "company": "PJT Partners",
       "careersUrl": "https://www.pjtpartners.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -11301,7 +11295,7 @@
       "fingerprint": "114176a47661ca91177b0d41441d02724b055c31c1e0b6d69eb3bb12fae18998",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:28+00:00",
+      "nextRetryAt": "2027-01-03T06:43:04+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -11309,10 +11303,10 @@
     {
       "company": "Rothschild & Co",
       "careersUrl": "https://www.rothschildandco.com/en/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -11441,7 +11435,7 @@
       "fingerprint": "641352b1a66009900c19c1cc3fc6b03996c7c581263b59b74ff8cdaca44d9c0f",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:31+00:00",
+      "nextRetryAt": "2027-01-02T12:43:07+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -11449,10 +11443,10 @@
     {
       "company": "UBS",
       "careersUrl": "https://www.ubs.com/global/en/careers.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -11581,7 +11575,7 @@
       "fingerprint": "786d9fcb5d1c0136d13890b048ef96f8228fa787df0e95e6944ea5180689b285",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:32+00:00"
+      "nextRetryAt": "2027-01-02T12:43:07+00:00"
     },
     {
       "company": "Bank of Singapore",
@@ -11632,10 +11626,10 @@
     {
       "company": "Edmond de Rothschild",
       "careersUrl": "https://www.edmond-de-rothschild.com/en/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -11664,7 +11658,7 @@
       "fingerprint": "1e41e2cf8220ba7648837d32126b1d76fa16706c67917038ffe7a3aed2a2d719",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:33+00:00",
+      "nextRetryAt": "2027-01-02T12:43:08+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -11672,8 +11666,8 @@
     {
       "company": "EFG International",
       "careersUrl": "https://www.efginternational.com/careers.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "fetch_failed",
@@ -11710,7 +11704,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:33+00:00"
+      "nextRetryAt": "2027-01-02T12:43:08+00:00"
     },
     {
       "company": "Indosuez Wealth Management",
@@ -11758,10 +11752,10 @@
     {
       "company": "J. Safra Sarasin",
       "careersUrl": "https://www.jsafrasarasin.com/internet/com/en/careers.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -11796,13 +11790,13 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:36+00:00"
+      "nextRetryAt": "2027-01-02T12:43:11+00:00"
     },
     {
       "company": "Julius Baer",
       "careersUrl": "https://www.juliusbaer.com/en/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "fetch_failed",
@@ -11839,7 +11833,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:34+00:00",
+      "nextRetryAt": "2027-01-02T12:43:09+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -11893,10 +11887,10 @@
     {
       "company": "Mirabaud",
       "careersUrl": "https://www.mirabaud.com/en/careers/job-opportunities",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -11995,7 +11989,7 @@
       "fingerprint": "7fa7789b71237969f24a9eb84eeb2d21f977bb87551819df7cfa823191864dfb",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:38+00:00",
+      "nextRetryAt": "2027-01-02T12:43:13+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -12003,10 +11997,10 @@
     {
       "company": "Pictet",
       "careersUrl": "https://www.pictet.com/global/en/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -12146,15 +12140,15 @@
       "fingerprint": "6770479e18f6c3385ad827bd6988548dc1c7903e3e3a756f9181cfb570d43570",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:37+00:00"
+      "nextRetryAt": "2027-01-03T06:43:12+00:00"
     },
     {
       "company": "Swissquote",
       "careersUrl": "https://www.swissquote.com/en/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -12222,7 +12216,7 @@
       "fingerprint": "21fc3ade2f4728a8c32d92bb8bbcc688bf608acc8b8c422b604dc17b8ee3bd72",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:38+00:00",
+      "nextRetryAt": "2027-01-03T06:43:13+00:00",
       "configuredProviders": [
         "smartrecruiters"
       ]
@@ -12230,10 +12224,10 @@
     {
       "company": "Apollo Global Management",
       "careersUrl": "https://www.apollo.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -12320,7 +12314,7 @@
       "fingerprint": "ba9b58fc8fcdbbada0f07ce815296b3ae8294aa0a2896cbb75fafd3c4e98fc13",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:41+00:00",
+      "nextRetryAt": "2027-01-02T12:43:16+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -12328,10 +12322,10 @@
     {
       "company": "Ardian",
       "careersUrl": "https://www.ardian.com/join-us?page=1",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -12474,9 +12468,9 @@
       "pendingRoutes": 14,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
       "fingerprint": "ff1bb14c4f9d0b39e2490a9d66e3fff43f3eecee2517b722715047d6fdcbd637",
-      "changed": true,
+      "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:40+00:00",
+      "nextRetryAt": "2027-01-03T06:43:15+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -12484,8 +12478,8 @@
     {
       "company": "Ares Credit Group",
       "careersUrl": "https://www.aresmgmt.com/about-us/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "fetch_failed",
@@ -12522,13 +12516,13 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:41+00:00"
+      "nextRetryAt": "2027-01-02T12:43:16+00:00"
     },
     {
       "company": "Ares Management",
       "careersUrl": "https://www.aresmgmt.com/about-ares-management/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "fetch_failed",
@@ -12565,7 +12559,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:42+00:00",
+      "nextRetryAt": "2027-01-02T12:43:16+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -12679,10 +12673,10 @@
     {
       "company": "Blue Owl Capital",
       "careersUrl": "https://www.blueowl.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -12803,7 +12797,7 @@
       "fingerprint": "4da5661261bc4f9427a0e633675738f0921636a34479e9de39ff2cbfe8bb34ba",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:42+00:00",
+      "nextRetryAt": "2027-01-03T06:43:17+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -12811,10 +12805,10 @@
     {
       "company": "Brookfield",
       "careersUrl": "https://www.brookfield.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -12948,7 +12942,7 @@
       "fingerprint": "69f3edcd8b99e278c03c9b5950cd9e8b9971a2af223240a9878e40a51d3d62c0",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:48+00:00",
+      "nextRetryAt": "2027-01-02T12:43:19+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -13002,8 +12996,8 @@
     {
       "company": "CVC Capital Partners",
       "careersUrl": "https://www.cvc.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "fetch_failed",
@@ -13040,15 +13034,15 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:43+00:00"
+      "nextRetryAt": "2027-01-02T12:43:18+00:00"
     },
     {
       "company": "EQT",
       "careersUrl": "https://eqtgroup.com/about/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -13118,7 +13112,7 @@
       "fingerprint": "864666b1d26462a64028d36dc3a56056f78ff486d25801f3e67c18d5b666d0ce",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:44+00:00",
+      "nextRetryAt": "2027-01-02T12:43:19+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -13126,10 +13120,10 @@
     {
       "company": "Fortress Investment Group",
       "careersUrl": "https://www.fortress.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -13161,7 +13155,7 @@
         {
           "url": "https://fortress.wd503.myworkdayjobs.com/Careers",
           "kind": "linked_ats",
-          "outcome": "robots_unavailable"
+          "outcome": "rate_limited"
         }
       ],
       "pagesAttempted": 2,
@@ -13171,8 +13165,8 @@
       "failures": [
         {
           "url": "https://fortress.wd503.myworkdayjobs.com/Careers",
-          "status": "robots_unavailable",
-          "error": "Robots rules redirected, incomplete or not plain text"
+          "status": "rate_limited",
+          "error": "HTTP 429; Retry-After respected"
         }
       ],
       "pendingRoutes": 0,
@@ -13180,7 +13174,7 @@
       "fingerprint": "e1e23ec598e8b19ca03d592e3c13192696509572db369b7e6191c6a6f8ea64bc",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:44+00:00",
+      "nextRetryAt": "2027-01-03T06:43:19+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -13188,10 +13182,10 @@
     {
       "company": "General Atlantic",
       "careersUrl": "https://www.generalatlantic.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -13253,7 +13247,7 @@
       "fingerprint": "bf293850298fe9fc18c05e75862a62c1e5af3942f142523614670148fa114cf2",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:47+00:00",
+      "nextRetryAt": "2027-01-02T12:43:22+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -13304,10 +13298,10 @@
     {
       "company": "HPS Investment Partners",
       "careersUrl": "https://www.hpspartners.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -13364,15 +13358,15 @@
       "fingerprint": "05e8cd9ae9f25eddfd632efa3d6ac0cb974e0742b72d6346b6ceac711610d4b4",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:47+00:00"
+      "nextRetryAt": "2027-01-02T12:43:21+00:00"
     },
     {
       "company": "ICG",
       "careersUrl": "https://www.icgam.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -13488,7 +13482,7 @@
         {
           "url": "https://icg.wd3.myworkdayjobs.com/external_careers",
           "kind": "linked_ats",
-          "outcome": "robots_unavailable"
+          "outcome": "rate_limited"
         },
         {
           "url": "https://www.icgam.com/people-and-careers/",
@@ -13503,8 +13497,8 @@
       "failures": [
         {
           "url": "https://icg.wd3.myworkdayjobs.com/external_careers",
-          "status": "robots_unavailable",
-          "error": "Robots rules redirected, incomplete or not plain text"
+          "status": "rate_limited",
+          "error": "HTTP 429; Retry-After respected"
         }
       ],
       "pendingRoutes": 13,
@@ -13512,7 +13506,7 @@
       "fingerprint": "b7e7d92e9d5f93466b423e3a6a5fc3cf1985a9af644575d317b3e40f3c40eab7",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:49+00:00",
+      "nextRetryAt": "2027-01-03T06:43:22+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -13520,10 +13514,10 @@
     {
       "company": "Investcorp",
       "careersUrl": "https://www.investcorp.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -13604,15 +13598,15 @@
       "fingerprint": "33e33af0ee002e7b7aaa1abe0309718332d6e5742d9b385ca32e0024c30068b0",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:50+00:00"
+      "nextRetryAt": "2027-01-02T12:43:24+00:00"
     },
     {
       "company": "KKR",
       "careersUrl": "https://www.kkr.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -13727,9 +13721,9 @@
       "pendingRoutes": 11,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
       "fingerprint": "5d312be6e8049bb71eabf30f1603f83d77d42521c10cc20da5a1cff403d52097",
-      "changed": true,
+      "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:50+00:00",
+      "nextRetryAt": "2027-01-02T12:43:24+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -13737,10 +13731,10 @@
     {
       "company": "Oak Hill Advisors",
       "careersUrl": "https://www.oakhilladvisors.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -13769,15 +13763,15 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:50+00:00"
+      "nextRetryAt": "2027-01-02T12:43:23+00:00"
     },
     {
       "company": "Oaktree Capital Management",
       "careersUrl": "https://www.oaktreecapital.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -13828,7 +13822,7 @@
       "fingerprint": "73d1a100783d579fd50109edd35fe3bdfe93166a0f451c98c78c77ca4feb0480",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:51+00:00",
+      "nextRetryAt": "2027-01-03T06:43:24+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -13836,10 +13830,10 @@
     {
       "company": "Pemberton Asset Management",
       "careersUrl": "https://pembertonam.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -13919,15 +13913,15 @@
       "fingerprint": "efed87694f08e6055fcc310ad6054a2168242531b5558002b431cc4a0742ae8f",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:53+00:00"
+      "nextRetryAt": "2027-01-03T06:43:27+00:00"
     },
     {
       "company": "Sixth Street",
       "careersUrl": "https://sixthstreet.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -13989,7 +13983,7 @@
       "fingerprint": "cb801cab4635937644a52bc978df97a0d3d2032473de6edb4106bbcff44aafd9",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:54+00:00",
+      "nextRetryAt": "2027-01-03T06:43:27+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -13997,10 +13991,10 @@
     {
       "company": "Starwood Capital Group",
       "careersUrl": "https://www.starwoodcapital.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -14057,15 +14051,15 @@
       "fingerprint": "e1b933cbe9565dd550aa32bb133ebdaebb15607d7a7aa7bcab7115543c1db01f",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:56+00:00"
+      "nextRetryAt": "2027-01-02T12:43:29+00:00"
     },
     {
       "company": "TPG",
       "careersUrl": "https://www.tpg.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -14193,7 +14187,7 @@
       "fingerprint": "05f0e7af2e713b53692b5552b4b9082f87359e53e93b314b5d01f016b36b52f7",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:56+00:00",
+      "nextRetryAt": "2027-01-02T12:43:30+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -14201,8 +14195,8 @@
     {
       "company": "Warburg Pincus",
       "careersUrl": "https://warburgpincus.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "fetch_failed",
@@ -14239,7 +14233,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:55+00:00",
+      "nextRetryAt": "2027-01-02T12:43:28+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -14247,10 +14241,10 @@
     {
       "company": "Addepar",
       "careersUrl": "https://job-boards.greenhouse.io/addepar1",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -14374,7 +14368,7 @@
       "fingerprint": "de3ac334962f2fb8e7385482d83e2b98d64c278881116a9b0dbf85daca9a709c",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:55+00:00",
+      "nextRetryAt": "2027-01-02T12:43:28+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -14382,8 +14376,8 @@
     {
       "company": "Bloomberg",
       "careersUrl": "https://www.bloomberg.com/company/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "fetch_failed",
@@ -14420,15 +14414,15 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:56+00:00"
+      "nextRetryAt": "2027-01-02T12:43:29+00:00"
     },
     {
       "company": "CFA Institute",
       "careersUrl": "https://www.cfainstitute.org/about/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -14568,15 +14562,15 @@
       "fingerprint": "fbf77873b4923332ccb4cfacf554f38fc327d8da9b77382613d2547142316b34",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:57+00:00"
+      "nextRetryAt": "2027-01-03T06:43:31+00:00"
     },
     {
       "company": "FactSet",
       "careersUrl": "https://www.factset.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -14605,7 +14599,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:57+00:00",
+      "nextRetryAt": "2027-01-02T12:43:30+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -14613,10 +14607,10 @@
     {
       "company": "Fitch Ratings",
       "careersUrl": "https://careers.fitch.group/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -14748,10 +14742,10 @@
       ],
       "pendingRoutes": 15,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "ea71159b0c84be64ca8ae3ca154aae58e74fa3b9f0e3640c5d5623ea70995a9b",
+      "fingerprint": "5620c9c7b0b467a2eac7a80c1f0800d37b27ec91779fd3d2949b6e87f7b7127f",
       "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:58+00:00",
+      "nextRetryAt": "2027-01-03T06:43:32+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -14759,10 +14753,10 @@
     {
       "company": "LSEG",
       "careersUrl": "https://www.lseg.com/en/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -14842,7 +14836,7 @@
       "fingerprint": "51c3372b01d7d9422ad29f8a5d2cdf46645e327dd10cf10248db720e2553feb3",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:13:58+00:00",
+      "nextRetryAt": "2027-01-03T06:43:32+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -14850,10 +14844,10 @@
     {
       "company": "Moody’s",
       "careersUrl": "https://careers.moodys.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -14991,9 +14985,9 @@
       "pendingRoutes": 13,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
       "fingerprint": "675794c428b513d5fde1a6acd4e8818e71150a8e6f7f42e5f3752beea443e98d",
-      "changed": true,
+      "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:14:00+00:00"
+      "nextRetryAt": "2027-01-03T06:43:33+00:00"
     },
     {
       "company": "Morningstar",
@@ -15044,10 +15038,10 @@
     {
       "company": "MSCI",
       "careersUrl": "https://careers.msci.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -15192,7 +15186,7 @@
       "fingerprint": "09ca71d7605d676f71b4853ac7d825a3459be6b9a070e93cd7648195fa95f5a9",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:14:01+00:00"
+      "nextRetryAt": "2027-01-03T06:43:34+00:00"
     },
     {
       "company": "S&P Global Ratings",
@@ -15243,10 +15237,10 @@
     {
       "company": "SimCorp",
       "careersUrl": "https://www.simcorp.com/about-us/career/open-positions",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -15356,7 +15350,7 @@
       "fingerprint": "ddb8755175f983df94f2b65d5d1e4479b4de3eb22d7098cbe3f79f631eb9d193",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:14:01+00:00",
+      "nextRetryAt": "2027-01-03T06:43:34+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -15364,10 +15358,10 @@
     {
       "company": "Guidepoint",
       "careersUrl": "https://job-boards.greenhouse.io/guidepoint",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -15491,7 +15485,7 @@
       "fingerprint": "66854a091aafbc83941e3ce7a0549e5994133720e17ebff92fadd5ec3b3c8f00",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:01+00:00",
+      "nextRetryAt": "2027-01-02T12:43:33+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -15499,8 +15493,8 @@
     {
       "company": "Third Bridge",
       "careersUrl": "https://job-boards.greenhouse.io/thirdbridge",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "untrusted_redirect",
@@ -15542,7 +15536,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:01+00:00",
+      "nextRetryAt": "2027-01-02T12:43:34+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -15550,10 +15544,10 @@
     {
       "company": "NAMAA",
       "careersUrl": "https://job-boards.greenhouse.io/namaa",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -15641,7 +15635,7 @@
       "fingerprint": "4f48c7fdf85842f6e6fd420b8b0eddbc27d4e90af7c2245db67b5665745234fc",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:02+00:00",
+      "nextRetryAt": "2027-01-02T12:43:35+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -15649,10 +15643,10 @@
     {
       "company": "Aldar",
       "careersUrl": "https://www.aldar.com/en/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -15786,7 +15780,7 @@
       "fingerprint": "73de7e34a8bcef97f0825d559a8b4b842a1f0c72482cdea40f86d4f54f7ff72c",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:08+00:00",
+      "nextRetryAt": "2027-01-02T12:43:39+00:00",
       "configuredProviders": [
         "lever"
       ]
@@ -15794,10 +15788,10 @@
     {
       "company": "Emaar",
       "careersUrl": "https://www.emaar.com/en/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -15859,7 +15853,7 @@
       "fingerprint": "0ad09cc843a65ee46d91cbb5d7357999413c1f9d970e5a060308f67a0f5c7bb0",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:05+00:00",
+      "nextRetryAt": "2027-01-02T12:43:37+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -15867,10 +15861,10 @@
     {
       "company": "Dubai Holding",
       "careersUrl": "https://esbe.fa.em8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [
@@ -15904,7 +15898,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:07+00:00",
+      "nextRetryAt": "2027-01-02T12:43:37+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -15912,10 +15906,10 @@
     {
       "company": "Majid Al Futtaim",
       "careersUrl": "https://careers.majidalfuttaim.com/global/en/c/legal-finance-audit-jobs",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -15961,7 +15955,7 @@
       "fingerprint": "1b96f2f887b6652ee60c8656a672668c76705073c173cf21210fe7a0275bce02",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:09+00:00",
+      "nextRetryAt": "2027-01-02T12:43:39+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -15969,10 +15963,10 @@
     {
       "company": "DAMAC",
       "careersUrl": "https://ejwe.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [
@@ -16006,7 +16000,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:10+00:00",
+      "nextRetryAt": "2027-01-02T12:43:39+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -16014,10 +16008,10 @@
     {
       "company": "Wasl",
       "careersUrl": "https://careers.wasl.ae/Wasl/go/Wasl-All-Jobs/4195422/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -16133,26 +16127,26 @@
         {
           "url": "https://www.wasl.ae/en/search/commercial",
           "kind": "official_career_link",
-          "outcome": "partial_response"
+          "outcome": "untrusted_redirect"
         }
       ],
       "pagesAttempted": 3,
-      "pagesFetched": 3,
+      "pagesFetched": 2,
       "completeVacancyScan": false,
       "matchingJobs": null,
       "failures": [
         {
           "url": "https://www.wasl.ae/en/search/commercial",
-          "status": "partial_response",
-          "error": "Response byte limit reached"
+          "status": "untrusted_redirect",
+          "error": "Redirect left official employer/ATS allowlist"
         }
       ],
       "pendingRoutes": 15,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "e906f5cdffe4fd9bbbfaa77f0748df5fa92ccf9fff2d4b99c87368ccf2ff1b71",
+      "fingerprint": "a2d8f35af710b739132f265e5833939a56d41baf7b0e229acbf5d16125c6bb28",
       "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:18+00:00",
+      "nextRetryAt": "2027-01-02T12:43:44+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -16160,10 +16154,10 @@
     {
       "company": "JLL",
       "careersUrl": "https://www.jll.com/en-ae/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -16237,7 +16231,7 @@
         {
           "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/JLL-s-Talent-Network_REQ445692?source=APPLICANT_SOURCE-6-144",
           "kind": "linked_ats",
-          "outcome": "robots_unavailable"
+          "outcome": "rate_limited"
         },
         {
           "url": "https://jll.wd1.myworkdayjobs.com/jllcareers",
@@ -16252,13 +16246,13 @@
       "failures": [
         {
           "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/JLL-s-Talent-Network_REQ445692?source=APPLICANT_SOURCE-6-144",
-          "status": "robots_unavailable",
-          "error": "Robots rules redirected, incomplete or not plain text"
+          "status": "rate_limited",
+          "error": "HTTP 429; Retry-After respected"
         },
         {
           "url": "https://jll.wd1.myworkdayjobs.com/jllcareers",
           "status": "rate_limited",
-          "error": "HTTP 429; Retry-After respected"
+          "error": "Provider cooldown respected"
         }
       ],
       "pendingRoutes": 5,
@@ -16266,7 +16260,7 @@
       "fingerprint": "81fe3722e130f9be1d501031aeab12545e404e52f14efa11da38558a8f9abb5b",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:14:12+00:00",
+      "nextRetryAt": "2027-01-03T06:43:40+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -16274,10 +16268,10 @@
     {
       "company": "CBRE",
       "careersUrl": "https://www.cbre.ae/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -16328,15 +16322,15 @@
       "fingerprint": "1164f43ec8ef6bf08b792bade90085b8dce95b3c6c58302c1f52e3acb6d8ac80",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:14+00:00"
+      "nextRetryAt": "2027-01-02T12:43:42+00:00"
     },
     {
       "company": "Knight Frank",
       "careersUrl": "https://www.knightfrank.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -16476,7 +16470,7 @@
       "fingerprint": "903297b5ba5e11a806a797c40d66651c9c90817dbad64d833e99d87cfc739702",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:14:17+00:00",
+      "nextRetryAt": "2027-01-03T06:43:42+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -16484,10 +16478,10 @@
     {
       "company": "Savills Middle East",
       "careersUrl": "https://careers.savills.me/jobs",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -16621,7 +16615,7 @@
       "fingerprint": "088a82e925095b69b886b11c0c4f9b7a8661aa811c2cdf976edd81933b7a91ec",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:21+00:00",
+      "nextRetryAt": "2027-01-02T12:43:45+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -16629,8 +16623,8 @@
     {
       "company": "Colliers",
       "careersUrl": "https://www.colliers.com/en-ae/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "budget_deferred",
@@ -16667,7 +16661,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:18+00:00",
+      "nextRetryAt": "2027-01-02T12:43:42+00:00",
       "configuredProviders": [
         "smartrecruiters"
       ]
@@ -16675,10 +16669,10 @@
     {
       "company": "Mubadala",
       "careersUrl": "https://www.mubadala.com/en/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -16771,7 +16765,7 @@
       "fingerprint": "48ef1cdf9037d82b85ba5364bb3a984667269d476efd96599b3efdd12d9ccc8b",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:21+00:00"
+      "nextRetryAt": "2027-01-02T12:43:45+00:00"
     },
     {
       "company": "Lunate",
@@ -16870,8 +16864,8 @@
     {
       "company": "Amazon",
       "careersUrl": "https://www.amazon.jobs/en/search?base_query=&loc_group_id=united+arab+emirates+&loc_query=United+Arab+Emirates+",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "untrusted_redirect",
@@ -16908,15 +16902,15 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:23+00:00"
+      "nextRetryAt": "2027-01-02T12:43:46+00:00"
     },
     {
       "company": "Visa",
       "careersUrl": "https://www.visa.com/en-ae/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -17002,7 +16996,7 @@
       "fingerprint": "dd0e275d32caecde2522b8acccf2606f4899ee05c5c9e0fd39189bf066ea3b19",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T07:14:25+00:00",
+      "nextRetryAt": "2027-01-03T06:43:48+00:00",
       "configuredProviders": [
         "smartrecruiters"
       ]
@@ -17010,10 +17004,10 @@
     {
       "company": "Mastercard",
       "careersUrl": "https://careers.mastercard.com/us/en/dubai-united-arab-emirates",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -17059,7 +17053,7 @@
       "fingerprint": "e8b6ac35e3f6cf7322a5b50fe2b8cee918db98ad5f37271e49fb4eff5c534c64",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:25+00:00",
+      "nextRetryAt": "2027-01-02T12:43:47+00:00",
       "configuredProviders": [
         "workday"
       ]
@@ -17067,10 +17061,10 @@
     {
       "company": "Emirates Group",
       "careersUrl": "https://www.emiratesgroupcareers.com/search-and-apply/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -17112,12 +17106,6 @@
           "foundOn": "https://www.emiratesgroupcareers.com/"
         },
         {
-          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?location=Greece",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://www.emiratesgroupcareers.com/"
-        },
-        {
           "url": "https://www.emiratesgroupcareers.com/search-and-apply/?location=China",
           "provider": "official_page",
           "evidence": "official_career_link",
@@ -17136,18 +17124,6 @@
           "foundOn": "https://www.emiratesgroupcareers.com/"
         },
         {
-          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?location=India",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://www.emiratesgroupcareers.com/"
-        },
-        {
-          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?location=Australia",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://www.emiratesgroupcareers.com/"
-        },
-        {
           "url": "https://www.emiratesgroupcareers.com/search-and-apply/?location=United+Kingdom+of+Great+Britain+and+Northern+Ireland",
           "provider": "official_page",
           "evidence": "official_career_link",
@@ -17160,6 +17136,18 @@
           "foundOn": "https://www.emiratesgroupcareers.com/"
         },
         {
+          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?location=India",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://www.emiratesgroupcareers.com/"
+        },
+        {
+          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?location=Australia",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://www.emiratesgroupcareers.com/"
+        },
+        {
           "url": "https://www.emiratesgroupcareers.com/search-and-apply/?location=United+States+of+America",
           "provider": "official_page",
           "evidence": "official_career_link",
@@ -17167,6 +17155,12 @@
         },
         {
           "url": "https://www.emiratesgroupcareers.com/search-and-apply/?location=United+Arab+Emirates",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://www.emiratesgroupcareers.com/"
+        },
+        {
+          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?jobcategory=UAE+Nationals",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.emiratesgroupcareers.com/"
@@ -17196,10 +17190,10 @@
       "failures": [],
       "pendingRoutes": 14,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "a5361cf4651c0a90980fd4e60bdc3dd79f71bff35bb39426cafa068bababca2e",
+      "fingerprint": "5b88a52b0e95041ec9319e7eebd6b0639eb20305761f15fbe88902ef19933c3b",
       "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:27+00:00",
+      "nextRetryAt": "2027-01-02T12:43:48+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -17207,10 +17201,10 @@
     {
       "company": "Chalhoub Group",
       "careersUrl": "https://careers.chalhoubgroup.com/jobs?country=United+Arab+Emirates",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -17344,7 +17338,7 @@
       "fingerprint": "be2d8dca24b917b05634b34c24ecde185c2d947282560e2a00a6ac22f934df3f",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:27+00:00",
+      "nextRetryAt": "2027-01-02T12:43:49+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -17352,10 +17346,10 @@
     {
       "company": "e&",
       "careersUrl": "https://www.eand.ae/content/careers/ae/en/index.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -17412,7 +17406,7 @@
       "fingerprint": "c1d83b440794f94920d1913cc72a980785a4f0023eec0e97fbf396a5100b7723",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:36+00:00",
+      "nextRetryAt": "2027-01-02T12:43:59+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -17420,10 +17414,10 @@
     {
       "company": "Property Finder",
       "careersUrl": "https://www.propertyfinder.com/careers/job-search/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
-      "lastSuccessAt": "2027-01-01T07:11:39Z",
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
+      "lastSuccessAt": "2027-01-02T06:41:27Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "listing_evidence_found_no_verified_match",
       "jobs": [],
       "detectedPlatforms": [
@@ -17556,7 +17550,7 @@
       "fingerprint": "6d0c12e6c95a17bc13e4ebdc8d31c4ee7ce0028561297d43af415a6e0b61005c",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:33+00:00",
+      "nextRetryAt": "2027-01-02T12:43:55+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -17564,10 +17558,10 @@
     {
       "company": "Careem",
       "careersUrl": "https://jobs.careem.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -17596,7 +17590,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:30+00:00",
+      "nextRetryAt": "2027-01-02T12:43:52+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -17604,10 +17598,10 @@
     {
       "company": "DP World",
       "careersUrl": "https://www.dpworld.com/en/careers/vacancies?country=AE&q=Dubai",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
-      "lastSuccessAt": "2027-01-01T07:11:39Z",
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
+      "lastSuccessAt": "2027-01-02T06:41:27Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "listing_evidence_found_no_verified_match",
       "jobs": [],
       "detectedPlatforms": [],
@@ -17620,12 +17614,6 @@
         },
         {
           "url": "https://www.dpworld.com/en/careers",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://www.dpworld.com/en/careers/vacancies?country=AE&q=Dubai"
-        },
-        {
-          "url": "https://www.dpworld.com/en/careers/vacancies/emirati-talent-future-opportunities-orc-req-12604",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.dpworld.com/en/careers/vacancies?country=AE&q=Dubai"
@@ -17649,19 +17637,13 @@
           "foundOn": "https://www.dpworld.com/en/careers/vacancies?country=AE&q=Dubai"
         },
         {
-          "url": "https://www.dpworld.com/en/careers/vacancies/omani-internship-program-2027-orc-req-28765",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://www.dpworld.com/en/careers/vacancies?country=AE&q=Dubai"
-        },
-        {
           "url": "https://www.dpworld.com/en/careers/vacancies/group-senior-manager-logistics-and-marine-insurance-orc-req-28775",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.dpworld.com/en/careers/vacancies?country=AE&q=Dubai"
         },
         {
-          "url": "https://www.dpworld.com/en/careers/vacancies/inspector-safety-orc-req-27572",
+          "url": "https://www.dpworld.com/en/careers/vacancies/omani-internship-program-2027-orc-req-28765",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.dpworld.com/en/careers/vacancies?country=AE&q=Dubai"
@@ -17707,6 +17689,18 @@
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.dpworld.com/en/careers"
+        },
+        {
+          "url": "https://www.dpworld.com/en/careers/finance",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://www.dpworld.com/en/careers"
+        },
+        {
+          "url": "https://www.dpworld.com/en/careers/engineering",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://www.dpworld.com/en/careers"
         }
       ],
       "evidence": [
@@ -17721,7 +17715,7 @@
           "outcome": "reachable"
         },
         {
-          "url": "https://www.dpworld.com/en/careers/vacancies/emirati-talent-future-opportunities-orc-req-12604",
+          "url": "https://www.dpworld.com/en/careers/vacancies/p-and-o-maritime-logistics-corporate-fleet-technical-superintendent-orc-req-16974",
           "kind": "official_career_link",
           "outcome": "partial_response"
         }
@@ -17737,16 +17731,16 @@
           "error": "Response byte limit reached"
         },
         {
-          "url": "https://www.dpworld.com/en/careers/vacancies/emirati-talent-future-opportunities-orc-req-12604",
+          "url": "https://www.dpworld.com/en/careers/vacancies/p-and-o-maritime-logistics-corporate-fleet-technical-superintendent-orc-req-16974",
           "status": "partial_response",
           "error": "Response byte limit reached"
         }
       ],
-      "pendingRoutes": 16,
-      "fingerprint": "d758e1617f9b26bd6f52ff4c5459adfba48c0241ef72567bbb2de2c32dbbc725",
+      "pendingRoutes": 14,
+      "fingerprint": "de6df388004434e03844aae57183403aa9eedac4a9738b8b950dda9d7149942c",
       "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:35+00:00",
+      "nextRetryAt": "2027-01-02T12:43:58+00:00",
       "configuredProviders": [
         "official_board",
         "oracle"
@@ -17755,10 +17749,10 @@
     {
       "company": "talabat",
       "careersUrl": "https://careers.deliveryhero.com/talabat-jobs",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
-      "lastSuccessAt": "2027-01-01T07:11:39Z",
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
+      "lastSuccessAt": "2027-01-02T06:41:27Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "listing_evidence_found_no_verified_match",
       "jobs": [],
       "detectedPlatforms": [],
@@ -17771,12 +17765,6 @@
         },
         {
           "url": "https://careers.deliveryhero.com/jobs?options=252&page=1",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://careers.deliveryhero.com/talabat-jobs"
-        },
-        {
-          "url": "https://careers.deliveryhero.com/job/product-manager-talabat-pro-acquisition-in-dubai-uae-jid-12146",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.deliveryhero.com/talabat-jobs"
@@ -17858,6 +17846,12 @@
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://careers.deliveryhero.com/talabat-jobs"
+        },
+        {
+          "url": "https://careers.deliveryhero.com/job/assistant-distribution-center-butchery-in-dubai-uae-jid-12211",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://careers.deliveryhero.com/talabat-jobs"
         }
       ],
       "evidence": [
@@ -17872,7 +17866,7 @@
           "outcome": "reachable"
         },
         {
-          "url": "https://careers.deliveryhero.com/job/product-manager-talabat-pro-acquisition-in-dubai-uae-jid-12146",
+          "url": "https://careers.deliveryhero.com/job/sr-engineer-it-systems-in-dubai-uae-jid-12147",
           "kind": "official_career_link",
           "outcome": "reachable"
         }
@@ -17883,10 +17877,10 @@
       "matchingJobs": null,
       "failures": [],
       "pendingRoutes": 16,
-      "fingerprint": "87a54dfc06cb0b4384424d79f6b089fd8fa51659837a2800e38b8ef5878688fc",
+      "fingerprint": "93c8a6c5f6c093ddf546f594a3d079047b0ebdd7bad59cd6df70f2129bca64c4",
       "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:36+00:00",
+      "nextRetryAt": "2027-01-02T12:43:58+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -17894,10 +17888,10 @@
     {
       "company": "G42",
       "careersUrl": "https://careers.g42.ai/global/en/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -17960,7 +17954,7 @@
       "fingerprint": "893937edb2eb265273364dcffefe4b32085ca6f2bfca7985feadf22cd6871b08",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:38+00:00",
+      "nextRetryAt": "2027-01-02T12:44:00+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -17968,10 +17962,10 @@
     {
       "company": "Cobblestone Energy",
       "careersUrl": "https://cobblestoneenergy.com/careers/vacancies/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -18052,7 +18046,7 @@
       "fingerprint": "65bf1ac4079f9217a2cfbe750b1676bf54d361a6ee27c888e0444a23c625b6e0",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:39+00:00",
+      "nextRetryAt": "2027-01-02T12:44:01+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -18060,10 +18054,10 @@
     {
       "company": "Emirates Investment Authority",
       "careersUrl": "https://apply.workable.com/emirates-investment-authority/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [
@@ -18097,7 +18091,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:36+00:00",
+      "nextRetryAt": "2027-01-02T12:44:00+00:00",
       "configuredProviders": [
         "workable"
       ]
@@ -18105,10 +18099,10 @@
     {
       "company": "Americana Restaurants",
       "careersUrl": "https://www.americanarestaurants.com/careers/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -18170,7 +18164,7 @@
       "fingerprint": "e8a4579a9eca8f8135087a1e66cab0aa5428ed5db83305099e4659b0265694bb",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:39+00:00",
+      "nextRetryAt": "2027-01-02T12:44:04+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -18221,10 +18215,10 @@
     {
       "company": "ATOMS",
       "careersUrl": "https://job-boards.greenhouse.io/cssmerge",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -18348,7 +18342,7 @@
       "fingerprint": "3ef2b4834a1700c50c5010fe6068f1381ccf5a90728402c6256ba5b64baef2e6",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:38+00:00",
+      "nextRetryAt": "2027-01-02T12:44:00+00:00",
       "configuredProviders": [
         "greenhouse"
       ]
@@ -18356,10 +18350,10 @@
     {
       "company": "Goldman Sachs",
       "careersUrl": "https://higher.gs.com/",
-      "checkedAt": "2027-01-01T23:41:50Z",
-      "lastAttemptAt": "2027-01-01T23:41:50Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T23:41:50Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -18394,7 +18388,7 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-02T05:41:52+00:00",
+      "nextRetryAt": "2027-01-02T12:44:02+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -18402,10 +18396,10 @@
     {
       "company": "Candriam",
       "careersUrl": "https://www.candriam.com/en/professional/career/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -18516,7 +18510,7 @@
       "fingerprint": "016170801cf0aa4d249da57d42421684fbde3a7db4adc73be0fad0bd5404cbff",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:11:47+00:00"
+      "nextRetryAt": "2027-01-02T12:41:36+00:00"
     },
     {
       "company": "Janus Henderson",
@@ -18564,10 +18558,10 @@
     {
       "company": "L.E.K. Consulting",
       "careersUrl": "https://www.lek.com/careers",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -18696,7 +18690,7 @@
       "fingerprint": "8c164b44f41469da75925d17f2e2077932c212b9b98802ab0eef47fb1d32850e",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:27+00:00",
+      "nextRetryAt": "2027-01-02T12:42:07+00:00",
       "configuredProviders": [
         "official_board"
       ]
@@ -18704,10 +18698,10 @@
     {
       "company": "Bank of New York Mellon",
       "careersUrl": "https://www.bny.com/corporate/global/en/about-us/careers/work-with-us.html",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [
@@ -18781,7 +18775,7 @@
       "fingerprint": "bd3d3d88849c992c2a445cc821403c0f071cd6a4a2b4d3a3a575ff7565b8f008",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:12:38+00:00",
+      "nextRetryAt": "2027-01-02T12:42:15+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -18789,10 +18783,10 @@
     {
       "company": "Nomura",
       "careersUrl": "https://careers.nomura.com/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "page_reachable_no_verified_feed",
       "jobs": [],
       "detectedPlatforms": [],
@@ -18821,15 +18815,15 @@
       "fingerprint": "a117288688ad59388f308b82aa30755bcd67d6461625521d70a42c11912dcc05",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:24+00:00"
+      "nextRetryAt": "2027-01-02T12:43:00+00:00"
     },
     {
       "company": "Union Bancaire Privée (UBP)",
       "careersUrl": "https://www.ubp.com/en/about-us/careers/experienced-professionals",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -18880,7 +18874,7 @@
       "fingerprint": "908c5cbde1628314bf863b0baf2843cb9d00e1e0df932be2b5fb19ea3679cab3",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:40+00:00",
+      "nextRetryAt": "2027-01-02T12:43:15+00:00",
       "configuredProviders": [
         "oracle"
       ]
@@ -18888,10 +18882,10 @@
     {
       "company": "Partners Group",
       "careersUrl": "https://www.partnersgroup.com/en/careers/welcome",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -19020,13 +19014,13 @@
       "fingerprint": "7f36809b3eb1d6bf7f801d1380b610fdcb81b44b80c6ef232f8d69da98e3884e",
       "changed": false,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:13:54+00:00"
+      "nextRetryAt": "2027-01-02T12:43:27+00:00"
     },
     {
       "company": "Abu Dhabi Investment Authority",
       "careersUrl": "https://apply.workable.com/adia/",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
       "lastReachableAt": null,
       "status": "untrusted_redirect",
@@ -19068,7 +19062,7 @@
       "fingerprint": null,
       "changed": null,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:22+00:00",
+      "nextRetryAt": "2027-01-02T12:43:45+00:00",
       "configuredProviders": [
         "workable"
       ]
@@ -19076,10 +19070,10 @@
     {
       "company": "Al-Futtaim",
       "careersUrl": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai",
-      "checkedAt": "2027-01-01T07:11:39Z",
-      "lastAttemptAt": "2027-01-01T07:11:39Z",
+      "checkedAt": "2027-01-02T06:41:27Z",
+      "lastAttemptAt": "2027-01-02T06:41:27Z",
       "lastSuccessAt": null,
-      "lastReachableAt": "2027-01-01T07:11:39Z",
+      "lastReachableAt": "2027-01-02T06:41:27Z",
       "status": "routes_identified_unverified",
       "jobs": [],
       "detectedPlatforms": [],
@@ -19097,31 +19091,49 @@
           "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
         },
         {
-          "url": "https://www.afuturewithus.com/job/Dubai-Finance-Manager-Al-Futtaim-Automotive-Finance/1422953533/",
+          "url": "https://www.afuturewithus.com/job/Dubai-Sales-Engineer-Solar-Power-Systems-Al-Futtaim-Automotive-FAMCO-Dubai/1445096633/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
         },
         {
-          "url": "https://www.afuturewithus.com/job/Dubai-Technician-Air-Compressor-Al-Futtaim-Automotive-FAMCO-Dubai/1447564833/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
-        },
-        {
-          "url": "https://www.afuturewithus.com/job/Dubai-Forklift-Technician-Al-Futtaim-Automotive-FAMCO-Dubai/1457886233/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
-        },
-        {
-          "url": "https://www.afuturewithus.com/job/Dubai-UAE-National-Operations-Manager-Al-Futtaim-Automotive-Global-Aftersales-Dubai-DIP/1445602733/",
+          "url": "https://www.afuturewithus.com/job/Dubai-Parts-Inventory-Control-Executive-Al-Futtaim-Automotive-FAMCO-Dubai/1458673133/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
         },
         {
           "url": "https://www.afuturewithus.com/job/Dubai-Procurement-Manager-Corporate-Services-Dubai/1468999833/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
+        },
+        {
+          "url": "https://www.afuturewithus.com/job/Dubai-CRO-Manager-Conversion-Rate-Optimization-Retail-Corporate-Dubai/1466583633/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
+        },
+        {
+          "url": "https://www.afuturewithus.com/job/Dubai-Power-Generator-Technician-Al-Futtaim-Automotive-FAMCO-Dubai/1453309933/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
+        },
+        {
+          "url": "https://www.afuturewithus.com/job/Dubai-Product-and-Pricing-Manager-Al-Futtaim-Electric-Mobility-DENZA-&-YANGWANG/1464930733/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
+        },
+        {
+          "url": "https://www.afuturewithus.com/job/Dubai-Senior-Sales-Executive-Generator-Set-Exports-Al-Futtaim-Automotive-FAMCO-Dubai/1445007533/",
+          "provider": "official_page",
+          "evidence": "official_career_link",
+          "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
+        },
+        {
+          "url": "https://www.afuturewithus.com/job/Dubai-Sales-Executive-Al-Futtaim-Automotive-CJDR/1465177633/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
@@ -19139,43 +19151,25 @@
           "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
         },
         {
-          "url": "https://www.afuturewithus.com/job/Dubai-Allocation-Analyst-Replenishment-Planner-Retail-M&S-UAE/1459131233/",
+          "url": "https://www.afuturewithus.com/job/Dubai-Sinyar-Graduate-Program-Financial-Analyst/1432778633/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
         },
         {
-          "url": "https://www.afuturewithus.com/job/Dubai-Key-Account-Manager/1466640233/",
+          "url": "https://www.afuturewithus.com/job/Dubai-Finance-Manager-Al-Futtaim-Automotive-Finance/1422953533/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
         },
         {
-          "url": "https://www.afuturewithus.com/job/Dubai-Sales-Executive-Al-Futtaim-Automotive-CJDR/1465177633/",
+          "url": "https://www.afuturewithus.com/job/Dubai-Technician-Air-Compressor-Al-Futtaim-Automotive-FAMCO-Dubai/1447564833/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
         },
         {
           "url": "https://www.afuturewithus.com/job/Dubai-Assistant-General-Manager-Corporate-Finance-Global-Treasury-Group-Finance/1465035633/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
-        },
-        {
-          "url": "https://www.afuturewithus.com/job/Dubai-SAP-S4-Innovation-Lead-%28UAEN%29-Corporate-Services-GTDP/1463811933/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
-        },
-        {
-          "url": "https://www.afuturewithus.com/job/Dubai-Sales-Manager-Used-business-Al-Futtaim-Automotive-FAMCO/1464921433/",
-          "provider": "official_page",
-          "evidence": "official_career_link",
-          "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
-        },
-        {
-          "url": "https://www.afuturewithus.com/job/Dubai-Talent-Acaquition-Partner-UAEN-Automotive/1468562933/",
           "provider": "official_page",
           "evidence": "official_career_link",
           "foundOn": "https://www.afuturewithus.com/search/?q=&locationsearch=Dubai"
@@ -19193,7 +19187,7 @@
           "outcome": "reachable"
         },
         {
-          "url": "https://www.afuturewithus.com/job/Dubai-Finance-Manager-Al-Futtaim-Automotive-Finance/1422953533/",
+          "url": "https://www.afuturewithus.com/job/Dubai-Sales-Engineer-Solar-Power-Systems-Al-Futtaim-Automotive-FAMCO-Dubai/1445096633/",
           "kind": "official_career_link",
           "outcome": "reachable"
         }
@@ -19205,10 +19199,10 @@
       "failures": [],
       "pendingRoutes": 16,
       "accessNote": "HTML discovery found no listing evidence; page may be JS-only, blocked, or a non-listing landing page. Manual/official search follow-up required.",
-      "fingerprint": "efcf88da447d41a58af54815cbed060217388a80e3092c7e64211fe53bfc0f9c",
+      "fingerprint": "54bad53c2f9b8b21511dba649bc0a7940d94c65093d0de8b350ad51c2db919d6",
       "changed": true,
       "retryRecommended": true,
-      "nextRetryAt": "2027-01-01T13:14:29+00:00",
+      "nextRetryAt": "2027-01-02T12:43:51+00:00",
       "configuredProviders": [
         "official_board"
       ]
